@@ -1,0 +1,527 @@
+{
+  "folder": "Maman j'ai rate lavion",
+  "cards": [
+    {
+      "file": "Buzz-McCallister.jpg",
+      "name": "Buzz-McCallister",
+      "cost": 8,
+      "hp": 250,
+      "atk": 80,
+      "element": "star",
+      "family": "snitch",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Buzz ?* T'as pas appris à frapper aux portes moucheron ?! Jamais je n'te laisserai dormir dans mon pieu, même si tu m'lêchais les pieds, c'est clair !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Buzz n'est pas content, TOUTES cartes adverses rentrants sur le terrain subîts -50 PV TANT que Buzz est sur le terrain."
+        },
+        {
+          "name": "Ah ! C'est sûrement le père Marley...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Le père Marley\" est présent sur le terrain ou dans une main ou déjà mort, Buzz obtient le DOUBLE de ses stats."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Duncan.jpg",
+      "name": "Coffre à jouets de Duncan",
+      "cost": 10,
+      "hp": 2000,
+      "atk": null,
+      "element": "fist",
+      "family": "soutien",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Prends les colombes, il y en 1 pour toi et tu va offrir l'autre à quelqu'un de très spécial pour toi",
+          "icons": 4,
+          "subtitle": "Il est impossible de sortir du coffre *",
+          "text": "Mr.Duncan vous offre 2 colombes, vous placez 1 de vos cartes DANS le coffre : elle devient invulnérable aux dégâts jusqu'à ce que le coffre tombe à 0 PV / elle ne peut attaquer mais conserve ses effets. De plus vous liez cette carte à 1 autre qui peut se réfugier dans le coffre UNIQUEMENT pendant 2 tours. (1fois)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is clearly printed '2000' (four digits); no crossed swords / ATQ number on the card",
+        "The 4 fist icons are laid out 2x2 to the left of the title",
+        "In the final '(1fois)' the '1fois' is in italics"
+      ]
+    },
+    {
+      "file": "Fuller.jpg",
+      "name": "Fuller",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Fuller, arrête de boire autant de Pepsi !* Sinon tu va dormir dans la chambre avec Fuller \"Oui avec moi :)\"",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Fuller à grand soif et il a de plus en plus de mal à se retenir; s'il n'est pas tué au prochain tours il infligera -80 PV aux cartes adverses en leur urinant dessus.. (Tu parles d'une attaque)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(Tu parles d'une attaque)' is in italics, on the same line as the end of the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Gus-Polinkski.jpg",
+      "name": "Gus-Polinski",
+      "cost": 9,
+      "hp": 310,
+      "atk": 60,
+      "element": "bolt",
+      "family": "commune",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis le Roi de la Polka",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque Gus rentre sur le terrain, les autres cartes lui montrent du respect et se mettent à danser. Gus gagne +20 PV / +20 ATQ par cartes adverses présentent lors de son entrée."
+        },
+        {
+          "name": "Polka Polka Polka, la Glorieuse Polka, Amaochi Polka, la Polka des anges, Embrasse moi Polka, Polka Twist Nininin",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Gus déchaîne ses tubes qui ont le mieux marchés blessants TOUS les ennemis : -90 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family box says 'commune' while the border is orange and the footer says 'Carte légendaire'"
+      ]
+    },
+    {
+      "file": "Harry.jpg",
+      "name": "Harry a.k.a les casseurs Flowters",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "star",
+      "family": "traqueur",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Regarde la lumière numéro 8.. Elle va s'éteindre .. Maintenant ! * Ohohoh ! * Et maintenant la 22 * AHaha ce soir on va nager dans l'pognon *",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si \"Harry\" et \"Marvin\" sont sur le terrain ils doubles leur stats."
+        },
+        {
+          "name": "Uniforme OPS",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lors de son arrivée , vous pouvez placer Harry sur le terrain adverse, ce qui inflige - 40 PV tant qu'il reste sur le terrain adverse. \"Harry\" ne peut retourner sur son terrain que s'il reçoit des dégâts."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Harry' in large type followed by 'a.k.a les casseurs Flowters' in smaller type"
+      ]
+    },
+    {
+      "file": "Hotel ding ding dong.jpg",
+      "name": "Hôtel Ding Ding Dong",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ne racontes pas ça tu t'bécotte partout avec tous l'monde ! Sliphy,Al,Léo,Kanye Moy avec sa jambe de bois,le Grec, Boule de flamme,Cliff ! *Nan ! C'est un autre !*",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Vous échangez votre main avec celle de votre adversaire."
+        }
+      ],
+      "flavor": "Aïe .. ma compo .. T_T",
+      "uncertain": [
+        "The 4 star icons are laid out 2x2 to the left of the title",
+        "The italic flavor line sits right under the rules text (middle of the box), not at the bottom edge"
+      ]
+    },
+    {
+      "file": "Jeff McCallister.jpg",
+      "name": "Jeff-McCallister",
+      "cost": 4,
+      "hp": 90,
+      "atk": 50,
+      "element": "star",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "La ferme Linnie !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Linnie\" McCallister\" se trouve dans quelque part elle passe dans votre main."
+        },
+        {
+          "name": "Larguezzz les BOMBES !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous infligez -60 PV à 1 carte adverse de votre choix et -60 ATQ à 1 autre."
+        },
+        {
+          "name": "Kévin tu veux que j'te dise t'es vraiment très chiant",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si votre adversaire possède la carte \"Kévin-McCallister\" celle-ci perd ses effets."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Johny le mafieu.jpg",
+      "name": "Johny le mafieu",
+      "cost": 4,
+      "hp": 140,
+      "atk": 60,
+      "element": "star",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "En attendant j'vais quand même te filer quelque chose Snakes, tu vas avoir droit a dix p'tites secondes, pour déplacer ton Gros Cul dégueulasse ! Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ahhaahhaha !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "La prochaine fois que votre adversaire souhaite soigner/réanimer/augmenter une de ses cartes, vous l'en empêcher et prenez le contrôle de celle-ci."
+        }
+      ],
+      "flavor": "Cette carte se joue face cachée.",
+      "uncertain": [
+        "The italic line 'Cette carte se joue face cachée.' is printed right after the rules text at the bottom; it reads like a rule, stored in flavor because of its position",
+        "3 star icons: 2 next to the top of the title, 1 next to its last line; all counted for the single ability",
+        "Family box says 'commune' while the border is blue and the footer says 'Carte rare'"
+      ]
+    },
+    {
+      "file": "Kate-McCallister.jpg",
+      "name": "Kate-McCallister",
+      "cost": 2,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "KEVIN !!!",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous vous rendez compte que vous avez encore oublié Kévin, si celui-ci est sur le terrain il agne : +150 ATQ / +150 PV. (ne fonctionne qu'avec \"Kévin-McCallister\")"
+        },
+        {
+          "name": "Kévin nous sommes 15 dans cette maison et tu es le seul à nous causer des problèmes",
+          "icons": 1,
+          "subtitle": "Kévin se fait remonter les bretelles.",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "First ability text: 'il agne' is printed as such (probably 'gagne' with a missing letter)",
+        "'(ne fonctionne qu'avec \"Kévin-McCallister\")' is a smaller italic line right under the first ability's text; kept at the end of text",
+        "Second ability has no regular-weight text, only the italic line 'Kévin se fait remonter les bretelles.' under the title; stored as subtitle, it could also be the card's flavor line"
+      ]
+    },
+    {
+      "file": "Kevin fait les courses.jpg",
+      "name": "Kévin fait les courses",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est pour les gosses !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "La caissière est suspicieuse et vous poses pas mal de questions. Votre adversaire vous montre sa main dans laquelle vous pouvez choisir jusqu'à 3 cartes pour les ÉCHANGER avec 3 autres de votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Kevin-McCallister.jpg",
+      "name": "Kévin-McCallister",
+      "cost": 8,
+      "hp": 230,
+      "atk": 90,
+      "element": "eye",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je viverai tout seul ! Je viverai TOUT SEUL !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Fatigué de votre famille,vous craquez ! Vous pouvez brûler jusqu'à 4 cartes alliées et gagner : +80 ATQ / +80 PV pour CHAQUES cartes sorties. (quand vous le souhaitez)"
+        },
+        {
+          "name": "A-t-on commandé ma pizza au fromage ?",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous cherchez votre pizza, si \"Buzz-McCallis- ter\" est sur le terrain vous lui prenez son ATQ et \"Roi-Koopa\" perds ses effets."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(quand vous le souhaitez)' is in small italics at the end of the first ability's text; kept inside text",
+        "'Buzz-McCallis- ter' is 'Buzz-McCallister' hyphenated across a line break"
+      ]
+    },
+    {
+      "file": "Le livreur de pizza.jpg",
+      "name": "Le livreur de pizza",
+      "cost": 4,
+      "hp": 130,
+      "atk": 30,
+      "element": "star",
+      "family": "soutiens",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Et pour mon argent ? *quel pognon?* Bah y faut bien que vous payez votre pizza *Tu peux garder la monnaie ça m'dérange pas* Sale rapiat!.. *Eh ! Tu vas avoir droit à 10 p'tites sec pour déplacer ton gros cul dégueulasse Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ah AahAhah Aaah !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Cette carte gagne +20 ATQ pour chqes cartes avec UN ou PLUSIEURS effets sur le terrain, de plus si \"Johny le mafieu\" est mort : \"Snakes\" et \"Le livreur de Pizza\" voient leur stat DOUBLÉS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le repas.jpg",
+      "name": "Le repas",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mais NoOoOon !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "C'est la panique à table, TOUTES vos cartes du monde de \"Maman j'ai raté l'avion\" gagnent : +150 PV / +100 ATQ. De plus si vous possédez \"Fuller-McCallister\" il perds -50 PV mais gagne +60 ATQ supplémentaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Linnie McCallister.jpg",
+      "name": "Linnie-McCallister",
+      "cost": 3,
+      "hp": 60,
+      "atk": 20,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh j'espère que t'as pas emmené tes boites de jouets *La ferme Linnie!*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Linnie ridiculise ses frères devant tous le monde, si \"Jeff-McCallister\" et \"Kévin-McCallister\" se trouvent sur le terrain leurs PV passent sont réduits de moitié."
+        },
+        {
+          "name": "Tu fais parti de c'quon appelle, les incompétents *La quoi ?!*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Après son arrivée pendant 2tours, si des cartes adverses viennent à mourir elles vont dans voter main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Marley.jpg",
+      "name": "Marley a.k.a la pelle sanglante",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "eye",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ah! C'est sûrement le Père Marley *Marley qui c'est ?* Tu n'as jamais entendu parlé du tueur à la pelle sanglante ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les rumeurs vont vites, quand vous attaquez avec \"Marley\" les enemies ne possèdent que la moitié de leur ATQ."
+        },
+        {
+          "name": "*En momies ?.....*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous chargez \"Marley\" attaque avec sa pelle dés son arrivée."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Marley' in large type followed by 'a.k.a la pelle sanglante' in smaller type",
+        "Family box says 'commune' while the border is blue and the footer says 'Carte rare'"
+      ]
+    },
+    {
+      "file": "Marvin.jpg",
+      "name": "Marvin a.k.a Les casseurs Flowters",
+      "cost": 3,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "family": "traqueur",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Harry.. Surtout.. Ne bouuuuge pas ! *Marvin ? ..*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous volez au secours d'une carte alliée qui est en train de subir des dégâts. S'ils sont supp. à 80 ils sont renvoyez sur l'attaquant. (usage unique)"
+        },
+        {
+          "name": "C'était le bruit d'une caisse à outils.. qui descendait l'escalier..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous et \"Harry\" en avez après Kévin, s'il est sur le terrain il vous infligent le DOUBLE de ses dégâts MAIS vous le privez de ses EFFETS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Marvin' in large type followed by 'a.k.a Les casseurs Flowters' in smaller type",
+        "'(usage unique)' is an italic line right under the first ability's text; kept at the end of text"
+      ]
+    },
+    {
+      "file": "Mitch Murphy.jpg",
+      "name": "Mitch Murphy",
+      "cost": 2,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Salut j'mappelle Mitch Murphy j'habite juste en face",
+          "icons": 1,
+          "subtitle": null,
+          "text": "D'un air innocent vous vous rendez sur le terrain adverse et semez la pagaille, pendant 2 tours les cartes adverses se retrouvent à 0 ATQ."
+        },
+        {
+          "name": "A combien est c'qui roule ce car ? Et puis y'a combien de roues motrices ? C'est le levier d'ouverture pour la porte ça ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous vous renseignez sur l'ennemie et piocherez sa prochaine carte."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Oncle Franck.jpg",
+      "name": "Oncle Franck",
+      "cost": 6,
+      "hp": 250,
+      "atk": 20,
+      "element": "blue drop",
+      "family": "snitch",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bravo tu peux petre fier de toi SALE VAURIEN ! Eh les pizzas sont là ! Ah c'est mon frère qui paye c'est ca maison icî",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous traumatisez 1 carte adverse qui passe à : 200 PV / 100 ATQ. (ne fonctionne que sur les cartes ayant + de 200 PV)"
+        },
+        {
+          "name": "Sors tout d'suite de là sale petit pervers avant que j'te flanque la barde du siècle ! Oh oOogguUu Gros culs !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous volez les points d'ATQ d'1 carte adverse avant qu'elle ne quitte le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(ne fonctionne que sur les cartes ayant + de 200 PV)' is in italics at the end of the first ability's text; kept inside text"
+      ]
+    },
+    {
+      "file": "Snakes.jpg",
+      "name": "Snakes",
+      "cost": 1,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est moi Snakes j'tammène la cam Johny *dépose le sur le pas d'la porte et fou l'camp!* D'accord Johny mais commeent on fait pour mon pognon ? *quel pognon ?!* Joe a parlé de 20% cash !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Snakes ne sait pas qu'il va se faire buter, choisissez 1 carte sur le terrain elle gagne : +100 Pv / +150 ATQ pendant 2 tours avant d'être détruite au début du 3ème tour. De plus si \"Johny le Mafieu\" se trouve sur le terrain ou dans une main vous gagnez +3 PIÈCES au prochain tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

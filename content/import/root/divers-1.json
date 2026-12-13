@@ -1,0 +1,529 @@
+{
+  "folder": "Divers",
+  "cards": [
+    {
+      "file": "Anakin.jpg",
+      "name": "Anakin",
+      "cost": 5,
+      "hp": 70,
+      "atk": 50,
+      "element": "blue drop",
+      "family": "héros",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis une personne et mon nom est Anakin !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "TOUTES vos cartes de type \"communes\" gagnent : +100 PV/+50 ATQ."
+        },
+        {
+          "name": "Regarde Maman j'ai vendu mon module de course, avec tout cet argent on va être ienb",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancez de dés : 1-3 - Vous piochez le nb de carte indiqué dans la pioche ADVERSE ; 4-6 - Vous piochez le nb de pièces chez votre ADVERSAIRE."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc; recorded as \"blue drop\".",
+        "5 icons in a column; split read as 3 for the first ability and 2 for the second (the third icon sits next to the first rules text)."
+      ]
+    },
+    {
+      "file": "Barris.jpg",
+      "name": "Barris",
+      "cost": 5,
+      "hp": 130,
+      "atk": 70,
+      "element": "bolt",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "T'es le leader de nos chiottes !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "L'expèrience a commencée. \"Barris\" gagne +40 PV/ alliés BLÉSSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)"
+        },
+        {
+          "name": "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets moi ma musique ! x)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "You feel the POWER ! O_O"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"(celle de votre choix)\" at the end of the first rules text is printed in italic; kept inside the text."
+      ]
+    },
+    {
+      "file": "Bilal Sparky.jpg",
+      "name": "Bilal Sparky",
+      "cost": 3,
+      "hp": 60,
+      "atk": 30,
+      "element": "eye",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "92 FAR, y'a rien à faire ! Attends ! Course dans les couloiiiiirs Attends !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Bilal va trop vite , il peut attaquer 2 fois."
+        },
+        {
+          "name": "Avec ta touffe de mouton tout l'monde dit qu'ta une tête de con.. Attends !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Bilal provoque une carte adverse qui passe à : -20 ATQ / +20 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact count of repeated \"i\" in \"couloiiiiirs\" is not certain."
+      ]
+    },
+    {
+      "file": "Borat.jpg",
+      "name": "Borat",
+      "cost": 3,
+      "hp": 110,
+      "atk": 60,
+      "element": "bolt",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu fais ceci tu fais cela Roi dans le château, j'ai un fauteuil j'ai un fauteuil Roi dans le château",
+          "icons": 2,
+          "subtitle": "je borat je kazakstan",
+          "text": "Vous echangez une carte de votre terrain avec votre adversaire."
+        },
+        {
+          "name": "Mon nom Borat jaime vous jaime sex cest niiiice",
+          "icons": 1,
+          "subtitle": "azaaamaat fidel producteur.",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"je borat je kazakstan\" is small italic printed on the same line as the start of the first rules text; recorded as subtitle.",
+        "The italic line \"azaaamaat fidel producteur.\" is right under the second title, which has no rules text; recorded as subtitle, it could be the card's flavour line."
+      ]
+    },
+    {
+      "file": "C-14.jpg",
+      "name": "C-14",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "leaf",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis là Sangoku",
+          "icons": 2,
+          "subtitle": null,
+          "text": "C-14 provoque 4 cartes aléatoires dans la main de votre adversaire. SANS les regarder vous choisissez LAQUELLE entre sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Carte fusion Niv 1.jpg",
+      "name": "Carte-Fusion Niv.1",
+      "cost": 13,
+      "hp": null,
+      "atk": null,
+      "element": null,
+      "family": "fusion",
+      "border": "black",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": null,
+          "icons": 0,
+          "subtitle": null,
+          "text": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as \"000\" in outlined digits.",
+        "No element icon in the top right; no ATQ.",
+        "The whole card background is a lava picture (black/red/yellow), no plain border colour; recorded as black."
+      ]
+    },
+    {
+      "file": "cest payne.jpg",
+      "name": "C'est PAYNE !",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Qu'est c'que c'est ? * C'est PAYNE ! * Tuez le !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Remets à NEUF la carte \"Max-Payne\" et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de types \"flics\"."
+        }
+      ],
+      "flavor": "Double Inigram",
+      "uncertain": [
+        "Element icon is a flame on a red disc (not the fist icon); recorded as \"red flame\".",
+        "\"Ingram Mac-10 Ofn\" is small italic printed at the end of the line \"+50 ATQ/+80 PV.\"; kept inside the text at that place. The last word (\"Ofn\") is hard to read.",
+        "\"-30 PV/-30 ATQ sur TOUTES les cartes de types \"flics\".\" is a separate paragraph of the same text."
+      ]
+    },
+    {
+      "file": "Cousin Skeeter.jpg",
+      "name": "Cousin Skeeter",
+      "cost": 2,
+      "hp": 30,
+      "atk": 10,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "BOBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vos rôts font trembler le sol du terrain adverse : -40 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc; recorded as \"blue drop\".",
+        "Exact letters/case in \"BuuuUUuuuUuurp\" are not certain."
+      ]
+    },
+    {
+      "file": "des narkotik.jpg",
+      "name": "Des narcotik !",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "TinTin à fait de sacré mélange ce soir et il a perdu Milou, il devra le retrouver à la SPA de gennevilliers Il à croisé le p'tit Jamel dans les transports",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endorts TOUTES les cartes adverses présentes et entrantes ."
+        }
+      ],
+      "flavor": "Monsieur Tintin... Vous allez bien ? Ca va ... ?",
+      "uncertain": []
+    },
+    {
+      "file": "Didier.jpg",
+      "name": "Didier",
+      "cost": 2,
+      "hp": 90,
+      "atk": 30,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Nan oublis ! Oublis le Pain !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3t."
+        },
+        {
+          "name": "I I Il est joueur ! *il est surtout con oui !*",
+          "icons": 2,
+          "subtitle": "Vous grognez sur les cartes adverses... sans résultats...",
+          "text": null
+        },
+        {
+          "name": "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Combo \"Canin\" activé : \"Milo\" \"Kwark\" \"Didier\" gagnent STATS x3."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc; recorded as \"blue drop\".",
+        "Second ability has only a title and an italic line (no regular rules text); the italic line is recorded as subtitle."
+      ]
+    },
+    {
+      "file": "Eclope de cul de jatte.jpg",
+      "name": "Éclopé de cul de jatte",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance batard ?!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez une carte sur le terrain infèrieure à 50 PV : pile, la carte reste / face, la carte sort."
+        },
+        {
+          "name": "À l'aiiiiiiiiiiide putin !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous permet de jouer uen autre carte pendant ce tour"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact count of repeated \"i\" in \"l'aiiiiiiiiiiide\" is not certain."
+      ]
+    },
+    {
+      "file": "Eddy Malou.jpg",
+      "name": "Eddy-Malou ( aka.le savoir )",
+      "cost": 8,
+      "hp": 200,
+      "atk": 90,
+      "element": "eye",
+      "family": "casse-couilles",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mais OUI c'est CLAIIIIIIIR !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Eddy peut copier les effets d'1 carte alliée. (1fois)"
+        },
+        {
+          "name": "La congolexicomatisation des lois du marché",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Eddy choisi 1 carte et INVERSE ses PV / ATQ."
+        },
+        {
+          "name": "Imposer la force verrrs l'Ovanium !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Eddy peut bloquer 1 attaque adverse. (1fois)"
+        }
+      ],
+      "flavor": "A part le végétarien là , le végatalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..",
+      "uncertain": [
+        "\"( aka.le savoir )\" is printed in smaller type inside the name bar, after \"Eddy-Malou\".",
+        "\"1fois\" inside the brackets is printed in italic, both times.",
+        "Exact count of repeated \"I\" in \"CLAIIIIIIIR\" is not certain."
+      ]
+    },
+    {
+      "file": "Etienne le bolideur.jpg",
+      "name": "Etienne le bolideur",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca n'y parait pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici , ca pousse ! Ici vous avez .. les hauts vents , les béqués..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts , les cartes de type dégât soignent."
+        }
+      ],
+      "flavor": "Méfiez vous des odeurs niveaux 6.. Un cousin éloigné d'Eddy",
+      "uncertain": []
+    },
+    {
+      "file": "Fire in the booth.jpg",
+      "name": "Fire in the booth",
+      "cost": 5,
+      "hp": 70,
+      "atk": 30,
+      "element": "red flame",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "That's Fire in the Booth My God ! THAT'S FIIIRE IN THE BOOTH !!!! C'MOOON !! *Brrrr* WOW !! *Brrrr*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédants des points d'ATQ/PV ne peuvent êtres jouées avant 3 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a flame on a red disc (not the fist icon); recorded as \"red flame\".",
+        "The rules text is an intro line then two list items each starting with \"_\"; joined into one text."
+      ]
+    },
+    {
+      "file": "Francois lembrouille.jpg",
+      "name": "François l'embrouille",
+      "cost": 6,
+      "hp": 150,
+      "atk": null,
+      "element": "eye",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le gars j'lai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut re-attaquer 2 fois de suite."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "ATQ is printed as \"30\" with a smaller \"x2\" right under it."
+      ]
+    },
+    {
+      "file": "Gohou.jpg",
+      "name": "Gohou",
+      "cost": 5,
+      "hp": 130,
+      "atk": 60,
+      "element": "bolt",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "L'oiseau rare ! *Monsieur svp* Laissez moi travailler !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Gohou viens de recevoir un mail plutôt hot, une sorte de gazelle, il gagne +10 ATQ pour chaque carte de type \"féminin\" sur le terrain."
+        },
+        {
+          "name": "Ce cyber je vais le fermer !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous menacez l'adveraire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Im a banana.jpg",
+      "name": "I'M A BANANA",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "commune",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "LOOK AT MY MOVES !!! BANANA POWER !!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec \"Jarod\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as \"?\".",
+        "ATQ is printed as \"?\".",
+        "The bracket opened before \"vous concervez\" is never closed on the card."
+      ]
+    },
+    {
+      "file": "Jarod.jpg",
+      "name": "Jarod a.k.a Le caméléon",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "commune",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je sors du centre d'expérimentation Sidney expliquez lui",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec \"Jarod\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as \"?\".",
+        "ATQ is printed as \"?\".",
+        "\"a.k.a Le caméléon\" is printed in smaller type inside the name bar, after \"Jarod\".",
+        "The bracket opened before \"vous concervez\" is never closed on the card."
+      ]
+    },
+    {
+      "file": "je veux de lordre.jpg",
+      "name": "Je veux de l'ordre",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "JE VEUX DE L'ORDRE ICI ! J'AI DIS JE VEUX DE L'ORDRE",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Equilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. ( jets de dés pour choisir 1 carte ) En cas de nombre impair, 1 carte adverse est sortie."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc; recorded as \"blue drop\"."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "notACard": ["sort"],
+  "cards": {
+    "ce-aknot-squad": { "aliases": ["Aknot"] },
+    "ce-korben-dallas": {
+      "aliases": ["Korben", "Corben"],
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "enemies", "atk": -70 }] },
+        null
+      ]
+    },
+    "ce-lilou": {
+      "aliases": ["Lilou"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allAllies", "status": "shield", "amount": 100 }] },
+        null
+      ]
+    },
+    "ce-ruby-rhod": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosen", "hp": 40, "atk": 20 }] },
+        { "kind": "flavor" }
+      ]
+    },
+    "ce-terrain-floston-paradise": { "aliases": ["Terrain-Floston Paradise", "Floston Paradise"] },
+    "ce-vito-cornelius": {
+      "abilities": [
+        { "kind": "startOfTurn", "effects": [{ "op": "cleanse", "target": "chosen" }] },
+        { "kind": "startOfTurn", "effects": [{ "op": "heal", "target": "chosen", "amount": 70 }] }
+      ]
+    }
+  }
+}

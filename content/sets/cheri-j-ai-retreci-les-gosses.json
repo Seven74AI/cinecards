@@ -1,0 +1,420 @@
+{
+  "id": "cheri-j-ai-retreci-les-gosses",
+  "title": "Chérie, j'ai rétréci les gosses",
+  "year": 1989,
+  "family": "Chérie j'ai rétréci les gosses",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "cg-donald-gloria",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Donald & Gloria",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 1,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "*Donald y'a un bonhomme en train d'voler !* Mais oui Gloria !",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Gloria est sous traitement ca va pas fort",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Rossel » est sur le terrain il dégage fissa !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "De lamentable campeur.. Dis bonjour Gigi ! Vieux cleps !",
+      "image": null
+    },
+    {
+      "id": "cg-ferme-la",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Ferme là",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Oh toi ca va hein, retourne sur ta planète et ferme là !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Réduit une carte adverse au SILENCE. (annule ses effets)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cg-kwark",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Kwark",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "OUAF OUAF !! *couché Kwark !*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque « Kwark » arrive sur le terrain TOUTES les cartes adverses sont étourdies pendant 1 tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Vieux cleps ...",
+      "image": null
+    },
+    {
+      "id": "cg-la-tondeuse",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "La tondeuse",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "*Un tremblement d'teeeeeerre !* NON pire que ca! ... C'EST LA TONDEUSE !",
+          "power": {
+            "icon": "leaf",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Détruit TOUTES les cartes sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "*Kaboum*",
+      "image": null
+    },
+    {
+      "id": "cg-le-lazer-equipement",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Le lazer - équipement",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "C'est le Lazer ! Emmy .. Nick ! ..",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Equipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaire au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meurt; le Lazer est détruit si son porteur meurt)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cg-le-cookie",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Le cookie",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Nick c'est un de tes cookies !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Rends +80 PV à TOUTES vos cartes. (bléssées ou non)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cg-les-banstein",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Les banstein",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 1,
+      "hp": 0,
+      "atk": 0,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez vous de là !*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancez de dés : 1/3 = lancez nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cg-nicky-extreme-abeille",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Nicky extrême abeille",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "J'regrette mais non, d'abord le pognon après la balle",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Au prochain tour, votre adversaire vous donne la somme des pièces de la 1ère carte qu'il jouera.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'ai revu tout le film de ma vie, c'était un tout p'tit film.. :)",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Elles ont beau êtres faibles, les misérables cartes communes peuvent êtres efficaces en nombres, pour chacunes d'entres elles sur TOUT le terrain : +10 ATQ/PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Des abeilles !!! Nickyyyyyy !!",
+      "image": null
+    },
+    {
+      "id": "cg-ross-thomson",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Ross Thomson",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j'tespionnais pas tu sais ! ..",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous regardez la prochaine carte que pioche votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Amnezia Hazy Buddha Cheezy Strawberry ++ Kush",
+      "image": null
+    },
+    {
+      "id": "cg-rossel",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Rossel",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ce type est tombé sur la tête c'est pas possible ..",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous êtes troublé par votre adversaire, « Rossel » gagne +20 ATQ / +20 PV au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Zalinski mettez les pouces on est SAMEDI ! Aïe",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Tu sais y'a s'poisson qui tends les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*",
+      "image": null
+    },
+    {
+      "id": "cg-zalinski",
+      "set": "cheri-j-ai-retreci-les-gosses",
+      "name": "Zalinski",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 6,
+      "hp": 110,
+      "atk": 50,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Où est mon divan ? Mon divan de cogitation a disparu",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Zalinski cherche son divan, vous piochez 3 cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'est le Lazer...",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrai adverse il passe dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "« Mr.Zalinski vous n'êtes pas Einstein »",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous venez de vous faire rabaisser, vous bosstez TOUTES les cartes du monde de « Chérie j'ai rétréci les gosses » : STATS x2.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

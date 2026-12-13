@@ -1,0 +1,230 @@
+{
+  "folder": "Yamakasi",
+  "cards": [
+    {
+      "file": "Aller casse toi jemn occupe.jpg",
+      "name": "Aller casse toi j'men occupe",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On a ptêtr trouvez une solution pour sauver le p'tit Jamel, mais ca va prendre un peu d'temps alors j'pourrais pas pointer aujourd'hui... \" Aller casse toi j'men occupe !\"",
+          "icons": 3,
+          "subtitle": "Avec ma grosse moustache Eh ! ... Tu l'as vu ma grosse moustache",
+          "text": "Le ptit Jamel a été enraulé dans le four et doit et se rendre à aulnay sous bois, le vieux paye le billet de RER oklm, renvois 1 de vos carte dans votre main pour la rejouer instantanément et gratuitement; comme neuve."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The subtitle is two separate italic lines (\"Avec ma grosse moustache\" / \"Eh ! ... Tu l'as vu ma grosse moustache\"), joined with a space."
+      ]
+    },
+    {
+      "file": "Inspecteur Asmine.jpg",
+      "name": "Inspecteur Asmine",
+      "cost": 4,
+      "hp": 100,
+      "atk": 60,
+      "element": "star",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "* ASMINE ! (rappel à l'ordre) * J'ai qu'un pouvoir de décision mais tout PeTit PeTiT... T_T",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les cartes de \" YAMAKSI\" perdent la moitié de leur STATS et : +50 PV / +50 ATQ aux cartes de type \"FLIC\"."
+        },
+        {
+          "name": "P'tit châlet p'tite grimpette et crêpes au sucre toute la journée",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le conseiller vous à douillé, vous infligez le DOUBLE de vos dégâts aux cartes de la MÊME ENERGIE que vous."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "After the second rules text, two star icons are printed inline with an equals sign between them (star = star); not transcribed in the text and not counted in icons."
+      ]
+    },
+    {
+      "file": "Larbre de Yamakasi.jpg",
+      "name": "L'arbre de Yamakasi",
+      "cost": 3,
+      "hp": 100,
+      "atk": 50,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Yamakasi ! Viens viens vas y viens !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous forcez les cartes adverses à vous cibler."
+        },
+        {
+          "name": "*J'peux pas à cause de mon coeur !* Tu vas pas rester comme ça toute ta vie ! Allez Jamel ! Allez Jamel ! Allez ! Jaaaaaameeeeeeel ... =$",
+          "icons": 1,
+          "subtitle": "Jamel est trop faible pour grimper sur l'arbre.",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic line \"Jamel est trop faible pour grimper sur l'arbre.\" sits right under the second title, which has no rules text; recorded as subtitle, it could be the card's flavour line.",
+        "Exact count of repeated letters in \"Jaaaaaameeeeeeel\" is not certain."
+      ]
+    },
+    {
+      "file": "Le chef du GIGN.jpg",
+      "name": "Le chef du GIGN",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Asmine ! Jvous ai déjà dis de dégager le périmèttre *Ca va vous avez déjà bloqué la moitier du pays*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Asmine\" est sur le terrain il en est éjecté."
+        },
+        {
+          "name": "On sera pas de trop pour faire contrepoid, le rapport du ministre risque d'être salé , Allez les gars !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "DOUBLE vos dégâts sur les MEMBRES du groupe \"YAMAKASI\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le comissaire.jpg",
+      "name": "Le comissaire",
+      "cost": 4,
+      "hp": 110,
+      "atk": 60,
+      "element": "bolt",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "SUFFIT ASMINE !!!!!!!!!!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous envoyez Asmine à la niche, il sors du terrain."
+        },
+        {
+          "name": "YA-MA-KA-SI 7 mômes de banlieu qui nous prennent pour des cons !! Va leur montrer qu'ils ont torts",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Enlève les EFFETS et inverse les PV/ATQ des cartes de l'équipe \"YAMAKASI\"."
+        },
+        {
+          "name": "On s'fou pas d'la gueule des représentant d'lordre ! C'est clair pour tout le monde !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "BOOST toutes les cartes \"FLIC\" : +50 PV/ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact count of exclamation marks in \"SUFFIT ASMINE !!!!!!!!!!!\" (read as 11) is not certain."
+      ]
+    },
+    {
+      "file": "Medecin Yamakasi.jpg",
+      "name": "Médecin Yamakasi a.k.a fdp",
+      "cost": 3,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "BON CA SUFFIT MAINTENAN ! Vous dégagez d'ici ou j'appel la police ! *La police ? Elle est d'jà là*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Ramène toutes les cartes \"flics\" des mains et cimetières sur votre terrain."
+        },
+        {
+          "name": "Ils ont faits une nouvelle offre à 500.000 francs.. je les ai retenus jusqu'à 12h.. Il est 12h10..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "L'heure est passée pour le petit Jamel, dans 4 tours toutes les cartes \"flics\" gagnent : DOUBLE STATS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"a.k.a fdp\" is printed in smaller type inside the name bar, after \"Médecin Yamakasi\"."
+      ]
+    },
+    {
+      "file": "Michelin.jpg",
+      "name": "Michelin",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "T'es con ou quoi ? C'est pour mon asthme le docteur m'a dit d'le prendre au milieu des repas *Ah pck t'en es qu'à la moitié là ?!* Pas d'problèmes j'ai chourré 2 batteries neuves !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous piochez 2 cartes dans le deck adverse."
+        }
+      ],
+      "flavor": "Attendez... Moi aussi j'veux aider le p'tit Jamel... Un cousin éloigné de Powell.",
+      "uncertain": []
+    },
+    {
+      "file": "Sac de cambriolage de yamakasi.jpg",
+      "name": "Sac de cambriolage de Yamakasi",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "La cagnotte du p'tit Jamel ... $_$ TOUS LES ESPOIRS ! * 416.227 francs ! * (mdr)",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Pendant les 10 prochains tours, l'argent utilisé pour jouer les cartes se retrouvera versé dans la cagnotte de Las-Vegas. Au bout des 10 tours, lancez de dés : 1-3 pour vous , 4-6 : pour votre adversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"(mdr)\" at the end of the title is bold but in smaller type than the rest of the title."
+      ]
+    }
+  ]
+}

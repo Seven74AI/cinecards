@@ -1,0 +1,581 @@
+{
+  "id": "roger-rabbit",
+  "title": "Qui veut la peau de Roger Rabbit",
+  "year": 1988,
+  "family": "Roger Rabbit",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "rr-angelo",
+      "set": "roger-rabbit",
+      "name": "Angelo",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Écoutes moi gros plein d'viande! Je n'travaille pas pour les Toons ! Pigé",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Choisissez une carte adverse sur le terrain, elle passe de votre côté.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Mmmffhh.. C'est quoi son problème ?!*",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Angelo se pose des questions. La bouche pleine d'oeufs il postillone sur TOUTES les cartes du monde de « Roger-Rabbit » leurs infligeant -20 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-sort-baby-erman",
+      "set": "roger-rabbit",
+      "name": "Sort - Baby-Erman",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "J'te paierai",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Grâce aux relations de Baby-Erman vous pouvez ajouter une nouvelle carte de 70 PV max sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mon cigare .... OuUiiIiiInnNNnnNn !!!",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Ca chiale sec, cete raclure de Baby fait des caprices de chiottar. Vous pouvez sortir du terrain une carte ayant 70 PV ou moins.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-benny",
+      "set": "roger-rabbit",
+      "name": "Benny a.k.a vieux taco",
+      "rarity": "rare",
+      "category": "character",
+      "role": "toon",
+      "cost": 5,
+      "hp": 200,
+      "atk": 0,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "*Benny c'est toi ?* Sors moi d'là roger !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre adversaire paye la caution de Benny, il vous donne 1 PO pour ce tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Drive By !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez placer 1 de vos carte dans Benny le taxi, tant que votre carte est avec Benny elle peut attaquer et gagne +50 ATQ, de plus elle profite des 200 PV de Benny. Lorsque Benny meurt, votre carte passager meurt avec lui. Accident X_X ...",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "P'tit Tech-9 avec Kwark :') On as un 10-45 taxi en fuite",
+      "image": null
+    },
+    {
+      "id": "rr-bois-se-verre",
+      "set": "roger-rabbit",
+      "name": "Bois se verre",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Je ne veux pas d'se verre *Il ne veut pas de se verre* Tu veux ! Je veux pas ! Tu veux ! JE veux pas ! Tu veux pas ! JE veux ! Tu veux pas ! Je veux ! Donne écoutes ! Quand je dis je veux , ca veut dire je veux !",
+          "power": {
+            "icon": "flame",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Vous forcez la carte adverse avec le plus d'ATQ à infliger ses dégâts aux POINTS DE VIES de votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-droopy",
+      "set": "roger-rabbit",
+      "name": "Droopy",
+      "rarity": "common",
+      "category": "character",
+      "role": "toons",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Tention à la marche.. Mons'ch'ieur Bonne journée.. Mons'ch'ieur",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque « Droopy » arrive sur le terain, toutes les cartes adverses sont étourdies pour les 2 prochains tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-eddie-vaillant",
+      "set": "roger-rabbit",
+      "name": "Eddie Vaillant",
+      "rarity": "epic",
+      "category": "character",
+      "role": "héros",
+      "cost": 7,
+      "hp": 270,
+      "atk": 110,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Vous avez cherché à Walla Walla ? Couca Mounga ? Il parait que Cocomo est très chouette à cette pèriode de l'année",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Résussite 1 cartes de votre cimetière et jusqu'à 5 de type TOON.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Eh mon vieux est c'que j'ai l'air d'un sténographe ?!",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Boost TOUS les TOONS : +70 PV / +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "50$.. Et où est le reste ?! *Quand jaurai finis mon boulot d'filature",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Tant que cette carte reste sur le terrain vous volez -20 POINT DE VIE / tour au JOUEUR ADVERSE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-ercka-maroon",
+      "set": "roger-rabbit",
+      "name": "Ercka-Maroon",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Le plus marrant c'est que.. Il travaille pour des cacahuètes",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Après chaque attaque, « Ercka-Maroon » perds : -10 ATQ / -10 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-la-machine-infernale-du-juge",
+      "set": "roger-rabbit",
+      "name": "La machine infernale du Juge",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "???",
+      "cost": 11,
+      "hp": 650,
+      "atk": 0,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Toon Ville va être raillée de la carte en quelques minutes !",
+          "power": {
+            "icon": "drop",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "_ Détruit les cartes de type « toon » des mains et terrains. _ La machine du Juge peut abriter 1 carte sur son poste en hauteur, cette carte gagne : +50 ATQ / +100 PV. _ Toutes vos cartes infligent le double de vos dégâts sur les cartes de type « transformées ». _ Lorsque la machine est détruite elle inflige -170 PV à toute la table adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-la-trempette",
+      "set": "roger-rabbit",
+      "name": "La trempette",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "*C'est la.. TREMPETTTTTTTE !* C'est exact ma chère assez de trempette pour rayer Toon-Ville de la surface de la terre ! 20.000L de trempette chauffée et présurisée !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "L'arme du Juge de Mort se déverse sur le terrain, si le Juge est présent (humain ou transformé) il gagne +100 PV. De plus, TOUTES les cartes de type « TOON » meurts ainsi que les terrains « TOON-VILLE ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-le-juge-de-mort-humain",
+      "set": "roger-rabbit",
+      "name": "Le Juge de mort (humain)",
+      "rarity": "rare",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "On..rase..gratis..",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Obliges vos adversaires à vous attaquer.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "La paRade de Bugs-Bunny, voilà un choix tout à fait loufoque pour une bande d'ivrognes Il est ici !",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Le Juge cherche le lapin, il utilise de la trempette et blesse TOUS les ennemies qui le touchent : -20 PV/t. De plus « Roger Rabbit » meurt s'il est sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-le-juge-de-mort-transforme",
+      "set": "roger-rabbit",
+      "name": "Le Juge de mort (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "toon/boss",
+      "cost": null,
+      "hp": 240,
+      "atk": 5000,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu te souviens de moi EDDY ?! Lorsque j'ai tué ton frère je parlais plutôt Comme CAAAAA !!!!",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pris de frénésie Le Juge achève ses cibles à la MOINDRES blessures.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-les-fouines",
+      "set": "roger-rabbit",
+      "name": "Les Fouines",
+      "rarity": "rare",
+      "category": "character",
+      "role": "traqueur/toon",
+      "cost": 4,
+      "hp": 0,
+      "atk": 0,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Fouillez la baraque les mecs",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre adversaire vous montre sa main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Fais très attention Vaillant, ou on te mets toi et ta lessive à sécher Ah-Ah *Aller venez les mecs on fou l'camp*",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsqu'une fouine meurt, les autres gagnent : +10 PV / +10 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Les fouines se partagent les dégâts reçus.",
+      "image": null
+    },
+    {
+      "id": "rr-les-gosses-du-tram",
+      "set": "roger-rabbit",
+      "name": "Les gosses du tram",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Attendez moi Attendez moi !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "La prochaine carte que vous jouerez pourra être accompagnée d'une carte coûtant 3 PO max gratuitement.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Eh m'sieur vous avez pas une voiture ? * une voiture à LosAngeles pourquoi faire ? *",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Ramènes des cimetières toutes les cartes de type « véhicule » dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vous avez pas 1 clope m'sieur ?",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Vous grattez 70 PVJ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rr-t-es-pas-mal-en-pinguoin",
+      "set": "roger-rabbit",
+      "name": "T'es pas mal en pinguoin",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "T'as l'mot d'passe ? *Walt Disney m'envois* Petit Malin ! GgnEuh !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous pouvez re-organiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les vois.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "folder": "Arold et kumar",
+  "cards": [
+    {
+      "file": "Agent Palombo.jpg",
+      "name": "Agent P.P.Pa.Palombo",
+      "cost": 2,
+      "hp": 50,
+      "atk": 40,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "OUAIS KUUUMAR !! Ca s'écrit avec 2 n comme mon cul !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous doublez les stats des cartes de types flics sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Bitcher.jpg",
+      "name": "Bitcher",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Quand est c'que vous allez .. M.M'montrer... Ces Ffoutus dossiers ?!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous re-organisez les 5 prochaines cartes de la pioche adverse."
+        }
+      ],
+      "flavor": "* J'veux un avocat * Oh ! ... le 5ème amendement... Voilà c'que j'en fais du 5ème amendement.",
+      "uncertain": [
+        "The two bottom lines (\"* J'veux un avocat * ... 5ème amendement.\") are printed in smaller regular (not italic) type, separated from the rules text by a gap; recorded as flavor"
+      ]
+    },
+    {
+      "file": "Cest votre buisson.jpg",
+      "name": "C'est votre buisson ?!",
+      "cost": 7,
+      "hp": 250,
+      "atk": 70,
+      "element": "leaf",
+      "family": "commune",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca m'semblais être un bon buisson pour pisser, pk vous pissez d'sus vous ?",
+          "icons": 1,
+          "subtitle": "-attaque chenille-",
+          "text": "Vous prenez le contrôle des cartes adverses du MÊME type que celle-ci."
+        },
+        {
+          "name": "Ooh vous êtes le roi d'la fôret ? Espèce d'enculeur d'arbres ! Est c'que c'est votre BUISSON SPÉCIALE ?!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez une carte adverse du MÊME type avant de la renvoyer dans son deck (coûte -50 PV)."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic \"-attaque chenille-\" is printed on the same line as the end of the first title (after \"vous ?\"), recorded as subtitle",
+        "\"(coûte -50 PV)\" at the end of the second rules text is printed in italic; kept inside text"
+      ]
+    },
+    {
+      "file": "Face de cul.png",
+      "name": "Face de cul",
+      "cost": 5,
+      "hp": 90,
+      "atk": 50,
+      "element": "fist",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": "Passif - POISON : vos attaquants subissent -10PV/t , méga pustule sordide.",
+      "abilities": [
+        {
+          "name": "Enchanté cuni j'mappelle Randy mais tout le monde m'appelle face de cul",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Chouette rencontre, vous piochez 1 carte. (usage unique)"
+        },
+        {
+          "name": "Vous pouvez v'nir chez moi et baiser ma femme mais ne faites rien qui pourrait m'offenser",
+          "icons": 1,
+          "subtitle": null,
+          "text": "+10 PV / +10 ATQ à TOUTES les cartes \"casse-couilles\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "A green poison-bottle (skull) icon sits in the left column next to the italic note line; it is not an element icon and is not counted",
+        "\"(usage unique)\" is printed in small italic on its own line under the first rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Goldstein et Rosenberg.jpg",
+      "name": "Goldstein & Rosenberg",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Très bien Mr.RosenbErg... Mr... GoldSTEIN !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "L'intérrogatoire à commencé, choisissez 1 carte adverse sur le terrain elle voit ses PV / ATQ diminués de -10/t. ( jusqu'à 0 )"
+        },
+        {
+          "name": "L'or de Juif de Kyle",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Goldstein & Rosenberg volent 5 pièces à votre adversaire lors de leurs arrivée, vous pouvez les utiliser pendant ce tour. Votre adversaire sera privé de 5 pièces au prochain tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as \"80+80\" (two numbers), so hp is null",
+        "ATQ is printed as \"30\", \"+\", \"30\" stacked under the swords (two numbers), so atk is null",
+        "\"( jusqu'à 0 )\" at the end of the first rules text is printed in italic; kept inside text"
+      ]
+    },
+    {
+      "file": "La extreme Squad.jpg",
+      "name": "LA Extreme Squad",
+      "cost": 6,
+      "hp": 180,
+      "atk": 70,
+      "element": "red flame",
+      "family": "squad",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "WOUAWWW !! EXTREMEEE ! WEE !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancez de dés : 1-3 = les STATS de VOS cartes sonts doublés / 4-6 = les STATS de votre ADVERSAIRE sonts doublés."
+        },
+        {
+          "name": "Sur une échelle de 1 à 10, 10 étant le plus Extreme, ca valait au moins 8 !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous jettez 2 dés : si vous obtenez moins de 10 vous piochez 1 carte/10 ou plus JACKPOT vous obtenez +10 PIÈCES au prochain tour."
+        },
+        {
+          "name": "C'était quoi ça un Pterodactile ?",
+          "icons": 1,
+          "subtitle": "Extrême Cheetos .",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The third ability has no regular-weight rules text; the only line under its title is the italic \"Extrême Cheetos .\" at the bottom of the box, recorded as subtitle (it could also be read as flavour)",
+        "First rules text reads \"Lancez de dés\" (word \"de\", no number of dice printed)"
+      ]
+    },
+    {
+      "file": "Neil Patrick Harris.jpg",
+      "name": "Neil Patrick Harris",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Avez vous vu cette licorne ?! Sa corne éteincellait",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Elle brillait tellement que Neil fait une faveur à 1 de vos cartes : +20 PV / +20 ATQ."
+        },
+        {
+          "name": "Aurevoir, je t'aime ! J'suis l'meilleur !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Neil fait un trip aux acides avant de s'en aller sur sa licorne magique."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Petite chialeuse.jpg",
+      "name": "Petite chialeuse",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On as 2 planeurs au 3ème *j'veux juste discuter*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Envoi toutes les cartes adverses coûtants 3 PO ou moins dans votre cimetière."
+        },
+        {
+          "name": "*Et que j'ty reprennes plus !* Oui promis j'le f'rais plus Agent Palombo \"féssée !\"",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant ce tour vous pouvez jouer gratuitement les cartes coûtants 3 PO ou moins."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "chef de la police chipster.jpg",
+      "name": "Chef de la police chipster",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*J'peux avoir une chips ?* Srunch .. NooN !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes adverses sont privées de SOINS pendant 3 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

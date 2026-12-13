@@ -1,0 +1,981 @@
+{
+  "id": "willow",
+  "title": "Willow",
+  "year": 1988,
+  "family": "Willow",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "wi-airk",
+      "set": "willow",
+      "name": "Airk",
+      "rarity": "epic",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 7,
+      "hp": 300,
+      "atk": 0,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Ne me l'repproche pas ca t'a sauvé la vie! Une vraie boucherie on s'est fait tailler en pièce",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Après avoir perdu la bataille de Galathorn, Airk est affaiblit pour les 3 PREMIERS TOURS; récupérants +10 ATQ / tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu ne sert la cause de personne ! Reste dans ton cercueil POURRIS !",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Si Airk fait face à « Madmartigan » ou « Général-Khaël », il gagne : +70 PV / +30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-baguette-de-sherlyne-drea",
+      "set": "willow",
+      "name": "Baguette de Sherlyne Drea",
+      "rarity": "rare",
+      "category": "equipment",
+      "role": "équipement",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Mais je sais faire des tours de passe passe ! *Des tours ?! Et Sherlyne Drea t'envoie ?! Tu dois apprendre la vraie magie !* COmment je fais ?",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Cette carte ne fonctionne qu'avec les cartes : « Willow », « Fin Razel » et « Bavmorda ». Vol de vie : 80 PV à chaque attaque. Dégâts doublés contre [eye icon] et [star icon] .",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-burglekutt",
+      "set": "willow",
+      "name": "Burglekutt",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 6,
+      "hp": 200,
+      "atk": 50,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Willow-Ufgood ?! Candidat ?! Qui l'a séléctionné ? Mais c'est une blague ! MOUHAHAHA",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Burglekutt se moque de TOUS le monde et vole à tous 10 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "T'as intérêt à finir tes semailles avant les buines mon gaillard J'aurai cette terre un jour Ufgood et toi tu iras travailler dans les mines !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "*Le laisse pas t'parler comme ça burglekutt!* Écoutes demi portion ! Penses un peu à ça ! Tu va faire QUOI ?! M'Hahahah !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-des-brownies",
+      "set": "willow",
+      "name": "Des Brownies",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutien",
+      "cost": 5,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "On s'connais nous deux ?! C'est à toi que j'ai volé le bébé quand t'étais en train de faire PIPI ! *C'est infesté de Brownies*",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les Brownies sureveillent et protèges Elora. Pour chaque carte adverse du mon de « WILLOW » sur le terrain vous gagnez : +30 PV / +40 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-fees-des-bois",
+      "set": "willow",
+      "name": "Fées des bois",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "* Et les fées des bois qui peuvent t'endormir pendant 100 ans ?! *",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Ranon va raconter une histoire à 1 carte sur le terrain, elle sera endormie pour TOUT le reste de la partie SAUF si elle subit des dégâts peu importe leur forme ou source. Lancez de dés : 1-3 : carte de votre terrain. 4-6 : carte du terrain adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-fin-razel",
+      "set": "willow",
+      "name": "Fin-Razel",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 7,
+      "hp": 180,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "KLU ... KLEMON !! LUNANOK !!!! WA TATATATATATATA !! GADU !!!",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Razel se déchaine, vous infligez -100 PV aux adversaires et les étourdissez pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Je vais me battre !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous ciblez 1 attaque sur 2 les PV JOUEUR.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Nous devons briser le sortillège de Bavmorda la maléfique !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Fait perdre la moitié de ses stats à Bavmorda, de plus BOOST les « Nelwins » : +50 ATQ / +80 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-general-kael",
+      "set": "willow",
+      "name": "Général-Kael",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "stratège",
+      "cost": 10,
+      "hp": 400,
+      "atk": 150,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Madmartigan Kael et son armée ! *Ils arrivent !* *Les soldats de Nokmaar*",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Lorsque « Kael » rentre sur le terrain, il peut être accompagné de 2 cartes (max ou moins) ayant 100 PV max.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ma reine, j'ai détruis le château de Galathorn",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si Kael est SEUL sur le terrain, il devient alors extrêment dangereux,gagnant : +100 ATQ / ET fait disparaître TOUS les « Nelwins » présent.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-grand-aldwin",
+      "set": "willow",
+      "name": "Grand-Aldwin",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "soutien",
+      "cost": 9,
+      "hp": 400,
+      "atk": 40,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "OYEZ ! Le Grand-Aldwin va mnt choisir son apprenti,que les candidats s'avancent.",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "<PASSIF>. Aldwin est dans la place,tous les 4 tours il peut octroyer SOIT +60 PV ou +30 ATQ à la carte de son choix. (Ne peut s'appliquer 2x sur la même carte)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "As-tu de l'amour pour cet enfant ? L'oiseau s'en moque ! Suivez la rivière",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Caca de pigeon sur Burgelkut.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-hydre-vorace",
+      "set": "willow",
+      "name": "Hydre vorace",
+      "rarity": "epic",
+      "category": "character",
+      "role": "boss",
+      "cost": 9,
+      "hp": 0,
+      "atk": 0,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Une hydre dégueulasse ...",
+          "power": {
+            "icon": "drop",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Lorsqu'une des têtes achèves 1 cible elle la mange lui rendant +70 PV. Si une tête vient à mourir, elle repousse après 4 tours avec le total de ses PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-le-lac",
+      "set": "willow",
+      "name": "Le lac",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Et son outre de lait *Y'a du lait d'dans ?* C'est pour ELLE !",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Vous volez le lait d'Elora, choisissez 1 carte adverse, vous lui ôtez -50 PV et les distribués.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Des racines noires ?! Elle ne s'appelle pas Stinks ! Et elle n'a aucune envie de porter la barbe !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "TOUTES vos cartes du monde de « WILLOW » gagnent : +50 PV / +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-madmartigan",
+      "set": "willow",
+      "name": "Madmartigan",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 9,
+      "hp": 370,
+      "atk": 140,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Je sers la cause du Nellwins",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "TRIPLE les stats de TOUS les Nellwins et fait revenir ceux morts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu m'as laissé crever Airk !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pris de rage « Madmartigan » peut attaquer 3 ennemies tous les 3 tours, de plus si Airk est sur le terrain il gagne +30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Willow ! Grimpe sur ce bouclier !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Tous les 2tours « Madmartigan » et un allié de son choix gagnent +30 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-malediction-de-tirasline",
+      "set": "willow",
+      "name": "Malédiction de Tirasline",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Il y a une malédiction ici pek ! Tu vois ces gens ?! Ouvre les yeux tout tombe en ruine et ca ne... Des Trolls ... *J'ai horreur des Trolls !*",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Si la carte « Troll » se trouve dansune main ou un cimetière elle passe sur votre terrain. Malédiction de Tirasline : dans 7 tours TOUTES les cartes adverses seront détruites et RIEN ne pourras y faire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-mims-ranon",
+      "set": "willow",
+      "name": "Mims & Ranon",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Enfants de Kata et Willow, Mims & Ranon formes un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Et les brownies ? Et les dragons Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'jai horreur des trolls*",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous doublez le lancé de dés de « Nellwins RockBand » en plus d'augmenter vos stats de +50 PAR « Nellwins » présent sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-nellwins-rock-band",
+      "set": "willow",
+      "name": "Nellwins-Rock-Band",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Tin nin ninnin Tin nin ninnin",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Ce soir c'est soirée spéciale Nellwins, même Ranon est sur le dance floor : + de joie de vivre / jet de dés (1= +10 PV / 6= +60 PV).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-peck",
+      "set": "willow",
+      "name": "Peck !",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Donne moi à boire Peck ! Ou j'trétrangle , t'as compris ?! De l'eau ! * Ou.. Ouilli !* Dépêche toi ! Donnez moi d'leau misérable Peck ! C'est un daikini on à d'la chances QUOI tu veux lui donner l'bébé ?! Ufgood ! On as les soldats à nos trousses. Mais nous on s'en vas !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Vous menacez la carte adverse la plus forte sur le terrain qui adopte les PV/ATQ de la carte la plus faible actuellement sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-reine-bavmorda-normale",
+      "set": "willow",
+      "name": "Reine-Bavmorda (normale)",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "boss",
+      "cost": 10,
+      "hp": 320,
+      "atk": 130,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Aidez ma fille à retrouver un minuscule petit enfant qui on ne sait comment arrive à lui filer entre les doigts *Je n'ai pas besoin de lui mère!* Tu f'ra ce que je t'ordonnes !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous prenez le contrôle d'une carte adverse pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vous êtes tous des Porcs ! Des porcs, des PORCS ! Goldorak !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Exilé cet enfant dans la 13ème nuit ! Vous doublez l'ATQ d'une de vos cartes pour 2 tours avant qu'elle ne se suicide.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-reine-bavmorda-transformee",
+      "set": "willow",
+      "name": "Reine-Bavmorda(transformée)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 450,
+      "atk": 180,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'est ça l'étendue de tes pouvoirs avorton ? Nul n'est à l'abri du mal !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Déchaînée, Bavmorda projette des éclairs quand elle attaque touchant les 2 cartes les plus proches de sa cible. (ces cartes subissent la moitié de ses dégâts)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Arrière ! Av-Gadou ! STOOOAP !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous sortez 1 carte du terrain adverse lors de votre arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Vous êtes immunisés contre les expulsions de terrain.",
+      "image": null
+    },
+    {
+      "id": "wi-sorsha",
+      "set": "willow",
+      "name": "Sorsha",
+      "rarity": "epic",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 7,
+      "hp": 250,
+      "atk": 110,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Sorsha il nous faut un bélier !* Coupez cette arbre, vite !",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Sorsha perce TOUS les blindage et peut détruire le « Coffre à jouet de Duncan » et le « Fort Knox » en 1 attaque; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Toi ! Es tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?!",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Madmartigan » est sur le terrain il perd ses EFFETS et la moitié de ses STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Fille de la Reine Bavmorda",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si Sorsha meurt, vous pouvez sacrifier 1 carte de votre terrain pour la récupérer dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-troll",
+      "set": "willow",
+      "name": "Troll",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "cette carte se joue face cachée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "GEeeuuuhHhhWrggg !!",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaques tours et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Une sale merde qui colle au cul ! « J'ai horreur des Trolls »",
+      "image": null
+    },
+    {
+      "id": "wi-uffgood",
+      "set": "willow",
+      "name": "Uffgood !",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Écoutes demi portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI tu y iras travailler dans les mines !",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Votre adversaire doit s'occuper des ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-vohnkar",
+      "set": "willow",
+      "name": "Vohnkar",
+      "rarity": "epic",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 7,
+      "hp": 250,
+      "atk": 80,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Vohnkar est le plus valeureux guerrier du village, nous avons besoin de lui icî, Vohnkar un pas en arrière !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le plus puissant des Nelwins fait son apparition.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Donne m'en une bien mûre,PARFAIT !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vohnkar fait le plein de vitamines, il veut faire un tête avec Kael. 1/3 tours, il se soigne 30 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "( J'peux dépanner votre voiture ? M'sieur ? ... Eh ... Fais pas chaud hein )",
+      "image": null
+    },
+    {
+      "id": "wi-willow-uffgood",
+      "set": "willow",
+      "name": "WIllow-Uffgood",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 8,
+      "hp": 350,
+      "atk": 100,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Je n'tavertirai pas 2 fois ! Tu vois ce gland ? Je te le lance et tu te change en pierre ! *Ooh j'ai peur arrête !*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous réduisez au SILENCE vos adversaires pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Dou avgati Veron VERON ! Tou atta ... LOCTUHO ! Wouhou !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous utilisez la magie de Fin-Razel qui boost TOUS les « Nellwins » : +70 ATQ / +70 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On s'ra des héros Des héros tu crois ? On va vous couvrir de médailles ! Ouiii des médailles !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wi-les-ossements",
+      "set": "willow",
+      "name": "Les ossements",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Je vais consulter les ossements sacrés !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "3 choix s'offrent à vous : _ Vous piochez 1 carte _ Vous ramenez dans votre main 1 carte aléatoire de VOTRE cimetière choisie par votre adversaire. _ Vous pouvez jouer 1 carte gratuite ce tour-ci.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

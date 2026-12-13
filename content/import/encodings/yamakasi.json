@@ -1,0 +1,19 @@
+{
+  "notACard": ["YAMAKSI", "YAMAKASI", "FLIC", "flics"],
+  "cards": {
+    "ya-inspecteur-asmine": {
+      "aliases": ["Asmine"]
+    },
+    "ya-l-arbre-de-yamakasi": {
+      "abilities": [
+        null,
+        { "kind": "flavor" }
+      ]
+    },
+    "ya-michelin": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 2, "who": "opponentPile" }] }
+      ]
+    }
+  }
+}

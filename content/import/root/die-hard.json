@@ -1,0 +1,712 @@
+{
+  "folder": "Die Hard",
+  "cards": [
+    {
+      "file": "Argyle.jpg",
+      "name": "Argyle",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Argyle ?* Vous êtes là ? Allo ? Bon vous avez mon numéro alors rappelez moi",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte, elle sort du terrain."
+        },
+        {
+          "name": "Y faut m'excuser j'ai donné congé à la cuisinière et js'vais pas que vous monteriez d'vant. A moins qu'il soit marié ? *Il est marié* D'ACCORD",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Argyle vous à trouvé quelques mignones oursonnes : +30 PV à TOUTES vos cartes / +50 PV au monde de \"Die Hard\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Cassez vous bande de ripoux.jpg",
+      "name": "Cassez vous bande de ripoux",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est bon lâche moi Putin d'ta Race ! *Sois poli tu veux* Eh y sont tous occupés ailleurs les keufs comment tu veux qu'y m'choppent ? Et pour braquer une banque aujourd'hui ce s'rai cool !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Le môme est vnr, vous pouvez choisir 1 carte; elle perds ses effets et se retrouve à 60 PV mais conserve son ATQ. SI celle-ci meurt pendant le tour, vous pouvez piocher 2 cartes au prochain tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Charlie.jpg",
+      "name": "Charlie",
+      "cost": 8,
+      "hp": 350,
+      "atk": null,
+      "element": "bolt",
+      "family": "commune",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Sans audace, pas de gloire .. Aller ma belle, entrons dans la danse",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si \"Charlie\" n'est pas tué avant 3 tours, il gagne +40 ATQ."
+        },
+        {
+          "name": "C'est d'la super came, Attention ! BOOM *Charlie t'étais obligé d'le balancer comme ça ?*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Charlie\" n'est pas tué avant 6 tours, il fera sauter la bombe sur le terrainn, détruisant TOUTES les cartes présentes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "No crossed swords and no ATQ number are printed on this card (atk null).",
+        "Family box says 'commune' while the border is purple and the footer reads 'Carte épic'."
+      ]
+    },
+    {
+      "file": "Connie.jpg",
+      "name": "Connie",
+      "cost": 3,
+      "hp": 70,
+      "atk": 40,
+      "element": "blue drop",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Très flatée ! *Donne moi une aspirinne.. Donne m'en encore une..*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Connie DOUBLE les stats du \"Lieutenant-Mc-Clane\" , \"Walter-Cobb\", \"Lambert\", \"Charlie\"; de plus elle peut rendre 80 PV à 1 carte lors de son arrivée et enlever les effets néfastses ( poison, sommeil, ..) d'une carte 1 seule fois."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"Lieutenant-Mc-Clane\" is split over two lines after 'Mc-'; the hyphen may be a line-break hyphen (\"Lieutenant-McClane\")."
+      ]
+    },
+    {
+      "file": "Fort Knox.jpg",
+      "name": "Fort Knox",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est ca l'or de votre Fort Know ?",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Placez cette carte aux côtés de vos terrains, elle vous permet de prendre 1 PIÈCE supplémentaire par tour jusqu'à un maximum de 20 PIÈCES; la carte \"Fort Knox\" rejoint alors le cimetière."
+        }
+      ],
+      "flavor": "Et le périmètre ?",
+      "uncertain": []
+    },
+    {
+      "file": "Hans gruber.jpg",
+      "name": "Hans-Grüber",
+      "cost": 9,
+      "hp": 350,
+      "atk": null,
+      "element": "bolt",
+      "family": "stratège",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tudu tuduuu.. Joli costume.. John Phillips, de Londres J'ai moi même 2 costumes de Phillips Il paraît qu'il habille également Harafat J'ai lû l'article dans le Phorbs",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez 2 cartes, vous copiez la somme des 2 ATQ."
+        },
+        {
+          "name": "Joseph Yashinobu Takagi.. Née en 57 à Tokyo.. Diplômé Harvard ! Président du groupe Nakatomi..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire vous montre les cartes qu'il pioche pour les 3 prochains tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "ATQ is printed as '?' under the crossed swords (next to the first ability)."
+      ]
+    },
+    {
+      "file": "Harlem Squad.jpg",
+      "name": "Harlem-Squad",
+      "cost": 6,
+      "hp": 160,
+      "atk": 60,
+      "element": "fist",
+      "family": "squad",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Eh c'est quoi c'bouffon ?!* Oh merde .... *Eh Zeus , c'est ton pote ?* Est-c'qu'il a l'air d'être un pote à moi ?",
+          "icons": 1,
+          "subtitle": "T'es tombé dans le mauvais hood",
+          "text": null
+        },
+        {
+          "name": "*J'ai une migraine j..* Putin mais tu va la fermer ! T'es en train d'faire une connerie monumentale \"Vas y bousi le !\" Eh les meeecs !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque le mob attaque, ils la rackettent : -10 PV / -20 ATQ en + de leurs dégâts."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Harry-Ellis.jpg",
+      "name": "Harry-Ellis",
+      "cost": 8,
+      "hp": 220,
+      "atk": 100,
+      "element": "bolt",
+      "family": "snitch",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aller fais lui voir ! C'est une Rolex.. Salut mon vieux * Ellis ? *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Ellis est une petite fouine qui est prêt à tout pour arriver à ses fins et sauver sa peau. Il n'hésitera pas à laisser une de vos cartes sur le terrain mourir à sa place s'il doit subir des dégâts fatals."
+        }
+      ],
+      "flavor": "(Ne s'applique qu'1 fois / 3tours).",
+      "uncertain": [
+        "The italic last line '(Ne s'applique qu'1 fois / 3tours).' is stored in flavor but reads as a rule belonging to the ability text."
+      ]
+    },
+    {
+      "file": "Inspecteur Walter Cobb.jpg",
+      "name": "Inspecteur Walter-Cobb",
+      "cost": 5,
+      "hp": 150,
+      "atk": 60,
+      "element": "fist",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il ne parlait pas en notre nom à tous, McClane est une mouche à merde",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Walter tacle \"John-McClane\", s'il est sur le terrain Walter lui vole la moitié de ses PV."
+        },
+        {
+          "name": "Nan mais ca va pas v'zêtes malade ?!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Walter pète un cable contre Charlie, si celui-ci est sur le terrain il lui vole ses effets."
+        },
+        {
+          "name": "Vous pouvez dire à cette bande d'orang outan d'la mettre en veilleuse ?! *Un peu d'silence derrière*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous réduisez 1 carte au silence."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Jerry le camioneur.jpg",
+      "name": "Jerry le camioneur",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On en est à 10km de long sous roche, 10x plus que le mont Kentky ! Et tu sais pas c'est quoi le plus important ? *Nan Jerry* Les valves ! Les vaalves !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Jerry vous montre le chemin, vous piochez 3 cartes. (même si vous êtes à 10 cartes)"
+        },
+        {
+          "name": "Nan dans l'aqueduc pour ammener l'eau l'Aqueduc ! *l'Aqueduc ?*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Jeery boost \"Lieutnant-McClane\" & \"Le samaritain\" : +80 ATQ / +100 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(même si vous êtes à 10 cartes)' is printed in italics at the end of the first rules text; kept inside the text."
+      ]
+    },
+    {
+      "file": "John au Nakatomi.jpg",
+      "name": "John au Nakatomi",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Viens m'voir à LosAngeles on f'ra Noël en famille on f'ra la fête",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous pouvez placer autant de carte sur le terrain que vous le souhaitez."
+        },
+        {
+          "name": "Maintenant je sais, s'quéprouve un lapin dans son terrier",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire est à l'étroi, ses cartes perdent la MOITIÉ de leur ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Jsuis dans votre camp.jpg",
+      "name": "J'suis dans votre camp",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'suis dans votre camp... BANDE DE CONS !!!",
+          "icons": 4,
+          "subtitle": null,
+          "text": "OBLIGE TOUTES les cartes adverse à s'attaquer aux POINTS DE VIE de votre adversaire directement !"
+        }
+      ],
+      "flavor": "C-4 dans ta face !",
+      "uncertain": [
+        "The italic flavour 'C-4 dans ta face !' is printed on the same line as the end of the rules text, after a gap."
+      ]
+    },
+    {
+      "file": "Karl.jpg",
+      "name": "Karl",
+      "cost": 8,
+      "hp": 310,
+      "atk": 100,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est Einrich il est mort ! *Dites à Karl que son frère a été tué*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Le frère de Karl\" se trouve dans un des cimetières, \"Karl\" DOUBLE son ATQ."
+        },
+        {
+          "name": "J'AURAI SA PEAU ! *Tu l'aura ! Mais dabord récupérons les détonateurs !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Karl rentre dans une colère noire... BERSERK (1/3 tours vous infligez le DOUBLE de vos dégâts)."
+        },
+        {
+          "name": "*Karl köm so faürt* Wiste scheisen *Quoi ?!* T'as entendu c'que jt'ai dis les VITRES !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si McClane est sur le terrain il perd -50 PV/tour jusqu'à ce qu'il meurt."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "La cabine telephonique.jpg",
+      "name": "La cabine téléphonique",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu essais de me dire qu'une grosse femme était au téléphone et qu'il t'as fallû 5 min pour la faire RACCROCHER Maintenant écoutes moi .. une grosse quantité d'explosif est placée sous la poubelle sur laquelle est assis le samaritain, si vous tentez de fuire elle explosera",
+          "icons": 3,
+          "subtitle": "\"Y a énormément de gens ici on a pas l'intention de fuir\"",
+          "text": "Dans 2 tours TOUTES les cartes adverses subironts -200 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lambert.jpg",
+      "name": "Lambert",
+      "cost": 3,
+      "hp": 110,
+      "atk": 70,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Lambert ! Vous savez où c'qu'on peux trouver McClane ?* En tous cas sûrement pas dans un monastère. *Trouvez où il se tère et ramené le moi !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lambert va chercher McClane, si celui-ci est sur le terrain il lui enlève sa gueule de bois. Ce qui lui done +50 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le frere de Karl.jpg",
+      "name": "Le frère de Karl",
+      "cost": 5,
+      "hp": 150,
+      "atk": 70,
+      "element": "star",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Links.. Recht.. Dann Links ! On viens d'renvoyer les pompiers, pas d'chance",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez trafiquer les informations des cartes adverses. Vous enlevez -80 PV OU ATQ à celle de votre choix."
+        },
+        {
+          "name": "J'risque rien avec toi ! *Ah ouais ? Et pk ca ?* Parce que t'es un flic et que les flics doivent obéirs au réglement",
+          "icons": 1,
+          "subtitle": "Technicien de la Nakatomi Squad.",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic line 'Technicien de la Nakatomi Squad.' is the last line of the box, under the second title (which has no rules text); stored as subtitle, could be card flavour."
+      ]
+    },
+    {
+      "file": "Le samaritain.jpg",
+      "name": "Le samaritain",
+      "cost": 7,
+      "hp": 290,
+      "atk": 80,
+      "element": "star",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "S'il est si bien huilé ton plan tu sais où tu peux t'le carrer",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Zeux provoque \"Simon\",s'il est sur le terrain il perd 1 de ses effet + la moitié de ses PV/ATQ."
+        },
+        {
+          "name": "*Zeus ?* ZEUS ! le père d'Appolon, qui a dit que la foudre s'abatte sur toi si tu m'cherche des poux dans la tête !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous vous déchaînez et pouvez attaquer 2 cibles en même temps tout les 2 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Les neveux de ZEus.jpg",
+      "name": "Les neveux de Zeus",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Respecter ! Quelles sont les pires racailles ?* Les racailles qui vendent de la drogue \"et ceux qui ont des flingues\" Surtout pas les blancs",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Se méfiant de tous le monde, les enfants propagent des rumeurs et cotroient : +20 ATQ à TOUTES vos cartes."
+        },
+        {
+          "name": "Bon on fait un StripPoker, les 3 et les 9 sont libres",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez 1 carte adverse, elle ne peut plus faire d'action pendant 2 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lieutenant McClane.jpg",
+      "name": "Lieutenant Mc-Clane",
+      "cost": 10,
+      "hp": 550,
+      "atk": 140,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Attention Attention Nils est mort, je répète Nils est mort enfoiré !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous SUPPRIMEZ 1 carte lors de votre arrivée. (hors carte LÉGENDAIRE)"
+        },
+        {
+          "name": "Donne moi de l'aspirine plutôt .. R'mets encore 1 ..",
+          "icons": 1,
+          "subtitle": null,
+          "text": "McClane prends des stéroïdes, quand vous attaquez vos adversaires perdent -50 ATQ."
+        },
+        {
+          "name": "YiiPiiKaYyAaYy !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "McClane pousse un cri de guerre : +50 ATQ / +70 PV à TOUTES vos cartes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Mr takagi va partir.jpg",
+      "name": "Mr.Takagi va partir",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je vais compter jusqu'à 3 et pas jusqu'à 4, donnez moi le CODE ! *Mais je n'lai pas je vous l'ai dis ! Il faudra que vous alliez à Tokyo pour le savoir moi je n'sais rien vous allez devoir me tuer* D'accord",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez 1 carte adverse, si elle meurt pendant ce tour elle emportera avec elle 1 autre carte de votre choix sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Nakatomi plazza.jpg",
+      "name": "Nakatomi Plazza",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort-piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte peut se jouer face cachée",
+      "abilities": [
+        {
+          "name": "BIENVENU À LA FÊTE CAMARADE !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Lorsqu'une carte ALLIéE rentre sur le terrain : +100 PV / +50 ATQ. Lorsqu'une carte adverse rentre sur le terrain : -100 PV - 50 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Sergent Al Powell.jpg",
+      "name": "Sergent Al Powell",
+      "cost": 7,
+      "hp": 260,
+      "atk": 90,
+      "element": "fist",
+      "family": "soutiens",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Vous allez vous coller une indigestion avec ca* Nan c'est pour ma femme *Haa* Elle est enceinte * Haaan* Vous m'enballez ca :)",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Powell à faim, il gagne +30 PV/tours."
+        },
+        {
+          "name": "Envoyez du renfort au Nakatomi-Plaza, y'mle faut tout d'suite pas demain !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous faites entrer la 1ère carte jouable de la pioche directement sur votre terrain; de plus il boost \"John-McClaine\" +50 ATQ / +50 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'indigestion' is printed hyphenated over a line break ('indiges-' / 'tion'); joined without the hyphen."
+      ]
+    },
+    {
+      "file": "Simon.jpg",
+      "name": "Simon-Peter-Gruber",
+      "cost": 9,
+      "hp": 380,
+      "atk": 90,
+      "element": "red flame",
+      "family": "stratège",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le jaune.. Le blanc.. Et la coquille",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Simon calcul plusieurs coups à l'avance. Tous les 2 tours : Esquiver 1 attaque ou Attaquer 2 fois."
+        },
+        {
+          "name": "Chaque femme ayant 5 châtons 5 sacs châtons châtons dans chaques sacs, combien se rendons à Notre-Dâme ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Simon pose une énigme à une carte adverse BLÉSSÉE et vous permet de piocher 1 carte supplémentaire/tour jusqu'à ce que cette carte meurt."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Targo.jpg",
+      "name": "Targo",
+      "cost": 10,
+      "hp": 350,
+      "atk": 40,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Stop ! Targo ! Viens ! Viens voir ! On fais sauter le barrage !* Quoi ? *ON LE NOIE !!!*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Targo est une machine à tuer, il peut attaquer 2x et se voie octroyer +30 ATQ après avoir subis des dégâts."
+        },
+        {
+          "name": "*Tu disais ?* Il a dit \"ne me tue pas !\" Je te vois partout aujourd'hui Monsieur le policier !",
+          "icons": 1,
+          "subtitle": "Tu veux me passer les menottes ?",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic line 'Tu veux me passer les menottes ?' is the last line of the box, under the second title (which has no rules text); stored as subtitle, could be card flavour."
+      ]
+    },
+    {
+      "file": "Theo.jpg",
+      "name": "Théo",
+      "cost": 5,
+      "hp": 130,
+      "atk": 80,
+      "element": "bolt",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Qui passe à AC,AC à Magic qui repasse à AC tu m'suis là ? Et BOUM 2 points",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Choisissez 1 carte adverse elle est étourdie pendant 2 tours."
+        },
+        {
+          "name": "Ce n'est pas pour mon charme personnel que vous m'avez emmené",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Théo est un hacker TOUS les 2 tours il peut choisir d'inverser l'ATQ/PV d'une carte de son choix."
+        }
+      ],
+      "flavor": "Théo ? Théo ! QuOuiAaAaA ?!",
+      "uncertain": [
+        "'repasse' is printed hyphenated over a line break ('re-' / 'passe'); joined without the hyphen."
+      ]
+    },
+    {
+      "file": "soldats bilingues.jpg",
+      "name": "Soldats bilingues",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte se joue face cachée",
+      "abilities": [
+        {
+          "name": "Ce sont des soldats bilingues hyper entrainés *ouais ouais j'ai vu l'film* C'est un mercenaire freelance, il marche au contrat, le deuxième est un obscur colonel qui a servi dans l'allemagne de lEst, Peter Krieg Est ce que le nom de Gruber vous dit quelque chose ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Courbe-Sort."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

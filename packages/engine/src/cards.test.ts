@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { canAttack as canAttackQ, attacksAllowed, computeStats, cycleCountdown, playableCardIds, unsupportedReason, attackTargets } from './index.ts';
-import { act, card, forceDice, MVP, scene, types } from './scenario.ts';
+import { act, ALL, card, forceDice, MVP, MVP_SETS, scene, types } from './scenario.ts';
 
 const st = (state: Parameters<typeof computeStats>[1], iid: string) => computeStats(MVP, state, iid);
 
@@ -9,6 +9,14 @@ describe('4.x every MVP card is supported by the engine', () => {
     const bad = [...MVP.values()].map((c) => [c.id, unsupportedReason(c)]).filter(([, r]) => r);
     expect(bad).toEqual([]);
     expect(playableCardIds(MVP)).toHaveLength(51);
+  });
+
+  it('imported cards (story 9.1) are either fully supported or explicitly waiting for an encoding', () => {
+    const imported = [...ALL.values()].filter((c) => !MVP_SETS.includes(c.set));
+    expect(imported.length).toBeGreaterThan(400);
+    // an unknown op or trigger in an encoding is a typo, not a missing translation
+    const bad = imported.map((c) => [c.id, unsupportedReason(c)]).filter(([, r]) => r && !/is marked unsupported$/.test(r as string));
+    expect(bad).toEqual([]);
   });
 });
 

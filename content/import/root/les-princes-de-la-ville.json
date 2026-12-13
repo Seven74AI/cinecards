@@ -1,0 +1,169 @@
+{
+  "folder": "Les princes de la ville",
+  "cards": [
+    {
+      "file": "Argent  des paris onda.png",
+      "name": "Argent des paris de la Onda",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Cheffe j'ai un panier tout frais cueilli, le jardin donne biiiiien :) Aïe c'est comme noel ombre ! Un beau paquet",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant les 3 prochains tours vous recevrez 1 PO pour chaques cartes que vous piocherez."
+        }
+      ],
+      "flavor": "Faut mettre 40% des recettes de côté",
+      "uncertain": []
+    },
+    {
+      "file": "Cotelette pourrie.png",
+      "name": "Cotelette pourrie",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte ce joue face cahée et est jouable à nimporte quel moment de la prtie ( usage unique ).",
+      "abilities": [
+        {
+          "name": "Chari pas ya que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "La cantine de St-Quentin est tellement mauvaise que le plateau se colle sur la carte adverse la plus FORTE de la table : - 40 PV/t pendant 5 tours."
+        }
+      ],
+      "flavor": "Pédale de merde d'enfoiré !",
+      "uncertain": [
+        "3 red flame icons in the left column: the first sits next to the italic note line, the other two next to the bold title; all 3 counted for the single ability",
+        "Family box says 'piège' while the footer says 'Carte sort'"
+      ]
+    },
+    {
+      "file": "Directeur adjoint.png",
+      "name": "Directeur adjoint",
+      "cost": 6,
+      "hp": 110,
+      "atk": 40,
+      "element": "fist",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": "PROVOCATION",
+      "abilities": [
+        {
+          "name": "* Nom de dieu y'en a qui veulent jouer sergent vous allez me fouiller la cui- sine à fond ! Je veux les noms ! Les matricules ! Et les fiches de tous le monde !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos piochez 1 carte dans votre pioche et 1 carte dans la pioche adverse."
+        }
+      ],
+      "flavor": "Tu es Onda il est BGA !",
+      "uncertain": [
+        "A blue shield icon (not an element icon) sits in the left column next to the italic line 'PROVOCATION'; it is not counted in icons",
+        "'cui- sine' is the word 'cuisine' hyphenated across a line break in the title"
+      ]
+    },
+    {
+      "file": "Jeronimo.png",
+      "name": "Jeronimo",
+      "cost": 5,
+      "hp": 130,
+      "atk": 70,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": "CHARGE",
+      "abilities": [
+        {
+          "name": "Toi tu veux retourner cirer les pompes ?! * La Onda cire pas les pompes sale * con ! *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous augmentez VOS CARTES : +20 ATQ / +10 PV."
+        }
+      ],
+      "flavor": "Retourne auprès de ton fils.",
+      "uncertain": [
+        "A mounted-knight icon (not an element icon) sits in the left column next to the italic line 'CHARGE'; it is not counted in icons"
+      ]
+    },
+    {
+      "file": "Keuf du bario.png",
+      "name": "Keuf du bario",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Otez vos lunettes svp .. Vous avez des entécédants ? * Un peu qu'il a des antécédants 17 KO ! On l'appelle le coq noir El Gaillo Negro ! 10 ans chez les gants d'or junior *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Corruption ... Votre plafond Max passe à 12 PO , votre adversaire reste lui à 11 PO."
+        }
+      ],
+      "flavor": "Bien cet uppercut :) !",
+      "uncertain": []
+    },
+    {
+      "file": "LE vendeur de clope.png",
+      "name": "Le vendeur de clope",
+      "cost": 3,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu veux acheter des cigarettes ? mblark",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Cigarettes d'espagne pas chere bonen qualité, aller 8euros : votre prochaine carte coûtera 2PO en MOINS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Rony.png",
+      "name": "Rony",
+      "cost": 2,
+      "hp": 40,
+      "atk": 30,
+      "element": "star",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca à l'air vrai nan ? vrai ! \" Oye nako, tu veux alpaguer un r'fourgueur ? \" Oye pendero tu m'rappelle j'déjeune",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous piochez 1 carte."
+        }
+      ],
+      "flavor": "C'est un van écolo line vu ? avec 20 kilos d'coc dedans ! Tu passera à la télé l'soir..",
+      "uncertain": [
+        "Flavor: the words read 'line vu' are tiny italics and not certain"
+      ]
+    }
+  ]
+}

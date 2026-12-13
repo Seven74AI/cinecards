@@ -1,0 +1,131 @@
+{
+  "folder": "Case depart",
+  "cards": [
+    {
+      "file": "Gaspard.jpg",
+      "name": "Gaspard",
+      "cost": 6,
+      "hp": 90,
+      "atk": 50,
+      "element": "leaf",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mais mon père, si dieu a fait l'homme à son image pourquoi ne pas vivre sur un pied d'égalité ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos cartes copies les PV et l'ATQ de la ou des secondes cartes les plus fortes de la table adverse."
+        },
+        {
+          "name": "Mr.Jourdain m'a confié la réparation du pont, alors faites le sèrieusement ! Allez remet toi au travail, Gédéon ! ...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Force 1 carte adverse ayant 90 PV ou moins à passer sur votre terrain pendant 1 tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Gedeon.jpg",
+      "name": "Gédéon",
+      "cost": 5,
+      "hp": 90,
+      "atk": 50,
+      "element": "leaf",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ahahaha.. on a fait un gros trip..:) Mais tais toi !! tu vois pas que c'est des mecs de la bac deguisé en clochard !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les 2 cartes les plus faibles du terrain se battent."
+        },
+        {
+          "name": "LIBERTEEEE !! EGALITEEEEEEE !! NIQUE TA MÈRE !! OOohh..... (bruit du fouet)",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes de type \"rare\" (bleu) gagnes : +30 PV / + 30 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact count of repeated letters/dots in the second title (\"LIBERTEEEE\", \"EGALITEEEEEEE\", \"OOohh.....\") may be off by one"
+      ]
+    },
+    {
+      "file": "Le tresors des grosdesirs.jpg",
+      "name": "Le trésors des Grosdésirs",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aaaaah ! ... Arlette ! Josiane.. Joséphine ! Gladys ! Murielle =).. Bernard.. Lucienne !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Je vais vous transmettre le trésors des Grosdésirs DOUBLE les stats de tout les personnages féminins, de plus place les plafonds des 2 jouers à 12 PO tandis que votre adversaire repasse à 6 PO quand même."
+        }
+      ],
+      "flavor": "Votre père a beaucoup voyagé... ;)",
+      "uncertain": []
+    },
+    {
+      "file": "Mr henry.jpg",
+      "name": "Mr.Henry",
+      "cost": 5,
+      "hp": 130,
+      "atk": 60,
+      "element": "leaf",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Quand un blanc te parle tu n'lui réponds pas sans qu'il te donne l'autorisation, tu baisse les yeux.. Avec ta grosse bite *pardon?* qu'est c'que j'viens d'te dire , baisse les yeux .. Qu'est c'que tu regarde là ? C'est mon sexe que tu regarde comme ça .. *Mais vous m'avez dis de..*",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Toutes les cartes de la même énergie perdent -150 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Mr jourdain.jpg",
+      "name": "Mr Jourdain",
+      "cost": 6,
+      "hp": 100,
+      "atk": 50,
+      "element": "leaf",
+      "family": "commune",
+      "border": "purple",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Conduisez le mulâtre aux cuisines et mettez l'autre au champ qu'il travaille le plus vite possible , et trouvez leur des tenues correctes pour remplacer leur acoutrement de sauvage",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vos plantations vous rapportes beaucoup, benco vous passez à un plafond de 12 PO jusqu'à la FIN de la partie."
+        }
+      ],
+      "flavor": "C'est bon j'vous les prends ...",
+      "uncertain": [
+        "Footer is two different texts printed on top of each other: one reads \"Carte commune\", the other is shorter and looks like \"Carte épic\" (the border is purple, like the other \"Carte épic\" cards); footer set to null"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "folder": "L ile magique",
+  "cards": [
+    {
+      "file": "Barbe Noire.jpg",
+      "name": "Barbe Noire",
+      "cost": 6,
+      "hp": 120,
+      "atk": 80,
+      "element": "blue drop",
+      "family": "traqueur",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Oh le vile encorNÉ ! BÊTE à cornes ! Cette chaleur te fait bouillir la cervelle courte paille !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Il fait chaud sur la table et vous seul avez la clim : -30 PV/t adverse ; +20 PV/t alliés."
+        },
+        {
+          "name": "Elle réveille ton rhumatisme mmh.. Buuurp ! Tas dbernicles à chaloupe ! Vous n'valez même pas votre pesant de snif !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos cartes infligent le DOUBLE de leur dégâts contre les cartes de type [star icon]"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Second rules text ends with an inline element icon (black/grey star) instead of a word; transcribed as '[star icon]'",
+        "Element icon is a blue circle with a dark drop/swirl shape, described as 'blue drop'"
+      ]
+    },
+    {
+      "file": "Beusasse magique.jpg",
+      "name": "Beusasse magique",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "équipement",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "* Ma beusasse magique ! * Par tous les démons d'lenfer ! Ca n'peut être que le royaume des revenants !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "MadJack possède tout un genre de bazar dans sa beusasse : _ Un bouquin : permet d'esquiver 1 attaque. _ Un lecteur de disque compact : réduit au silence 1 carte. _ Un pistolet à glue made in china : immobilise 1 carte au prochain tour."
+        }
+      ],
+      "flavor": "Le porteur peut utiliser les 3 compétences quand il le souhaite , usage unique.",
+      "uncertain": [
+        "The rules text is laid out as a 3-item list, each item starting with '_' and its effect on the next line",
+        "The italic bottom line reads like a rule (not flavour); printed 'sou-haite' with a line-break hyphen, joined as 'souhaite'"
+      ]
+    },
+    {
+      "file": "Dumas.jpg",
+      "name": "Dumas",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Dans la terre ! Dans l'eau ! Et dans l'air que tu respire ! Elle se nourrie de nos frayeurs !",
+          "icons": 3,
+          "subtitle": "Vous avez charge.",
+          "text": "Vous étourdissez votre cible pdt 2 tours ( usage unique )."
+        },
+        {
+          "name": "Le sorcier Karbasas ! Puis dans ma main, puis dans mon outre, putride elle est apparue !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant les 2 prochains tours TOUTES les cartes de type \"soins\" enlèves des PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic 'Vous avez charge.' is printed on the same line as the end of the first title, right after 'nos frayeurs !'",
+        "'( usage unique )' is printed in italics inside the first rules text"
+      ]
+    },
+    {
+      "file": "Equipage.jpg",
+      "name": "L'équipage de MadJack",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Gwen Laegton la plus fine lâme d'Irlande",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Gwen vous transmets sont savoir et vous permet d'attaquer les points d'ATQ et non les PV de vos ennemies ( ne s'applique que sur 1 carte de votre choix )"
+        },
+        {
+          "name": "Le.. CybOoOrg ?? Le sorcier Carbasas !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "De telles choses n'existent pas sur l'île Magique. Choisissez 1 carte adverse, elle perd ses effets."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'ne s'applique que sur 1 carte de votre choix' (inside the parentheses) is printed in italics",
+        "Element icon is a blue circle with a dark drop/swirl shape, described as 'blue drop'"
+      ]
+    },
+    {
+      "file": "Geant de pierre.jpg",
+      "name": "Géant de pierre",
+      "cost": 8,
+      "hp": 800,
+      "atk": 30,
+      "element": "fist",
+      "family": "commune",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Yeux rouges * Chwiiiiing *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos yeux ce sont allumés, le golem est activé, vous étourdissez TOUS les adversaire au début du 4ème tour."
+        },
+        {
+          "name": "Protecteur du trésor",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le géant proteges le trésor, lorsqu'il meurt, placez le \"Géant de pierre\" à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lacritia.jpg",
+      "name": "Lacritia",
+      "cost": 8,
+      "hp": 270,
+      "atk": 70,
+      "element": "eye",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'ai mis du temps à préparer ce Jambalaya et ça s'mange chaud",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre cuisine est bonne, tous les 3 tours, vous restaurez +60 PV à VOS cartes sur le terrain."
+        },
+        {
+          "name": "Dans ma cabane en bois de bambou je me plais, dans ma cabane.. *Ah Lacritia*",
+          "icons": 2,
+          "subtitle": "\" Y t'faut combien ? \"",
+          "text": "Lacritia rêve de sa cabane où elle se plaît tant, vous piochez autant de cartes qu'indique votre lancez de dés."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The italic '\" Y t'faut combien ? \"' is printed on the same line as the end of the second title, right after '*Ah Lacritia*'"
+      ]
+    },
+    {
+      "file": "Le portefeuille de gribin.jpg",
+      "name": "Le portefeuille de GRIBIN",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Et le PORTE FEUILLE DE GRIBIN ALORS ?! Je vais me faire une super paye j'ai mêmes des chances de gagner plus que ton père !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire repasse à 1 PO. Porca mizeria .."
+        }
+      ],
+      "flavor": "Et la moquette de GRIBIN alors ? .. Elle est mouelleuse ? ...",
+      "uncertain": []
+    },
+    {
+      "file": "MadJack.jpg",
+      "name": "MadJack",
+      "cost": 1,
+      "hp": 50,
+      "atk": 30,
+      "element": "leaf",
+      "family": "héros",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*De la musique ?* J'ai mon lecteur de disque compact",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Obligent 2 cartes adverses à attaquer votre carte avec l'ATQ la plus élevée."
+        },
+        {
+          "name": "MadJack bois du Coca porte des T-shirt XL regarde MTV",
+          "icons": 1,
+          "subtitle": "American prototype...",
+          "text": "Grâce à son super Coca Light vous faites perdre -30 ATQ à 2 cartes adverses."
+        }
+      ],
+      "flavor": "La collection MoonBeam débarque chez toi ! MadJack est un pauvre héros ...",
+      "uncertain": [
+        "The italic 'American prototype...' is printed on the same line as the end of the second title, right after 'regarde MTV'"
+      ]
+    },
+    {
+      "file": "Prince Morgan.jpg",
+      "name": "Prince Morgan",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "leaf",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis un boucanier et un riche prince eheh :)",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant 2 tours vous pouvez piocher 1 carte supplémentaire pour 3 PO."
+        },
+        {
+          "name": "Et bien MadJack que dis ton livre magique ? Nous t'attendons ..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tant que le Prince Morgan est sur le terrain votre adversaire ne peut jouer de SORTS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Requin des sables.jpg",
+      "name": "Requin des sables 5:30 a.m",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "leaf",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ausecour à moi ! J'vais m'faire bequeter par un requin des sables !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le requin des sables reste sous terre jusqu'à ce que vous attaquiez. Après avoir attaqué, il doit attendre 1 tour avant de pouvoir retourner sous terre."
+        },
+        {
+          "name": "Eh tête à pointes, tu veux t'faire les crocs là dessus",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pizza au chewingum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Requin des sables' in large type followed by '5:30 a.m' in small type"
+      ]
+    },
+    {
+      "file": "Sapperstein.jpg",
+      "name": "Sapperstein",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Grand froussard, Sapperstein prends peur et devient impossible à cibler pendant 2 tours dés son arrivée."
+        },
+        {
+          "name": "C'est.. ma faute.. je l'reconnais.. Je n'le f'rais plus du tout !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sapperstein a tellement peur qu\"il ne peut pas attaquer si vous ne possédez pas d'autre carte sur le terrain."
+        }
+      ],
+      "flavor": "Ils se sont sauvez comme des couards !",
+      "uncertain": [
+        "Second rules text: 'qu\"il' is printed with a double quote mark instead of an apostrophe",
+        "Element icon is a blue circle with a dark drop/swirl shape, described as 'blue drop'"
+      ]
+    },
+    {
+      "file": "johly bob et courtepaille.jpg",
+      "name": "Johly-Bob & Courtepaille",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Que ne donnerai-je pas pour un crouton d'pain .. avec une bonne et juteuse cuisse de dinde x_x ...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous gagnez 10 ATQ / 10 PV par cartes bléssées sur le terrain."
+        },
+        {
+          "name": "Un arbre a cuisse de dinde rien qu'ca un bouchon dans l'gosier voilà c'qui te faudrait ! * Mais... *",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Au prochain tour les cartes de votre adversaire couterons le double."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV printed as two numbers: '40+40'",
+        "ATQ printed as two numbers under the swords: '20', '+', '30' (stacked vertically)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "folder": "L histoire sans fin",
+  "cards": [
+    {
+      "file": "Atreyu.jpg",
+      "name": "Atreyu",
+      "cost": 6,
+      "hp": 160,
+      "atk": 100,
+      "element": "leaf",
+      "family": "héros",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il n'y a personne dans la plaine à part moi, mais j'peux très bien retourner chasser le Buffle Pourpre",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Atreyu connais la chasse et la traquet, il peut copier l'ATQ d'une carte adverse BLÉSSÉE."
+        },
+        {
+          "name": "Viens te battre Mork ! Je m'appelle Atreyu !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Mork\" est sur le terrain, il perd la moitié de ses PV. Atreyu n'en a pas finit, il puise sa force du monde de \"Fantasia\" : +20 ATQ / carte de ce monde."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Bastien Patrol.jpg",
+      "name": "Bastiens Patrol",
+      "cost": 5,
+      "hp": 140,
+      "atk": 50,
+      "element": "bolt",
+      "family": "squad",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Pas d'fric ? Le p'tit chéri à sa maman veux nous arnaquer ? *Nan arrêtez ! Non pas encore une fois !* Il est parti par où ? Par là! Par où ? Par là !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets."
+        },
+        {
+          "name": "Bah alors ducon qui c'est qui t'as permis d'sortir d'ta poubelle ?! *R'monte dedans tout d'suite!*",
+          "icons": 1,
+          "subtitle": "Beau travail on s'tires !",
+          "text": "Si Bastien réscucite une carte vous la placez dans votre main ou sur votre terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Bastien revenge.jpg",
+      "name": "Bastien's Revenge",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Carte PIEGE ce joue face cachée",
+      "abilities": [
+        {
+          "name": "Miroir sombre",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Eheh... Vous pensiez infliger un maximum de dégâts MAIS c'est le contraire, vous AJOUTER des PV à votre adversaire selon le montant de VOS dégâts. De plus, TOUTES vos cartes doivent attaquer pendant ce tour obligatoirement."
+        }
+      ],
+      "flavor": "J'vais sortir de là j'vais tous vous niquer !!",
+      "uncertain": [
+        "The rules text is two paragraphs separated by a blank line (second starts at 'De plus, TOUTES')"
+      ]
+    },
+    {
+      "file": "Bastien.jpg",
+      "name": "Bastien",
+      "cost": 7,
+      "hp": 200,
+      "atk": 80,
+      "element": "star",
+      "family": "héros",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tant que tu fera des voeux, Fantasia renaîtra *Non, il ne faut pas te manger.. Nous avons encore une très longue route à faire*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Si \"Bastien\" vient à mourir, TOUTES les cartes du monde de FANTASIA gagnent : +200 PV / +200 ATQ."
+        },
+        {
+          "name": "*Bastien ! Dis mon nom !* J'vais l'faire ! J'vais tous vous sauver ! A RI NAAA !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Bastien peut réssuciter 1 carte tous les 3 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Engywok et Urgl.jpg",
+      "name": "Engywok & Urgl",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "soutiens",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Chut ! L'observatoire...à la manivelle !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Grâce aux sciences d'Engywok vous pouvez regarder la main de votre adversaire et choisir d'en voler 1."
+        },
+        {
+          "name": "C'est mon bouillon d'ailes de chauves-souris Mmmh Mmmh",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Grâce aux potions d'Urgl vous soignez TOUTES vos cartes blessées et octroyez +50 PV aux autres."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV printed as two numbers: '120 + 120'",
+        "ATQ printed as two numbers under the swords: '20', '+', '30' (stacked vertically)"
+      ]
+    },
+    {
+      "file": "Escargot de course.jpg",
+      "name": "Escargot de course",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ce n'est pas n'importe quel escargot, c'est un escargot de course !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Voici l'escargot le plus rapide de tout Fantasia, tellement rapide qu'il vous permet de REJOUER un tour complet. ( vous piochez 1 carte et retrouvez votre nombre de PO + 1 sauf si vous êtes déjà au maximum de 11 PO )"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The parenthesis '( vous piochez 1 carte ... 11 PO )' is printed in a smaller type than the rest of the rules text"
+      ]
+    },
+    {
+      "file": "Falkor.jpg",
+      "name": "Falkor",
+      "cost": 7,
+      "hp": 250,
+      "atk": 50,
+      "element": "leaf",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis un dragon porte bonheur, je m'appelle Falkor :)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Falkor porte chance à 1 de vos cartes, tant quil reste dessus il lui restaure +50 PV / 2 tours et permet à cette carte d'esquiver 1 / 3 attaques."
+        },
+        {
+          "name": "ATREYU ! OÙ ES TU ? ATREYUUUU !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Falkor cherche Atreyu à travers le Néant, sans lui, il serait déjà mort dans ce Foutu Marrécage ! S'il est sur le terrain Atreyu et Falkor gagnent : +50 PV / +50 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "L'Orine.jpg",
+      "name": "L'OOOOrine",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "équipement",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "L'OORIINEE ..... Le collier sacré de la p'tite impératrice",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Cette carte ne fonctionne qu'avec : \"Bastien\" , \"Atreyu\" et \"L'Imperatrice\". Son porteur se voit octroyer : +120 PV / +80 ATQ. Vous pouvez soigner 150 PV 1 seule fois à 1 carte bléssée. Vous réssuscitez la dernière carte du cimetière adverse directement sur votre terrain Vous pouvez sacrifier 1 carte et donner la moitié de son ATQ à la carte de votre choix."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is four paragraphs separated by blank lines: (1) 'Cette carte ne fonctionne ... \"L'Imperatrice\".' (2) 'Son porteur ... bléssée.' (3) 'Vous réssuscitez ... votre terrain' (no final full stop) (4) 'Vous pouvez sacrifier ... votre choix.'"
+      ]
+    },
+    {
+      "file": "Le libraire chelou.jpg",
+      "name": "Sort - Le libraire chelou",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Dehors ! J'aime pas les enfants On vends des livres ici, ce n'sont pas des appareils qui font des Bibi Di Bi Dips !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Votre adversaire vient de se faire jetter de la librairie méchament, choisissez deux de ses cartes ( sur le terrain OU dans sa main ) avant de les sortir."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le neant.jpg",
+      "name": "Le néant",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Soomaaddaa ... Le vide absolu ...",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Le néant ANGLOUTI TOUS ce qui traines ( Mains et Terrain compris ) SAUF son fidèle chien de serviteur \"Mork\" qui ignore cette carte."
+        }
+      ],
+      "flavor": "Je pense que c'est pas mal Nestor ...",
+      "uncertain": [
+        "'( Mains et Terrain compris )' is printed in italics inside the regular rules text"
+      ]
+    },
+    {
+      "file": "Le prefet.jpg",
+      "name": "Le préfet",
+      "cost": 4,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Non attends ! Reviens.. Reviens j'ten prie ! ... Pas Atreyu l'enfant,Atreyu le guerrier",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si vous possédez \"Atreyu\", lui confère : +150 PV / +150 ATQ."
+        }
+      ],
+      "flavor": "Atreyu.... tu dois apprendre à bien cuire le poulet braisé",
+      "uncertain": [
+        "The italic flavour line is printed just under the rules text (middle of the box), not at the very bottom"
+      ]
+    },
+    {
+      "file": "Les marecages de la melancolie.jpg",
+      "name": "Les marécages de la mélancolie",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Artax tu t'enfonce ! Imbécile de cheval ! Bouge s'il te Plaiiiiiit ! J'te laisserai pas faire m'abandonne pas ! Artax ! Artaaaax ! J'ten prieee .... T_T",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Artax s'en est allé ... Pris de rage \"Atreyu\" gagne : +200 PV / +200 ATQ. (cette carte ne fonctionne qu'avec \"Atreyu\")"
+        }
+      ],
+      "flavor": "3 grands prix et 2 tiercés ...",
+      "uncertain": [
+        "The last line of the rules text, '(cette carte ne fonctionne qu'avec \"Atreyu\")', is printed in italics"
+      ]
+    },
+    {
+      "file": "Les sphynx.jpg",
+      "name": "Les Sphynx",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Seul celui qui a le coeur pur pourra passer",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes protégé par les sphynx. Pendant 3 tours, la PREMiÈRE carte adverse qui attaque au début de chaques tours perds -50 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Mangeur de pierre.jpg",
+      "name": "Mangeur de pierre",
+      "cost": 8,
+      "hp": 850,
+      "atk": 20,
+      "element": "fist",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il y avait un magnifique lac.. et tout d'un coup.. tout d'un coup.. Il a disparu",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tous les 3tours, les dégâts que vous subissez sont convertis en POINT DE VIE JOUEUR."
+        },
+        {
+          "name": "Il y avait de délicieux rochers.. Ils ont disparus..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Plus de nourriture, tous les 3 tours vous encaissez les dégâts qu'une de vos cartes est sensée subir."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Mork.jpg",
+      "name": "Mork",
+      "cost": 8,
+      "hp": 300,
+      "atk": 100,
+      "element": "eye",
+      "family": "traqueur",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Serviteur du Néant",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Traqueur hors-pairs, Mork peut attaquer 2 fois et est immunisé aux effets des cartes adverses. De plus, si la carte \"Le Néant\" est jouée, Mork ne peut être éjectée d'une main ou du terrain."
+        },
+        {
+          "name": "Il s'appelle.. Atreyu !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "TOUTES les cartes du monde de \"Fantasia\" perdent -50% de leur PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Morla le venerable.jpg",
+      "name": "Morla le vénérable",
+      "cost": 7,
+      "hp": 1200,
+      "atk": 10,
+      "element": "leaf",
+      "family": "soutiens",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Nous n'avons pas fait ca depuis des milliers des milliers des mill...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Morla peut s'endormir tous les 4 tours pour récupérer jusqu'a 400 PV max."
+        },
+        {
+          "name": "HuuWuu.. UurWLll'TCHOuUuUM ! -br br brrr brbrrrrb brrr -",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Morla éternu projettant TOUS vos adversaires à terre qui subissent -50 PV. Si \"Atreyu\" est sur le terrain il gagne : +70 PV / +50 ATQ. (effet permanent)"
+        }
+      ],
+      "flavor": "Cette carte est insortable",
+      "uncertain": [
+        "Second title: the three letters between 'UurWL' and the apostrophe cannot be told apart (capital I or lower-case l): read as 'UurWLll'TCHOuUuUM'",
+        "'(effet permanent)' at the end of the second rules text is printed in italics"
+      ]
+    },
+    {
+      "file": "le  controle de math.jpg",
+      "name": "Le contrôle de Maths",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le contrôle de Maths.. Oh Noooon !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Vous regardez la main de votre adversaire ainsi que les 6 prchaines cartes de sa pioches tout en piochant une de celles-ci. *BANKAÏ*"
+        }
+      ],
+      "flavor": "Contrôle pour tout le monde ! Jamel n'a pas sa copie double , ni crayon ni compas , typex dans la poche c'est un clochard qui doit retourner a Sevran sur le rinté car son cours d'EPS a été annulé, une fiole dans la poche il s'est rendu chez l'épicier pour acheter des bonbons et des rizlas. A plus tard Jamel ...",
+      "uncertain": [
+        "The italic flavour block is 7 lines long, in the same large size as the rules text, filling the bottom half of the box"
+      ]
+    },
+    {
+      "file": "les sphynx bleus.jpg",
+      "name": "Les Sphynx Bleus",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+          "icons": 3,
+          "subtitle": null,
+          "text": "La première carte adverse qui attaque au début des 3 prochains tours vous rends 50 POINTS DE VIE JOUEUR."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "terrain Fantasia.jpg",
+      "name": "Terrain - Fantasia",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "terrain",
+      "border": "green",
+      "footer": "Carte terrain",
+      "note": null,
+      "abilities": [
+        {
+          "name": "L'Orine",
+          "icons": 1,
+          "subtitle": null,
+          "text": "\"Terrain-Fantasia\" confère à TOUTES vos cartes du monde de : HISTOIRE SANS FIN : +50 ATQ et vous octroie +10 PV de soin par tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

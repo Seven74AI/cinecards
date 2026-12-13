@@ -1,0 +1,223 @@
+{
+  "folder": "Les visiteurs",
+  "cards": [
+    {
+      "file": "Dame Ginette.jpg",
+      "name": "Dame Ginette",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "CASSER LA.. VOIXAHAAAH !!...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous chantez tellement faux que TOUTES les cartes adverses perdent 1 effet."
+        },
+        {
+          "name": "J'suis réfugiez politique enculer !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous donnez l'immunité diplomatique à une de vos cartes pendant 2 tours, elle ignore les cartes adverses."
+        }
+      ],
+      "flavor": "Tiens la bonne villageoise là :) ...",
+      "uncertain": []
+    },
+    {
+      "file": "Euzebius lenchanteur.jpg",
+      "name": "Euzebius l'enchanteur",
+      "cost": 6,
+      "hp": 110,
+      "atk": 60,
+      "element": "eye",
+      "family": "stratège",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ils sont partis ! Dans les couloirs du temps, AaaAaaah ! :D",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lors de votre arrivée, vous remettez à neuf l'une de vos cartes sur le terrain et prenez 1 carte dans la main adverse."
+        },
+        {
+          "name": "Mais.. sur quoi as tu marchés ? *Des oeufs pourris!* J'ai omnis les oeufs d'cailles... C'est une catastrophe !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Euzebius s'est trompé dans sa formule, TOUTES les cartes de la table voient leur PV/ATQ inversés."
+        }
+      ],
+      "flavor": "On t'ecmureras vivant toi et ton grimmoire :)",
+      "uncertain": [
+        "Flavor: the word read 't'ecmureras' is tiny italics; the third letter (c) is not certain"
+      ]
+    },
+    {
+      "file": "Jacqouille la fripouille.jpg",
+      "name": "Jacqouille la fripouille",
+      "cost": 4,
+      "hp": 90,
+      "atk": 40,
+      "element": "leaf",
+      "family": "soutiens",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Pouah ! LUI un Gueux ?! Pouah ! *Nan mais oh! Y m'crache dessus mnt Tu l'vois p'têtr pas ça ?!* PROOT",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Jacqouille en fout partout il ne sait pas manger, son crachat inflige -100 PV à 1 carte tous les 2 tours."
+        },
+        {
+          "name": "Et on lui pelleras le jonc comme au Bahi du Limousin QU'on a pendus un beau matin Qu'on a pendus avec ses tripes ! Ahahahah !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "ça ripaille à plein ventre c'est la fête, TOUTES vos cartes gagnent +100 PV."
+        }
+      ],
+      "flavor": "Oh merci messir ! Merci mon bon maître ! Silence maro !",
+      "uncertain": []
+    },
+    {
+      "file": "Jacqouille.jpg",
+      "name": "Jacqouille a.k.a Le gueux",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ah la belle batarde ! Cn'est point légitime y faut la mettre au couvant * Silence marau ! *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Jacquouille le gueu est surpris de voir la petite fillotte, il peut octroyer la moitié des PV / ATQ d'une carte à celle qu'il souhaite."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Jacqouille' in large type followed by 'a.k.a Le gueux' in smaller type"
+      ]
+    },
+    {
+      "file": "Jacquart.jpg",
+      "name": "Jacquart",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Non je n'ai pas de POLAA ! Qu'est c'que ca peut nous foutre ?! Vous leur avez demandez des accomptes ?",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre adversaire vous verse la somme des cartes qu'il joue tant que Jacquart est sur le terrain."
+        },
+        {
+          "name": "Mais c'n'est pas mon frère chiasse ! Je n'suis pas le p'tit fillot de Mr !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Ramène 2 carte de famille \"snitch\" des 2 cimetières sur votre terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Les visiteurs.jpg",
+      "name": "Les visiteurs",
+      "cost": 10,
+      "hp": 180,
+      "atk": 110,
+      "element": "bolt",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Les couloirs du temps",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Godefroy et Jacquouille voyagent dans le temps. S'ils commètent une erreur fatale, ils peuvent revenir sur leur décision."
+        },
+        {
+          "name": "Mort aux gueux",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Pris de rage Godefroy frappe l'adversaire de toutes ses forces, si celui-ci meurt sur le coup; vous pouvez re-attaquer avec \"Les visiteurs\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Top-right element icon is a yellow bolt, but all the icons next to the abilities are fists (2 for the first ability, 3 for the second)"
+      ]
+    },
+    {
+      "file": "Linquisiteur.jpg",
+      "name": "L'inquisiteur",
+      "cost": 5,
+      "hp": 100,
+      "atk": 50,
+      "element": "star",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "REGARDEZ frère inquisiteur une petite catapulte !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes du terrain adverse perdent : leurs EFFETS ainsi que les effets liés aux FAMILLES."
+        },
+        {
+          "name": "Au BÛCHET ! Le feu le purifira !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sacrifiez 1 de vos cartes présentes sur le terrain et ramenez en 1 de votre cimetière ( celle de votre choix ) avant de la placer dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Postier des visiteurs.jpg",
+      "name": "Postier des visiteurs",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'EST DES MALADES ! C'EST DES MALAAAADES !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant les 5 prochains tours vous piocherez 2 cartes au lieu d'une."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

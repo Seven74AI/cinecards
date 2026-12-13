@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { botRandom, botStep, createGame, playableCardIds, type DeckMode, type GameState, type PlayerId } from './index.ts';
 import { shuffleInPlace } from './rng.ts';
-import { MVP } from './scenario.ts';
+import { ALL as MVP } from './scenario.ts';
 
 /** Two 50-card decks drawn from the playable cards with the game's seed (story 10.1). */
 function seededDecks(seed: number): [string[], string[]] {
@@ -10,7 +10,7 @@ function seededDecks(seed: number): [string[], string[]] {
   return [pick(), pick()];
 }
 
-/** Story 4.5: 200 random games with every MVP card must end cleanly (story 10.1: once more in constructed mode). */
+/** Story 4.5: 200 random games with every playable card (imported ones included, story 9.1) must end cleanly (story 10.1: once more in constructed mode). */
 describe('4.5 random simulation', () => {
   it('200 random games finish without crash and with a winner', () => {
     const report = run((seed) => (seed % 2 ? 'shared' : 'randomSplit'));

@@ -1,0 +1,338 @@
+{
+  "id": "yamakasi",
+  "title": "Yamakasi",
+  "year": 2001,
+  "family": "Yamakasi",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "ya-aller-casse-toi-j-men-occupe",
+      "set": "yamakasi",
+      "name": "Aller casse toi j'men occupe",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "On a ptêtr trouvez une solution pour sauver le p'tit Jamel, mais ca va prendre un peu d'temps alors j'pourrais pas pointer aujourd'hui... « Aller casse toi j'men occupe ! »",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Avec ma grosse moustache Eh ! ... Tu l'as vu ma grosse moustache. Le ptit Jamel a été enraulé dans le four et doit et se rendre à aulnay sous bois, le vieux paye le billet de RER oklm, renvois 1 de vos carte dans votre main pour la rejouer instantanément et gratuitement; comme neuve.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-inspecteur-asmine",
+      "set": "yamakasi",
+      "name": "Inspecteur Asmine",
+      "aliases": [
+        "Asmine"
+      ],
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 4,
+      "hp": 100,
+      "atk": 60,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "* ASMINE ! (rappel à l'ordre) * J'ai qu'un pouvoir de décision mais tout PeTit PeTiT... T_T",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les cartes de « YAMAKSI » perdent la moitié de leur STATS et : +50 PV / +50 ATQ aux cartes de type « FLIC ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "P'tit châlet p'tite grimpette et crêpes au sucre toute la journée",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le conseiller vous à douillé, vous infligez le DOUBLE de vos dégâts aux cartes de la MÊME ENERGIE que vous.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-l-arbre-de-yamakasi",
+      "set": "yamakasi",
+      "name": "L'arbre de Yamakasi",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 100,
+      "atk": 50,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Yamakasi ! Viens viens vas y viens !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous forcez les cartes adverses à vous cibler.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*J'peux pas à cause de mon coeur !* Tu vas pas rester comme ça toute ta vie ! Allez Jamel ! Allez Jamel ! Allez ! Jaaaaaameeeeeeel ... =$",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Jamel est trop faible pour grimper sur l'arbre."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-le-chef-du-gign",
+      "set": "yamakasi",
+      "name": "Le chef du GIGN",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Asmine ! Jvous ai déjà dis de dégager le périmèttre *Ca va vous avez déjà bloqué la moitier du pays*",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Asmine » est sur le terrain il en est éjecté.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On sera pas de trop pour faire contrepoid, le rapport du ministre risque d'être salé , Allez les gars !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "DOUBLE vos dégâts sur les MEMBRES du groupe « YAMAKASI ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-le-comissaire",
+      "set": "yamakasi",
+      "name": "Le comissaire",
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 4,
+      "hp": 110,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "SUFFIT ASMINE !!!!!!!!!!!",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous envoyez Asmine à la niche, il sors du terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "YA-MA-KA-SI 7 mômes de banlieu qui nous prennent pour des cons !! Va leur montrer qu'ils ont torts",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Enlève les EFFETS et inverse les PV/ATQ des cartes de l'équipe « YAMAKASI ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On s'fou pas d'la gueule des représentant d'lordre ! C'est clair pour tout le monde !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "BOOST toutes les cartes « FLIC » : +50 PV/ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-medecin-yamakasi",
+      "set": "yamakasi",
+      "name": "Médecin Yamakasi a.k.a fdp",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 3,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "BON CA SUFFIT MAINTENAN ! Vous dégagez d'ici ou j'appel la police ! *La police ? Elle est d'jà là*",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Ramène toutes les cartes « flics » des mains et cimetières sur votre terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ils ont faits une nouvelle offre à 500.000 francs.. je les ai retenus jusqu'à 12h.. Il est 12h10..",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "L'heure est passée pour le petit Jamel, dans 4 tours toutes les cartes « flics » gagnent : DOUBLE STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ya-michelin",
+      "set": "yamakasi",
+      "name": "Michelin",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "T'es con ou quoi ? C'est pour mon asthme le docteur m'a dit d'le prendre au milieu des repas *Ah pck t'en es qu'à la moitié là ?!* Pas d'problèmes j'ai chourré 2 batteries neuves !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "onPlay",
+          "text": "Vous piochez 2 cartes dans le deck adverse.",
+          "effects": [
+            {
+              "op": "draw",
+              "count": 2,
+              "who": "opponentPile"
+            }
+          ]
+        }
+      ],
+      "flavor": "Attendez... Moi aussi j'veux aider le p'tit Jamel... Un cousin éloigné de Powell.",
+      "image": null
+    },
+    {
+      "id": "ya-sac-de-cambriolage-de-yamakasi",
+      "set": "yamakasi",
+      "name": "Sac de cambriolage de Yamakasi",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "La cagnotte du p'tit Jamel ... $_$ TOUS LES ESPOIRS ! * 416.227 francs ! * (mdr)",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Pendant les 10 prochains tours, l'argent utilisé pour jouer les cartes se retrouvera versé dans la cagnotte de Las-Vegas. Au bout des 10 tours, lancez de dés : 1-3 pour vous , 4-6 : pour votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

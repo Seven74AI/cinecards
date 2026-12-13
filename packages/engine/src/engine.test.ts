@@ -1,10 +1,9 @@
-import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { loadSetsFromDir } from '@cinecards/cards/node';
 import { apply, computeStats, createGame, RULES, timeoutAction, type Action, type Catalog, type GameState } from './index.ts';
+import { MVP } from './scenario.ts';
 import { catalogOf, char, put, setup, spell } from './test-utils.ts';
 
-const { catalog: MVP } = loadSetsFromDir(fileURLToPath(new URL('../../../content/sets', import.meta.url)));
+
 
 function ok(state: GameState, action: Action, catalog: Catalog = MVP) {
   const r = apply(catalog, state, action);

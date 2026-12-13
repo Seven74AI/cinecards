@@ -1,0 +1,355 @@
+{
+  "sets": [
+    {
+      "id": "5eme-element",
+      "prefix": "ce",
+      "title": "Le Cinquième Élément",
+      "year": 1997,
+      "family": "5ème Élément",
+      "sources": [
+        "5eme-element"
+      ]
+    },
+    {
+      "id": "harold-et-kumar",
+      "prefix": "hk",
+      "title": "Harold et Kumar chassent le burger",
+      "year": 2004,
+      "family": "Harold & Kumar",
+      "sources": [
+        "harold-et-kumar"
+      ]
+    },
+    {
+      "id": "asterix",
+      "prefix": "ax",
+      "title": "Astérix",
+      "year": 2002,
+      "family": "Astérix",
+      "sources": [
+        "asterix"
+      ]
+    },
+    {
+      "id": "blame",
+      "prefix": "bl",
+      "title": "Blame!",
+      "year": 2017,
+      "family": "Blame",
+      "sources": [
+        "blame"
+      ]
+    },
+    {
+      "id": "case-depart",
+      "prefix": "cd",
+      "title": "Case départ",
+      "year": 2011,
+      "family": "Case départ",
+      "sources": [
+        "case-depart"
+      ]
+    },
+    {
+      "id": "casper",
+      "prefix": "cp",
+      "title": "Casper",
+      "year": 1995,
+      "family": "Casper",
+      "sources": [
+        "casper"
+      ]
+    },
+    {
+      "id": "cheri-j-ai-retreci-les-gosses",
+      "prefix": "cg",
+      "title": "Chérie, j'ai rétréci les gosses",
+      "year": 1989,
+      "family": "Chérie j'ai rétréci les gosses",
+      "sources": [
+        "cheri-j-ai-retreci-les-gosses"
+      ]
+    },
+    {
+      "id": "denis-la-malice",
+      "prefix": "dm",
+      "title": "Denis la Malice",
+      "year": 1993,
+      "family": "Denis la Malice",
+      "sources": [
+        "denis-la-malice"
+      ]
+    },
+    {
+      "id": "edge-of-tomorrow",
+      "prefix": "et",
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "family": "Edge of Tomorrow",
+      "sources": [
+        "edge-of-tomorrow"
+      ]
+    },
+    {
+      "id": "die-hard",
+      "prefix": "dh",
+      "title": "Die Hard",
+      "year": 1988,
+      "family": "Die Hard",
+      "sources": [
+        "die-hard"
+      ]
+    },
+    {
+      "id": "h",
+      "prefix": "hh",
+      "title": "H",
+      "year": 1998,
+      "family": "H",
+      "sources": [
+        "h"
+      ]
+    },
+    {
+      "id": "elysium",
+      "prefix": "el",
+      "title": "Elysium",
+      "year": 2013,
+      "family": "Elysium",
+      "sources": [
+        "elysium"
+      ]
+    },
+    {
+      "id": "how-high",
+      "prefix": "ho",
+      "title": "How High",
+      "year": 2001,
+      "family": "How High",
+      "sources": [
+        "how-high"
+      ]
+    },
+    {
+      "id": "indiana-jones",
+      "prefix": "ij",
+      "title": "Indiana Jones",
+      "year": 1981,
+      "family": "Indiana Jones",
+      "sources": [
+        "indiana-jones"
+      ]
+    },
+    {
+      "id": "jumanji",
+      "prefix": "ju",
+      "title": "Jumanji",
+      "year": 1995,
+      "family": "Jumanji",
+      "sources": [
+        "jumanji"
+      ]
+    },
+    {
+      "id": "l-histoire-sans-fin",
+      "prefix": "hf",
+      "title": "L'Histoire sans fin",
+      "year": 1984,
+      "family": "L'Histoire sans fin",
+      "sources": [
+        "l-histoire-sans-fin"
+      ]
+    },
+    {
+      "id": "l-ile-magique",
+      "prefix": "im",
+      "title": "L'Île magique",
+      "year": 1995,
+      "family": "L'Île magique",
+      "sources": [
+        "l-ile-magique"
+      ]
+    },
+    {
+      "id": "les-princes-de-la-ville",
+      "prefix": "pv",
+      "title": "Les Princes de la ville",
+      "year": 1993,
+      "family": "Les Princes de la ville",
+      "sources": [
+        "les-princes-de-la-ville"
+      ]
+    },
+    {
+      "id": "les-visiteurs",
+      "prefix": "vi",
+      "title": "Les Visiteurs",
+      "year": 1993,
+      "family": "Les Visiteurs",
+      "sources": [
+        "les-visiteurs"
+      ]
+    },
+    {
+      "id": "maman-j-ai-rate-l-avion",
+      "prefix": "ma",
+      "title": "Maman, j'ai raté l'avion",
+      "year": 1990,
+      "family": "Maman j'ai raté l'avion",
+      "sources": [
+        "maman-j-ai-rate-l-avion"
+      ]
+    },
+    {
+      "id": "pascal-selem",
+      "prefix": "ps",
+      "title": "Pascal Selem",
+      "year": 0,
+      "family": "Pascal Selem",
+      "sources": [
+        "pascal-selem"
+      ]
+    },
+    {
+      "id": "mario-bros",
+      "prefix": "mb",
+      "title": "Super Mario Bros.",
+      "year": 1993,
+      "family": "Mario Bros",
+      "sources": [
+        "mario-bros"
+      ]
+    },
+    {
+      "id": "pinocchio",
+      "prefix": "pi",
+      "title": "Pinocchio",
+      "year": 1996,
+      "family": "Pinocchio",
+      "sources": [
+        "pinocchio"
+      ]
+    },
+    {
+      "id": "postman",
+      "prefix": "pm",
+      "title": "Postman",
+      "year": 1997,
+      "family": "Postman",
+      "sources": [
+        "postman"
+      ]
+    },
+    {
+      "id": "roger-rabbit",
+      "prefix": "rr",
+      "title": "Qui veut la peau de Roger Rabbit",
+      "year": 1988,
+      "family": "Roger Rabbit",
+      "sources": [
+        "roger-rabbit"
+      ]
+    },
+    {
+      "id": "rasta-rocket",
+      "prefix": "rk",
+      "title": "Rasta Rockett",
+      "year": 1993,
+      "family": "Rasta Rockett",
+      "sources": [
+        "rasta-rocket"
+      ]
+    },
+    {
+      "id": "rien-a-perdre",
+      "prefix": "rp",
+      "title": "Rien à perdre",
+      "year": 1997,
+      "family": "Rien à perdre",
+      "sources": [
+        "rien-a-perdre"
+      ]
+    },
+    {
+      "id": "shanghai-kid",
+      "prefix": "sk",
+      "title": "Shanghai Kid",
+      "year": 2000,
+      "family": "Shanghai Kid",
+      "sources": [
+        "shanghai-kid"
+      ]
+    },
+    {
+      "id": "spoof-movie",
+      "prefix": "sm",
+      "title": "Spoof Movie",
+      "year": 1996,
+      "family": "Spoof Movie",
+      "sources": [
+        "spoof-movie"
+      ]
+    },
+    {
+      "id": "terrains",
+      "prefix": "te",
+      "title": "Terrains",
+      "year": 0,
+      "family": "Terrains",
+      "sources": [
+        "terrains"
+      ]
+    },
+    {
+      "id": "the-mask",
+      "prefix": "tm",
+      "title": "The Mask",
+      "year": 1994,
+      "family": "The Mask",
+      "sources": [
+        "the-mask"
+      ]
+    },
+    {
+      "id": "willow",
+      "prefix": "wi",
+      "title": "Willow",
+      "year": 1988,
+      "family": "Willow",
+      "sources": [
+        "willow"
+      ]
+    },
+    {
+      "id": "xxx",
+      "prefix": "xx",
+      "title": "xXx",
+      "year": 2002,
+      "family": "xXx",
+      "sources": [
+        "xxx"
+      ]
+    },
+    {
+      "id": "yamakasi",
+      "prefix": "ya",
+      "title": "Yamakasi",
+      "year": 2001,
+      "family": "Yamakasi",
+      "sources": [
+        "yamakasi"
+      ]
+    },
+    {
+      "id": "divers",
+      "prefix": "dv",
+      "title": "Divers",
+      "year": 0,
+      "family": "Divers",
+      "sources": [
+        "divers-1",
+        "divers-2"
+      ]
+    }
+  ]
+}

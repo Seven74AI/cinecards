@@ -8,8 +8,10 @@ const CONTENT = fileURLToPath(new URL('../../../content/sets', import.meta.url))
 describe('card data', () => {
   it('loads the 51 MVP cards with unique ids', () => {
     const { sets, catalog } = loadSetsFromDir(CONTENT);
-    expect(sets.map((s) => s.id).sort()).toEqual(['holy-grail', 'hot-shots', 'matrix', 'white-chicks']);
-    expect(catalog.size).toBe(51);
+    const mvp = ['holy-grail', 'hot-shots', 'matrix', 'white-chicks'];
+    expect(sets.map((s) => s.id)).toEqual(expect.arrayContaining(mvp));
+    expect([...catalog.values()].filter((c) => mvp.includes(c.set))).toHaveLength(51);
+    expect(catalog.size).toBe(sets.reduce((n, s) => n + s.cards.length, 0));
   });
 
   it('accepts multi-body characters (Sentinelles)', () => {

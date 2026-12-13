@@ -1,0 +1,461 @@
+{
+  "id": "xxx",
+  "title": "xXx",
+  "year": 2002,
+  "family": "xXx",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "xx-agent-du-kgb",
+      "set": "xxx",
+      "name": "Agent du KGB",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 4,
+      "hp": 50,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Tu es ici parce que ton gouvernement fait pression sur mon gouvernement , tu fout pas la merde , tu fais ta mission.. ET DÉGAGE !!! J'ai rien fais du tout... Qu'est c'que vous faites ?! Arrêtez ! Lâchez moi !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Les 2 joueurs posent leurs mains face VISIBLE sur la table , ils doivent échanger 2 cartes MINIMUM ou plus s'ils le souhaitent.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-agent-sheperd",
+      "set": "xxx",
+      "name": "Agent Sheperd",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien/casse-couilles",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ce p'tit bijoux là il tire des fléchettes empoisonnées.. Haa on s'y connait en braquage de superette a c'que j'vois Le rêve de tout les collégiens, régalez vous .. *La ferme noobie !*",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Lors de votre arrivée vous rechargez « Le flingue de XXX » s'il est équipé sur 1 carte; s'il se trouve dans un deck il passe dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-a-h-a-b",
+      "set": "xxx",
+      "name": "A.H.A.B",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Maintenant je comprends pourquoi ils l'ont appelés paisible nuit",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Yorgi à envoyé son arme de destruction massive vos rockettes endorment les cartes ADVERSES pendant 3 tours et les empoisonnent jusqu'à ce qu'elles meurent : -50 PV/t.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-augustus-gibons",
+      "set": "xxx",
+      "name": "Augustus Gibons a.k.a beauté fatal",
+      "rarity": "rare",
+      "category": "character",
+      "role": "stratège",
+      "cost": 5,
+      "hp": 130,
+      "atk": 70,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Tout doux X ... *Vous frappez vite pour un vieillard*",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous avez charge et 1 attaque supplémentaire lors de votre arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ou est c'que va t'faire mettre scarface est votre dernier mot ?",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Xender Cage » est sur le terrain vous lui mettez la pression au cul lui permettant d'attaquer 2 fois/tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Chef de la D.E.A",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous contrôlez le réseau,DROGUEZ vos adversaires ou DOPEZ vos cartes : - 80 PV / +40 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-fumeur-a-yorgi",
+      "set": "xxx",
+      "name": "Fumeur à Yorgi",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 130,
+      "atk": 80,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Donnes moi ton manteau !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous êtes amoureux et gagnez +30 PV/ATQ pour CHAQUE personnage féminin présent sur le terrain; cependant vous ne pouvez pas les attaquer et l'effet est doublé si « Illiana » est présente.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Si je pouvais je fumerai en dormant et quand elle aura eu ma peau je fumerai encore",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tabagisme passif, vous emportez avec vous votre dernière cible.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-granda-cascade",
+      "set": "xxx",
+      "name": "Granda cascade",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Il dit que les jeux vidéos diminuent l'intélligence de nos jeunes, bons sang Dyck ! C'est la seule école qui nous reste !",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Au prochain tour, vos cartes coûtent moitié PRIX Cadeau Papa !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-illiana",
+      "set": "xxx",
+      "name": "Illiana",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutien",
+      "cost": 5,
+      "hp": 100,
+      "atk": 80,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Illiana MAKAZYMÜCCH !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si la prochaine carte que votre adversaire joue coûte 5 PO ou MOINS, elle passe sur votre terrain pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Bon matin .. Tu veux un peu de glace ? faudrait pas que ca chauffe trop la haut",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Illiana BOOST les autres femmes du terrain : +50 PV / +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-kolia",
+      "set": "xxx",
+      "name": "Kolia",
+      "rarity": "common",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Est c'que j'rêve ou est c'que c'mec viens d'se soulager sur ma jambe ?*",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Kolia est un grand fan de Xender Cage, s'il est sur le terrain Kolia gagne le TRIPLE de ses stats.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Place aux Pétasses !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les personnages féminins des 2 cimetières reviennent sur leurs terrains.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Un faible guerrier",
+      "image": null
+    },
+    {
+      "id": "xx-le-flingue-de-xxx",
+      "set": "xxx",
+      "name": "Le flingue de XXX",
+      "rarity": "legendary",
+      "category": "equipment",
+      "role": "équipement",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Bébé de l'Agent Sheperd Magnum 3.5.7 chrome et carbonne",
+          "power": {
+            "icon": "bolt",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Fléchette 1 : endors 1 carte pendant 2 tours. Fléchette 2 : empoisonne 1 carte pendant 4 tours -40 PV/t. Fléchette 3 : +80 ATQ à votre prochaine attaque. Fléchette 4 : TOUTE la table adverse subit : -50 PV. 1 fléchette est utilisable par tour dans l'ordre indiqué, de plus les effets sont doublés si « Xender Cage » est le porteur.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "xx-lieutenant-de-yorgi",
+      "set": "xxx",
+      "name": "Lieutenant de Yorgi",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 180,
+      "atk": 50,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "C'est un voyou au coeur d'artichaud... MmMmheuHaar !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Après 1 bouteille de Wodka vous infligez -50 PV lors de votre arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "IPPBBLLIIIIIYSSSS DISIKYAT ! DAVAI BLYAT !",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre carte charge, vous pouvez attaquer dés votre arrivée.",
+          "effects": [
+            {
+              "op": "haste"
+            }
+          ]
+        },
+        {
+          "name": "Б ЛДЙДЯ",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lancez de dés : 1=+10 ATQ / 6=+60 ATQ. (à chaque attaque)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "( C'est un dialècte Russe... N'est-ce pas Nestor ? )",
+      "image": null
+    },
+    {
+      "id": "xx-yorgi",
+      "set": "xxx",
+      "name": "Yorgi",
+      "rarity": "epic",
+      "category": "character",
+      "role": "stratège",
+      "cost": 8,
+      "hp": 270,
+      "atk": 110,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "La politique ? Quelle politique ?! PAS la Notre ! Et c'est pk Anarchi 99 Qu'est c'qui se passe mon amis ?!",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "A chaque tours Yorgi vous fait piocher 1 carte supplémentaire, tue « Xender-Cage » & « Augustus Gibons » en 1 attaque, BOOST « Kolia » « Lieutenant de Yorgi » « Fumeur à Yorgi » : TRIPLE STATS, vous pouvez jouer la carte « A.H.A.B » gratuitement , TOUTES les cartes de type « héros » perdent : -100 PV / -50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Yorgi est bouillant... Vive Prague... Gloire à la mère patrie.. Quelle Politique ?!",
+      "image": null
+    }
+  ]
+}

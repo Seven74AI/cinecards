@@ -3,7 +3,8 @@ import { z } from 'zod';
 /** Every category has a rarity (story 11.7): the category is shown by the cost token, the rarity by the gem and ornaments. */
 export const RaritySchema = z.enum(['common', 'rare', 'epic', 'legendary']);
 export const CategorySchema = z.enum(['character', 'spell', 'equipment', 'terrain']);
-export const PowerIconSchema = z.enum(['bolt', 'star', 'fist', 'eye']);
+/** Element icons printed on Root's cards. The first four come from the Matrix set; leaf, flame and drop arrived with the import (story 9.1). */
+export const PowerIconSchema = z.enum(['bolt', 'star', 'fist', 'eye', 'leaf', 'flame', 'drop']);
 /**
  * Ability kinds (triggers) known today (story 11.4). `kind` itself accepts any string so a card with a new
  * trigger still loads; the engine's support check (`unsupportedReason`) then refuses it until it is implemented.

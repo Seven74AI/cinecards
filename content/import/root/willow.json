@@ -1,0 +1,670 @@
+{
+  "folder": "Willow",
+  "cards": [
+    {
+      "file": "Airk.jpg",
+      "name": "Airk",
+      "cost": 7,
+      "hp": 300,
+      "atk": null,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "magenta",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ne me l'repproche pas ca t'a sauvé la vie! Une vraie boucherie on s'est fait tailler en pièce",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Après avoir perdu la bataille de Galathorn, Airk est affaiblit pour les 3 PREMIERS TOURS; récupérants +10 ATQ / tour."
+        },
+        {
+          "name": "Tu ne sert la cause de personne ! Reste dans ton cercueil POURRIS !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Si Airk fait face à \"Madmartigan\" ou \"Général-Khaël\", il gagne : +70 PV / +30 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "ATQ is printed as '40 + 10/t' (40, then '+', then '10/t') under the swords.",
+        "Border is a pinkish purple (magenta), different from the violet of Fin Razel / Hydre vorace; footer reads 'Carte épic'."
+      ]
+    },
+    {
+      "file": "Baguette de Sherlyne Drea.jpg",
+      "name": "Baguette de Sherlyne Drea",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "équipement",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mais je sais faire des tours de passe passe ! *Des tours ?! Et Sherlyne Drea t'envoie ?! Tu dois apprendre la vraie magie !* COmment je fais ?",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Cette carte ne fonctionne qu'avec les cartes : \"Willow\", \"Fin Razel\" et \"Bavmorda\". Vol de vie : 80 PV à chaque attaque. Dégâts doublés contre [eye icon] et [star icon] ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a red flame on a red disc (not one of the five standard icons).",
+        "Last sentence of the rules text contains two inline element icons instead of words: 'Dégâts doublés contre (purple eye icon) et (black/grey star icon) .' - transcribed as [eye icon] and [star icon].",
+        "The rules text is three separate paragraphs (works only with... / Vol de vie... / Dégâts doublés...), joined here with spaces."
+      ]
+    },
+    {
+      "file": "Burglekutt.jpg",
+      "name": "Burglekutt",
+      "cost": 6,
+      "hp": 200,
+      "atk": 50,
+      "element": "star",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Willow-Ufgood ?! Candidat ?! Qui l'a séléctionné ? Mais c'est une blague ! MOUHAHAHA",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Burglekutt se moque de TOUS le monde et vole à tous 10 ATQ."
+        },
+        {
+          "name": "T'as intérêt à finir tes semailles avant les buines mon gaillard J'aurai cette terre un jour Ufgood et toi tu iras travailler dans les mines !",
+          "icons": 1,
+          "subtitle": "*Le laisse pas t'parler comme ça burglekutt!* Écoutes demi portion ! Penses un peu à ça ! Tu va faire QUOI ?! M'Hahahah !",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Ability 2 has no regular-weight rules text: only the bold title and three italic lines (put in subtitle; they could also be read as the card's bottom flavour)."
+      ]
+    },
+    {
+      "file": "Des Brownies.jpg",
+      "name": "Des Brownies",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On s'connais nous deux ?! C'est à toi que j'ai volé le bébé quand t'étais en train de faire PIPI ! *C'est infesté de Brownies*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les Brownies sureveillent et protèges Elora. Pour chaque carte adverse du mon de \"WILLOW\" sur le terrain vous gagnez : +30 PV / +40 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '100+100'.",
+        "ATQ is printed as '40 + 40' (40, '+', 40 stacked under the swords)."
+      ]
+    },
+    {
+      "file": "Fees des bois.jpg",
+      "name": "Fées des bois",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "* Et les fées des bois qui peuvent t'endormir pendant 100 ans ?! *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Ranon va raconter une histoire à 1 carte sur le terrain, elle sera endormie pour TOUT le reste de la partie SAUF si elle subit des dégâts peu importe leur forme ou source. Lancez de dés : 1-3 : carte de votre terrain. 4-6 : carte du terrain adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is four separate paragraphs (main text / 'Lancez de dés :' / '1-3 : ...' / '4-6 : ...'), joined here with spaces."
+      ]
+    },
+    {
+      "file": "Fin Razel.jpg",
+      "name": "Fin-Razel",
+      "cost": 7,
+      "hp": 180,
+      "atk": 90,
+      "element": "eye",
+      "family": "soutien",
+      "border": "purple",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "KLU ... KLEMON !! LUNANOK !!!! WA TATATATATATATA !! GADU !!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Razel se déchaine, vous infligez -100 PV aux adversaires et les étourdissez pendant 2 tours."
+        },
+        {
+          "name": "Je vais me battre !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous ciblez 1 attaque sur 2 les PV JOUEUR."
+        },
+        {
+          "name": "Nous devons briser le sortillège de Bavmorda la maléfique !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Fait perdre la moitié de ses stats à Bavmorda, de plus BOOST les \"Nelwins\" : +50 ATQ / +80 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Footer: two texts are printed on top of each other, apparently 'Carte épic' and 'Carte commune'; the border is violet (like the 'Carte épic' Hydre vorace).",
+        "Ability 1 title: number of 'TA' repetitions in 'TATATATATATATA' read as 7, not fully certain."
+      ]
+    },
+    {
+      "file": "General Kael.jpg",
+      "name": "Général-Kael",
+      "cost": 10,
+      "hp": 400,
+      "atk": 150,
+      "element": "fist",
+      "family": "stratège",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Madmartigan Kael et son armée ! *Ils arrivent !* *Les soldats de Nokmaar*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Lorsque \"Kael\" rentre sur le terrain, il peut être accompagné de 2 cartes (max ou moins) ayant 100 PV max."
+        },
+        {
+          "name": "Ma reine, j'ai détruis le château de Galathorn",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si Kael est SEUL sur le terrain, il devient alors extrêment dangereux,gagnant : +100 ATQ / ET fait disparaître TOUS les \"Nelwins\" présent."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Ability 1: '(max ou moins)' is printed in italic inside the regular rules text."
+      ]
+    },
+    {
+      "file": "Grand-Aldwin.jpg",
+      "name": "Grand-Aldwin",
+      "cost": 9,
+      "hp": 400,
+      "atk": 40,
+      "element": "leaf",
+      "family": "soutien",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "OYEZ ! Le Grand-Aldwin va mnt choisir son apprenti,que les candidats s'avancent.",
+          "icons": 2,
+          "subtitle": "<PASSIF>",
+          "text": "Aldwin est dans la place,tous les 4 tours il peut octroyer SOIT +60 PV ou +30 ATQ à la carte de son choix. (Ne peut s'appliquer 2x sur la même carte)"
+        },
+        {
+          "name": "As-tu de l'amour pour cet enfant ? L'oiseau s'en moque ! Suivez la rivière",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Caca de pigeon sur Burgelkut."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Ability 1: '<PASSIF>' is printed in small italic on the same line as the end of the title (after 's'avancent.'), put in subtitle.",
+        "Ability 1: 'Ne peut s'appliquer 2x sur la même carte' (inside the parentheses) is printed in italic within the rules text."
+      ]
+    },
+    {
+      "file": "Hydre vorace.jpg",
+      "name": "Hydre vorace",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "boss",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Une hydre dégueulasse ...",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Lorsqu'une des têtes achèves 1 cible elle la mange lui rendant +70 PV. Si une tête vient à mourir, elle repousse après 4 tours avec le total de ses PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '250+250'.",
+        "ATQ is printed as '80 + 80' (80, '+', 80 stacked under the swords).",
+        "Name bar: after 'Hydre vorace' the bar continues in smaller type with '.tah Willow' (full bar reads 'Hydre vorace.tah Willow'); looks like leftover text.",
+        "Element icon is a black drop on a light-blue disc (not one of the five standard icons).",
+        "The rules text is two separate paragraphs, joined here with a space."
+      ]
+    },
+    {
+      "file": "Le lac.jpg",
+      "name": "Le lac",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Et son outre de lait *Y'a du lait d'dans ?* C'est pour ELLE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous volez le lait d'Elora, choisissez 1 carte adverse, vous lui ôtez -50 PV et les distribués."
+        },
+        {
+          "name": "Des racines noires ?! Elle ne s'appelle pas Stinks ! Et elle n'a aucune envie de porter la barbe !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES vos cartes du monde de \"WILLOW\" gagnent : +50 PV / +50 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a black drop on a light-blue disc (not one of the five standard icons)."
+      ]
+    },
+    {
+      "file": "Madmartigan.jpg",
+      "name": "Madmartigan",
+      "cost": 9,
+      "hp": 370,
+      "atk": 140,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je sers la cause du Nellwins",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TRIPLE les stats de TOUS les Nellwins et fait revenir ceux morts."
+        },
+        {
+          "name": "Tu m'as laissé crever Airk !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pris de rage \"Madmartigan\" peut attaquer 3 ennemies tous les 3 tours, de plus si Airk est sur le terrain il gagne +30 ATQ."
+        },
+        {
+          "name": "Willow ! Grimpe sur ce bouclier !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Tous les 2tours \"Madmartigan\" et un allié de son choix gagnent +30 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Malediction de Tirasline.jpg",
+      "name": "Malédiction de Tirasline",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il y a une malédiction ici pek ! Tu vois ces gens ?! Ouvre les yeux tout tombe en ruine et ca ne... Des Trolls ... *J'ai horreur des Trolls !*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Si la carte \"Troll\" se trouve dansune main ou un cimetière elle passe sur votre terrain. Malédiction de Tirasline : dans 7 tours TOUTES les cartes adverses seront détruites et RIEN ne pourras y faire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is two separate paragraphs, joined here with a space."
+      ]
+    },
+    {
+      "file": "Mims et Ranon.jpg",
+      "name": "Mims & Ranon",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Enfants de Kata et Willow, Mims & Ranon formes un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ."
+        },
+        {
+          "name": "Et les brownies ? Et les dragons Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'jai horreur des trolls*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous doublez le lancé de dés de \"Nellwins RockBand\" en plus d'augmenter vos stats de +50 PAR \"Nellwins\" présent sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '60 + 70'.",
+        "ATQ is printed as '70 + 60' (70, '+', 60 stacked under the swords). Note the rules text says Mims : 70 PV / 60 ATQ, Ranon : 60 PV / 70 ATQ, so the header order (PV 60 + 70, ATQ 70 + 60) does not pair up per child."
+      ]
+    },
+    {
+      "file": "Nellwins Rock Band.jpg",
+      "name": "Nellwins-Rock-Band",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tin nin ninnin Tin nin ninnin",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Ce soir c'est soirée spéciale Nellwins, même Ranon est sur le dance floor : + de joie de vivre / jet de dés (1= +10 PV / 6= +60 PV)."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The title is printed in bold italic (the only bold line of the card), taken as the ability name."
+      ]
+    },
+    {
+      "file": "Peck.jpg",
+      "name": "Peck !",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Donne moi à boire Peck ! Ou j'trétrangle , t'as compris ?! De l'eau ! * Ou.. Ouilli !* Dépêche toi ! Donnez moi d'leau misérable Peck ! C'est un daikini on à d'la chances QUOI tu veux lui donner l'bébé ?! Ufgood ! On as les soldats à nos trousses. Mais nous on s'en vas !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous menacez la carte adverse la plus forte sur le terrain qui adopte les PV/ATQ de la carte la plus faible actuellement sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Reine Bavmorda normale.jpg",
+      "name": "Reine-Bavmorda (normale)",
+      "cost": 10,
+      "hp": 320,
+      "atk": 130,
+      "element": "eye",
+      "family": "boss",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aidez ma fille à retrouver un minuscule petit enfant qui on ne sait comment arrive à lui filer entre les doigts *Je n'ai pas besoin de lui mère!* Tu f'ra ce que je t'ordonnes !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous prenez le contrôle d'une carte adverse pendant 2 tours."
+        },
+        {
+          "name": "Vous êtes tous des Porcs ! Des porcs, des PORCS ! Goldorak !",
+          "icons": 1,
+          "subtitle": "Exilé cet enfant dans la 13ème nuit !",
+          "text": "Vous doublez l'ATQ d'une de vos cartes pour 2 tours avant qu'elle ne se suicide."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The name bar prints 'Reine-Bavmorda' in large type and '(normale)' in smaller type."
+      ]
+    },
+    {
+      "file": "Reine Bavmorda transformee.jpg",
+      "name": "Reine-Bavmorda(transformée)",
+      "cost": null,
+      "hp": 450,
+      "atk": 180,
+      "element": "eye",
+      "family": "boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est ça l'étendue de tes pouvoirs avorton ? Nul n'est à l'abri du mal !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Déchaînée, Bavmorda projette des éclairs quand elle attaque touchant les 2 cartes les plus proches de sa cible. (ces cartes subissent la moitié de ses dégâts)"
+        },
+        {
+          "name": "Arrière ! Av-Gadou ! STOOOAP !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous sortez 1 carte du terrain adverse lors de votre arrivée."
+        }
+      ],
+      "flavor": "Vous êtes immunisés contre les expulsions de terrain.",
+      "uncertain": [
+        "The italic line put in flavor ('Vous êtes immunisés contre les expulsions de terrain.') is printed directly after ability 2's rules text with no gap; it reads as a rule (possibly part of ability 2), not as flavour.",
+        "Ability 1: '(ces cartes subissent la moitié de ses dégâts)' is printed in italic at the end of the rules text.",
+        "The name bar prints 'Reine-Bavmorda' in large type and '(transformée)' in smaller type, with no space between them."
+      ]
+    },
+    {
+      "file": "Sorsha.jpg",
+      "name": "Sorsha",
+      "cost": 7,
+      "hp": 250,
+      "atk": 110,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "magenta",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Sorsha il nous faut un bélier !* Coupez cette arbre, vite !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Sorsha perce TOUS les blindage et peut détruire le \"Coffre à jouet de Duncan\" et le \"Fort Knox\" en 1 attaque; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV."
+        },
+        {
+          "name": "Toi ! Es tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Madmartigan\" est sur le terrain il perd ses EFFETS et la moitié de ses STATS."
+        },
+        {
+          "name": "Fille de la Reine Bavmorda",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si Sorsha meurt, vous pouvez sacrifier 1 carte de votre terrain pour la récupérer dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Border is a pinkish purple (magenta), different from the violet of Fin Razel / Hydre vorace; footer reads 'Carte épic'.",
+        "The six fist icons are evenly stacked; the 3 / 2 / 1 split between the three abilities is by vertical position."
+      ]
+    },
+    {
+      "file": "Troll.jpg",
+      "name": "Troll",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "fist",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "cette carte se joue face cachée.",
+      "abilities": [
+        {
+          "name": "GEeeuuuhHhhWrggg !!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaques tours et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également."
+        }
+      ],
+      "flavor": "Une sale merde qui colle au cul ! \"J'ai horreur des Trolls\"",
+      "uncertain": [
+        "The rules text is three separate paragraphs, joined here with spaces."
+      ]
+    },
+    {
+      "file": "Uffgood.jpg",
+      "name": "Uffgood !",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Écoutes demi portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI tu y iras travailler dans les mines !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Votre adversaire doit s'occuper des ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Vohnkar.jpg",
+      "name": "Vohnkar",
+      "cost": 7,
+      "hp": 250,
+      "atk": 80,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "magenta",
+      "footer": "Carte épique",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vohnkar est le plus valeureux guerrier du village, nous avons besoin de lui icî, Vohnkar un pas en arrière !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le plus puissant des Nelwins fait son apparition."
+        },
+        {
+          "name": "Donne m'en une bien mûre,PARFAIT !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vohnkar fait le plein de vitamines, il veut faire un tête avec Kael. 1/3 tours, il se soigne 30 PV."
+        }
+      ],
+      "flavor": "( J'peux dépanner votre voiture ? M'sieur ? ... Eh ... Fais pas chaud hein )",
+      "uncertain": [
+        "Border is a pinkish purple (magenta); footer reads 'Carte épique' (other cards of this colour read 'Carte épic').",
+        "Ability 1 title: 'icî' appears to carry a circumflex on the last i.",
+        "Ability 2 text: '1/3 tours' is printed as a fraction-like '1/3' (presumably 1 turn out of 3), copied as printed."
+      ]
+    },
+    {
+      "file": "Willow.jpg",
+      "name": "WIllow-Uffgood",
+      "cost": 8,
+      "hp": 350,
+      "atk": 100,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je n'tavertirai pas 2 fois ! Tu vois ce gland ? Je te le lance et tu te change en pierre ! *Ooh j'ai peur arrête !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous réduisez au SILENCE vos adversaires pendant 2 tours."
+        },
+        {
+          "name": "Dou avgati Veron VERON ! Tou atta ... LOCTUHO ! Wouhou !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous utilisez la magie de Fin-Razel qui boost TOUS les \"Nellwins\" : +70 ATQ / +70 PV."
+        },
+        {
+          "name": "On s'ra des héros Des héros tu crois ? On va vous couvrir de médailles ! Ouiii des médailles !",
+          "icons": 0,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: the second letter looks like a capital I ('WIllow-Uffgood'), copied as printed.",
+        "Ability 3 is a bold title only, with no icon and no rules text."
+      ]
+    },
+    {
+      "file": "les ossements.jpg",
+      "name": "Les ossements",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je vais consulter les ossements sacrés !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "3 choix s'offrent à vous : _ Vous piochez 1 carte _ Vous ramenez dans votre main 1 carte aléatoire de VOTRE cimetière choisie par votre adversaire. _ Vous pouvez jouer 1 carte gratuite ce tour-ci."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is a list of three choices, each on its own paragraph starting with '_', joined here with spaces."
+      ]
+    }
+  ]
+}

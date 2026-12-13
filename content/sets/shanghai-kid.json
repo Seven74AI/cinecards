@@ -1,0 +1,400 @@
+{
+  "id": "shanghai-kid",
+  "title": "Shanghai Kid",
+  "year": 2000,
+  "family": "Shanghai Kid",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "sk-a-la-tienne-john",
+      "set": "shanghai-kid",
+      "name": "À la tienne John !",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Uno mas ! *Uno ma.. quoi ?* Uno mas ! Yayéti-Chabachu-Yaouétichapaju Nan John je veux plus boire, j'arrête.. *Uno mas ?* No mas John, no mas..",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Pendant 3 tours les cartes adverses sont ivrent et perdent la moitier de leur PV au 2nd tour après leur entrée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Roy ? ROY ! .. Alors tu viens ?* Fifi ? « Uno mas ? .. Coucou cheval ! »",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Si « Roy O'Banon » et « Shangai Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-attaque-de-diligeance",
+      "set": "shanghai-kid",
+      "name": "Attaque de diligeance",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "piège",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*C'est ca l'train ?* ..... Bon d'accord.. On improvises comme d'habitude, on saute dans l'train , on prends l'pognon et on fout l'camp ca vous va ? Aller ! Remuez vous les gars ! WALLACE ! Qu'est c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main ( celle de votre choix OR terrain et sorts ).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-lao-fang",
+      "set": "shanghai-kid",
+      "name": "Lao Fang",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "boss",
+      "cost": 8,
+      "hp": 300,
+      "atk": 120,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Pardonnez moi si je n'me prosternne pas *Calvin ! Cet homme est un.. Un traitre*",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "1/3 vos attaques IGNORENT les points d'ATQ de votre cible.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Nous autres les Chinois Mr.Anderws.. On ne négocies qu'UNE seule FOIS !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "1/3 « Lao Fang » devient INTOUCHABLE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Maintenant tu ne retourneras PLUS en Chine !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "« Shangaï-Kid » et « Princesse PeyPey » voit leur stat diminué de 50%.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-le-chef-de-tribu",
+      "set": "shanghai-kid",
+      "name": "Le chef de tribu",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "*Haw* Haw ! *Ow* Ow ! Mitchûni ! *Michûni chikudno!* Michûni .. chikudno .. Chikudno !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes,elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangai-Kid » gagnent : +150 PV / +100 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-marchal-natan-van-cleef",
+      "set": "shanghai-kid",
+      "name": "Marchal Natan Van Cleef",
+      "rarity": "epic",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 7,
+      "hp": 220,
+      "atk": 90,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Et je conseil à l'ordUUre qu'est avec toi d'en faire autant !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Van Cleef est vénère lorsqu'il inflige des dégâts il blèsse la carte adverse la plus proche de sa cible lui infligeant la moitié de ses dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mais c'est la Shangai KID !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Van Cleef inflige le DOUBLE de ses dégâts à « Roy O'bannon » et « Shangaï Kid ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Oui nous avons l'or* VOTRE or ?",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "AU prochain tour vous aurez 3 PIÈCES supplementaires.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-princesse-peypey",
+      "set": "shanghai-kid",
+      "name": "Princesse PeyPey",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 3,
+      "hp": 130,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Je vous en prie relevez vous ! Ne vous prosternez pas ! Debout !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vos adversaires se prosternent et ne peuvent faire d'actions pendant 1 tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Et que fait-il au juste ? *d'ison que c'est un genre de filentrope, il aide les immigrants chinois à se remettres sur pieds",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Ramène 1 carte de votre cimetière et Boost « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Arigato.. Mmaasaa",
+      "image": null
+    },
+    {
+      "id": "sk-roy-o-bannon",
+      "set": "shanghai-kid",
+      "name": "Roy O'bannon",
+      "rarity": "epic",
+      "category": "character",
+      "role": "snitch",
+      "cost": 6,
+      "hp": 200,
+      "atk": 90,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Eh ! Eeeh ! Eeeeeeeeh !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous appellez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mais regarde ces arbres ! Jhon je n'connais pas le nom dc'es arbres il faut qu'japrenne le nom d'ces arbres",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Roy veut se cultiver, il invoque la puissance de ses ancêtres copiant les STATS d'une carte de VOTRE cimetière.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ca l'train ?*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lancé de dés : 1-3 = attaque 2 FOIS/ 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sk-shangai-kid",
+      "set": "shanghai-kid",
+      "name": "Shangaï-Kid",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 9,
+      "hp": 300,
+      "atk": 100,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Regarde cette affiche qu'est c'qu'elle dit ?!* Elle dit qu'sa excite les filles :)",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Qui a tué mon oncle ?! Qu.. QUI a fait ça ?!",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! ( 1/3 tours, vous infligez le double de vos dégâts )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

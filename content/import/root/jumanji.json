@@ -1,0 +1,243 @@
+{
+  "folder": "Jumanji",
+  "cards": [
+    {
+      "file": "Alan Parrish.jpg",
+      "name": "Alan Parrish",
+      "cost": 5,
+      "hp": 130,
+      "atk": 60,
+      "element": "leaf",
+      "family": "héros",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "La peur ?! Tu ne sais même ce que c'est qu'la peur",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Alan vient du \"Jumanji\", il est brave; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Caleb.jpg",
+      "name": "CALEB ! 5 a.m",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse dieu avoir pitié de lui !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Votre adversaire perds 10 PVJ par cartes présentes dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le \"Coffret Jumanji\"."
+        }
+      ],
+      "flavor": "Je crois que Caleb à chaud =)",
+      "uncertain": [
+        "Name bar: 'CALEB !' in large type followed by '5 a.m' in small type",
+        "First title line '1748... XVIII ... Sale époque ....' is bold but printed smaller than the two following title lines; kept as part of the title",
+        "The rules text is two paragraphs separated by a blank line (second starts at 'Vous pouvez enfermer'); the 3 icons run down the left of the title and first paragraph"
+      ]
+    },
+    {
+      "file": "Coffret Jumanji.jpg",
+      "name": "Coffret Jumanji",
+      "cost": 11,
+      "hp": 900,
+      "atk": null,
+      "element": "leaf",
+      "family": "soutien",
+      "border": "purple",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Un jeu maudit ...",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tours jusqu'à ce que le Jeu soit détruit OU qu'elle meurent."
+        },
+        {
+          "name": "Un 5 ou un 6 te délivrera ...",
+          "icons": 3,
+          "subtitle": null,
+          "text": "A chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6."
+        }
+      ],
+      "flavor": "Cette carte est insortable",
+      "uncertain": [
+        "Footer: two tiny texts printed on top of each other; one looks like 'Carte commune', the other is unreadable (possibly 'Carte épique')",
+        "No crossed swords / ATQ number printed"
+      ]
+    },
+    {
+      "file": "Le keuf de Jumanji.jpg",
+      "name": "Le keuf de Jumanji",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "cette carte se joue face cachée",
+      "abilities": [
+        {
+          "name": "PRENDS LA ! J'te la laisse !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "La dernière carte adverse qui meurt vas dans votre main"
+        }
+      ],
+      "flavor": "Un cousin éloigné de Powell ...",
+      "uncertain": []
+    },
+    {
+      "file": "Les barjos singes.jpg",
+      "name": "Les barjos singes",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ouh Ouh Ouuuuh !!! Arrête toi ! :)",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribue de manière aléatoire, chaque joueur doit retrouver son nombre de carte initiale sur le terrain avant l'utilisation de cette carte."
+        }
+      ],
+      "flavor": "Bordel de merde ....",
+      "uncertain": []
+    },
+    {
+      "file": "Peter et Judy.jpg",
+      "name": "Peter & Judy",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "héros",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Laisse le c'est un trouillard, il a peur",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pas d'trouillards ici, TOUTES les cartes du monde de \"JUMANJI\" gagnent : +50 PV / +40 ATQ."
+        },
+        {
+          "name": "TANTE NORA !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Boost TOUT les personnages féminins : +50 PV / +50 ATQ."
+        },
+        {
+          "name": "T'as entendu ?! *Tudum Tudum !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsque vous jouez \"Peter&Judy\" la carte \"coffret Jumanji\" passe dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV printed as two numbers: '60+70'",
+        "ATQ printed as two numbers under the swords: '40', '+', '50' (stacked vertically)"
+      ]
+    },
+    {
+      "file": "Peter transforme.jpg",
+      "name": "Peter (transformé)",
+      "cost": null,
+      "hp": 10,
+      "atk": 10,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "black",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "*POURQUOI T'AS LACHÉ LE JEU PETER ?!!!* Tricheur ! Sale tricheur ! Espèce de GROS TRICHEUR ! T_T ....",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous pouvez TRICHER pendant ce tour, excepté piocher + de 15 cartes dans le deck adverse, inventer ou rajouter des EFFETS à vos cartes, voler des cartes sur le terrain adverse, voler 4 cartes MAX dans la main adverse"
+        }
+      ],
+      "flavor": "Petite enfoiré de tricheur ....",
+      "uncertain": [
+        "Bold 'T_T ....' is printed on its own line, separated by a blank line from the three title lines above; kept as the end of the same title",
+        "Name bar: 'Peter' in large type, '(transformé)' in smaller type",
+        "No footer text visible on the black border"
+      ]
+    },
+    {
+      "file": "Van Pelt.jpg",
+      "name": "Van Pelt",
+      "cost": 6,
+      "hp": 160,
+      "atk": 70,
+      "element": "leaf",
+      "family": "traqueur",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Huuuuurgh ....",
+          "icons": 2,
+          "subtitle": "Van Pelt est un chasseur peu commun car il s'éjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu.",
+          "text": "Quand il meurt, sa dernière cible subît ses dégâts au prochain tour."
+        },
+        {
+          "name": "Il m'en faudrait 2 douzaines comme celles-ci *ils ont cessés de produire ce modèle depuis 1864* Fichtre !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous venez de faire le plein de munition, si vous ciblez \"Allan-Parrish\" les dégâts sont doublés."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "First ability: the italic part spans 4 lines and the regular text 'Quand il meurt, ...' continues on the same line right after the italic 'la fin du jeu.'"
+      ]
+    },
+    {
+      "file": "plante affamee du jumanji.jpg",
+      "name": "Plante affamée du Jumanji",
+      "cost": 5,
+      "hp": 140,
+      "atk": 60,
+      "element": "leaf",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Allan !!!! Elle a attrapé Peter !!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "La plante à faim, elle mange ses cibles en 1 attaque si elles possèdent moins de 50 PV, de plus la plante grossi après chaque cible qu'elle a mangé lui donnat : +40 PV / +20 ATQ. De plus, vous tuez la carte \"Peter\" en 1 attaque."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

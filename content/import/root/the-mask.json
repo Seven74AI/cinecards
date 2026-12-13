@@ -1,0 +1,255 @@
+{
+  "folder": "The Mask",
+  "cards": [
+    {
+      "file": "Charlie the mask.jpg",
+      "name": "Charlie",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'nous ai réservé des places aux premières loges du CocoBongo Club !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Charlie\" n'est pas tué dans 3 tours vous jouerez gratuitement la prochaine carte de votre deck."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Dorian humain.jpg",
+      "name": "Dorian (humain)",
+      "cost": 5,
+      "hp": 130,
+      "atk": 50,
+      "element": "red flame",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Y dort déjà le Patron..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous endormez la carte adverse avec le plus d'ATQ pour 2 tours."
+        },
+        {
+          "name": "*Les flics sont venus ce matin.. Ils avaient vrmt envie de fermer le club*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le club est fermé, votre adversaire ne piochera pas de carte au prochain tour."
+        },
+        {
+          "name": "*cest un truc à me faire rater mon swing à TOUT les coups !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Dorian à voulu faire le fou mnt il paye les pots cassés : -50 PV mais sous la colère il gagne +70 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The name bar prints 'Dorian' in large type and '(humain)' in smaller type.",
+        "Element icon is a red flame on a red disc (not one of the five standard icons)."
+      ]
+    },
+    {
+      "file": "Dorian transforme.jpg",
+      "name": "Dorian (transformé)",
+      "cost": null,
+      "hp": 500,
+      "atk": 140,
+      "element": "eye",
+      "family": "boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses bléssées."
+        },
+        {
+          "name": "Explosez moi ça !!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Dorian éxécute sa cible en 1 coup si elle possède - de 80PV."
+        },
+        {
+          "name": "Liquidez le !!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si votre cible meurt suite à votre attaque vous pouvez re-attaquer."
+        }
+      ],
+      "flavor": "Cette carte ne peut être jouée qu'avec \"Masque de Loki\"",
+      "uncertain": [
+        "The bottom line (put in flavor) is printed in small regular type, not italic; it reads as a rule for the whole card.",
+        "The name bar prints 'Dorian' in large type and '(transformé)' in smaller type."
+      ]
+    },
+    {
+      "file": "Larbin de dorian.jpg",
+      "name": "Larbin de Dorian",
+      "cost": 4,
+      "hp": 150,
+      "atk": 80,
+      "element": "fist",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "T'inquiète pas le Docteur s'apprète à opérer",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos attaques peuvent détruire : \"Le coffre à jouet de Duncan\" - \"Fort Knox\" , en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayants plus de 170 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "MAsque de loki.jpg",
+      "name": "Masque de Loki",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il sagit en fait du masque de Loki ... Ou alors le Masque du Masque",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Permet à la carte \"Stanley Ipkiss\" de se transformer en la carte \"The Mask\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Milo.jpg",
+      "name": "Milo",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aller cherche le masque Milo !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lors de son arrivée, Milo trouve \"le masque de Loki\" dans votre Deck."
+        },
+        {
+          "name": "Grrrrrrr",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Combo \"canin\" activé : Milo / Kwark / Didier, STATS x3."
+        }
+      ],
+      "flavor": "vieux cleps ...",
+      "uncertain": []
+    },
+    {
+      "file": "Stanley Ipkiss.jpg",
+      "name": "Stanley Ipkiss",
+      "cost": 3,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Ipkiss ! La téléééé !* Je sais madame BonPOIIL !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire fait trop de bruit, vous lui coupez les vivres; TOUTES ses cartes perdent : -50 PV."
+        },
+        {
+          "name": "*Le CocoBongoClub, tout nouveau tout chaud!*",
+          "icons": 1,
+          "subtitle": "Charlie vous invite à sortir ce soir, ca va zooker fort",
+          "text": null
+        }
+      ],
+      "flavor": "La transformation en carte \"The Mask\" n'est possible qu'AVEC la carte \"Masque de Loki\"",
+      "uncertain": []
+    },
+    {
+      "file": "The Mask transforme.jpg",
+      "name": "The Mask (transformé)",
+      "cost": null,
+      "hp": 400,
+      "atk": 120,
+      "element": "eye",
+      "family": "boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "SsssssssssPLENDIDE !",
+          "icons": 2,
+          "subtitle": "Tu tombes bien mon loulou j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fou ton slobar sur la tête.",
+          "text": "Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps."
+        },
+        {
+          "name": "Mr.Stanley Ipkiss",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsque la carte \"The Mask\" meurt, elle redevient \"Stanley Ipkiss\" , mais , un p'tit peu plus fort : +30 ATQ / +30 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Ability 1: the italic lines (put in subtitle) are printed AFTER the regular rules text, not directly under the title.",
+        "Ability 1 title: exact count of 's' in 'SsssssssssPLENDIDE' not certain (read as one capital S + 9 lower-case s).",
+        "The name bar prints 'The Mask' in large type and '(transformé)' in smaller type."
+      ]
+    },
+    {
+      "file": "cocobnogo club.jpg",
+      "name": "CocoBongo Club",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tout nouveau Tout chaud *Yé suis Sancho dé Cuba ! Et je danse la Samba ! ChickChick et Boum ChickChick et Boum !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous faites danser les cartes adverses pendant 3 tours, elles ne peuvent effectuer d'action."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

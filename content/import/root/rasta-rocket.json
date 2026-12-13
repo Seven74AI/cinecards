@@ -1,0 +1,35 @@
+{
+  "folder": "Rasta rocket",
+  "cards": [
+    {
+      "file": "Un type fier.png",
+      "name": "Un type fier",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Ce joue face cachée, retournez la lors de la 1ere utilisation et concervez la jusqu'à utiliser le 2eme effet",
+      "abilities": [
+        {
+          "name": "Eh les jamaïcains vous êtes à votre place ici j'vous conseil fisa de retourner d'où vous venez",
+          "icons": 2,
+          "subtitle": null,
+          "text": "CONTRE SORT"
+        },
+        {
+          "name": "Vient par là toi ! Dis moi c'que tu vois ?! \"Je vois ...\" Je vois un type FIER ! \"Oui..\" Je vois un type FORT ! \"Un type Fort ! ..\"",
+          "icons": 2,
+          "subtitle": null,
+          "text": "COURBE SORT"
+        }
+      ],
+      "flavor": "Vive le bobsleigh",
+      "uncertain": [
+        "The only rules texts are \"CONTRE SORT\" and \"COURBE SORT\", printed in regular-weight capitals under each title."
+      ]
+    }
+  ]
+}

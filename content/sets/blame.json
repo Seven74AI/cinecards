@@ -1,0 +1,130 @@
+{
+  "id": "blame",
+  "title": "Blame!",
+  "year": 2017,
+  "family": "Blame",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "bl-blon",
+      "set": "blame",
+      "name": "BLON",
+      "rarity": "epic",
+      "category": "character",
+      "role": "silicate",
+      "cost": 8,
+      "hp": 230,
+      "atk": 150,
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Passif LATENCE : les cartes du monde de BLAME sont accompagnées des cartes de leur famille lors de leur arrivée sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "BLON est le plus faible des lieutenant de Davine Lu Linvega cependant c'est un colosse imposant et résistant qui inflige de lourds dégâts, il peut aussi se transformer",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "LATENCE x2.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bl-sauvegardes",
+      "set": "blame",
+      "name": "SAUVEGARDES",
+      "rarity": "common",
+      "category": "character",
+      "role": "sauvegarde",
+      "cost": null,
+      "hp": 40,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Les sauvegardes sont les protecteurs des chantiers",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bl-silicates",
+      "set": "blame",
+      "name": "Silicates",
+      "rarity": "common",
+      "category": "character",
+      "role": "silicate",
+      "cost": null,
+      "hp": 30,
+      "atk": 40,
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Les silicates sont la menace des chantiers et de sa population",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "l-ile-magique",
+  "title": "L'Île magique",
+  "year": 1995,
+  "family": "L'Île magique",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "im-barbe-noire",
+      "set": "l-ile-magique",
+      "name": "Barbe Noire",
+      "rarity": "epic",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 6,
+      "hp": 120,
+      "atk": 80,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Oh le vile encorNÉ ! BÊTE à cornes ! Cette chaleur te fait bouillir la cervelle courte paille !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Il fait chaud sur la table et vous seul avez la clim : -30 PV/t adverse ; +20 PV/t alliés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Elle réveille ton rhumatisme mmh.. Buuurp ! Tas dbernicles à chaloupe ! Vous n'valez même pas votre pesant de snif !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vos cartes infligent le DOUBLE de leur dégâts contre les cartes de type [star icon]",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-beusasse-magique",
+      "set": "l-ile-magique",
+      "name": "Beusasse magique",
+      "rarity": "epic",
+      "category": "equipment",
+      "role": "équipement",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "* Ma beusasse magique ! * Par tous les démons d'lenfer ! Ca n'peut être que le royaume des revenants !",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "MadJack possède tout un genre de bazar dans sa beusasse : _ Un bouquin : permet d'esquiver 1 attaque. _ Un lecteur de disque compact : réduit au silence 1 carte. _ Un pistolet à glue made in china : immobilise 1 carte au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Le porteur peut utiliser les 3 compétences quand il le souhaite , usage unique.",
+      "image": null
+    },
+    {
+      "id": "im-dumas",
+      "set": "l-ile-magique",
+      "name": "Dumas",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Dans la terre ! Dans l'eau ! Et dans l'air que tu respire ! Elle se nourrie de nos frayeurs !",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous avez charge. Vous étourdissez votre cible pdt 2 tours ( usage unique ).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Le sorcier Karbasas ! Puis dans ma main, puis dans mon outre, putride elle est apparue !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pendant les 2 prochains tours TOUTES les cartes de type « soins » enlèves des PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-l-equipage-de-madjack",
+      "set": "l-ile-magique",
+      "name": "L'équipage de MadJack",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Gwen Laegton la plus fine lâme d'Irlande",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Gwen vous transmets sont savoir et vous permet d'attaquer les points d'ATQ et non les PV de vos ennemies ( ne s'applique que sur 1 carte de votre choix )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Le.. CybOoOrg ?? Le sorcier Carbasas !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "De telles choses n'existent pas sur l'île Magique. Choisissez 1 carte adverse, elle perd ses effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-geant-de-pierre",
+      "set": "l-ile-magique",
+      "name": "Géant de pierre",
+      "rarity": "epic",
+      "category": "character",
+      "role": "commune",
+      "cost": 8,
+      "hp": 800,
+      "atk": 30,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Yeux rouges * Chwiiiiing *",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vos yeux ce sont allumés, le golem est activé, vous étourdissez TOUS les adversaire au début du 4ème tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Protecteur du trésor",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Le géant proteges le trésor, lorsqu'il meurt, placez le « Géant de pierre » à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-lacritia",
+      "set": "l-ile-magique",
+      "name": "Lacritia",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 8,
+      "hp": 270,
+      "atk": 70,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "J'ai mis du temps à préparer ce Jambalaya et ça s'mange chaud",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre cuisine est bonne, tous les 3 tours, vous restaurez +60 PV à VOS cartes sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Dans ma cabane en bois de bambou je me plais, dans ma cabane.. *Ah Lacritia*",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "« Y t'faut combien ? ». Lacritia rêve de sa cabane où elle se plaît tant, vous piochez autant de cartes qu'indique votre lancez de dés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-le-portefeuille-de-gribin",
+      "set": "l-ile-magique",
+      "name": "Le portefeuille de GRIBIN",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Et le PORTE FEUILLE DE GRIBIN ALORS ?! Je vais me faire une super paye j'ai mêmes des chances de gagner plus que ton père !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Votre adversaire repasse à 1 PO. Porca mizeria ..",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Et la moquette de GRIBIN alors ? .. Elle est mouelleuse ? ...",
+      "image": null
+    },
+    {
+      "id": "im-madjack",
+      "set": "l-ile-magique",
+      "name": "MadJack",
+      "rarity": "common",
+      "category": "character",
+      "role": "héros",
+      "cost": 1,
+      "hp": 50,
+      "atk": 30,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "*De la musique ?* J'ai mon lecteur de disque compact",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Obligent 2 cartes adverses à attaquer votre carte avec l'ATQ la plus élevée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "MadJack bois du Coca porte des T-shirt XL regarde MTV",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "American prototype... Grâce à son super Coca Light vous faites perdre -30 ATQ à 2 cartes adverses.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "La collection MoonBeam débarque chez toi ! MadJack est un pauvre héros ...",
+      "image": null
+    },
+    {
+      "id": "im-prince-morgan",
+      "set": "l-ile-magique",
+      "name": "Prince Morgan",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Je suis un boucanier et un riche prince eheh :)",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pendant 2 tours vous pouvez piocher 1 carte supplémentaire pour 3 PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Et bien MadJack que dis ton livre magique ? Nous t'attendons ..",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tant que le Prince Morgan est sur le terrain votre adversaire ne peut jouer de SORTS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-requin-des-sables-5-30-a-m",
+      "set": "l-ile-magique",
+      "name": "Requin des sables 5:30 a.m",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Ausecour à moi ! J'vais m'faire bequeter par un requin des sables !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Le requin des sables reste sous terre jusqu'à ce que vous attaquiez. Après avoir attaqué, il doit attendre 1 tour avant de pouvoir retourner sous terre.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Eh tête à pointes, tu veux t'faire les crocs là dessus",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pizza au chewingum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "im-sapperstein",
+      "set": "l-ile-magique",
+      "name": "Sapperstein",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Grand froussard, Sapperstein prends peur et devient impossible à cibler pendant 2 tours dés son arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'est.. ma faute.. je l'reconnais.. Je n'le f'rais plus du tout !",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sapperstein a tellement peur qu\"il ne peut pas attaquer si vous ne possédez pas d'autre carte sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Ils se sont sauvez comme des couards !",
+      "image": null
+    },
+    {
+      "id": "im-johly-bob-courtepaille",
+      "set": "l-ile-magique",
+      "name": "Johly-Bob & Courtepaille",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 3,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Que ne donnerai-je pas pour un crouton d'pain .. avec une bonne et juteuse cuisse de dinde x_x ...",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous gagnez 10 ATQ / 10 PV par cartes bléssées sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Un arbre a cuisse de dinde rien qu'ca un bouchon dans l'gosier voilà c'qui te faudrait ! * Mais... *",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Au prochain tour les cartes de votre adversaire couterons le double.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

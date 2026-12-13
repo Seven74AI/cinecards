@@ -1,0 +1,249 @@
+{
+  "folder": "Shangai Kid",
+  "cards": [
+    {
+      "file": "A la tienne John.jpg",
+      "name": "À la tienne John !",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Uno mas ! *Uno ma.. quoi ?* Uno mas ! Yayéti-Chabachu-Yaouétichapaju Nan John je veux plus boire, j'arrête.. *Uno mas ?* No mas John, no mas..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant 3 tours les cartes adverses sont ivrent et perdent la moitier de leur PV au 2nd tour après leur entrée."
+        },
+        {
+          "name": "*Roy ? ROY ! .. Alors tu viens ?* Fifi ? \"Uno mas ? .. Coucou cheval !\"",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Roy O'Banon\" et \"Shangai Kid\" sont sur le terrain, ils gagnent : +100 PV / +100 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Attaque de diligeance.jpg",
+      "name": "Attaque de diligeance",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte se joue face cachée",
+      "abilities": [
+        {
+          "name": "*C'est ca l'train ?* ..... Bon d'accord.. On improvises comme d'habitude, on saute dans l'train , on prends l'pognon et on fout l'camp ca vous va ? Aller ! Remuez vous les gars ! WALLACE ! Qu'est c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main ( celle de votre choix OR terrain et sorts )."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family is \"piège\" while the footer says \"Carte sort\"."
+      ]
+    },
+    {
+      "file": "Lao Fang.jpg",
+      "name": "Lao Fang",
+      "cost": 8,
+      "hp": 300,
+      "atk": 120,
+      "element": "fist",
+      "family": "boss",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Pardonnez moi si je n'me prosternne pas *Calvin ! Cet homme est un.. Un traitre*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "1/3 vos attaques IGNORENT les points d'ATQ de votre cible."
+        },
+        {
+          "name": "Nous autres les Chinois Mr.Anderws.. On ne négocies qu'UNE seule FOIS !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "1/3 \"Lao Fang\" devient INTOUCHABLE."
+        },
+        {
+          "name": "Maintenant tu ne retourneras PLUS en Chine !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "\"Shangaï-Kid\" et \"Princesse PeyPey\" voit leur stat diminué de 50%."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The crossed swords / ATQ 120 sit next to the first ability, not at the bottom."
+      ]
+    },
+    {
+      "file": "Le chef de tribu.jpg",
+      "name": "Le chef de tribu",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Haw* Haw ! *Ow* Ow ! Mitchûni ! *Michûni chikudno!* Michûni .. chikudno .. Chikudno !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes,elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de \"Shangai-Kid\" gagnent : +150 PV / +100 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the rules text, \"Shangai-Kid\" may be printed with a diaeresis (\"Shangaï-Kid\"); the dot(s) on the i are not clear."
+      ]
+    },
+    {
+      "file": "Marchal Natan Van Cleef.jpg",
+      "name": "Marchal Natan Van Cleef",
+      "cost": 7,
+      "hp": 220,
+      "atk": 90,
+      "element": "red flame",
+      "family": "traqueur",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Et je conseil à l'ordUUre qu'est avec toi d'en faire autant !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Van Cleef est vénère lorsqu'il inflige des dégâts il blèsse la carte adverse la plus proche de sa cible lui infligeant la moitié de ses dégâts."
+        },
+        {
+          "name": "Mais c'est la Shangai KID !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Van Cleef inflige le DOUBLE de ses dégâts à \"Roy O'bannon\" et \"Shangaï Kid\"."
+        },
+        {
+          "name": "*Oui nous avons l'or* VOTRE or ?",
+          "icons": 1,
+          "subtitle": null,
+          "text": "AU prochain tour vous aurez 3 PIÈCES supplementaires."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Princesse PeyPey.jpg",
+      "name": "Princesse PeyPey",
+      "cost": 3,
+      "hp": 130,
+      "atk": 60,
+      "element": "bolt",
+      "family": "soutiens",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je vous en prie relevez vous ! Ne vous prosternez pas ! Debout !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos adversaires se prosternent et ne peuvent faire d'actions pendant 1 tour."
+        },
+        {
+          "name": "Et que fait-il au juste ? *d'ison que c'est un genre de filentrope, il aide les immigrants chinois à se remettres sur pieds",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Ramène 1 carte de votre cimetière et Boost \"Shangaï-Kid\" & \"Roy O'bannon\" : +70 PV / +50 ATQ."
+        }
+      ],
+      "flavor": "Arigato.. Mmaasaa",
+      "uncertain": []
+    },
+    {
+      "file": "Roy Obannon.jpg",
+      "name": "Roy O'bannon",
+      "cost": 6,
+      "hp": 200,
+      "atk": 90,
+      "element": "fist",
+      "family": "snitch",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh ! Eeeh ! Eeeeeeeeh !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous appellez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge."
+        },
+        {
+          "name": "Mais regarde ces arbres ! Jhon je n'connais pas le nom dc'es arbres il faut qu'japrenne le nom d'ces arbres",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Roy veut se cultiver, il invoque la puissance de ses ancêtres copiant les STATS d'une carte de VOTRE cimetière."
+        },
+        {
+          "name": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ca l'train ?*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancé de dés : 1-3 = attaque 2 FOIS/ 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Icon split between the first two abilities is a judgement call: three icons are stacked from the first title down to the second title (counted 2 for the first ability, 1 for the second).",
+        "The dice text really reads \"1-3 = attaque 2 FOIS/ 1-6 = inflige ...\" (second range printed as 1-6, probably meant 4-6); copied as printed.",
+        "Exact number of \"e\" in \"Eeeeeeeeh\" (read as E + 7 e) is not certain.",
+        "The crossed swords / ATQ 90 sit next to the second ability, not at the bottom."
+      ]
+    },
+    {
+      "file": "Shangai Kid.jpg",
+      "name": "Shangaï-Kid",
+      "cost": 9,
+      "hp": 300,
+      "atk": 100,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Regarde cette affiche qu'est c'qu'elle dit ?!* Elle dit qu'sa excite les filles :)",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )"
+        },
+        {
+          "name": "Qui a tué mon oncle ?! Qu.. QUI a fait ça ?!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! ( 1/3 tours, vous infligez le double de vos dégâts )"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In both rules texts the parenthesised part is printed in italics: \"( Chipi Chawa ? )\" and \"( 1/3 tours, vous infligez le double de vos dégâts )\"; kept inside the text.",
+        "The crossed swords / ATQ 100 sit next to the first ability's text, not at the bottom."
+      ]
+    }
+  ]
+}

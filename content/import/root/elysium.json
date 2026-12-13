@@ -1,0 +1,506 @@
+{
+  "folder": "Elysium",
+  "cards": [
+    {
+      "file": "Agent Kruger transforme.jpg",
+      "name": "Agent Krüger ( transformé )",
+      "cost": null,
+      "hp": 300,
+      "atk": 170,
+      "element": "star",
+      "family": "boss",
+      "border": "black",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MNT PUTIN !!!",
+          "icons": 5,
+          "subtitle": null,
+          "text": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemies vous cibles. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is 5 separate lines (Bouclier / Vol de vie / Provocation / Insensible / Râle d'agonie), each separated by a blank line; joined here into one text.",
+        "Left column: 5 star icons stacked from the title down to the 'Insensible' line, then a blue shield icon (not an element icon, not counted) next to the 'Râle d'agonie' line, above the swords.",
+        "No footer text visible on the black border (it may be black on black)."
+      ]
+    },
+    {
+      "file": "Agent Kruger.jpg",
+      "name": "Agent Krüger",
+      "cost": 8,
+      "hp": 240,
+      "atk": 110,
+      "element": "red flame",
+      "family": "guerrier/traqueur",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": "CHARGE.",
+      "abilities": [
+        {
+          "name": "Le père Krüger, le père Krüger est là !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Les cartes adverses sont effrayées par le père Krüger, elles ne peuvent dépasser les 90 d'ATQ TANT que Krüger est sur le terrain."
+        },
+        {
+          "name": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous repêchez 2 cartes coûtant 8 PO ou + dans les un des CIMETIÈRES."
+        }
+      ],
+      "flavor": "Je suis dsl qu'on ai écrasé notre vaisseau sur du gazon :) ....",
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "Next to the first ability's rules text there is an extra non-element pictogram (a knight on horseback with a lance); not counted in icons."
+      ]
+    },
+    {
+      "file": "Agent de probation.jpg",
+      "name": "Agent de probation",
+      "cost": 2,
+      "hp": 20,
+      "atk": 20,
+      "element": "bolt",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que, violence, vol de voiture, armes.. Êtes vous sarcastique et/ou injurieux ? *négatif* Accélération du pou détécté, voulez vous un comprimé ? *non merci..* Durée de probation ralongée de 6 mois ! *bien reçus..*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre adversaire est en probation, à la fin de votre tour il devra passer le sien."
+        }
+      ],
+      "flavor": "Tel est le système en 2135.",
+      "uncertain": []
+    },
+    {
+      "file": "Contremaitre.jpg",
+      "name": "Contremaitre",
+      "cost": 3,
+      "hp": 50,
+      "atk": 20,
+      "element": "eye",
+      "family": "snitch/casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Dacosta ! Vous êtes en retard , vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retir une demi journée et souvenez vous que vous avez de la chance de travailler ici !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Max se fait exploiter, toutes les cartes sur le terrains adverse coutant 3 PO ou moins passent sur votre terrain."
+        },
+        {
+          "name": "*La porte est en carafe !* Qu'est c'que vous avez fait ?! Entrez la dedans",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si Max est sur le terrain il meurt."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Jhon Carlyle.jpg",
+      "name": "Jhon Carlyle a.k.a PDG d'Armadin",
+      "cost": 6,
+      "hp": 120,
+      "atk": 50,
+      "element": "bolt",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Couvrez vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matèriel médical",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous donnez un bouclier pouvant encaisser 80 de dégâts à TOUTES vos cartes."
+        },
+        {
+          "name": "Robots je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerai bien voir morts",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lancez de dés : 1-2 - -30 PV adverse / 3-4 - -70 PV / 5-6 - -120 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the name bar, 'a.k.a PDG d'Armadin' is printed smaller than 'Jhon Carlyle'."
+      ]
+    },
+    {
+      "file": "Kruger Squad.jpg",
+      "name": "Krüger Squad",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "squad/guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aller viens j'te présente les gars ! *Alors gros dur ca roule ?* La ferme Dréky !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous faites la connaissances de la team, réduit TOUTES les cartes adverses au SILENCE au prochain tour."
+        },
+        {
+          "name": "On va lâcher les fifilles C'est quoi ca ? *Des cochons patron..* PUTIN TROUVE LE CONNARD !!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous ramenez 1 carte de votre cimetière dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '120+120'.",
+        "ATQ is printed as '90', '+', '90' stacked vertically under the swords."
+      ]
+    },
+    {
+      "file": "Madame Delacourt.jpg",
+      "name": "Madame Delacourt",
+      "cost": 9,
+      "hp": 220,
+      "atk": 100,
+      "element": "star",
+      "family": "stratège",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": "Cette carte ce joue face cachée.",
+      "abilities": [
+        {
+          "name": "*Madame voulez vous un rafraichissement ?* Commande invalidée !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vol les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez."
+        },
+        {
+          "name": "*Un coup d'état ?.. C'est un coup d'état que vous proposez ?* Est-ce possible ?",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous piochez 3 cartes dans le deck adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Max Dacosta transforme.jpg",
+      "name": "Max DaCosta ( transformé )",
+      "cost": null,
+      "hp": 340,
+      "atk": 140,
+      "element": "star",
+      "family": "héros",
+      "border": "black",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "CHEMRAIL 1.3",
+          "icons": 2,
+          "subtitle": null,
+          "text": "À chaque fois que vous attaquez 1 cible, TOUTES les cartes adverses subissent -80 PV."
+        },
+        {
+          "name": "J'ai recus une bonne dose j'vais t'dire BWEUAARGGG!! ....",
+          "icons": 2,
+          "subtitle": null,
+          "text": "À chaque tour Max perd -40 PV MAIS gagne +30 ATQ."
+        },
+        {
+          "name": "J'ai tellement de radiation en moi que ca m'étonnerai pas que tu tombe un peu malade",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsqu'il meurt, Max empoisonne le terrain adverse : -60 PV/t."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "No footer text visible on the black border (it may be black on black)."
+      ]
+    },
+    {
+      "file": "Max Dacosta.jpg",
+      "name": "Max DaCosta",
+      "cost": 4,
+      "hp": 110,
+      "atk": 70,
+      "element": "fist",
+      "family": "héros",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": "Charge",
+      "abilities": [
+        {
+          "name": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéisence mineure* AaaAaargh ! *Arrêtez de parler!*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous vous foutez de la gueule des \"Robots d'Armadin\" leur infligeant le DOUBLE de vos dégâts, même effet sur \"Agent Krüger\" , \"Krüger Squad\" , \"Le contremaitre\" et \"Jhon Carlyle\"."
+        }
+      ],
+      "flavor": "Me pequeno Max.. Tu rêves d'aller sur Elysium ? J'vais t'envoyer sur Elysium",
+      "uncertain": [
+        "Flavor: 't'envoyer' is hyphenated across two lines ('t'en-' / 'voyer'); joined here."
+      ]
+    },
+    {
+      "file": "Miporol.jpg",
+      "name": "Miporol",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DETRUISE toutes les cartes présentes sur son terrain. Si \"Max\" est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Robot darmadin Doc.jpg",
+      "name": "Robot d'Armadin - Doc",
+      "cost": 3,
+      "hp": 50,
+      "atk": 20,
+      "element": "bolt",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "SOINS.",
+      "abilities": [
+        {
+          "name": "Veuillez signer ceci pour recevoir votre traitement",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #0000000001. Lors de votre arrivé vous soignez tout vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Serial number read as '#' + nine zeros + '1' after zooming; the exact count of zeros could be off by one.",
+        "Under the swords/ATQ there is an extra non-element pictogram (a pink person with green plus signs, i.e. healing), next to the 'Lors de votre arrivé...' paragraph; not counted in icons.",
+        "The rules text is two paragraphs separated by a blank line; joined here."
+      ]
+    },
+    {
+      "file": "Robot darmadin Dore.jpg",
+      "name": "Robot d'Armadin - Doré",
+      "cost": 3,
+      "hp": 30,
+      "atk": 30,
+      "element": "bolt",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "RÂLE D'AGONIE.",
+      "abilities": [
+        {
+          "name": "Baissez vos armes !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à ca cible et -20 PV aux cartes adjacentes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Serial number '#8743dz})*22d': the two characters after 'dz' look like '}' then ')' but could be '))' or '})'.",
+        "The rules text is two paragraphs separated by a blank line; joined here."
+      ]
+    },
+    {
+      "file": "Robot darmadin Noir.jpg",
+      "name": "Robot d'Armadin - Noir",
+      "cost": 2,
+      "hp": 40,
+      "atk": 30,
+      "element": "bolt",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "PROVOCATION.",
+      "abilities": [
+        {
+          "name": "Y'a quoi dans se sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Title: 'principalement' is hyphenated across two lines ('principale-' / 'ment...'); joined here.",
+        "Under the swords/ATQ there is an extra blue shield pictogram (not an element icon), next to the rules text; not counted in icons."
+      ]
+    },
+    {
+      "file": "Robot darmadin Rouge.jpg",
+      "name": "Robot d'Armadin - Rouge",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "bolt",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": "VOL DE VIE.",
+      "abilities": [
+        {
+          "name": "Ne bougez pas vous n'êtes pas citoyens d'Elysium !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is two paragraphs separated by a blank line; joined here."
+      ]
+    },
+    {
+      "file": "Sandro.jpg",
+      "name": "Sandro",
+      "cost": 5,
+      "hp": 100,
+      "atk": 70,
+      "element": "fist",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "* MAIS PUTIIIN TU VAS Oùù SAANDROOOOOO ??!!??!!! *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous détalez du terrain lorsquil vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)"
+        },
+        {
+          "name": "*Relance le chargement !* NAN J'EN AI RIEN FOUTRE TU M'LACHE MNT !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sâle traitre, vous donnez la prochaine carte de votre pioche à votre adversaire."
+        }
+      ],
+      "flavor": "T'inquiètes pas ma pétasse t'auras le droit à une douleur bien sympas Amènes moi la scie à Os sale pute",
+      "uncertain": [
+        "'(usage unique)' is printed in small italics on its own line after the first ability's rules text; appended to that text here.",
+        "Family box says 'commune' while the border is blue and the footer says 'Carte rare'."
+      ]
+    },
+    {
+      "file": "Spider.jpg",
+      "name": "Spider",
+      "cost": 8,
+      "hp": 190,
+      "atk": 90,
+      "element": "bolt",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Lazaro c'est quoi ca on est r'partis ?! *Sayez Spider on est connectés !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous vous connectez au monde de \"BLAME\" et gagnez x2 LATENCES à chaque tour."
+        },
+        {
+          "name": "Ok Spider on as 3 codes transpondeurs *balance moi ca a l'écran ! Démarrez les navettes ! Attention au départ !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Spider ignore la table adverse pendant 3 tours."
+        },
+        {
+          "name": "Toi baisse ton flingue ! Toi fous l'camp",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Baisse l'ATQ d'une carte à 100 et sort une carte du terrain avec 120 PV ou moins."
+        }
+      ],
+      "flavor": "Je t'offre du jus d'tomate et des cacahuètes",
+      "uncertain": [
+        "Second title: 'transpondeurs' is hyphenated across two lines ('transpond-' / 'eurs'); joined here."
+      ]
+    },
+    {
+      "file": "Terrain Elysium.jpg",
+      "name": "Terrain - Elysium",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": null,
+      "family": "terrain",
+      "border": "green",
+      "footer": "Carte terrain",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Elysium citadelle des riches et privillégiés",
+          "icons": 0,
+          "subtitle": null,
+          "text": "\"Terrain- Elysium\" confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV/ +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes \"Robots D'Armadin\" GRATUITEMENT."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is three paragraphs separated by blank lines; joined here.",
+        "'Robots D'Armadin' is hyphenated across two lines ('D'Arma-' / 'din'); joined here."
+      ]
+    },
+    {
+      "file": "ptite mousse.jpg",
+      "name": "P'tite mousse",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Agent Krüger vous avez été révoqué, veuillez remettre vos armes au point le plus proche",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous volez 50 ATQ à chaques adverses sur le terrain pour les redistribuer à 1 carte de votre choix."
+        },
+        {
+          "name": "POLITICARS DE MERDES ! JVOUS EMMERDES !",
+          "icons": 3,
+          "subtitle": "Fuck MACRON",
+          "text": "Corruption 2.0 , pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire."
+        }
+      ],
+      "flavor": "Vous voulez une p'tite mousse ?!",
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "'Fuck MACRON' is printed in small italics on the same line as the start of the second rules text ('Fuck MACRON  Corruption 2.0 , ...'); recorded as subtitle."
+      ]
+    }
+  ]
+}

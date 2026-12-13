@@ -1,0 +1,410 @@
+{
+  "id": "harold-et-kumar",
+  "title": "Harold et Kumar chassent le burger",
+  "year": 2004,
+  "family": "Harold & Kumar",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "hk-agent-p-p-pa-palombo",
+      "set": "harold-et-kumar",
+      "name": "Agent P.P.Pa.Palombo",
+      "aliases": [
+        "Agent Palombo",
+        "Palombo"
+      ],
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 2,
+      "hp": 50,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "OUAIS KUUUMAR !! Ca s'écrit avec 2 n comme mon cul !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous doublez les stats des cartes de types flics sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-bitcher",
+      "set": "harold-et-kumar",
+      "name": "Bitcher",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Quand est c'que vous allez .. M.M'montrer... Ces Ffoutus dossiers ?!",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous re-organisez les 5 prochaines cartes de la pioche adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "* J'veux un avocat * Oh ! ... le 5ème amendement... Voilà c'que j'en fais du 5ème amendement.",
+      "image": null
+    },
+    {
+      "id": "hk-c-est-votre-buisson",
+      "set": "harold-et-kumar",
+      "name": "C'est votre buisson ?!",
+      "rarity": "epic",
+      "category": "character",
+      "role": "commune",
+      "cost": 7,
+      "hp": 250,
+      "atk": 70,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Ca m'semblais être un bon buisson pour pisser, pk vous pissez d'sus vous ?",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "-attaque chenille-. Vous prenez le contrôle des cartes adverses du MÊME type que celle-ci.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ooh vous êtes le roi d'la fôret ? Espèce d'enculeur d'arbres ! Est c'que c'est votre BUISSON SPÉCIALE ?!",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Choisissez une carte adverse du MÊME type avant de la renvoyer dans son deck (coûte -50 PV).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-face-de-cul",
+      "set": "harold-et-kumar",
+      "name": "Face de cul",
+      "rarity": "rare",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 5,
+      "hp": 90,
+      "atk": 50,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Passif - POISON : vos attaquants subissent -10PV/t , méga pustule sordide.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Enchanté cuni j'mappelle Randy mais tout le monde m'appelle face de cul",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Chouette rencontre, vous piochez 1 carte. (usage unique)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vous pouvez v'nir chez moi et baiser ma femme mais ne faites rien qui pourrait m'offenser",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "+10 PV / +10 ATQ à TOUTES les cartes « casse-couilles ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-goldstein-rosenberg",
+      "set": "harold-et-kumar",
+      "name": "Goldstein & Rosenberg",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": [
+        80,
+        80
+      ],
+      "atk": [
+        30,
+        30
+      ],
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Très bien Mr.RosenbErg... Mr... GoldSTEIN !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "L'intérrogatoire à commencé, choisissez 1 carte adverse sur le terrain elle voit ses PV / ATQ diminués de -10/t. ( jusqu'à 0 )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "L'or de Juif de Kyle",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Goldstein & Rosenberg volent 5 pièces à votre adversaire lors de leurs arrivée, vous pouvez les utiliser pendant ce tour. Votre adversaire sera privé de 5 pièces au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "bodies": 2
+    },
+    {
+      "id": "hk-la-extreme-squad",
+      "set": "harold-et-kumar",
+      "name": "LA Extreme Squad",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad",
+      "cost": 6,
+      "hp": 180,
+      "atk": 70,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "WOUAWWW !! EXTREMEEE ! WEE !!",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lancez de dés : 1-3 = les STATS de VOS cartes sonts doublés / 4-6 = les STATS de votre ADVERSAIRE sonts doublés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Sur une échelle de 1 à 10, 10 étant le plus Extreme, ca valait au moins 8 !",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous jettez 2 dés : si vous obtenez moins de 10 vous piochez 1 carte/10 ou plus JACKPOT vous obtenez +10 PIÈCES au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'était quoi ça un Pterodactile ?",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Extrême Cheetos ."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-neil-patrick-harris",
+      "set": "harold-et-kumar",
+      "name": "Neil Patrick Harris",
+      "aliases": [
+        "Neil"
+      ],
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Avez vous vu cette licorne ?! Sa corne éteincellait",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "onPlay",
+          "text": "Elle brillait tellement que Neil fait une faveur à 1 de vos cartes : +20 PV / +20 ATQ.",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "chosenAlly",
+              "hp": 20,
+              "atk": 20
+            }
+          ]
+        },
+        {
+          "name": "Aurevoir, je t'aime ! J'suis l'meilleur !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Neil fait un trip aux acides avant de s'en aller sur sa licorne magique.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-petite-chialeuse",
+      "set": "harold-et-kumar",
+      "name": "Petite chialeuse",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "On as 2 planeurs au 3ème *j'veux juste discuter*",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Envoi toutes les cartes adverses coûtants 3 PO ou moins dans votre cimetière.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Et que j'ty reprennes plus !* Oui promis j'le f'rais plus Agent Palombo « féssée ! »",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Pendant ce tour vous pouvez jouer gratuitement les cartes coûtants 3 PO ou moins.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hk-chef-de-la-police-chipster",
+      "set": "harold-et-kumar",
+      "name": "Chef de la police chipster",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "*J'peux avoir une chips ?* Srunch .. NooN !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "TOUTES les cartes adverses sont privées de SOINS pendant 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

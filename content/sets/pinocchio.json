@@ -1,0 +1,235 @@
+{
+  "id": "pinocchio",
+  "title": "Pinocchio",
+  "year": 1996,
+  "family": "Pinocchio",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "pi-feline-renard",
+      "set": "pinocchio",
+      "name": "Féline & Renard",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 3,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Il faut enterrer ton or sous l'arbre",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre adversaire vous écoutes et plantes 5 de ses pièces, il en est privé au prochain tour Au second tour, elle vont dans votre banque.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pi-gepetto",
+      "set": "pinocchio",
+      "name": "Gepetto a.k.a le vieux sec",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Fabricant de pantins",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Gepetto » n'est pas tué au bout de 3 tours, vous prenez le contrôle d'une carte adverse avec 150 PV ou moins.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Pinocchio, tu ne dois pas sortir le soir Non.. Tu es un pantin !",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Pinocchio est privé de sortie et de déssert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "L'Italie pauvre ...",
+      "image": null
+    },
+    {
+      "id": "pi-lorenzini-humain",
+      "set": "pinocchio",
+      "name": "Lorenzini (humain)",
+      "rarity": "common",
+      "category": "character",
+      "role": "stratège",
+      "cost": 4,
+      "hp": 120,
+      "atk": 60,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Maître des pantins",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Prends le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vendez moi votre atelier Jépeto Pressons !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorenzini soudoye vos alliés qui ont moins de charisme que lui : +20 ATQ à chacuns.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pi-lorenzini-transforme",
+      "set": "pinocchio",
+      "name": "Lorenzini (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 400,
+      "atk": 150,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Féline, Renard",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "GhNaaAarGGGHhh !!! Vous ne vous contrôlez plus.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Lorenzi est un monstre",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Une saloperie de cachalot, avec son corps de 52,78 tonnes il inflige 100 de dégâts à TOUTES les cartes 2/t. ( le tirage se fait au dés )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pi-pinocchio",
+      "set": "pinocchio",
+      "name": "Pinocchio",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros",
+      "cost": 4,
+      "hp": 140,
+      "atk": 60,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Gros mytho",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Grâce à Gépéto vous pouvez mentir sans retenu et schoisir de placer (ou non) votre prochaine carte sur le terrain face cachée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Fiche lui la paix tête de bois",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

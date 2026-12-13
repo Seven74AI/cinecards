@@ -1,0 +1,9 @@
+{
+  "cards": {
+    "ax-cesar": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "atk": 100, "hp": 200 }] }
+      ]
+    }
+  }
+}

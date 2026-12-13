@@ -1,0 +1,132 @@
+{
+  "id": "asterix",
+  "title": "Astérix",
+  "year": 2002,
+  "family": "Astérix",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "ax-cesar",
+      "set": "asterix",
+      "name": "César",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Avez vous entendu parler d'Hercule ? * Hercule Minus le marchand d'enforts ? * NON ! noon.. Le DIEU Hercule",
+          "power": {
+            "icon": "bolt",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "César va vous donner une petite leçon de mythologie, choisissez 1 de vos cartes sur le terrain, elle incarne désormais HERCULE et gagne : +100 ATQ / +200 PV de manière permanante.",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "chosenAlly",
+              "atk": 100,
+              "hp": 200
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ax-le-cuisto",
+      "set": "asterix",
+      "name": "Le cuisto",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 30,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*Il a tout mangé ?* TOUT TOUT !! Il ne me reste RIEN dans ma cuisine !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous êtes gourmand et cherché de nouvelles saveurs, vous piochez jusqu'à ce que votre main soit pleine. ( x10 cartes max )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ax-mais-ecoutez-nous-sommes-des-fantomes",
+      "set": "asterix",
+      "name": "Mais écoutez nous sommes des fantômes",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "*Mais nous n'avons pas dormis ! * Mais écoutez nous sommes des fantômes .. * SILEEEEENCE ! * AaaHh * POF *",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Expules TOUT les fantômes du terrain et les prives des leurs passifs.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Nous non plus on dorts pas beaucoup pour faire ce jeu ....",
+      "image": null
+    },
+    {
+      "id": "ax-la-maison-qui-rend-fou",
+      "set": "asterix",
+      "name": "La maison qui rend fou",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Qui vous a parmis d'entrer, dans mon bureau ?!",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le ministre de la maison qui rends fou attaque de sa balançoire. Il peut esquiver 1 attaque sur 2.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

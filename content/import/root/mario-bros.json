@@ -1,0 +1,529 @@
+{
+  "folder": "Mario Bross",
+  "cards": [
+    {
+      "file": "Dino Dog.jpg",
+      "name": "Dino-Dog",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Chauds les Dinos-Dog , tout chauds mes Dinos-Dog 22 coupons ! Aller un bon Dino-Dog bien chaud bien cuit",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Ces petits reptiles grillés vous rendent : 200 POINTS DE VIE JOUEUR."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Iggy.jpg",
+      "name": "Iggy",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "eye",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Regarde ! C'est elle , j'la sent ! J'suis positivement sûr que c'est elle !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Iggy a repéré Daisy, son poux s'accélère. Si les \"Frères Mario\" sont sur le terrain ils passent tout deux à 40 PV."
+        },
+        {
+          "name": "*Y va nous tuer le chef si on rentres encore les mains vides* Rates pas cette fois ! *J'crois qu'ca s'éppluche*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Iggy\" et \"Spike\" se retrouvent sur le terrain, ils gagnent +50 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "LA vieille.jpg",
+      "name": "La vieille",
+      "cost": 1,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Les mains en l'air et envoyez les coupons ! Ou j'vous arroses ! Oh mais c'est très joli ca très joli.. *Touchez pas à ca ! C'est pas à Nous !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous pouvez charger et vous gagnez +20 ATQ après chaques attaques."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "LE collier de daisy.jpg",
+      "name": "Le collier de Daisy",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Enlever cette pierre ?! Mais vous êtes complètement louffe !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "équipez le collier sur 1 carte de votre choix : Sur une carte ALLIÉE: +1 PIÈCE/tour et +50 PV/tour. ou choisissez Sur une carte ADVERSE: -1 PIÈCE/tour et -50 PV/tour. De plus, si \"Daisy\" porte le collier l'effet est QUINTUPLÉ X5 !!!"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"ou choisissez\" is printed in bold italic between two red arrows (left and right) separating the ALLIÉE and ADVERSE options; \"QUINTUPLÉ X5 !!!\" is printed in bold."
+      ]
+    },
+    {
+      "file": "Le chef des keufs.jpg",
+      "name": "Le chef des keufs",
+      "cost": 3,
+      "hp": 90,
+      "atk": 50,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bon y'a combien de Mario alors ? 1,2 ? *Non 3 ! Y'a Mario Mario et Luigi Mario* Mike.. Mike ! Embarques moi ces guignols, aller suivants !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous piochez 1 carte."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le musicien humain.jpg",
+      "name": "Le musicien (humain)",
+      "cost": 5,
+      "hp": 90,
+      "atk": 50,
+      "element": "bolt",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Aller les jeunes un p'tit sourire, le meilleur est passé",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Face à tant de sympathie, votre adversaire ne peut attaquer 2 de vos cartes pdt 2 tours."
+        },
+        {
+          "name": "Y'a plus d'eau fraîche, Mmh plus d'air, J'suis dans la dèche ! C'est la galère ! Ca s'ra la kata ! C'est pour les Goumba à cause d'une ordure à cause du Roi Koopa",
+          "icons": 1,
+          "subtitle": null,
+          "text": "À chaque attaque, vous forcez votre cible à chanter avec vous, dérobant ses PV perdus."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le musicien transforme.jpg",
+      "name": "Le musicien (transformé)",
+      "cost": null,
+      "hp": 300,
+      "atk": 80,
+      "element": "leaf",
+      "family": "soutien",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Même ce sympathique musicien.. Peut devenir.. Un membre dévoué de la famille royale.. GOUMBA =) !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous êtes restez gentil après la transformation. Vos attaques vise 1/2 vos ALLIÉS."
+        },
+        {
+          "name": "Goumba ! Soit fière Tu es le plus grand ! VA GOUMBA ! Rejoins tes frères Goumba",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous soignez +150 PV aux cartes alliés du MÊME type que celle-ci. (ne s'applique QUE sur les cartes bléssées)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Cost coin shows \"-\"."
+      ]
+    },
+    {
+      "file": "Les miracles de lunnivers.jpg",
+      "name": "Les miracles de l'unnivers",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mario Mario r'garde ça ! Les miracles de l'unnivers le type dis qu'il s'est retrouvé dans une autre dimension *Euh oui je crois ...* Le seul miracle ici c'est qu'on arrivent encore à bouffer alors qu'on a de - en - d'blé *On a plus un radis oui..*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Au hasard vous ramenez 3 cartes de votre cimetière sur le terrain, s'il sagit d'un sort il s'activera directement."
+        }
+      ],
+      "flavor": "Tels sont les miracles de l'unnivers",
+      "uncertain": []
+    },
+    {
+      "file": "Mario et Luigi.jpg",
+      "name": "Mario & Luigi",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Y font des tortues téléguidées maintenant",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Luigi & Mario ignorent les effets de leurs cibles quand ils attaquent."
+        },
+        {
+          "name": "Dites vous connaissez le Roi-Koopa ? Pck faudrait qu'on lui parles à cette TÂCHE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Luigi & Mario sont à la Rche de Koopa, s'il est sur le terrain ils le tuerons en 1 attaque."
+        },
+        {
+          "name": "Ou vous allez servir de casse dalle à ces 2 lascars",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les petits dinosaures attaquent TOUTES les cartes adverses -70 PV. (usage unique)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as \"250 + 200\" (two numbers).",
+        "ATQ is printed as \"100 + 150\" (two numbers, stacked: 100, +, 150)."
+      ]
+    },
+    {
+      "file": "Pizza Boa.jpg",
+      "name": "Pizza Boa",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Pizza Boa j'peux prendre votre commande ? *Ici le Roi Koopa* Ah bonjour *Je voudrais une Koopa spéciale* Avec tout les ingrédients ?",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Au menu : _ +150 PV _ +100 ATQ _ Attaquez 2 fois _ Piochez 2 cartes _ +3 PO ce tour-ci _ Votre adversaire se défausse de 2 cartes ( 1 seul choix possible )"
+        }
+      ],
+      "flavor": "Bordel de merde ....",
+      "uncertain": [
+        "The menu is a list of 6 options, each introduced by \"_\", laid out on 3 lines; \"( 1 seul choix possible )\" is italic, on its own line after the list.",
+        "Number of dots after \"Bordel de merde\" (read as 4) is not certain."
+      ]
+    },
+    {
+      "file": "Princesse Daisy.jpg",
+      "name": "Princesse Daisy",
+      "cost": 8,
+      "hp": 150,
+      "atk": 90,
+      "element": "eye",
+      "family": "soutien",
+      "border": "purple",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Enlever cette pierre ?! Vous êtes complètement loufe !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si la carte \"Collier de Daisy\" se trouve dans une main, 1 cimetière ou sur une carte, il s'équipe directement sur le cou de Daisy. tu vas pas porter ce collier toute TA vie quand même !"
+        },
+        {
+          "name": "Oh on m'a abandonnée *Oh.. Ow ! ...*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre adversaire doit abandonner 1 carte de sa main."
+        },
+        {
+          "name": "Vous faites quoi ce soir vous deux ? ;p",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Ramènes les couples existants dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Footer is two texts printed on top of each other: \"Carte commune\" and a second, unreadable one (possibly \"Carte épique\").",
+        "\"tu vas pas porter ce collier toute TA vie quand même !\" is printed in small italics at the end of the first rules text.",
+        "Icon split between abilities 1 and 2 is a judgement call: 2 icons sit beside ability 1 (title and text), then the swords, then 1 icon beside each of abilities 2 and 3."
+      ]
+    },
+    {
+      "file": "Roi Koopa.jpg",
+      "name": "Roi-Koopa",
+      "cost": 9,
+      "hp": 350,
+      "atk": 120,
+      "element": "fist",
+      "family": "stratège",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Sir votre pizza* Gardez la au chaud !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Koopa à sa pizza il peut donner +100 ATQ à 2 de vos cartes et s'octroye une part à +50 ATQ. miam miam"
+        },
+        {
+          "name": "Mais.. Où est ma pizza ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Koopa n'a plus sa pizza il peut donner +100 PV à 2 de vos cartes et perds -50 PV J'ai faim.."
+        },
+        {
+          "name": "Ca vaa la prison.. Maitre lédiLezard du cabinet lédiLezard.. Contodactilo et.. Cohen.. IGNOBLE GGLAIRE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Les avocats arrivent.. Au prochain tour vous prenez les 10 PIÈCES de votre adreversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"miam miam\" and \"J'ai faim..\" are small italic asides printed at the end of rules texts 1 and 2."
+      ]
+    },
+    {
+      "file": "Spike.jpg",
+      "name": "Spike",
+      "cost": 2,
+      "hp": 60,
+      "atk": 50,
+      "element": "eye",
+      "family": "traqueur",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Quelle est la racine carrée de 1684 ? 191 !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Mr Spike veux jouer les intellos, calcul dans ta gueule !"
+        },
+        {
+          "name": "Ah ! Ne l'écoutez pas cousin ! Y'a pas 1g de matière grise là d'dans !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Iggy\" et \"Spike\" se retrouvent sur le terrain, ils gagnent +50 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Yoshi.jpg",
+      "name": "Yoshi a.k.a la masquotte royale",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bweuaaah !!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Grâce à la masquotte royale vous pouvez vous défausser de votre main pour REPIOCHER le même nombre de cartes + 1 bonus. De plus, vous boostez \"Daisy\" et \"Mario&Luigi\" de +30 PV / +30 ATQ ; si \"Roi-Koopa\" est sur le terrain vous le mordez lui infligeant saignement -30 PV/t jusqu'à ce qu'il meurt."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the name bar, \"Yoshi\" is in large type and \"a.k.a la masquotte royale\" in smaller type."
+      ]
+    },
+    {
+      "file": "il a une b bombe.jpg",
+      "name": "Il a une b-bo-bombe",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bombe ?!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Mario à sorti l'artillerie lourde, si vous êtes face à \"Koopa\" celui-ci perds l'un de ses effets (celui de votre choix) ET vous infligez -50 PV pendant 3 tours à TOUTES les cartes adverses."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "la grosse berta.jpg",
+      "name": "La grosse berta",
+      "cost": 5,
+      "hp": 150,
+      "atk": 80,
+      "element": "red flame",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Les Turbos pompes ! Prenez les cartouches et claquez les talons !",
+          "icons": 2,
+          "subtitle": "Vous avez charge",
+          "text": "Vous pouvez donner la \"charge\" à 1 de vos cartes."
+        },
+        {
+          "name": "Viens la chercher mon joli",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si le \"collier de Daisy\" est dans un cimetière ou dans la main adverse, il passe dans la votre."
+        },
+        {
+          "name": "Viens là mon canari",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsque vous subissez des dégâts vous infligez -30 PV en plus de vos dégâts."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "les deux gars du fond.jpg",
+      "name": "Les deux gars du fond",
+      "cost": 4,
+      "hp": 40,
+      "atk": 30,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Entre Juicy-P et la GaypRide et le Pack de C-4 ... Je n'sais plus quoi penser .. mdr",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez échanger jusqu'à 2 cartes de votre terrain avec celles de votre adversaire. Désolé.. Lorsque vous mourrez vous infligez : -90 PV à la carte de votre choix."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The rules text is two paragraphs separated by a blank line (exchange effect, then death effect); \"Désolé..\" is a small italic aside at the end of the first paragraph."
+      ]
+    },
+    {
+      "file": "roi koopa transforme.jpg",
+      "name": "Roi Koopa (transformé)",
+      "cost": null,
+      "hp": 480,
+      "atk": 160,
+      "element": "leaf",
+      "family": "boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Atoutalors Aligator",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous saignez vos cibles leur infligeant émoragie : -50 PV/tour."
+        },
+        {
+          "name": "Sang froid de réptile",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous récupérez 70 PV / 3 tours."
+        },
+        {
+          "name": "On dit toujours.. que les femmes n'oublies jamais leur premier rdv avec un lézard",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Daisy\" ou son collier sont sur le terrain ou dans un cimetière ils viennent dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Cost coin shows \"-\"."
+      ]
+    },
+    {
+      "file": "un ptit singe.jpg",
+      "name": "Un p'tit singe",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Patron .. Est c'que ca va ? *Skapeli ?*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Transforme une carte de votre choix en un singe ridicule : +10 PV/+10 ATQ; de plus MOITIE de stats pour \"Roi-Koopa\"."
+        }
+      ],
+      "flavor": "Vous autres primates..",
+      "uncertain": []
+    }
+  ]
+}

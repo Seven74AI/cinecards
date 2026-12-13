@@ -1,0 +1,854 @@
+{
+  "id": "elysium",
+  "title": "Elysium",
+  "year": 2013,
+  "family": "Elysium",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "el-agent-kruger-transforme",
+      "set": "elysium",
+      "name": "Agent Krüger ( transformé )",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 300,
+      "atk": 170,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MNT PUTIN !!!",
+          "power": {
+            "icon": "star",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemies vous cibles. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-agent-kruger",
+      "set": "elysium",
+      "name": "Agent Krüger",
+      "rarity": "epic",
+      "category": "character",
+      "role": "guerrier/traqueur",
+      "cost": 8,
+      "hp": 240,
+      "atk": 110,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "CHARGE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Le père Krüger, le père Krüger est là !",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Les cartes adverses sont effrayées par le père Krüger, elles ne peuvent dépasser les 90 d'ATQ TANT que Krüger est sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous repêchez 2 cartes coûtant 8 PO ou + dans les un des CIMETIÈRES.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Je suis dsl qu'on ai écrasé notre vaisseau sur du gazon :) ....",
+      "image": null
+    },
+    {
+      "id": "el-agent-de-probation",
+      "set": "elysium",
+      "name": "Agent de probation",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 20,
+      "atk": 20,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que, violence, vol de voiture, armes.. Êtes vous sarcastique et/ou injurieux ? *négatif* Accélération du pou détécté, voulez vous un comprimé ? *non merci..* Durée de probation ralongée de 6 mois ! *bien reçus..*",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre adversaire est en probation, à la fin de votre tour il devra passer le sien.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Tel est le système en 2135.",
+      "image": null
+    },
+    {
+      "id": "el-contremaitre",
+      "set": "elysium",
+      "name": "Contremaitre",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch/casse-couilles",
+      "cost": 3,
+      "hp": 50,
+      "atk": 20,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Dacosta ! Vous êtes en retard , vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retir une demi journée et souvenez vous que vous avez de la chance de travailler ici !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Max se fait exploiter, toutes les cartes sur le terrains adverse coutant 3 PO ou moins passent sur votre terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*La porte est en carafe !* Qu'est c'que vous avez fait ?! Entrez la dedans",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si Max est sur le terrain il meurt.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-jhon-carlyle",
+      "set": "elysium",
+      "name": "Jhon Carlyle a.k.a PDG d'Armadin",
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 6,
+      "hp": 120,
+      "atk": 50,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Couvrez vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matèriel médical",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous donnez un bouclier pouvant encaisser 80 de dégâts à TOUTES vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Robots je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerai bien voir morts",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lancez de dés : 1-2 - -30 PV adverse / 3-4 - -70 PV / 5-6 - -120 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-kruger-squad",
+      "set": "elysium",
+      "name": "Krüger Squad",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad/guerrier",
+      "cost": 7,
+      "hp": 0,
+      "atk": 0,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Aller viens j'te présente les gars ! *Alors gros dur ca roule ?* La ferme Dréky !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous faites la connaissances de la team, réduit TOUTES les cartes adverses au SILENCE au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On va lâcher les fifilles C'est quoi ca ? *Des cochons patron..* PUTIN TROUVE LE CONNARD !!!",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous ramenez 1 carte de votre cimetière dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-madame-delacourt",
+      "set": "elysium",
+      "name": "Madame Delacourt",
+      "rarity": "epic",
+      "category": "character",
+      "role": "stratège",
+      "cost": 9,
+      "hp": 220,
+      "atk": 100,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte ce joue face cachée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Madame voulez vous un rafraichissement ?* Commande invalidée !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vol les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Un coup d'état ?.. C'est un coup d'état que vous proposez ?* Est-ce possible ?",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous piochez 3 cartes dans le deck adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-max-dacosta-transforme",
+      "set": "elysium",
+      "name": "Max DaCosta ( transformé )",
+      "rarity": "common",
+      "category": "character",
+      "role": "héros",
+      "cost": null,
+      "hp": 340,
+      "atk": 140,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "CHEMRAIL 1.3",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "À chaque fois que vous attaquez 1 cible, TOUTES les cartes adverses subissent -80 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'ai recus une bonne dose j'vais t'dire BWEUAARGGG!! ....",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "À chaque tour Max perd -40 PV MAIS gagne +30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'ai tellement de radiation en moi que ca m'étonnerai pas que tu tombe un peu malade",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsqu'il meurt, Max empoisonne le terrain adverse : -60 PV/t.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-max-dacosta",
+      "set": "elysium",
+      "name": "Max DaCosta",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros",
+      "cost": 4,
+      "hp": 110,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Charge",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéisence mineure* AaaAaargh ! *Arrêtez de parler!*",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger » , « Krüger Squad » , « Le contremaitre » et « Jhon Carlyle ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Me pequeno Max.. Tu rêves d'aller sur Elysium ? J'vais t'envoyer sur Elysium",
+      "image": null
+    },
+    {
+      "id": "el-miporol",
+      "set": "elysium",
+      "name": "Miporol",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DETRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-robot-d-armadin-doc",
+      "set": "elysium",
+      "name": "Robot d'Armadin - Doc",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 50,
+      "atk": 20,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "SOINS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Veuillez signer ceci pour recevoir votre traitement",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #0000000001. Lors de votre arrivé vous soignez tout vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-robot-d-armadin-dore",
+      "set": "elysium",
+      "name": "Robot d'Armadin - Doré",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 30,
+      "atk": 30,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "RÂLE D'AGONIE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Baissez vos armes !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à ca cible et -20 PV aux cartes adjacentes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-robot-d-armadin-noir",
+      "set": "elysium",
+      "name": "Robot d'Armadin - Noir",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 40,
+      "atk": 30,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "PROVOCATION.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Y'a quoi dans se sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-robot-d-armadin-rouge",
+      "set": "elysium",
+      "name": "Robot d'Armadin - Rouge",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "VOL DE VIE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ne bougez pas vous n'êtes pas citoyens d'Elysium !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-sandro",
+      "set": "elysium",
+      "name": "Sandro",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 100,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "* MAIS PUTIIIN TU VAS Oùù SAANDROOOOOO ??!!??!!! *",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous détalez du terrain lorsquil vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Relance le chargement !* NAN J'EN AI RIEN FOUTRE TU M'LACHE MNT !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sâle traitre, vous donnez la prochaine carte de votre pioche à votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "T'inquiètes pas ma pétasse t'auras le droit à une douleur bien sympas Amènes moi la scie à Os sale pute",
+      "image": null
+    },
+    {
+      "id": "el-spider",
+      "set": "elysium",
+      "name": "Spider",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 8,
+      "hp": 190,
+      "atk": 90,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Lazaro c'est quoi ca on est r'partis ?! *Sayez Spider on est connectés !*",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous vous connectez au monde de « BLAME » et gagnez x2 LATENCES à chaque tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ok Spider on as 3 codes transpondeurs *balance moi ca a l'écran ! Démarrez les navettes ! Attention au départ !*",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Spider ignore la table adverse pendant 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Toi baisse ton flingue ! Toi fous l'camp",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Baisse l'ATQ d'une carte à 100 et sort une carte du terrain avec 120 PV ou moins.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Je t'offre du jus d'tomate et des cacahuètes",
+      "image": null
+    },
+    {
+      "id": "el-terrain-elysium",
+      "set": "elysium",
+      "name": "Terrain - Elysium",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "abilities": [
+        {
+          "name": "Elysium citadelle des riches et privillégiés",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain- Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV/ +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-p-tite-mousse",
+      "set": "elysium",
+      "name": "P'tite mousse",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Agent Krüger vous avez été révoqué, veuillez remettre vos armes au point le plus proche",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Vous volez 50 ATQ à chaques adverses sur le terrain pour les redistribuer à 1 carte de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "POLITICARS DE MERDES ! JVOUS EMMERDES !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Fuck MACRON. Corruption 2.0 , pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Vous voulez une p'tite mousse ?!",
+      "image": null
+    }
+  ]
+}

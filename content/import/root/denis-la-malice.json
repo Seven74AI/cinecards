@@ -1,0 +1,116 @@
+{
+  "folder": "Denis la malice",
+  "cards": [
+    {
+      "file": "Denis la malice.jpg",
+      "name": "Denis la malice a.k.a yung tornado",
+      "cost": 6,
+      "hp": 110,
+      "atk": 60,
+      "element": "red flame",
+      "family": "héros/casse -couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bonjour.. J'mappelle Monsieur :') .. Denis ! ..  Ouvrez la bouche et dites Aaaaah ..   Oh Oh ...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous paralysez la table adverse lors de votre arrivée."
+        },
+        {
+          "name": "Kit à malice x)",
+          "icons": 4,
+          "subtitle": "(usage unique)",
+          "text": "Détergent pour narrines :  retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perds la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but e soigner infliges des dégâts."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'a.k.a yung tornado' in the name bar is in smaller type",
+        "Famille box reads 'héros/casse -couilles' (a small gap before '-couilles')",
+        "'(usage unique)' is small bold text on the same line as the title 'Kit à malice x)', not an italic line under it; put in subtitle",
+        "In the second ability the four item names (Détergent pour narrines, Aspirine en fond d'gorge, Haricots bouillants, Aspi peinture) are printed in bold inside the rules text; the 4 flame icons are stacked beside these four lines, possibly one per item"
+      ]
+    },
+    {
+      "file": "Le cambrioleur.jpg",
+      "name": "Le cambrioleur",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Qu'est c'que tu mange là mon pote .. Mmh ?     *Une pomme*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main.)"
+        },
+        {
+          "name": "*Dépêchez vous de manger les bons haricots, Aller, Aller, Aller* GniiIIieeuuUuh !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chaud, elle pète partout et gaze le terrain : -30 PV à TOUS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'*Une pomme*' is smaller bold-italic text on the title line; kept in the title",
+        "'(sans regarder sa main.)' is in italic at the end of the first rules text; kept inside text",
+        "Exact letters/capitals of 'GniiIIieeuuUuh' (some of the middle letters may be capital I or lower-case l)"
+      ]
+    },
+    {
+      "file": "Mickey.jpg",
+      "name": "Mickey",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Se lam.. Se l.. se lamen.. Se lam.. Se lamentai.. Se lamentais, Se lamentais Huffy !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Attaque bégueillante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer."
+        }
+      ],
+      "flavor": "Comment ca peut grandir un train ?",
+      "uncertain": []
+    },
+    {
+      "file": "Mr.Willson.jpg",
+      "name": "Mr.Willson",
+      "cost": 3,
+      "hp": 120,
+      "atk": 90,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je le hais ce Denis c'est une PLAIIIE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sayez...  Mr.Willson en a marre ! Courrez !"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact number of 'I' in 'PLAIIIE' (read as 3)"
+      ]
+    }
+  ]
+}

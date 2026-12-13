@@ -1,0 +1,822 @@
+{
+  "id": "mario-bros",
+  "title": "Super Mario Bros.",
+  "year": 1993,
+  "family": "Mario Bros",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "mb-dino-dog",
+      "set": "mario-bros",
+      "name": "Dino-Dog",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Chauds les Dinos-Dog , tout chauds mes Dinos-Dog 22 coupons ! Aller un bon Dino-Dog bien chaud bien cuit",
+          "power": {
+            "icon": "leaf",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Ces petits reptiles grillés vous rendent : 200 POINTS DE VIE JOUEUR.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-iggy",
+      "set": "mario-bros",
+      "name": "Iggy",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Regarde ! C'est elle , j'la sent ! J'suis positivement sûr que c'est elle !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Iggy a repéré Daisy, son poux s'accélère. Si les « Frères Mario » sont sur le terrain ils passent tout deux à 40 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Y va nous tuer le chef si on rentres encore les mains vides* Rates pas cette fois ! *J'crois qu'ca s'éppluche*",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Iggy » et « Spike » se retrouvent sur le terrain, ils gagnent +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-la-vieille",
+      "set": "mario-bros",
+      "name": "La vieille",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Les mains en l'air et envoyez les coupons ! Ou j'vous arroses ! Oh mais c'est très joli ca très joli.. *Touchez pas à ca ! C'est pas à Nous !*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez charger et vous gagnez +20 ATQ après chaques attaques.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-le-collier-de-daisy",
+      "set": "mario-bros",
+      "name": "Le collier de Daisy",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Enlever cette pierre ?! Mais vous êtes complètement louffe !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "équipez le collier sur 1 carte de votre choix : Sur une carte ALLIÉE: +1 PIÈCE/tour et +50 PV/tour. ou choisissez Sur une carte ADVERSE: -1 PIÈCE/tour et -50 PV/tour. De plus, si « Daisy » porte le collier l'effet est QUINTUPLÉ X5 !!!",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-le-chef-des-keufs",
+      "set": "mario-bros",
+      "name": "Le chef des keufs",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 90,
+      "atk": 50,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Bon y'a combien de Mario alors ? 1,2 ? *Non 3 ! Y'a Mario Mario et Luigi Mario* Mike.. Mike ! Embarques moi ces guignols, aller suivants !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous piochez 1 carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-le-musicien-humain",
+      "set": "mario-bros",
+      "name": "Le musicien (humain)",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutien",
+      "cost": 5,
+      "hp": 90,
+      "atk": 50,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Aller les jeunes un p'tit sourire, le meilleur est passé",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Face à tant de sympathie, votre adversaire ne peut attaquer 2 de vos cartes pdt 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Y'a plus d'eau fraîche, Mmh plus d'air, J'suis dans la dèche ! C'est la galère ! Ca s'ra la kata ! C'est pour les Goumba à cause d'une ordure à cause du Roi Koopa",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "À chaque attaque, vous forcez votre cible à chanter avec vous, dérobant ses PV perdus.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-le-musicien-transforme",
+      "set": "mario-bros",
+      "name": "Le musicien (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": null,
+      "hp": 300,
+      "atk": 80,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Même ce sympathique musicien.. Peut devenir.. Un membre dévoué de la famille royale.. GOUMBA =) !",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous êtes restez gentil après la transformation. Vos attaques vise 1/2 vos ALLIÉS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Goumba ! Soit fière Tu es le plus grand ! VA GOUMBA ! Rejoins tes frères Goumba",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous soignez +150 PV aux cartes alliés du MÊME type que celle-ci. (ne s'applique QUE sur les cartes bléssées)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-les-miracles-de-l-unnivers",
+      "set": "mario-bros",
+      "name": "Les miracles de l'unnivers",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Mario Mario r'garde ça ! Les miracles de l'unnivers le type dis qu'il s'est retrouvé dans une autre dimension *Euh oui je crois ...* Le seul miracle ici c'est qu'on arrivent encore à bouffer alors qu'on a de - en - d'blé *On a plus un radis oui..*",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Au hasard vous ramenez 3 cartes de votre cimetière sur le terrain, s'il sagit d'un sort il s'activera directement.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Tels sont les miracles de l'unnivers",
+      "image": null
+    },
+    {
+      "id": "mb-mario-luigi",
+      "set": "mario-bros",
+      "name": "Mario & Luigi",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 8,
+      "hp": 0,
+      "atk": 0,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Y font des tortues téléguidées maintenant",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Luigi & Mario ignorent les effets de leurs cibles quand ils attaquent.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Dites vous connaissez le Roi-Koopa ? Pck faudrait qu'on lui parles à cette TÂCHE !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Luigi & Mario sont à la Rche de Koopa, s'il est sur le terrain ils le tuerons en 1 attaque.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ou vous allez servir de casse dalle à ces 2 lascars",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les petits dinosaures attaquent TOUTES les cartes adverses -70 PV. (usage unique)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-pizza-boa",
+      "set": "mario-bros",
+      "name": "Pizza Boa",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Pizza Boa j'peux prendre votre commande ? *Ici le Roi Koopa* Ah bonjour *Je voudrais une Koopa spéciale* Avec tout les ingrédients ?",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Au menu : _ +150 PV _ +100 ATQ _ Attaquez 2 fois _ Piochez 2 cartes _ +3 PO ce tour-ci _ Votre adversaire se défausse de 2 cartes ( 1 seul choix possible )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Bordel de merde ....",
+      "image": null
+    },
+    {
+      "id": "mb-princesse-daisy",
+      "set": "mario-bros",
+      "name": "Princesse Daisy",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 8,
+      "hp": 150,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Enlever cette pierre ?! Vous êtes complètement loufe !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si la carte « Collier de Daisy » se trouve dans une main, 1 cimetière ou sur une carte, il s'équipe directement sur le cou de Daisy. tu vas pas porter ce collier toute TA vie quand même !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Oh on m'a abandonnée *Oh.. Ow ! ...*",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre adversaire doit abandonner 1 carte de sa main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vous faites quoi ce soir vous deux ? ;p",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Ramènes les couples existants dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-roi-koopa",
+      "set": "mario-bros",
+      "name": "Roi-Koopa",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "stratège",
+      "cost": 9,
+      "hp": 350,
+      "atk": 120,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Sir votre pizza* Gardez la au chaud !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Koopa à sa pizza il peut donner +100 ATQ à 2 de vos cartes et s'octroye une part à +50 ATQ. miam miam",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mais.. Où est ma pizza ?",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Koopa n'a plus sa pizza il peut donner +100 PV à 2 de vos cartes et perds -50 PV J'ai faim..",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ca vaa la prison.. Maitre lédiLezard du cabinet lédiLezard.. Contodactilo et.. Cohen.. IGNOBLE GGLAIRE !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Les avocats arrivent.. Au prochain tour vous prenez les 10 PIÈCES de votre adreversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-spike",
+      "set": "mario-bros",
+      "name": "Spike",
+      "rarity": "common",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 2,
+      "hp": 60,
+      "atk": 50,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Quelle est la racine carrée de 1684 ? 191 !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Mr Spike veux jouer les intellos, calcul dans ta gueule !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ah ! Ne l'écoutez pas cousin ! Y'a pas 1g de matière grise là d'dans !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Iggy » et « Spike » se retrouvent sur le terrain, ils gagnent +50 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-yoshi",
+      "set": "mario-bros",
+      "name": "Yoshi a.k.a la masquotte royale",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Bweuaaah !!",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Grâce à la masquotte royale vous pouvez vous défausser de votre main pour REPIOCHER le même nombre de cartes + 1 bonus. De plus, vous boostez « Daisy » et « Mario&Luigi » de +30 PV / +30 ATQ ; si « Roi-Koopa » est sur le terrain vous le mordez lui infligeant saignement -30 PV/t jusqu'à ce qu'il meurt.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-il-a-une-b-bo-bombe",
+      "set": "mario-bros",
+      "name": "Il a une b-bo-bombe",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Bombe ?!",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Mario à sorti l'artillerie lourde, si vous êtes face à « Koopa » celui-ci perds l'un de ses effets (celui de votre choix) ET vous infligez -50 PV pendant 3 tours à TOUTES les cartes adverses.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-la-grosse-berta",
+      "set": "mario-bros",
+      "name": "La grosse berta",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutien",
+      "cost": 5,
+      "hp": 150,
+      "atk": 80,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Les Turbos pompes ! Prenez les cartouches et claquez les talons !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous avez charge. Vous pouvez donner la « charge » à 1 de vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Viens la chercher mon joli",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si le « collier de Daisy » est dans un cimetière ou dans la main adverse, il passe dans la votre.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Viens là mon canari",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque vous subissez des dégâts vous infligez -30 PV en plus de vos dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-les-deux-gars-du-fond",
+      "set": "mario-bros",
+      "name": "Les deux gars du fond",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 40,
+      "atk": 30,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Entre Juicy-P et la GaypRide et le Pack de C-4 ... Je n'sais plus quoi penser .. mdr",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous pouvez échanger jusqu'à 2 cartes de votre terrain avec celles de votre adversaire. Désolé.. Lorsque vous mourrez vous infligez : -90 PV à la carte de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-roi-koopa-transforme",
+      "set": "mario-bros",
+      "name": "Roi Koopa (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 480,
+      "atk": 160,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Atoutalors Aligator",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous saignez vos cibles leur infligeant émoragie : -50 PV/tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Sang froid de réptile",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous récupérez 70 PV / 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On dit toujours.. que les femmes n'oublies jamais leur premier rdv avec un lézard",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Daisy » ou son collier sont sur le terrain ou dans un cimetière ils viennent dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mb-un-p-tit-singe",
+      "set": "mario-bros",
+      "name": "Un p'tit singe",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Patron .. Est c'que ca va ? *Skapeli ?*",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Transforme une carte de votre choix en un singe ridicule : +10 PV/+10 ATQ; de plus MOITIE de stats pour « Roi-Koopa ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Vous autres primates..",
+      "image": null
+    }
+  ]
+}

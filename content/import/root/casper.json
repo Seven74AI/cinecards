@@ -1,0 +1,505 @@
+{
+  "folder": "Casper",
+  "cards": [
+    {
+      "file": "Bill case.jpg",
+      "name": "Bill-Case",
+      "cost": 7,
+      "hp": 150,
+      "atk": 20,
+      "element": "red flame",
+      "family": "snitch",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Est c'que c'est un vrai ?* AFFIRMATIF",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque vous attaquez vous infligez -20 PV à TOUS les adversaires."
+        },
+        {
+          "name": "Négatoire ! Tas de lopettes libérales et pleunicheuses ! Ma bombe a un défaut de mécanisme",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Bill veut tout faire péter, lorsqu'il meurt TOUTES les cartes seront détruites."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Brok Squad.jpg",
+      "name": "Brok Squad",
+      "cost": 6,
+      "hp": 140,
+      "atk": 90,
+      "element": "bolt",
+      "family": "squad",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh r'gardez les mecs ! C'est Chris Carson le déjanté.  *Y parait qu'il élève les araignées*  \"Oh ouais ? J'pari qu'il les manges !\"",
+          "icons": 2,
+          "subtitle": null,
+          "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets."
+        },
+        {
+          "name": "On va t'emmener à la demeure Applegate givré, ouais avec les araignées !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte, elle ne peut plus faire d'action pendant 3 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Carrigan.jpg",
+      "name": "Carrigan",
+      "cost": 7,
+      "hp": 250,
+      "atk": 90,
+      "element": "eye",
+      "family": "boss",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Est ce que vous avez de la glace HagënDas ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible  Semaines, possible Mois, non   Années, vous oubliez ! *Vous oubliez!*  Dibs le chèque  et le bouquet !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Huissier, notaire, comptable, Casper passe à la caisse.  Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que \"Carrigan\" retournes dans votre main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Casper.jpg",
+      "name": "Casper-1995 r.i.p",
+      "cost": 5,
+      "hp": 160,
+      "atk": 80,
+      "element": "eye",
+      "family": "héros",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "mon tresor... ya aps de tresor calla boka casper.",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque que Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours."
+        },
+        {
+          "name": "et ca je connais ca .teuf teuf",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous regardez la main de votre adversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar: 'Casper-1995' in normal size followed by 'r.i.p' in smaller type"
+      ]
+    },
+    {
+      "file": "Chris Carson.jpg",
+      "name": "Chris Carson",
+      "cost": 7,
+      "hp": 180,
+      "atk": 60,
+      "element": "eye",
+      "family": "héros",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "CASPER ! Pourquoi t'as fait ça ?! Naan! Il faut manger le petit déjeuner",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Chris est vnr et veut casser des gueules ! À chaques attaques, Chris gagne : +30 ATQ."
+        },
+        {
+          "name": "Les banshee ! Elles font pleins d'bruits et personnes ne peut les entendres, elles sont seules vous savez ...  Il lui avait craché de la bile !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pour 1 tour"
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Dibs.jpg",
+      "name": "Dibs",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Boucanier et PUtin d'or, Whipstaff détient un trésor  *Un trésor ? DIBS ! Espèce d'idiot, retirez Le ! Mais retirez Le !*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Votre adversaire vous donne sa carte la plus forte de sa main."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Dr_James_Harvey.jpg",
+      "name": "Dr.James-Harvey",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Votre..térapeuthe.   T'façon vous pouvez faire ce que vous voulez c'est votre séance.",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Tant que le Dr.James-H est sur le terrain, les fantômes reviennent sur le terrain AVEC 100% de leurs effets/stats !"
+        },
+        {
+          "name": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridges !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leur dégât contre les cartes de type \"rare\". ( cadre bleu )"
+        },
+        {
+          "name": "Papa de Kate : stats doublés pour \"Harvey-Katlin\"",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Plus d'chasse aux fantômes ...",
+      "uncertain": [
+        "'Papa de Kate : stats doublés pour \"Harvey-Katlin\"' is one bold-italic line with 1 star icon next to it and no separate rules text; transcribed as an ability name with text null",
+        "'( cadre bleu )' is printed in italic at the end of the second rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "La classe de Kate.jpg",
+      "name": "La classe de Kate",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Et où habitez vous ? * Dans l'espace *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Toute l'école est invitée à passer une soirée au manoir Whipstaff à côté du cimetière. Vous piochez une carte dans votre cimetière."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "La demeure applegate.jpg",
+      "name": "La demeure Applegate",
+      "cost": 11,
+      "hp": 600,
+      "atk": null,
+      "element": null,
+      "family": "soutien",
+      "border": "orange",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Patrimoine de la ville de Dipstown , avant c'était l'ancienne mairie",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Tant que la demeure Applegate est sur le terrain le passif de TOUT les fantômes devient permanent; de plus si \"Chris Carson\" est sur le terrain il peut se réfugier dans la demeure à chaque tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "No element icon in the top right (nothing after the heart); the 4 icons next to the ability are purple eyes",
+        "Footer is two texts printed on top of each other, apparently 'Carte commune' and 'Carte légendaire'; footer set to null",
+        "No swords/ATQ printed"
+      ]
+    },
+    {
+      "file": "La gare du cortege.jpg",
+      "name": "La gare du cortège",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Où est c'que j'me trouve ? * C'est simple petit brouillard trop près d'moi ! *    OuaaahwWw !!!",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Ramènes TOUT les fantômes des 2 cimetières sur votre terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le Lazar.jpg",
+      "name": "Le Lazar",
+      "cost": 11,
+      "hp": 1000,
+      "atk": null,
+      "element": "bolt",
+      "family": "soutien",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le lazar ! Invention folle du père de Casper",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Le Lazar vous permets de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. ( ne fonctionne pas avec les sorts )"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'( ne fonctionne pas avec les sorts )' is printed in italic at the end of the rules text; kept inside text",
+        "No swords/ATQ printed"
+      ]
+    },
+    {
+      "file": "Le proviseur.jpg",
+      "name": "Le proviseur",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca sera noté sur ton BullEtiN ScolairE",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le proviseur vous à attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Les cleons de casper.jpg",
+      "name": "Les cleons de Casper",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh ! Ce sol était tellement sal qu'on aurait pu manger dessus ! * mais on as d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire."
+        },
+        {
+          "name": "La ferme tas d'bidoche !!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Réduit 1 carte au silence définitivement."
+        },
+        {
+          "name": "Trio fantômatique",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLES leurs STATS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '90+90+90'",
+        "ATQ is printed as '60' then 'x' then '3' stacked under the swords (60 x 3)",
+        "Famille box says 'commune' while border is blue and footer says 'Carte rare'"
+      ]
+    },
+    {
+      "file": "Luniforme du jour.jpg",
+      "name": "L'uniforme du jour",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "L'uniforme du jour est heu ... Le T-shirt X-FILES !!!",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Lancez de dés : 1-3 -  DOUBLE dégâts contre les fantômes. 4-6 - DOUBLE l'ATQ des fantômes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Sheila Fistergraff.jpg",
+      "name": "Sheila Fistergraff",
+      "cost": 1,
+      "hp": 80,
+      "atk": 60,
+      "element": "blue drop",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "MILITANTS ?!   Mais il sagit de notre patrimoine !!   Quelle fripouille , quelle fouine !  Ecoute moi gaillard, tu n'as pas encore entendu parlé de Sheila Fistergraff !!!!!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Sheila est vnr, Féminisme-Power : -100 ATQ à tout les Hommes."
+        },
+        {
+          "name": "Tu va laisser cette ville tranquille pauvre type !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chqe personnage Masculin sur le terrain adverse"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact number of exclamation marks after 'Sheila Fistergraff' in the first title (read as 7)"
+      ]
+    },
+    {
+      "file": "Tim Carson.jpg",
+      "name": "Tim-Carson",
+      "cost": 1,
+      "hp": null,
+      "atk": 50,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On est une famille, tu as raison Casper ! On s'aiment tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si \"Chris-Carson\" ou \"Casper\" sont sur le terrain les PV - de Tim passe à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '50 (-100)'"
+      ]
+    },
+    {
+      "file": "carrigan transformee.jpg",
+      "name": "Carrigan (transformée)",
+      "cost": null,
+      "hp": 420,
+      "atk": 140,
+      "element": "eye",
+      "family": "boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": "Fantôme : vous hantez le terrain et restez 5 tours de plus après votre mort avec la moitié de vos STATS.",
+      "abilities": [
+        {
+          "name": "Tu veux dire mon trésor !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Oblige votre adversaire à payer 1 pièce par attaque."
+        },
+        {
+          "name": "Je n'ai pas d'oeuvre innachevée",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuies dans les mains de leur propriétaire."
+        },
+        {
+          "name": "Je suis absolument parfaite !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous pouvez attaquer pendant le tour adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Cost coin shows '-'",
+        "'(transformée)' in the name bar is in smaller type",
+        "Footer read as 'Carte transformée' (tiny white text on black)"
+      ]
+    },
+    {
+      "file": "crapule.jpg",
+      "name": "Crapule",
+      "cost": 8,
+      "hp": 280,
+      "atk": 100,
+      "element": "eye",
+      "family": "boss",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Quoi ?! Tu as dis quil en manquait 1 ?! DÉGAGE !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque vous jouez \"Crapule\" vous pouvez jouer 1 carte gratuitement."
+        },
+        {
+          "name": "C'est moi qui commande ICI et PERSONNE n'échappe a l'entrainement !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous choissiez 1 carte au hasard dans la main de votre adversaire."
+        },
+        {
+          "name": "Leur coller une batterie d'cuisine à leur cul d'granite !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Prends posséssion de TOUS les fantômes et RAMENES ceux morts. (les places sur le terrain)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(les places sur le terrain)' is printed in italic at the end of the last rules text; kept inside text"
+      ]
+    }
+  ]
+}

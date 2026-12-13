@@ -73,10 +73,13 @@ export function resolveReference(quote: string, catalog: ReadonlyMap<string, Car
   const q = norm(quote);
   if (!q) return null;
   const cards = [...catalog.values()];
-  const exact = cards.find((c) => {
-    const n = norm(c.name);
-    return n === q || stripArticle(n) === stripArticle(q) || n.split(' a.k.a ')[0] === q;
-  });
+  const exact =
+    cards.find((c) => {
+      const n = norm(c.name);
+      return n === q || stripArticle(n) === stripArticle(q) || n.split(' a.k.a ')[0] === q;
+    }) ??
+    // a quoted alias (« John-McClane » for "Lieutenant McClane"), when one card only goes by it (story 9.1)
+    ((owners) => (owners.length === 1 ? owners[0] : undefined))(cards.filter((c) => (c.aliases ?? []).some((a) => norm(a) === q)));
   if (exact) return { kind: 'card', text: quote, cardId: exact.id };
   for (const c of cards) {
     const i = c.abilities.findIndex((a) => norm(a.name) === q);

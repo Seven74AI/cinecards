@@ -1,0 +1,12 @@
+{
+  "notACard": ["Xender Cage", "Xender-Cage", "héros"],
+  "cards": {
+    "xx-lieutenant-de-yorgi": {
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "haste" }] },
+        null
+      ]
+    }
+  }
+}

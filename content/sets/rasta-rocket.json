@@ -1,0 +1,70 @@
+{
+  "id": "rasta-rocket",
+  "title": "Rasta Rockett",
+  "year": 1993,
+  "family": "Rasta Rockett",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "rk-un-type-fier",
+      "set": "rasta-rocket",
+      "name": "Un type fier",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Ce joue face cachée, retournez la lors de la 1ere utilisation et concervez la jusqu'à utiliser le 2eme effet",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Eh les jamaïcains vous êtes à votre place ici j'vous conseil fisa de retourner d'où vous venez",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "CONTRE SORT",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vient par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. »",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "COURBE SORT",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Vive le bobsleigh",
+      "image": null
+    }
+  ]
+}

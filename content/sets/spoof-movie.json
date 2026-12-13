@@ -1,0 +1,453 @@
+{
+  "id": "spoof-movie",
+  "title": "Spoof Movie",
+  "year": 1996,
+  "family": "Spoof Movie",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "sm-cendare",
+      "set": "spoof-movie",
+      "name": "Cendare",
+      "aliases": [
+        "Cendar"
+      ],
+      "rarity": "epic",
+      "category": "character",
+      "role": "commune",
+      "cost": 6,
+      "hp": 200,
+      "atk": 100,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "C'est pas la taille du bateau qui compte, c'est comment y bouge dans l'océan !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Cendare veut se faire respecter dans le ghetto, pour cela il va tabasser ses ennemis les plus faibles. Vous étourdissez vos cibles avec moins de 120 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Même si on quittais le ghetto on serait toujours des esclaves quelque part dans nos coeurs... *MESSAGE !*",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous piochez 1 carte pour chacune de vos cartes qui vient à mourir ou être sortie du terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-co-detenu-fou",
+      "set": "spoof-movie",
+      "name": "Co-détenu fou",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Du porc mon frère ?",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vieux bacon pourri et périmé, même les asticots n'en veulent pas ! Trop tard, pendant les 6 prochains tours tout ce qui a pour but de SOIGNER une carte lui infligera des DÉGÂTS à la place.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Je vais te dire quelque chose.. si tu frappe un homme.. avec le temps ses blessures guerirons.. Comme le grand MoHAMED ALI ! Vol comme le papillon et PIQUE comme une abeille ! A la claire fontaine ... 32658 OOPS c'est trop tard mon bacon sent le lard .... AUSECOUR !!!",
+      "image": null
+    },
+    {
+      "id": "sm-cure-dent",
+      "set": "spoof-movie",
+      "name": "Cure dent",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 110,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "File moi une lame man ! File moi une lame ! PUTIN PLUS BAS ! Plus baaas .. Putin j'lui éclate l'os à c'con ! Ahah ! Combien y faut mettre ? « 5 $ mec ! » J'les ai les 5 ... Quoi ? Elle est pas bonne ma tune ? Man tu sais combien de savonette j'peux avoir ? Combien d'barres chocolaté ? Donne les cartes négros ! DONE DONE DONE !!!! Comment tu vas p\"tite pute ?! P* !!!",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "onPlay",
+          "text": "Vous piochez les 5 prochaines cartes de la pioche adverse. BANGA",
+          "effects": [
+            {
+              "op": "draw",
+              "count": 5,
+              "who": "opponentPile"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-le-daron-a-cendare",
+      "set": "spoof-movie",
+      "name": "Le daron à Cendare",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Eh les gars d'géova j'vous ai dis que j'voulais pas vous voir ! Eh wazza Man ! *Yo wazza Pa! T'as vachement grandit* Eh Eh ! Pose ton cul sur l'plastique, tu va m'ranger toutes ces petites voitures machbox, tu vas m'retrouver toutes ces foutus cartouches séga et tu vas faire mes devoirs puisse que t'es si balèze comme mec et si tu ramène une seule de ces grosse pétasse ici j'te jure que j'me la tape en premier",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "flavor",
+          "text": "Vous êtes les Daron à Cendare"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-le-keuf-de-spoof-movie",
+      "set": "spoof-movie",
+      "name": "Le keuf de Spoof-Movie",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 2,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Espèce de N* ! J'vous hais ! Vous PUEZ ! Je hais votre peau noir ! Je hais la couleur noir ! Je hais les touches noires sur le piano ! Je hais les lèvres de Woopy Goldberg ! Je hais la nuque de Forest Witeker AH ! Et par dessus tout, je hais ce N* de Wesley Snipes ! DÉGAGE !!!!",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les cartes de type noires perdent 50 PV/ 50 ATQ et leurs effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Argent comptant",
+      "image": null
+    },
+    {
+      "id": "sm-le-nettoyeur",
+      "set": "spoof-movie",
+      "name": "Le nettoyeur",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 60,
+      "atk": 30,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "*Le nettoyeur !* Ah j'oubliais ! Et bonne journée *Il est fort !*",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Le nettoyeur connait son travail, il ne laisse pas de traces, si « Guns&Liquor » est sur le terrain il vole les EFFETS et STATS de la carte avant de la détruire; de plus si « Cendar » ou « Lock-Dog » sont sur le terrain ils perdent la MOITIE de leur STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-lock-dog-le-cauchemar-de-l-amerique",
+      "set": "spoof-movie",
+      "name": "Lock-Dog « le cauchemar de l'amérique »",
+      "aliases": [
+        "Lock-Dog"
+      ],
+      "rarity": "epic",
+      "category": "character",
+      "role": "commune",
+      "cost": 7,
+      "hp": 240,
+      "atk": 100,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Ca va être Hiroshima et Negrozaki !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "onPlay",
+          "text": "Quand vous jouez Lock-Dog, TOUTES les cartes sur le terrain subbissent -30 PV.",
+          "effects": [
+            {
+              "op": "damage",
+              "target": "all",
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "name": "T'es jamais aller à centrale ? Taille ? 1.87 poulette Sex ? Ouaiiis Negrooo",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "onDeath",
+          "text": "Lorsqu'il meurt, Lock-Dog inflige -30 PV à TOUTES les cartes présentes sur le terrain.",
+          "effects": [
+            {
+              "op": "damage",
+              "target": "all",
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "name": "Vas y grand mère bouge ton cul d'la avant que j'fume ta carcasse !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-moniteur-auto-ecole",
+      "set": "spoof-movie",
+      "name": "Moniteur auto-école",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Bonjour je suis votre instructeur, mettez votre ceinture, réglez votre rétroviseur et allons y.. Tournez à droite là .. Puis tournez à gauche.. Arrêtez vous là.. Attendez ici DÉMARRE CONNARD ALLER DÉPÊCHE TOI ROULE !!!!",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Au prochain tour toutes les cartes adverses couterons 2 PO de plus.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-pate-folle",
+      "set": "spoof-movie",
+      "name": "Pate Folle",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 1,
+      "hp": 30,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ouais c'est ca les gars ! Faites le transpirer ! Belle éxécution ca vaut bien un 8 !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si Pate Folle est présent au prochain tour et que vous possédez 8 PO ou + en banque vous gagnez le DOUBLE de PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Le docteur a dit que j'marcherai plus jamais T_T !!! *NoooOoon !! .. Lâche MOI BOUFON ! T'as jamais marché !* Ah ouais c'est vrai :D !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Attaque bélier, vous infligez vos dégâts aux PVJ à chaque attaque également.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sm-guns-liquor",
+      "set": "spoof-movie",
+      "name": "Guns&Liquor",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 2,
+      "hp": [
+        50,
+        60
+      ],
+      "atk": [
+        20,
+        20
+      ],
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*Eh eh ! Madame la bridé.. OH J'te Parle !* Vous aimez pas vous achetez pas !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre aclool est mauvais, au prochain tour l'adversaire avec le plus d'ATQ fera un lancé de dés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Soda 5$ ! Donne moi argent donne moi argent tout de suite ! Chemise !*",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Au prochain tour votre adversaire vous donnera 2 de ses PIÈCES.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Ze pleint sincèrement votre mère ...",
+      "image": null,
+      "bodies": 2
+    },
+    {
+      "id": "sm-le-pasteur",
+      "set": "spoof-movie",
+      "name": "Le pasteur",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Ce que le seigneur.. veut qu'vous fassiez.. que vous vous montrez générEuuUux envers son église OoH",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre plafond passe à 12 pièces pdt 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Comment s'fait il que le pasteur roule dans une belle voiture Han ! N'dites rien ! J'ai dis... n'Diiilites rieeen OoOh",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "onPlay",
+          "text": "Réduit 1 carte au silence pdt 1 tour.",
+          "effects": [
+            {
+              "op": "status",
+              "target": "chosen",
+              "status": "silence",
+              "turns": 1
+            }
+          ]
+        },
+        {
+          "name": "Fais passer la quête dans l'allée droite Dans l'allée droite je t'ai dis Négro !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Les 2 cartes à l'extrémité droite de la table s'affrontes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

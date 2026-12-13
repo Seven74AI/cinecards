@@ -1,0 +1,761 @@
+{
+  "id": "maman-j-ai-rate-l-avion",
+  "title": "Maman, j'ai raté l'avion",
+  "year": 1990,
+  "family": "Maman j'ai raté l'avion",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "ma-buzz-mccallister",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Buzz-McCallister",
+      "rarity": "epic",
+      "category": "character",
+      "role": "snitch",
+      "cost": 8,
+      "hp": 250,
+      "atk": 80,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*Buzz ?* T'as pas appris à frapper aux portes moucheron ?! Jamais je n'te laisserai dormir dans mon pieu, même si tu m'lêchais les pieds, c'est clair !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Buzz n'est pas content, TOUTES cartes adverses rentrants sur le terrain subîts -50 PV TANT que Buzz est sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ah ! C'est sûrement le père Marley...",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Le père Marley » est présent sur le terrain ou dans une main ou déjà mort, Buzz obtient le DOUBLE de ses stats.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-coffre-a-jouets-de-duncan",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Coffre à jouets de Duncan",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "soutien",
+      "cost": 10,
+      "hp": 2000,
+      "atk": 0,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Prends les colombes, il y en 1 pour toi et tu va offrir l'autre à quelqu'un de très spécial pour toi",
+          "power": {
+            "icon": "fist",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Il est impossible de sortir du coffre *. Mr.Duncan vous offre 2 colombes, vous placez 1 de vos cartes DANS le coffre : elle devient invulnérable aux dégâts jusqu'à ce que le coffre tombe à 0 PV / elle ne peut attaquer mais conserve ses effets. De plus vous liez cette carte à 1 autre qui peut se réfugier dans le coffre UNIQUEMENT pendant 2 tours. (1fois)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-fuller",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Fuller",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "*Fuller, arrête de boire autant de Pepsi !* Sinon tu va dormir dans la chambre avec Fuller « Oui avec moi :) »",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Fuller à grand soif et il a de plus en plus de mal à se retenir; s'il n'est pas tué au prochain tours il infligera -80 PV aux cartes adverses en leur urinant dessus.. (Tu parles d'une attaque)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-gus-polinski",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Gus-Polinski",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "commune",
+      "cost": 9,
+      "hp": 310,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Je suis le Roi de la Polka",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsque Gus rentre sur le terrain, les autres cartes lui montrent du respect et se mettent à danser. Gus gagne +20 PV / +20 ATQ par cartes adverses présentent lors de son entrée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Polka Polka Polka, la Glorieuse Polka, Amaochi Polka, la Polka des anges, Embrasse moi Polka, Polka Twist Nininin",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Gus déchaîne ses tubes qui ont le mieux marchés blessants TOUS les ennemis : -90 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-harry",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Harry a.k.a les casseurs Flowters",
+      "rarity": "common",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 3,
+      "hp": 90,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Regarde la lumière numéro 8.. Elle va s'éteindre .. Maintenant ! * Ohohoh ! * Et maintenant la 22 * AHaha ce soir on va nager dans l'pognon *",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si « Harry » et « Marvin » sont sur le terrain ils doubles leur stats.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Uniforme OPS",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lors de son arrivée , vous pouvez placer Harry sur le terrain adverse, ce qui inflige - 40 PV tant qu'il reste sur le terrain adverse. « Harry » ne peut retourner sur son terrain que s'il reçoit des dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-hotel-ding-ding-dong",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Hôtel Ding Ding Dong",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ne racontes pas ça tu t'bécotte partout avec tous l'monde ! Sliphy,Al,Léo,Kanye Moy avec sa jambe de bois,le Grec, Boule de flamme,Cliff ! *Nan ! C'est un autre !*",
+          "power": {
+            "icon": "star",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Vous échangez votre main avec celle de votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Aïe .. ma compo .. T_T",
+      "image": null
+    },
+    {
+      "id": "ma-jeff-mccallister",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Jeff-McCallister",
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 4,
+      "hp": 90,
+      "atk": 50,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "La ferme Linnie !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Linnie » McCallister\" se trouve dans quelque part elle passe dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Larguezzz les BOMBES !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous infligez -60 PV à 1 carte adverse de votre choix et -60 ATQ à 1 autre.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Kévin tu veux que j'te dise t'es vraiment très chiant",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si votre adversaire possède la carte « Kévin-McCallister » celle-ci perd ses effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-johny-le-mafieu",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Johny le mafieu",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 140,
+      "atk": 60,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "En attendant j'vais quand même te filer quelque chose Snakes, tu vas avoir droit a dix p'tites secondes, pour déplacer ton Gros Cul dégueulasse ! Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ahhaahhaha !",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "La prochaine fois que votre adversaire souhaite soigner/réanimer/augmenter une de ses cartes, vous l'en empêcher et prenez le contrôle de celle-ci.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Cette carte se joue face cachée.",
+      "image": null
+    },
+    {
+      "id": "ma-kate-mccallister",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Kate-McCallister",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "KEVIN !!!",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous vous rendez compte que vous avez encore oublié Kévin, si celui-ci est sur le terrain il agne : +150 ATQ / +150 PV. (ne fonctionne qu'avec « Kévin-McCallister »)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Kévin nous sommes 15 dans cette maison et tu es le seul à nous causer des problèmes",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Kévin se fait remonter les bretelles.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-kevin-fait-les-courses",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Kévin fait les courses",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "C'est pour les gosses !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "La caissière est suspicieuse et vous poses pas mal de questions. Votre adversaire vous montre sa main dans laquelle vous pouvez choisir jusqu'à 3 cartes pour les ÉCHANGER avec 3 autres de votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-kevin-mccallister",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Kévin-McCallister",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 8,
+      "hp": 230,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Je viverai tout seul ! Je viverai TOUT SEUL !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Fatigué de votre famille,vous craquez ! Vous pouvez brûler jusqu'à 4 cartes alliées et gagner : +80 ATQ / +80 PV pour CHAQUES cartes sorties. (quand vous le souhaitez)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "A-t-on commandé ma pizza au fromage ?",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous cherchez votre pizza, si « Buzz-McCallis- ter » est sur le terrain vous lui prenez son ATQ et « Roi-Koopa » perds ses effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-le-livreur-de-pizza",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Le livreur de pizza",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 4,
+      "hp": 130,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Et pour mon argent ? *quel pognon?* Bah y faut bien que vous payez votre pizza *Tu peux garder la monnaie ça m'dérange pas* Sale rapiat!.. *Eh ! Tu vas avoir droit à 10 p'tites sec pour déplacer ton gros cul dégueulasse Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ah AahAhah Aaah !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Cette carte gagne +20 ATQ pour chqes cartes avec UN ou PLUSIEURS effets sur le terrain, de plus si « Johny le mafieu » est mort : « Snakes » et « Le livreur de Pizza » voient leur stat DOUBLÉS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-le-repas",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Le repas",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Mais NoOoOon !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "C'est la panique à table, TOUTES vos cartes du monde de « Maman j'ai raté l'avion » gagnent : +150 PV / +100 ATQ. De plus si vous possédez « Fuller-McCallister » il perds -50 PV mais gagne +60 ATQ supplémentaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-linnie-mccallister",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Linnie-McCallister",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 60,
+      "atk": 20,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Eh j'espère que t'as pas emmené tes boites de jouets *La ferme Linnie!*",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Linnie ridiculise ses frères devant tous le monde, si « Jeff-McCallister » et « Kévin-McCallister » se trouvent sur le terrain leurs PV passent sont réduits de moitié.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu fais parti de c'quon appelle, les incompétents *La quoi ?!*",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Après son arrivée pendant 2tours, si des cartes adverses viennent à mourir elles vont dans voter main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-marley",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Marley a.k.a la pelle sanglante",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Ah! C'est sûrement le Père Marley *Marley qui c'est ?* Tu n'as jamais entendu parlé du tueur à la pelle sanglante ?",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Les rumeurs vont vites, quand vous attaquez avec « Marley » les enemies ne possèdent que la moitié de leur ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*En momies ?.....*",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous chargez « Marley » attaque avec sa pelle dés son arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-marvin",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Marvin a.k.a Les casseurs Flowters",
+      "rarity": "common",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 3,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Harry.. Surtout.. Ne bouuuuge pas ! *Marvin ? ..*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous volez au secours d'une carte alliée qui est en train de subir des dégâts. S'ils sont supp. à 80 ils sont renvoyez sur l'attaquant. (usage unique)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'était le bruit d'une caisse à outils.. qui descendait l'escalier..",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous et « Harry » en avez après Kévin, s'il est sur le terrain il vous infligent le DOUBLE de ses dégâts MAIS vous le privez de ses EFFETS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-mitch-murphy",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Mitch Murphy",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Salut j'mappelle Mitch Murphy j'habite juste en face",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "D'un air innocent vous vous rendez sur le terrain adverse et semez la pagaille, pendant 2 tours les cartes adverses se retrouvent à 0 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "A combien est c'qui roule ce car ? Et puis y'a combien de roues motrices ? C'est le levier d'ouverture pour la porte ça ?",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous vous renseignez sur l'ennemie et piocherez sa prochaine carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-oncle-franck",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Oncle Franck",
+      "rarity": "epic",
+      "category": "character",
+      "role": "snitch",
+      "cost": 6,
+      "hp": 250,
+      "atk": 20,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Bravo tu peux petre fier de toi SALE VAURIEN ! Eh les pizzas sont là ! Ah c'est mon frère qui paye c'est ca maison icî",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous traumatisez 1 carte adverse qui passe à : 200 PV / 100 ATQ. (ne fonctionne que sur les cartes ayant + de 200 PV)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Sors tout d'suite de là sale petit pervers avant que j'te flanque la barde du siècle ! Oh oOogguUu Gros culs !",
+          "power": {
+            "icon": "drop",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous volez les points d'ATQ d'1 carte adverse avant qu'elle ne quitte le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ma-snakes",
+      "set": "maman-j-ai-rate-l-avion",
+      "name": "Snakes",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "C'est moi Snakes j'tammène la cam Johny *dépose le sur le pas d'la porte et fou l'camp!* D'accord Johny mais commeent on fait pour mon pognon ? *quel pognon ?!* Joe a parlé de 20% cash !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Snakes ne sait pas qu'il va se faire buter, choisissez 1 carte sur le terrain elle gagne : +100 Pv / +150 ATQ pendant 2 tours avant d'être détruite au début du 3ème tour. De plus si « Johny le Mafieu » se trouve sur le terrain ou dans une main vous gagnez +3 PIÈCES au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

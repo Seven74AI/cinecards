@@ -1,0 +1,6 @@
+{
+  "notACard": ["rare"],
+  "cards": {
+    "cd-mr-jourdain": { "aliases": ["Mr.Jourdain"] }
+  }
+}

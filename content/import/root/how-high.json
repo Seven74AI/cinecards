@@ -1,0 +1,135 @@
+{
+  "folder": "How High",
+  "cards": [
+    {
+      "file": "Agent de vigilance Biglestein.jpg",
+      "name": "Agent de vigilance Biglestein",
+      "cost": 3,
+      "hp": 60,
+      "atk": 30,
+      "element": "eye",
+      "family": "Snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'vous préviens les amis faut pas jouer aux cons avec moi parce-que ici c'est mon secteur !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Biglestein est à la Rche de tous ce qui se fumes ! Pour chaques cartes ALLIÉS présentes sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaques cartes ADVERSES vous perdez : -30 PV / -30 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family is printed with a capital: 'Snitch'.",
+        "'Rche' is printed exactly like that (probably short for 'recherche'); confirmed after zooming."
+      ]
+    },
+    {
+      "file": "BUFU.jpg",
+      "name": "BUFU",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte ce joue face CACHEE",
+      "abilities": [
+        {
+          "name": "COURBE-SORT",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le premier sort que votre adversaire jouera sera à votre avantage."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Chope le.jpg",
+      "name": "Chope LE !",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Cette taffiole de Gémini Cricket avec son costar vert et son balais dans l'cul *Chope le !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous clashez sévèrement les cartes de votres adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV."
+        },
+        {
+          "name": "Avec sa coupe à la Colin Powell qui r'passe les troupes de l'armée en r'vu *Chope LE !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Même effet que ci-dessus mais pour l'ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Oh merde ma beuh.jpg",
+      "name": "Oh merde ma beuh !",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé , j'mappel Jamal",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous remplissez votre main (11 cartes max) moitié de votre deck moitié du deck adverse."
+        }
+      ],
+      "flavor": "Où il est ton groupe de merde j'le fou en l'air !",
+      "uncertain": [
+        "'(11 cartes max)': read as 11 after zooming; in this font the two '1' are plain vertical strokes, so it could in theory be read as 'll'."
+      ]
+    },
+    {
+      "file": "Proviseur adjoint Powell.jpg",
+      "name": "Proviseur adjoint Powell",
+      "cost": 5,
+      "hp": 140,
+      "atk": 50,
+      "element": "blue drop",
+      "family": "casse-couilles/snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bagare ! Alcoolisme ! Outrage ! Obscenité ! Bravo messieurs, vous avez gagnez 2 avertissements d'un coup",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaques aux cartes adjaceantes."
+        },
+        {
+          "name": "YAHAHAAAAAA !!! C'est un tapis du XVIIIeme siècle ! J'y tiens comme à la prunelle de mes yeux \"quoi ce vieux tapis là ?! J'connais une meuf elle les faits à 5$ !\"",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous ramenez 1 carte de votre cimetière pour moitié de son prix."
+        }
+      ],
+      "flavor": "Un cousin éloigné des proches parents de Powell",
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc (not one of the five standard icons).",
+        "In the second title, the quoted part (\"quoi ce vieux tapis là ?! J'connais une meuf elle les faits à 5$ !\") is bold but printed much smaller than the rest of the title; kept as part of the name."
+      ]
+    }
+  ]
+}

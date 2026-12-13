@@ -1,0 +1,159 @@
+{
+  "id": "edge-of-tomorrow",
+  "title": "Edge of Tomorrow",
+  "year": 2014,
+  "family": "Edge of Tomorrow",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "et-bleu-bite",
+      "set": "edge-of-tomorrow",
+      "name": "Bleu bite",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "LÈVE TON CUL BLEU BITE !!! BOUGE AVANT QUE J'TÉCLATE LA GUEULE AVEC MES RANGERS BLEU BITE !!! J'ESSAIS D'ÊTRE GENTIL AVEC TOI ALORS BOUGE BLEU BITE !!!",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Sayez l'instructeur est là, finit l'entrainement, les cartes de type « commune » DOUBLE leurs STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "et-escouade-j",
+      "set": "edge-of-tomorrow",
+      "name": "Escouade-J",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad",
+      "cost": 6,
+      "hp": 210,
+      "atk": 80,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Ce sont des soldats de votre envergures qui mèneront la charge demain, le haut du panier ! La crème de la crème :) .. la RAIE DE MON CUL !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "L'escouade J ne sûbit que la moitié des dégâts LORSQU'ELLE attaque.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Eh mon pote ! J'crois qu'y a un truc bizzare avec ton armure , ouais , y'a un cadavre dedans Ahahaha :)",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Baisse de 60 l'ATQ d'une carte adverse ayant 100 d'ATQ ou plus.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "et-sergent-maitre-pharel",
+      "set": "edge-of-tomorrow",
+      "name": "Sergent Maitre Pharel",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 100,
+      "atk": 60,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Sergent maitre Pharel.. *Vous êtes américain* Nan ! Je viens du Kentchuky Mais il y à de l'espoir pour vous, le creusé toride là où seul les vrais hommes sont forgés tous logés à la même enseigne *Pk ca s'appelle Silent Hill ?* Rien à cirer ! jamais d'mander ! Soldat est c'que vous venez de me couper la parole ?",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "La prochaine carte que votre adversaire jouera retournera dans sa main sans récupérer ses PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "et-soldat-cage-humain-bleu-bite",
+      "set": "edge-of-tomorrow",
+      "name": "Soldat Cage - humain bleu bite",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros",
+      "cost": 7,
+      "hp": 100,
+      "atk": 50,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "C'est l'escouade J c'est ca ? Vous vous vous appelez Pibble. euh ! Kimel ! Vous combattez les couilles à l'air , littéralement. Griff ! Ford ! Euh ... Y euh .. Y parle pas beaucoup .. Mais je sais que y'a un jeu d'cartes planqué là dessous * T'es une putain d'balance ! * « C'est pas des boutons d'manchettes d'officier en tous cas »",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "L'ATQ des cartes des 2 JOUEURS est réuni au milieu du terrain, lancez de dés : 1-3 l'ATQ est pour vous, 4-6 pour votre adversaire. (Les cartes présentes conservent leur ATQ)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

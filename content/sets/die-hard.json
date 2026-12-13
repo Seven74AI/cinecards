@@ -1,0 +1,1108 @@
+{
+  "id": "die-hard",
+  "title": "Die Hard",
+  "year": 1988,
+  "family": "Die Hard",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "dh-argyle",
+      "set": "die-hard",
+      "name": "Argyle",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "*Argyle ?* Vous êtes là ? Allo ? Bon vous avez mon numéro alors rappelez moi",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Choisissez 1 carte, elle sort du terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Y faut m'excuser j'ai donné congé à la cuisinière et js'vais pas que vous monteriez d'vant. A moins qu'il soit marié ? *Il est marié* D'ACCORD",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Argyle vous à trouvé quelques mignones oursonnes : +30 PV à TOUTES vos cartes / +50 PV au monde de « Die Hard ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-cassez-vous-bande-de-ripoux",
+      "set": "die-hard",
+      "name": "Cassez vous bande de ripoux",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "C'est bon lâche moi Putin d'ta Race ! *Sois poli tu veux* Eh y sont tous occupés ailleurs les keufs comment tu veux qu'y m'choppent ? Et pour braquer une banque aujourd'hui ce s'rai cool !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Le môme est vnr, vous pouvez choisir 1 carte; elle perds ses effets et se retrouve à 60 PV mais conserve son ATQ. SI celle-ci meurt pendant le tour, vous pouvez piocher 2 cartes au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-charlie",
+      "set": "die-hard",
+      "name": "Charlie",
+      "rarity": "epic",
+      "category": "character",
+      "role": "commune",
+      "cost": 8,
+      "hp": 350,
+      "atk": 0,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Sans audace, pas de gloire .. Aller ma belle, entrons dans la danse",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si « Charlie » n'est pas tué avant 3 tours, il gagne +40 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'est d'la super came, Attention ! BOOM *Charlie t'étais obligé d'le balancer comme ça ?*",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Charlie » n'est pas tué avant 6 tours, il fera sauter la bombe sur le terrainn, détruisant TOUTES les cartes présentes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-connie",
+      "set": "die-hard",
+      "name": "Connie",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 3,
+      "hp": 70,
+      "atk": 40,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Très flatée ! *Donne moi une aspirinne.. Donne m'en encore une..*",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Connie DOUBLE les stats du « Lieutenant-Mc-Clane » , « Walter-Cobb », « Lambert », « Charlie »; de plus elle peut rendre 80 PV à 1 carte lors de son arrivée et enlever les effets néfastses ( poison, sommeil, ..) d'une carte 1 seule fois.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-fort-knox",
+      "set": "die-hard",
+      "name": "Fort Knox",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "C'est ca l'or de votre Fort Know ?",
+          "power": {
+            "icon": "star",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Placez cette carte aux côtés de vos terrains, elle vous permet de prendre 1 PIÈCE supplémentaire par tour jusqu'à un maximum de 20 PIÈCES; la carte « Fort Knox » rejoint alors le cimetière.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Et le périmètre ?",
+      "image": null
+    },
+    {
+      "id": "dh-hans-gruber",
+      "set": "die-hard",
+      "name": "Hans-Grüber",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "stratège",
+      "cost": 9,
+      "hp": 350,
+      "atk": 0,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Tudu tuduuu.. Joli costume.. John Phillips, de Londres J'ai moi même 2 costumes de Phillips Il paraît qu'il habille également Harafat J'ai lû l'article dans le Phorbs",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Choisissez 2 cartes, vous copiez la somme des 2 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Joseph Yashinobu Takagi.. Née en 57 à Tokyo.. Diplômé Harvard ! Président du groupe Nakatomi..",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre adversaire vous montre les cartes qu'il pioche pour les 3 prochains tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-harlem-squad",
+      "set": "die-hard",
+      "name": "Harlem-Squad",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad",
+      "cost": 6,
+      "hp": 160,
+      "atk": 60,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Eh c'est quoi c'bouffon ?!* Oh merde .... *Eh Zeus , c'est ton pote ?* Est-c'qu'il a l'air d'être un pote à moi ?",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "T'es tombé dans le mauvais hood",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*J'ai une migraine j..* Putin mais tu va la fermer ! T'es en train d'faire une connerie monumentale « Vas y bousi le ! » Eh les meeecs !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsque le mob attaque, ils la rackettent : -10 PV / -20 ATQ en + de leurs dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-harry-ellis",
+      "set": "die-hard",
+      "name": "Harry-Ellis",
+      "rarity": "epic",
+      "category": "character",
+      "role": "snitch",
+      "cost": 8,
+      "hp": 220,
+      "atk": 100,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Aller fais lui voir ! C'est une Rolex.. Salut mon vieux * Ellis ? *",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Ellis est une petite fouine qui est prêt à tout pour arriver à ses fins et sauver sa peau. Il n'hésitera pas à laisser une de vos cartes sur le terrain mourir à sa place s'il doit subir des dégâts fatals.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "(Ne s'applique qu'1 fois / 3tours).",
+      "image": null
+    },
+    {
+      "id": "dh-inspecteur-walter-cobb",
+      "set": "die-hard",
+      "name": "Inspecteur Walter-Cobb",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 150,
+      "atk": 60,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Il ne parlait pas en notre nom à tous, McClane est une mouche à merde",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Walter tacle « John-McClane », s'il est sur le terrain Walter lui vole la moitié de ses PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Nan mais ca va pas v'zêtes malade ?!!",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Walter pète un cable contre Charlie, si celui-ci est sur le terrain il lui vole ses effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Vous pouvez dire à cette bande d'orang outan d'la mettre en veilleuse ?! *Un peu d'silence derrière*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous réduisez 1 carte au silence.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-jerry-le-camioneur",
+      "set": "die-hard",
+      "name": "Jerry le camioneur",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "On en est à 10km de long sous roche, 10x plus que le mont Kentky ! Et tu sais pas c'est quoi le plus important ? *Nan Jerry* Les valves ! Les vaalves !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Jerry vous montre le chemin, vous piochez 3 cartes. (même si vous êtes à 10 cartes)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Nan dans l'aqueduc pour ammener l'eau l'Aqueduc ! *l'Aqueduc ?*",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Jeery boost « Lieutnant-McClane » & « Le samaritain » : +80 ATQ / +100 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-john-au-nakatomi",
+      "set": "die-hard",
+      "name": "John au Nakatomi",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Viens m'voir à LosAngeles on f'ra Noël en famille on f'ra la fête",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Vous pouvez placer autant de carte sur le terrain que vous le souhaitez.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Maintenant je sais, s'quéprouve un lapin dans son terrier",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Votre adversaire est à l'étroi, ses cartes perdent la MOITIÉ de leur ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-j-suis-dans-votre-camp",
+      "set": "die-hard",
+      "name": "J'suis dans votre camp",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "J'suis dans votre camp... BANDE DE CONS !!!",
+          "power": {
+            "icon": "flame",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "OBLIGE TOUTES les cartes adverse à s'attaquer aux POINTS DE VIE de votre adversaire directement !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "C-4 dans ta face !",
+      "image": null
+    },
+    {
+      "id": "dh-karl",
+      "set": "die-hard",
+      "name": "Karl",
+      "rarity": "epic",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 8,
+      "hp": 310,
+      "atk": 100,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "C'est Einrich il est mort ! *Dites à Karl que son frère a été tué*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Le frère de Karl » se trouve dans un des cimetières, « Karl » DOUBLE son ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'AURAI SA PEAU ! *Tu l'aura ! Mais dabord récupérons les détonateurs !*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Karl rentre dans une colère noire... BERSERK (1/3 tours vous infligez le DOUBLE de vos dégâts).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Karl köm so faürt* Wiste scheisen *Quoi ?!* T'as entendu c'que jt'ai dis les VITRES !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si McClane est sur le terrain il perd -50 PV/tour jusqu'à ce qu'il meurt.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-la-cabine-telephonique",
+      "set": "die-hard",
+      "name": "La cabine téléphonique",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Tu essais de me dire qu'une grosse femme était au téléphone et qu'il t'as fallû 5 min pour la faire RACCROCHER Maintenant écoutes moi .. une grosse quantité d'explosif est placée sous la poubelle sur laquelle est assis le samaritain, si vous tentez de fuire elle explosera",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "« Y a énormément de gens ici on a pas l'intention de fuir ». Dans 2 tours TOUTES les cartes adverses subironts -200 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-lambert",
+      "set": "die-hard",
+      "name": "Lambert",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 110,
+      "atk": 70,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "*Lambert ! Vous savez où c'qu'on peux trouver McClane ?* En tous cas sûrement pas dans un monastère. *Trouvez où il se tère et ramené le moi !*",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lambert va chercher McClane, si celui-ci est sur le terrain il lui enlève sa gueule de bois. Ce qui lui done +50 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-le-frere-de-karl",
+      "set": "die-hard",
+      "name": "Le frère de Karl",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 150,
+      "atk": 70,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Links.. Recht.. Dann Links ! On viens d'renvoyer les pompiers, pas d'chance",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous pouvez trafiquer les informations des cartes adverses. Vous enlevez -80 PV OU ATQ à celle de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'risque rien avec toi ! *Ah ouais ? Et pk ca ?* Parce que t'es un flic et que les flics doivent obéirs au réglement",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Technicien de la Nakatomi Squad.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-le-samaritain",
+      "set": "die-hard",
+      "name": "Le samaritain",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 7,
+      "hp": 290,
+      "atk": 80,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "S'il est si bien huilé ton plan tu sais où tu peux t'le carrer",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Zeux provoque « Simon »,s'il est sur le terrain il perd 1 de ses effet + la moitié de ses PV/ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Zeus ?* ZEUS ! le père d'Appolon, qui a dit que la foudre s'abatte sur toi si tu m'cherche des poux dans la tête !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous vous déchaînez et pouvez attaquer 2 cibles en même temps tout les 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-les-neveux-de-zeus",
+      "set": "die-hard",
+      "name": "Les neveux de Zeus",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "*Respecter ! Quelles sont les pires racailles ?* Les racailles qui vendent de la drogue « et ceux qui ont des flingues » Surtout pas les blancs",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Se méfiant de tous le monde, les enfants propagent des rumeurs et cotroient : +20 ATQ à TOUTES vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Bon on fait un StripPoker, les 3 et les 9 sont libres",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Choisissez 1 carte adverse, elle ne peut plus faire d'action pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-lieutenant-mc-clane",
+      "set": "die-hard",
+      "name": "Lieutenant Mc-Clane",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 10,
+      "hp": 550,
+      "atk": 140,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Attention Attention Nils est mort, je répète Nils est mort enfoiré !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous SUPPRIMEZ 1 carte lors de votre arrivée. (hors carte LÉGENDAIRE)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Donne moi de l'aspirine plutôt .. R'mets encore 1 ..",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "McClane prends des stéroïdes, quand vous attaquez vos adversaires perdent -50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "YiiPiiKaYyAaYy !!",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "McClane pousse un cri de guerre : +50 ATQ / +70 PV à TOUTES vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-mr-takagi-va-partir",
+      "set": "die-hard",
+      "name": "Mr.Takagi va partir",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Je vais compter jusqu'à 3 et pas jusqu'à 4, donnez moi le CODE ! *Mais je n'lai pas je vous l'ai dis ! Il faudra que vous alliez à Tokyo pour le savoir moi je n'sais rien vous allez devoir me tuer* D'accord",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Choisissez 1 carte adverse, si elle meurt pendant ce tour elle emportera avec elle 1 autre carte de votre choix sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-nakatomi-plazza",
+      "set": "die-hard",
+      "name": "Nakatomi Plazza",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort-piège",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte peut se jouer face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "BIENVENU À LA FÊTE CAMARADE !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Lorsqu'une carte ALLIéE rentre sur le terrain : +100 PV / +50 ATQ. Lorsqu'une carte adverse rentre sur le terrain : -100 PV - 50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-sergent-al-powell",
+      "set": "die-hard",
+      "name": "Sergent Al Powell",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 7,
+      "hp": 260,
+      "atk": 90,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Vous allez vous coller une indigestion avec ca* Nan c'est pour ma femme *Haa* Elle est enceinte * Haaan* Vous m'enballez ca :)",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Powell à faim, il gagne +30 PV/tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Envoyez du renfort au Nakatomi-Plaza, y'mle faut tout d'suite pas demain !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous faites entrer la 1ère carte jouable de la pioche directement sur votre terrain; de plus il boost « John-McClaine » +50 ATQ / +50 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-simon-peter-gruber",
+      "set": "die-hard",
+      "name": "Simon-Peter-Gruber",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "stratège",
+      "cost": 9,
+      "hp": 380,
+      "atk": 90,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Le jaune.. Le blanc.. Et la coquille",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Simon calcul plusieurs coups à l'avance. Tous les 2 tours : Esquiver 1 attaque ou Attaquer 2 fois.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Chaque femme ayant 5 châtons 5 sacs châtons châtons dans chaques sacs, combien se rendons à Notre-Dâme ?",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Simon pose une énigme à une carte adverse BLÉSSÉE et vous permet de piocher 1 carte supplémentaire/tour jusqu'à ce que cette carte meurt.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-targo",
+      "set": "die-hard",
+      "name": "Targo",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 10,
+      "hp": 350,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "*Stop ! Targo ! Viens ! Viens voir ! On fais sauter le barrage !* Quoi ? *ON LE NOIE !!!*",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Targo est une machine à tuer, il peut attaquer 2x et se voie octroyer +30 ATQ après avoir subis des dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Tu disais ?* Il a dit « ne me tue pas ! » Je te vois partout aujourd'hui Monsieur le policier !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Tu veux me passer les menottes ?",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dh-theo",
+      "set": "die-hard",
+      "name": "Théo",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 130,
+      "atk": 80,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Qui passe à AC,AC à Magic qui repasse à AC tu m'suis là ? Et BOUM 2 points",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Choisissez 1 carte adverse elle est étourdie pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ce n'est pas pour mon charme personnel que vous m'avez emmené",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Théo est un hacker TOUS les 2 tours il peut choisir d'inverser l'ATQ/PV d'une carte de son choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Théo ? Théo ! QuOuiAaAaA ?!",
+      "image": null
+    },
+    {
+      "id": "dh-soldats-bilingues",
+      "set": "die-hard",
+      "name": "Soldats bilingues",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ce sont des soldats bilingues hyper entrainés *ouais ouais j'ai vu l'film* C'est un mercenaire freelance, il marche au contrat, le deuxième est un obscur colonel qui a servi dans l'allemagne de lEst, Peter Krieg Est ce que le nom de Gruber vous dit quelque chose ?",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Courbe-Sort.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

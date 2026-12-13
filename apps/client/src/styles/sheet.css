@@ -216,6 +216,21 @@
   border-color: #0a1a2e;
   color: #bfe3ff;
 }
+.p-leaf {
+  background: #1f6b2c;
+  border-color: #0d3a15;
+  color: #dcffd6;
+}
+.p-flame {
+  background: #d8431f;
+  border-color: #7a1d08;
+  color: #fff1c9;
+}
+.p-drop {
+  background: #2f8fd6;
+  border-color: #0e4a7a;
+  color: #eaf7ff;
+}
 .flavor {
   font-style: italic;
   margin: 10px 0 0;

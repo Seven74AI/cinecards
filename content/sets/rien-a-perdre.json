@@ -1,0 +1,309 @@
+{
+  "id": "rien-a-perdre",
+  "title": "Rien à perdre",
+  "year": 1997,
+  "family": "Rien à perdre",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "rp-charly",
+      "set": "rien-a-perdre",
+      "name": "Charly",
+      "rarity": "epic",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 7,
+      "hp": 220,
+      "atk": 80,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Aller regarde où tu marches, aller avance ma puce ! Fais attention jambes de cotons !",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Tant que Charly est sur le terrain vos adversaires subbisent -20 PV/actions.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "D'où tu es l'ami ? *de Londres* Moi aussi mylord ! *c'est vrai ? Aller montez je vous emmènes en Wroute! Ow c'est super!*",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Rig » et « Charly » forment un duo compétant, s'ils sont réunis leurs STATS sont doublés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-le-depaneur-fou",
+      "set": "rien-a-perdre",
+      "name": "Le dépaneur fou",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Salut E-Arl !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque vous arrivez sur le terrain, vous infligez -30 PV à TOUTES les cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "En-cUléééééééés !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le dépaneur fou n'en a plus rien à foutre, il vous fonce dessus armé de son canon scié, infligeant un max de dégâts sur son passage.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-gardien-de-nuit",
+      "set": "rien-a-perdre",
+      "name": "Gardien de nuit",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*I\"m a winner I'm a winner..*",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Le gardien bloque l'accés, au prochain tour la carte adverse ayant l'ATQ la plus élevée ne pourra attaquer.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Hey there Lonely Giiiiiirl.. Lonely Giiirl*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez charger.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-nick-beam",
+      "set": "rien-a-perdre",
+      "name": "Nick Beam",
+      "rarity": "epic",
+      "category": "character",
+      "role": "héros",
+      "cost": 6,
+      "hp": 220,
+      "atk": 100,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Y t'en faut toujours plus.. Tu m'as pris pour un con seulement Nick Beam il aime pas qu'on le prenne pour un con",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous avez la charge. 1/2 tours Nick inflige la moitié de ses dégâts aux cartes adjaceantes de sa cible.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Un pauvre con illétré qui s'est réveillé un beau jour et qui a réalisé qu'il n'était rien d'autre qu'une sinistre sombre et lamentable merde",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Humiliation TOTALE, tous les 2 tours, Nick attaques les POINTS DE VIE adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-rig",
+      "set": "rien-a-perdre",
+      "name": "Rig",
+      "rarity": "epic",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 8,
+      "hp": 200,
+      "atk": 80,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Eh c'est par ici qu'ça s'passe !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Provoque les adversaires sur le terrain les forcants à vous attaquer : +20 ATQ/adversaires provoqués.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Il est où ce porte feuille bien rempli ? Donne le moi, y m'faut s'putin d'porte feuille Caroline Donne le moi ma salope",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Rig fait chialer ses adversaires et les immobilisent pour 1 tour. Vous gagnez +20 PV / adversaires immobilisés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-terrens",
+      "set": "rien-a-perdre",
+      "name": "Terrens a.k.a T",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 4,
+      "hp": 140,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "On est venus s'mettre dans la MEEEEEEEEEEEEEERDE ! Ta tire tes clés ton fric et qu'sa saute ! T'as entendu c'que j'ai dis ?!",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous volez +20 PV / +10 ATQ à TOUTES les cartes adverses sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ca c'est un flingue alors c'est pas le moment de jouer au CON Blanche Neige ! Ehh Mac Keller moi causer à toi !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous êtes armé et pouvez Charger.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "rp-zippy",
+      "set": "rien-a-perdre",
+      "name": "Zippy",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 3,
+      "hp": 220,
+      "atk": 20,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "*On dirait des crottes, on dirait des p'tits tas d'merdes, on dirait que ton Zippy se promène en coulant un bronze partout où y passe*",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Zippy est le bonhomme biscuit de la marque HaydiHo, après chaques actions il sèmme des pépites pour ses alliés qui récupèrent +30 PV PAR cations de Zippy. Zippy peut attaquer 2x.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

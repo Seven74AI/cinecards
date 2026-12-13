@@ -1,0 +1,159 @@
+{
+  "id": "terrains",
+  "title": "Terrains",
+  "year": 0,
+  "family": "Terrains",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "te-terrain-desert",
+      "set": "terrains",
+      "name": "Terrain - Désert",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "La sècheresse à perte de vue",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shangai-Kid / Rien à perdre / The Postman , gagnent : + 20 ATQ / + 10 PV .",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "te-terrain-ville",
+      "set": "terrains",
+      "name": "Terrain - Ville",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Downtown",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain-Ville » confère à TOUTES vos cartes du monde de : VISITEURS / HAROLD&KUMAR / THE MASK / DIE HARD / MARIO BROS / PHONE GAME / HOW HIGH / SPOOF MOVIE : +30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "te-terrain-foret",
+      "set": "terrains",
+      "name": "Terrain - Fôret",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Ca sent l'sapin ...",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain-Fôret » confère à TOUTES vos cartes du monde de : WILLOW / LILE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "te-terrain-maison",
+      "set": "terrains",
+      "name": "Terrain - Maison",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Ca s'cache dans les placards",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN JAI RATÉ L'AVION / MAMAN J'AI RÉTRÉCIS LES GOSSES : +40 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "te-terrain-toon-ville",
+      "set": "terrains",
+      "name": "Terrain - Toon-Ville",
+      "rarity": "common",
+      "category": "terrain",
+      "role": "terrain",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "À nous les toons !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTERIX ET OBELIX / DBZ / LES LASCARS : +30 PV / + 10 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "id": "jumanji",
+  "title": "Jumanji",
+  "year": 1995,
+  "family": "Jumanji",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "ju-alan-parrish",
+      "set": "jumanji",
+      "name": "Alan Parrish",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros",
+      "cost": 5,
+      "hp": 130,
+      "atk": 60,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "La peur ?! Tu ne sais même ce que c'est qu'la peur",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Alan vient du « Jumanji », il est brave; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ju-caleb-5-a-m",
+      "set": "jumanji",
+      "name": "CALEB ! 5 a.m",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse dieu avoir pitié de lui !",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Votre adversaire perds 10 PVJ par cartes présentes dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le « Coffret Jumanji ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Je crois que Caleb à chaud =)",
+      "image": null
+    },
+    {
+      "id": "ju-coffret-jumanji",
+      "set": "jumanji",
+      "name": "Coffret Jumanji",
+      "rarity": "epic",
+      "category": "character",
+      "role": "soutien",
+      "cost": 11,
+      "hp": 900,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Un jeu maudit ...",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tours jusqu'à ce que le Jeu soit détruit OU qu'elle meurent.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Un 5 ou un 6 te délivrera ...",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "A chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Cette carte est insortable",
+      "image": null
+    },
+    {
+      "id": "ju-le-keuf-de-jumanji",
+      "set": "jumanji",
+      "name": "Le keuf de Jumanji",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "PRENDS LA ! J'te la laisse !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "La dernière carte adverse qui meurt vas dans votre main",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Un cousin éloigné de Powell ...",
+      "image": null
+    },
+    {
+      "id": "ju-les-barjos-singes",
+      "set": "jumanji",
+      "name": "Les barjos singes",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Ouh Ouh Ouuuuh !!! Arrête toi ! :)",
+          "power": {
+            "icon": "leaf",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribue de manière aléatoire, chaque joueur doit retrouver son nombre de carte initiale sur le terrain avant l'utilisation de cette carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Bordel de merde ....",
+      "image": null
+    },
+    {
+      "id": "ju-peter-judy",
+      "set": "jumanji",
+      "name": "Peter & Judy",
+      "rarity": "common",
+      "category": "character",
+      "role": "héros",
+      "cost": 3,
+      "hp": 0,
+      "atk": 0,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Laisse le c'est un trouillard, il a peur",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Pas d'trouillards ici, TOUTES les cartes du monde de « JUMANJI » gagnent : +50 PV / +40 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "TANTE NORA !!",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Boost TOUT les personnages féminins : +50 PV / +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "T'as entendu ?! *Tudum Tudum !*",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque vous jouez « Peter&Judy » la carte « coffret Jumanji » passe dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ju-peter-transforme",
+      "set": "jumanji",
+      "name": "Peter (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": null,
+      "hp": 10,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*POURQUOI T'AS LACHÉ LE JEU PETER ?!!!* Tricheur ! Sale tricheur ! Espèce de GROS TRICHEUR ! T_T ....",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez TRICHER pendant ce tour, excepté piocher + de 15 cartes dans le deck adverse, inventer ou rajouter des EFFETS à vos cartes, voler des cartes sur le terrain adverse, voler 4 cartes MAX dans la main adverse",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Petite enfoiré de tricheur ....",
+      "image": null
+    },
+    {
+      "id": "ju-van-pelt",
+      "set": "jumanji",
+      "name": "Van Pelt",
+      "rarity": "rare",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 6,
+      "hp": 160,
+      "atk": 70,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Huuuuurgh ....",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Van Pelt est un chasseur peu commun car il s'éjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu. Quand il meurt, sa dernière cible subît ses dégâts au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Il m'en faudrait 2 douzaines comme celles-ci *ils ont cessés de produire ce modèle depuis 1864* Fichtre !",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous venez de faire le plein de munition, si vous ciblez « Allan-Parrish » les dégâts sont doublés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ju-plante-affamee-du-jumanji",
+      "set": "jumanji",
+      "name": "Plante affamée du Jumanji",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 140,
+      "atk": 60,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Allan !!!! Elle a attrapé Peter !!!!",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "La plante à faim, elle mange ses cibles en 1 attaque si elles possèdent moins de 50 PV, de plus la plante grossi après chaque cible qu'elle a mangé lui donnat : +40 PV / +20 ATQ. De plus, vous tuez la carte « Peter » en 1 attaque.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "folder": "Cheri jai retreci les gosses",
+  "cards": [
+    {
+      "file": "Donald et Gloria.jpg",
+      "name": "Donald & Gloria",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Donald y'a un bonhomme en train d'voler !*   Mais oui Gloria !",
+          "icons": 1,
+          "subtitle": "Gloria est sous traitement ca va pas fort",
+          "text": null
+        },
+        {
+          "name": "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Rossel\" est sur le terrain  il dégage fissa !"
+        }
+      ],
+      "flavor": "De lamentable campeur..  Dis bonjour Gigi ! Vieux cleps !",
+      "uncertain": [
+        "PV is printed as '20+50'",
+        "ATQ is printed as '20' then '+' then '10' stacked under the swords (20 + 10)",
+        "The swords/ATQ sit next to the second ability's text"
+      ]
+    },
+    {
+      "file": "Ferme la.jpg",
+      "name": "Ferme là",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Oh toi ca va hein, retourne sur ta planète et ferme là !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Réduit une carte adverse au SILENCE. (annule ses effets)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(annule ses effets)' is an italic line right after the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Kwark.jpg",
+      "name": "Kwark",
+      "cost": 1,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "OUAF OUAF !!   *couché Kwark !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsque \"Kwark\" arrive sur le terrain TOUTES les cartes adverses sont étourdies pendant 1 tour."
+        }
+      ],
+      "flavor": "Vieux cleps ...",
+      "uncertain": []
+    },
+    {
+      "file": "La tondeuse.jpg",
+      "name": "La tondeuse",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Un tremblement d'teeeeeerre !* NON pire que ca! ... C'EST LA TONDEUSE !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Détruit TOUTES les cartes sur le terrain."
+        }
+      ],
+      "flavor": "*Kaboum*",
+      "uncertain": [
+        "Exact number of 'e' in 'teeeeeerre' (read as 6 e before 'rre')",
+        "'*Kaboum*' is an italic line directly under the rules text (not at the bottom of the box); put in flavor"
+      ]
+    },
+    {
+      "file": "Le Lazer.jpg",
+      "name": "Le lazer - équipement",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est le Lazer !  Emmy .. Nick ! ..",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Equipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaire au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meurt; le Lazer est détruit si son porteur meurt)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'- équipement' in the name bar is in smaller type",
+        "The last parenthesis '(Vous ne pouvez viser ... porteur meurt)' is printed in italic right after the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Le cookie.jpg",
+      "name": "Le cookie",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Nick c'est un de tes cookies !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Rends +80 PV à TOUTES vos cartes. (bléssées ou non)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(bléssées ou non)' is an italic line right after the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Les banstein.jpg",
+      "name": "Les banstein",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Monsieur Zalinski, nous sommes les Banstein   *ne marchez pas sur la pelouse ! Enlevez vous de là !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous pouvez négocier un échange de 1 carte avec votre adversaire.  S'il refuse, lancez de dés : 1/3 = lancez nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "PV is printed as '20+20'",
+        "ATQ is printed as '10' then '+' then '10' stacked under the swords (10 + 10)"
+      ]
+    },
+    {
+      "file": "Nicky extreme abeille.jpg",
+      "name": "Nicky extrême abeille",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'regrette mais non, d'abord le pognon après la balle",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Au prochain tour, votre adversaire vous donne la somme des pièces de la 1ère carte qu'il jouera."
+        },
+        {
+          "name": "J'ai revu tout le film de ma vie, c'était un tout p'tit film..  :)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Elles ont beau êtres faibles, les misérables cartes communes peuvent êtres efficaces en nombres, pour chacunes d'entres elles sur TOUT le terrain : +10 ATQ/PV."
+        }
+      ],
+      "flavor": "Des abeilles !!!  Nickyyyyyy !!",
+      "uncertain": [
+        "Exact number of 'y' in 'Nickyyyyyy' in the flavour line (read as 6)"
+      ]
+    },
+    {
+      "file": "Ross Thomson.jpg",
+      "name": "Ross Thomson",
+      "cost": 1,
+      "hp": 30,
+      "atk": 10,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j'tespionnais pas tu sais ! ..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous regardez la prochaine carte que pioche votre adversaire."
+        }
+      ],
+      "flavor": "Amnezia Hazy Buddha Cheezy Strawberry ++ Kush",
+      "uncertain": []
+    },
+    {
+      "file": "Rossel.jpg",
+      "name": "Rossel",
+      "cost": 2,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ce type est tombé sur la tête c'est pas possible ..",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous êtes troublé par votre adversaire, \"Rossel\" gagne +20 ATQ / +20 PV au prochain tour."
+        },
+        {
+          "name": "Zalinski mettez les pouces on est SAMEDI !  Aïe",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire."
+        }
+      ],
+      "flavor": "Tu sais y'a s'poisson qui tends les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*",
+      "uncertain": []
+    },
+    {
+      "file": "Zalinski.jpg",
+      "name": "Zalinski",
+      "cost": 6,
+      "hp": 110,
+      "atk": 50,
+      "element": "bolt",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Où est mon divan ? Mon divan de cogitation a disparu",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Zalinski cherche son divan, vous piochez 3 cartes."
+        },
+        {
+          "name": "C'est le Lazer...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si la carte \"Le Lazer\" se trouve dans un cimetière ou sur le terrai adverse il passe dans votre main."
+        },
+        {
+          "name": "\"Mr.Zalinski vous n'êtes pas Einstein\"",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous venez de vous faire rabaisser, vous bosstez TOUTES les cartes du monde de \"Chérie j'ai rétréci les gosses\" : STATS x2."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Famille box says 'commune' while border is blue and footer says 'Carte rare'"
+      ]
+    }
+  ]
+}

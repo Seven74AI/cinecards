@@ -1,0 +1,768 @@
+{
+  "id": "casper",
+  "title": "Casper",
+  "year": 1995,
+  "family": "Casper",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "cp-bill-case",
+      "set": "casper",
+      "name": "Bill-Case",
+      "rarity": "epic",
+      "category": "character",
+      "role": "snitch",
+      "cost": 7,
+      "hp": 150,
+      "atk": 20,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "*Est c'que c'est un vrai ?* AFFIRMATIF",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsque vous attaquez vous infligez -20 PV à TOUS les adversaires.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Négatoire ! Tas de lopettes libérales et pleunicheuses ! Ma bombe a un défaut de mécanisme",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Bill veut tout faire péter, lorsqu'il meurt TOUTES les cartes seront détruites.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-brok-squad",
+      "set": "casper",
+      "name": "Brok Squad",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad",
+      "cost": 6,
+      "hp": 140,
+      "atk": 90,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Eh r'gardez les mecs ! C'est Chris Carson le déjanté. *Y parait qu'il élève les araignées* « Oh ouais ? J'pari qu'il les manges ! »",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "On va t'emmener à la demeure Applegate givré, ouais avec les araignées !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Choisissez 1 carte, elle ne peut plus faire d'action pendant 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-carrigan",
+      "set": "casper",
+      "name": "Carrigan",
+      "rarity": "epic",
+      "category": "character",
+      "role": "boss",
+      "cost": 7,
+      "hp": 250,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Est ce que vous avez de la glace HagënDas ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournes dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-casper-1995-r-i-p",
+      "set": "casper",
+      "name": "Casper-1995 r.i.p",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros",
+      "cost": 5,
+      "hp": 160,
+      "atk": 80,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "mon tresor... ya aps de tresor calla boka casper.",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsque que Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "et ca je connais ca .teuf teuf",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous regardez la main de votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-chris-carson",
+      "set": "casper",
+      "name": "Chris Carson",
+      "rarity": "epic",
+      "category": "character",
+      "role": "héros",
+      "cost": 7,
+      "hp": 180,
+      "atk": 60,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "CASPER ! Pourquoi t'as fait ça ?! Naan! Il faut manger le petit déjeuner",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Chris est vnr et veut casser des gueules ! À chaques attaques, Chris gagne : +30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Les banshee ! Elles font pleins d'bruits et personnes ne peut les entendres, elles sont seules vous savez ... Il lui avait craché de la bile !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pour 1 tour",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-dibs",
+      "set": "casper",
+      "name": "Dibs",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Boucanier et PUtin d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez Le ! Mais retirez Le !*",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Votre adversaire vous donne sa carte la plus forte de sa main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-dr-james-harvey",
+      "set": "casper",
+      "name": "Dr.James-Harvey",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Votre..térapeuthe. T'façon vous pouvez faire ce que vous voulez c'est votre séance.",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Tant que le Dr.James-H est sur le terrain, les fantômes reviennent sur le terrain AVEC 100% de leurs effets/stats !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridges !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leur dégât contre les cartes de type « rare ». ( cadre bleu )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Papa de Kate : stats doublés pour « Harvey-Katlin »",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "flavor": "Plus d'chasse aux fantômes ...",
+      "image": null
+    },
+    {
+      "id": "cp-la-classe-de-kate",
+      "set": "casper",
+      "name": "La classe de Kate",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Et où habitez vous ? * Dans l'espace *",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Toute l'école est invitée à passer une soirée au manoir Whipstaff à côté du cimetière. Vous piochez une carte dans votre cimetière.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-la-demeure-applegate",
+      "set": "casper",
+      "name": "La demeure Applegate",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "soutien",
+      "cost": 11,
+      "hp": 600,
+      "atk": 0,
+      "abilities": [
+        {
+          "name": "Patrimoine de la ville de Dipstown , avant c'était l'ancienne mairie",
+          "power": {
+            "icon": "star",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Tant que la demeure Applegate est sur le terrain le passif de TOUT les fantômes devient permanent; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-la-gare-du-cortege",
+      "set": "casper",
+      "name": "La gare du cortège",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Où est c'que j'me trouve ? * C'est simple petit brouillard trop près d'moi ! * OuaaahwWw !!!",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Ramènes TOUT les fantômes des 2 cimetières sur votre terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-le-lazar",
+      "set": "casper",
+      "name": "Le Lazar",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "soutien",
+      "cost": 11,
+      "hp": 1000,
+      "atk": 0,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Le lazar ! Invention folle du père de Casper",
+          "power": {
+            "icon": "bolt",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Le Lazar vous permets de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. ( ne fonctionne pas avec les sorts )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-le-proviseur",
+      "set": "casper",
+      "name": "Le proviseur",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Ca sera noté sur ton BullEtiN ScolairE",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Le proviseur vous à attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-les-cleons-de-casper",
+      "set": "casper",
+      "name": "Les cleons de Casper",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 0,
+      "atk": 0,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Eh ! Ce sol était tellement sal qu'on aurait pu manger dessus ! * mais on as d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "La ferme tas d'bidoche !!",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Réduit 1 carte au silence définitivement.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Trio fantômatique",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLES leurs STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-l-uniforme-du-jour",
+      "set": "casper",
+      "name": "L'uniforme du jour",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "L'uniforme du jour est heu ... Le T-shirt X-FILES !!!",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Lancez de dés : 1-3 - DOUBLE dégâts contre les fantômes. 4-6 - DOUBLE l'ATQ des fantômes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-sheila-fistergraff",
+      "set": "casper",
+      "name": "Sheila Fistergraff",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 1,
+      "hp": 80,
+      "atk": 60,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "MILITANTS ?! Mais il sagit de notre patrimoine !! Quelle fripouille , quelle fouine ! Ecoute moi gaillard, tu n'as pas encore entendu parlé de Sheila Fistergraff !!!!!!!",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Sheila est vnr, Féminisme-Power : -100 ATQ à tout les Hommes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu va laisser cette ville tranquille pauvre type !",
+          "power": {
+            "icon": "drop",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chqe personnage Masculin sur le terrain adverse",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-tim-carson",
+      "set": "casper",
+      "name": "Tim-Carson",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 0,
+      "atk": 50,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "On est une famille, tu as raison Casper ! On s'aiment tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Si « Chris-Carson » ou « Casper » sont sur le terrain les PV - de Tim passe à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-carrigan-transformee",
+      "set": "casper",
+      "name": "Carrigan (transformée)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 420,
+      "atk": 140,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Fantôme : vous hantez le terrain et restez 5 tours de plus après votre mort avec la moitié de vos STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu veux dire mon trésor !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Oblige votre adversaire à payer 1 pièce par attaque.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Je n'ai pas d'oeuvre innachevée",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuies dans les mains de leur propriétaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Je suis absolument parfaite !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous pouvez attaquer pendant le tour adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cp-crapule",
+      "set": "casper",
+      "name": "Crapule",
+      "rarity": "epic",
+      "category": "character",
+      "role": "boss",
+      "cost": 8,
+      "hp": 280,
+      "atk": 100,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Quoi ?! Tu as dis quil en manquait 1 ?! DÉGAGE !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsque vous jouez « Crapule » vous pouvez jouer 1 carte gratuitement.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "C'est moi qui commande ICI et PERSONNE n'échappe a l'entrainement !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous choissiez 1 carte au hasard dans la main de votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Leur coller une batterie d'cuisine à leur cul d'granite !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Prends posséssion de TOUS les fantômes et RAMENES ceux morts. (les places sur le terrain)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

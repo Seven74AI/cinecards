@@ -1,0 +1,256 @@
+{
+  "folder": "H",
+  "cards": [
+    {
+      "file": "Aime Cesair.jpg",
+      "name": "Aimé Césair.v1",
+      "cost": 4,
+      "hp": 100,
+      "atk": 60,
+      "element": "fist",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu es en mon pouvoir.. Wow !! J'ai le Fluiiiide ... Han !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous hypnotisez la carte de votre choix pendant 1 tour. ( usage unique )"
+        },
+        {
+          "name": "Read my slips , i'm gonna living room your boys in the hood",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Aimé est sur le point de larguer toutes les femmes du terrain adverse : -80 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The name ends with a small-size suffix '.v1' after 'Aimé Césair'.",
+        "'( usage unique )' is printed in small italics at the end of the first rules text; kept inside the text."
+      ]
+    },
+    {
+      "file": "Jamel 1.jpg",
+      "name": "Jamel.1",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Y'a écrit quoi là ? *Salle d'attente* ET BAH VOILA ! Y'A PAS ECRIT SALLE OU TU GUEULE TA RACE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Empêche pendant 2 tours une carte adverse ayant 90 PV ou moins de faire d'actions."
+        },
+        {
+          "name": "Alors dégage maintenant monsieur l'malade !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Expulse 1 carte adverse ayant 40 PV ou moins."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "L'agent strauss.jpg",
+      "name": "L'agent Strauss",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "équipement",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On m'demande souvent combien font 6x7 , FACILE avec mon Agent Strauss ! 42 !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Déjà si le porteur est de famille \"casse-couilles\" il voit ses stats TRIPLÉS."
+        },
+        {
+          "name": "L'Agent Strauss , Huh ! Pour les grands... et les petits !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez inverser les PV/ATQ du porteur OU lui donner : +50 ATQ / +90 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le parrain.jpg",
+      "name": "Le parrain",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "T'es pas comme ce p'tit prétencieux.. Il a fait du mal a ma fille.. Y voulait la quitter ! Alors moi j'ai PAS AIMÉ ! T'inquiètes pas fils, t'es pas pianniste C'est l'humour ca ! T'es un marrant toi C'est bien j'aime bien, il a arrêté l'piano depuis Mais... on jettes on jettes ;)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous ne pouvez pas attaquer les personnages féminins MAIS vous doublez vos dégâts sur les cartes de type flics."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le repondeur de JF.jpg",
+      "name": "Le répondeur de JF",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bonzour.. Vous zêtes bien cé Zean-François.. Je suis abesent pou le moment cependant vous pouvez me zoindre au 06 44 44 42 ..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous infligez -70 PV à 1 carte de votre choix OU aux PV JOUEUR."
+        }
+      ],
+      "flavor": "Ca sent un peu comme chez ta mère * NAAN J'ARRÊTE PAS !*",
+      "uncertain": []
+    },
+    {
+      "file": "Professeur Strauss 1.jpg",
+      "name": "Professeur Strauss.1",
+      "cost": 3,
+      "hp": 60,
+      "atk": 20,
+      "element": "star",
+      "family": "stratège",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "2 hommes dans le plus simple appareil .. Alors comme ça Sabri vous êtes de la jaquette ? =)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "TOUTES les cartes adverses de types communes passes sur votre table."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Professeur Strauss 3.png",
+      "name": "Professeur Strauss.3",
+      "cost": 1,
+      "hp": 20,
+      "atk": 10,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu m'connais pas ! J'suis caillra moi j'vais t'foncer ! T'es qui toi ?! Attention j'vais t'niquer hein ! Je suis inattaquable ! Il a acheté le Napoléon sur la neige Bel éhpèbe aux yeux de braises",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous piochez 1 carte."
+        }
+      ],
+      "flavor": "Alors comme ca Sabri vous êtes de la jaquette :) ?",
+      "uncertain": []
+    },
+    {
+      "file": "Sabri.jpg",
+      "name": "Sabri",
+      "cost": 1,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "GneuH ! Mon seigneur..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Déstabilise 1 carte adverse par un faible postillon, elle perd -50 PV."
+        },
+        {
+          "name": "1 louis d'or ou 2 ..",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sabri casse les couilles et vient gratter pour quelques pièces, votre adversaire n'auras que 5 pièces au prochain tour; de plus Sabri vole +30 ATQ / +30 PV à 1 carte de type COMMUNE."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Tonio.jpg",
+      "name": "Tonio r.i.p",
+      "cost": 2,
+      "hp": 50,
+      "atk": 40,
+      "element": "fist",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'suis chauffeur je promène le patron *il est où ton car ?* Non mais tu t'rapproche *J'me rapr.* Mais t'arrête de m'embrouiller toi ! T'arrête de m'embrouiller ! J'tai mis sous la protection tu m'as pas ramené 1 client tu m'prends vraiment trop pour un cave toi ! *Pas un une cave* Mais t'es vraiment trop con toi !",
+          "icons": 2,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Tonio y joue au steak au fond d'ma piscine !!!",
+      "uncertain": [
+        "The name is 'Tonio' followed by a smaller-size 'r.i.p'.",
+        "'vraiment' is printed hyphenated over a line break ('vrai-' / 'ment'); joined without the hyphen.",
+        "The card has a title only and no rules text."
+      ]
+    },
+    {
+      "file": "professeur Strauss 2.jpg",
+      "name": "Professeur Strauss.2",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tous n'aurons pas votre regard .. de Braise Sabri ! ... Oh.. Oh le bel éphèbe !! :o",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte de type masculin ayant 90 PV ou moins sur la table adverse, elle passe sur votre table."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

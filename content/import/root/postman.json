@@ -1,0 +1,444 @@
+{
+  "folder": "Postman",
+  "cards": [
+    {
+      "file": "Aby.jpg",
+      "name": "Aby",
+      "cost": 5,
+      "hp": 140,
+      "atk": 90,
+      "element": "blue drop",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Aby ! La maison brûle ! * Oui c'est moi qu'est mis le feu",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous brulez 1 terrain adverse."
+        },
+        {
+          "name": "Femme forte",
+          "icons": 1,
+          "subtitle": null,
+          "text": "A l'aide de son M4, Aby vise abilement 2 adversaires, s'ils sont du \"8\" les dégâts sont doublés."
+        },
+        {
+          "name": "Amour pour le Postman",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lors de son arrivée, Aby SOIGNE toutes vos cartes de 40 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Bill le mulet.jpg",
+      "name": "Bill a.k.a le mulet",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Il n'y aura ni fuite ni cachette ! Nous nous battrons comme si notre dernier repas en dépendait Bill",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si \"Postman\" est sur le terrain ou dans un cimetière, Bill vois ses STATS triplés *SUPERMULET-2*"
+        },
+        {
+          "name": "Non ! Putin d'merde Bill ! C'est affreux, t'as des dents affreuses",
+          "icons": 1,
+          "subtitle": null,
+          "text": "L'hygiène bucale du pauvre Bill laisse a désirer Les Olnistes ne laisserons pas passer une telle chiotte. Bill gagne dégâts x2 face aux \"8\"."
+        }
+      ],
+      "flavor": "Mmmh.. Le bon repas chaud",
+      "uncertain": [
+        "The word read as \"Olnistes\" could be \"OInistes\" (capital I vs lower-case l indistinguishable in this font).",
+        "\"*SUPERMULET-2*\" is italic, on its own line at the end of the first rules text.",
+        "In the name bar, \"Bill\" is in large type and \"a.k.a le mulet\" in smaller type."
+      ]
+    },
+    {
+      "file": "Colonel Guetti.jpg",
+      "name": "Colonel Guetti",
+      "cost": 5,
+      "hp": 170,
+      "atk": 80,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Tu vois l'Colonel Guetti qui suit le général comme son ombre ? Il est le dernier homme à avoir défié notre chef Mais il ne l'a pas tué, d'abord il lui a coupé la langue, ensuite il lui a coupé les couilles ! Et depuis le vieux Guetti passe son temps à le suivre comme un chien ROMPÉ !*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Si \"Le Général-Bethléem\" est sur le terrain, Colonel-Guetti gagne +50 ATQ et perd -50 PV. De plus, si \"The Postman\" est sur le terrain, C.Guetti peut attaquer 2x."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Courrier 18.jpg",
+      "name": "Courrier 18",
+      "cost": 2,
+      "hp": 60,
+      "atk": 50,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Bon ca suffit! Nous on veut pas d'emmerdes* Moi non plus Monsieur",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le courrier 18 peut attaquer pendant 3 tours SANS subir de dégâts en retour."
+        },
+        {
+          "name": "C'que Ford a fait été mal ! Vous voulez danser =D ? *veeeeent*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le courrier 18 a le seum, si \"Ford-Lincoln-Mercury\" et \"Postman\" sont sur le terrain ils sont étourdis pendant 2 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"Ford-Lincoln-Mercury\" is split by a line-break hyphen (\"Mer-\" / \"cury\"); joined here."
+      ]
+    },
+    {
+      "file": "Cuisto du 8.jpg",
+      "name": "Cuisto du 8",
+      "cost": 2,
+      "hp": 40,
+      "atk": 30,
+      "element": "leaf",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Pourquoi tu dis pas a Shakespear quelle viande c'est ? * Du mmulet * Le rejeton stérile d'un ch'val et d'un âne , Nan mais t'imagine Ca ?! Y'a pas d'palce dans ce nouveau monde pour un batard comme ca !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Fait disparaitre \"Bill\" du terrain, enlève la moitié des stats de \"Postman\", BOOST tout les cartes du \"8\" : +50 ATQ/+50 PV."
+        }
+      ],
+      "flavor": "Méfiez vous des odeurs Niv.2",
+      "uncertain": []
+    },
+    {
+      "file": "Ford Lincoln Mercury.jpg",
+      "name": "Ford-Lincoln-Mercury",
+      "cost": 6,
+      "hp": 140,
+      "atk": 60,
+      "element": "bolt",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mon nom de bptême c'est Jhon-Stevens, mais j'lai changé car j'aimerai conduire des voitures",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le jeune Ford veut mnt sitribuer le courrier, il devra échapper aux Olnistes. Choisissez 1 carte vous pouvez copier son ATQ ou PV / ou les donner à 1 de vos cartes alliés."
+        },
+        {
+          "name": "Je suis l'facteur, je n'me sauve devant personne ! *Des Olnistes Jhonny ne te montre pas !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Ford veut en découdre avec Béthléem, mais le Sherif Briscot l'en empêche."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The word read as \"Olnistes\" could be \"OInistes\" (capital I vs lower-case l indistinguishable in this font)."
+      ]
+    },
+    {
+      "file": "General Bethleem.jpg",
+      "name": "Général-Bethléem",
+      "cost": 10,
+      "hp": 400,
+      "atk": 130,
+      "element": "fist",
+      "family": "stratège",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Anibal at Portas .. Anibal est à nos portes ! Acceptable ! *général ?* j'ai dis acceptable capitaine ! Je veux des races pures ..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le général inflige des dégâts à TOUS ses ennemis à chacunes de ses attaques."
+        },
+        {
+          "name": "Et tu sais c'qui nous rendaient grands ? Les \"je peux\" Et vous aviez le temps pour une pièce ? Je recrute !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsque le général passe sous les 130 PV il peut attaquer x2 fois."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le gars sur.jpg",
+      "name": "Le gars sûr",
+      "cost": 6,
+      "hp": 170,
+      "atk": 40,
+      "element": "fist",
+      "family": "soutien",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Le général l'a pas vu, mais j'suis sûr que t'as un peu d'sang nêgre*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pour chaque dégâts subit, cette carte restaure +20 PV à TOUTES vos cartes."
+        },
+        {
+          "name": "Dis les encore *que j'dise quoi ?* les mots que tu as dis en ville sur les vents qui souffles et tout le reste, dis les encore !",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Mais soufflez vents, venez nauffrages ! Que nous puissions mourrir sous le harnais du combattant !",
+      "uncertain": [
+        "The second ability has no regular-weight rules text: its title is followed only by 3 italic lines at the bottom of the box, recorded here as flavor (could instead be meant as that ability's subtitle/text)."
+      ]
+    },
+    {
+      "file": "Le traitre.jpg",
+      "name": "Le traitre",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "eye",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mon armée ? .. Mon armée .. J'adore comme ça sonne ! J'lai attrapé ! ... X_X",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsqu'il meurt \"Le traitre\" donne l'alerte et vous permet de vous emparer de la carte ayant éliminé celle_ci."
+        },
+        {
+          "name": "Je mourrais plutôt que d'être encore le dernier ! *c'est justement c'quils espèrent* LA FERME TOI AU MOINS TU MANGE !",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Vous mangez Bill aka Le Mullet sans verser 1 larme ...",
+      "uncertain": [
+        "The second ability has no regular-weight rules text: its title is followed only by one small italic line at the bottom of the box, recorded here as flavor (could instead be meant as that ability's text)."
+      ]
+    },
+    {
+      "file": "Le vieux postier.jpg",
+      "name": "Le vieux postier",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Vous savez monter à cheval ?* Non et j'marche pas très bien non plus *Pk vous êtes là alors ?* Je sais des choses",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le vieux à du vécu et connait les points faibles de ses ennemies ce qui lui permet 1/2 d'infliger le DOUBLE de ses dégâts."
+        },
+        {
+          "name": "Une taff ? *Non merci et surtout montrez pas ça aux gosses!*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez 1 carte adverse : -50 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lieutenant du 8.jpg",
+      "name": "Lieutnant du 8",
+      "cost": 6,
+      "hp": 140,
+      "atk": 70,
+      "element": "fist",
+      "family": "snitch",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vous pouvez r'garder un film ou dormir; Mais demain vous courerez en uniforme avec le packetage, 20 miles !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos adversaires sont affaiblis par le packetage, au prochain tour : -30 ATQ."
+        },
+        {
+          "name": "J'tai touché hein , tu saigne ! Tu rêves d'aller à Saint-Rose ?! J'vais t'envoyer à Saint-Rose",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Shakespeeeeeeaaaaaare ! ... Shakespeeaare !",
+      "uncertain": [
+        "The second ability has no regular-weight rules text: its title is followed only by one italic line at the bottom of the box, recorded here as flavor.",
+        "Exact count of repeated e/a letters in \"Shakespeeeeeeaaaaaare\" is not certain."
+      ]
+    },
+    {
+      "file": "Mardi...Mardi soir.jpg",
+      "name": "Sort - Mardi...Mardi soir",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le jour du seigneur à Jéopardy, on va r'garder ça !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUS le monde regarde le programme avec anthousiasme. Personnes ne peut attaquer pendant 2 tours."
+        },
+        {
+          "name": "Les grains à travers le sablier sécoulent les jours de notre vie",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le temps est compté pour TOUS le monde. Dans 4 tours, TOUTES les cartes sur le terrain subironts -40 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Shakespear.jpg",
+      "name": "Shakespear a.k.a The Postman",
+      "cost": 9,
+      "hp": 320,
+      "atk": 100,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vous n'êtes même pas général, vous n'êtes même pas un bon peintre",
+          "icons": 1,
+          "subtitle": null,
+          "text": "\"Général-Béthleem\" se fait rabaisser comme un caca, il perd ses effets et 50% de ses stats."
+        },
+        {
+          "name": "J'invoque la loi 7 des lois du 8 ! Tout hommes peut provoquer le chef en duel Je prends la tête du clan !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes IMMUNISÉ contre les effets."
+        },
+        {
+          "name": "Mr Postman, Mr Postman Look and See ! Give the fairy letter a letter for me Mr ... Ouiii ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancé de dés pour CHAQUE dégâts subits (ATQ)."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the name bar, \"Shakespear\" is in large type and \"a.k.a The Postman\" in smaller type."
+      ]
+    },
+    {
+      "file": "Sheriff brisco.jpg",
+      "name": "Sheriff Brisco",
+      "cost": 5,
+      "hp": 120,
+      "atk": 70,
+      "element": "red flame",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vous allez nous coûter quelque bol de soupe et quelque coeur brisé mais je vaillerai à ce que ca n'aille pas plus loin",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le Sheriff est vénère et en à marre des scouateurs dans le village, armé de son pompe il peut cibler 2 cibles en même temps."
+        },
+        {
+          "name": "J'ai dis 1 ! *Une..* Jamais entendu parler de lui 2 ! 3... *Iren Marsh !*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Bingo ! tu rentres ! Lancer de dés : 1/3 : piochez le nombre de carte - 4/6 : NADA."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Terebenthine.jpg",
+      "name": "Térébenthine",
+      "cost": 10,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Mieux que d'la térébenthine Bill, mais l'goût est l'même =S Alors ? Tu tdécides ?!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Rends +50 PV à TOUTES vos cartes."
+        },
+        {
+          "name": "C'est c'qui m'plait chez mon bidet C'est l'meilleur !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Réssuscite vos 3 dernières cartes détruites ou enlevées du terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Icons are laid out in two columns here: 2 side by side next to ability 1, and a 2x2 block of 4 next to ability 2."
+      ]
+    }
+  ]
+}

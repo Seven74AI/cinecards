@@ -1,0 +1,270 @@
+{
+  "id": "les-princes-de-la-ville",
+  "title": "Les Princes de la ville",
+  "year": 1993,
+  "family": "Les Princes de la ville",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "pv-argent-des-paris-de-la-onda",
+      "set": "les-princes-de-la-ville",
+      "name": "Argent des paris de la Onda",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Cheffe j'ai un panier tout frais cueilli, le jardin donne biiiiien :) Aïe c'est comme noel ombre ! Un beau paquet",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Pendant les 3 prochains tours vous recevrez 1 PO pour chaques cartes que vous piocherez.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Faut mettre 40% des recettes de côté",
+      "image": null
+    },
+    {
+      "id": "pv-cotelette-pourrie",
+      "set": "les-princes-de-la-ville",
+      "name": "Cotelette pourrie",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "piège",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte ce joue face cahée et est jouable à nimporte quel moment de la prtie ( usage unique ).",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Chari pas ya que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "La cantine de St-Quentin est tellement mauvaise que le plateau se colle sur la carte adverse la plus FORTE de la table : - 40 PV/t pendant 5 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Pédale de merde d'enfoiré !",
+      "image": null
+    },
+    {
+      "id": "pv-directeur-adjoint",
+      "set": "les-princes-de-la-ville",
+      "name": "Directeur adjoint",
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 6,
+      "hp": 110,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "PROVOCATION",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "* Nom de dieu y'en a qui veulent jouer sergent vous allez me fouiller la cui- sine à fond ! Je veux les noms ! Les matricules ! Et les fiches de tous le monde !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vos piochez 1 carte dans votre pioche et 1 carte dans la pioche adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Tu es Onda il est BGA !",
+      "image": null
+    },
+    {
+      "id": "pv-jeronimo",
+      "set": "les-princes-de-la-ville",
+      "name": "Jeronimo",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 130,
+      "atk": 70,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "CHARGE",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Toi tu veux retourner cirer les pompes ?! * La Onda cire pas les pompes sale * con ! *",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous augmentez VOS CARTES : +20 ATQ / +10 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Retourne auprès de ton fils.",
+      "image": null
+    },
+    {
+      "id": "pv-keuf-du-bario",
+      "set": "les-princes-de-la-ville",
+      "name": "Keuf du bario",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Otez vos lunettes svp .. Vous avez des entécédants ? * Un peu qu'il a des antécédants 17 KO ! On l'appelle le coq noir El Gaillo Negro ! 10 ans chez les gants d'or junior *",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Corruption ... Votre plafond Max passe à 12 PO , votre adversaire reste lui à 11 PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Bien cet uppercut :) !",
+      "image": null
+    },
+    {
+      "id": "pv-le-vendeur-de-clope",
+      "set": "les-princes-de-la-ville",
+      "name": "Le vendeur de clope",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Tu veux acheter des cigarettes ? mblark",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Cigarettes d'espagne pas chere bonen qualité, aller 8euros : votre prochaine carte coûtera 2PO en MOINS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pv-rony",
+      "set": "les-princes-de-la-ville",
+      "name": "Rony",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 2,
+      "hp": 40,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ca à l'air vrai nan ? vrai ! « Oye nako, tu veux alpaguer un r'fourgueur ? » Oye pendero tu m'rappelle j'déjeune",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous piochez 1 carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "C'est un van écolo line vu ? avec 20 kilos d'coc dedans ! Tu passera à la télé l'soir..",
+      "image": null
+    }
+  ]
+}

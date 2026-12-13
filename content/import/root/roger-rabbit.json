@@ -1,0 +1,393 @@
+{
+  "folder": "Qui veut la peau de roger rabbit",
+  "cards": [
+    {
+      "file": "Angelo.jpg",
+      "name": "Angelo",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "Sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Écoutes moi gros plein d'viande! Je n'travaille pas pour les Toons ! Pigé",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Choisissez une carte adverse sur le terrain, elle passe de votre côté."
+        },
+        {
+          "name": "*Mmmffhh.. C'est quoi son problème ?!*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Angelo se pose des questions. La bouche pleine d'oeufs il postillone sur TOUTES les cartes du monde de \"Roger-Rabbit\" leurs infligeant -20 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family is printed with a capital: \"Sort\"."
+      ]
+    },
+    {
+      "file": "Baby Erman.jpg",
+      "name": "Sort - Baby-Erman",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'te paierai",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Grâce aux relations de Baby-Erman vous pouvez ajouter une nouvelle carte de 70 PV max sur le terrain."
+        },
+        {
+          "name": "Mon cigare .... OuUiiIiiInnNNnnNn !!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Ca chiale sec, cete raclure de Baby fait des caprices de chiottar. Vous pouvez sortir du terrain une carte ayant 70 PV ou moins."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Between the two abilities, a small bold italic \"OU CHOISISSEZ\" with a red arrow pointing up and one pointing down (choose one of the two abilities); not stored in any field.",
+        "Exact upper/lower case of the letters in \"OuUiiIiiInnNNnnNn\" is not certain (i, I and l look alike)."
+      ]
+    },
+    {
+      "file": "Benny.jpg",
+      "name": "Benny a.k.a vieux taco",
+      "cost": 5,
+      "hp": 200,
+      "atk": null,
+      "element": "bolt",
+      "family": "toon",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Benny c'est toi ?* Sors moi d'là roger !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire paye la caution de Benny, il vous donne 1 PO pour ce tour."
+        },
+        {
+          "name": "Drive By !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous pouvez placer 1 de vos carte dans Benny le taxi, tant que votre carte est avec Benny elle peut attaquer et gagne +50 ATQ, de plus elle profite des 200 PV de Benny. Lorsque Benny meurt, votre carte passager meurt avec lui. Accident X_X ..."
+        }
+      ],
+      "flavor": "P'tit Tech-9 avec Kwark :') On as un 10-45 taxi en fuite",
+      "uncertain": [
+        "ATQ: crossed swords are printed with \"-\" under them (no attack value).",
+        "In the name bar, \"a.k.a vieux taco\" is printed smaller than \"Benny\"."
+      ]
+    },
+    {
+      "file": "Bois se verre.jpg",
+      "name": "Bois se verre",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je ne veux pas d'se verre *Il ne veut pas de se verre* Tu veux ! Je veux pas ! Tu veux ! JE veux pas ! Tu veux pas ! JE veux ! Tu veux pas ! Je veux ! Donne écoutes ! Quand je dis je veux , ca veut dire je veux !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Vous forcez la carte adverse avec le plus d'ATQ à infliger ses dégâts aux POINTS DE VIES de votre adversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Droopy.jpg",
+      "name": "Droopy",
+      "cost": 2,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "toons",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tention à la marche.. Mons'ch'ieur Bonne journée.. Mons'ch'ieur",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsque \"Droopy\" arrive sur le terain, toutes les cartes adverses sont étourdies pour les 2 prochains tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Eddie Vaillant.jpg",
+      "name": "Eddie Vaillant",
+      "cost": 7,
+      "hp": 270,
+      "atk": 110,
+      "element": "fist",
+      "family": "héros",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vous avez cherché à Walla Walla ? Couca Mounga ? Il parait que Cocomo est très chouette à cette pèriode de l'année",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Résussite 1 cartes de votre cimetière et jusqu'à 5 de type TOON."
+        },
+        {
+          "name": "Eh mon vieux est c'que j'ai l'air d'un sténographe ?!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Boost TOUS les TOONS : +70 PV / +50 ATQ."
+        },
+        {
+          "name": "50$.. Et où est le reste ?! *Quand jaurai finis mon boulot d'filature",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Tant que cette carte reste sur le terrain vous volez -20 POINT DE VIE / tour au JOUEUR ADVERSE."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The accent in \"pèriode\" (first ability title) looks like a grave accent; could be \"période\"."
+      ]
+    },
+    {
+      "file": "Ercka Maroon.jpg",
+      "name": "Ercka-Maroon",
+      "cost": 2,
+      "hp": 70,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le plus marrant c'est que.. Il travaille pour des cacahuètes",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Après chaque attaque, \"Ercka-Maroon\" perds : -10 ATQ / -10 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "La machine infernale du juge.jpg",
+      "name": "La machine infernale du Juge",
+      "cost": 11,
+      "hp": 650,
+      "atk": null,
+      "element": "blue drop",
+      "family": "???",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Toon Ville va être raillée de la carte en quelques minutes !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "_ Détruit les cartes de type \"toon\" des mains et terrains. _ La machine du Juge peut abriter 1 carte sur son poste en hauteur, cette carte gagne : +50 ATQ / +100 PV. _ Toutes vos cartes infligent le double de vos dégâts sur les cartes de type \"transformées\". _ Lorsque la machine est détruite elle inflige -170 PV à toute la table adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family box literally shows \"???\".",
+        "Footer: two texts are printed on top of each other, apparently \"Carte commune\" and \"Carte légendaire\"; the orange border suggests légendaire.",
+        "No crossed swords / ATQ printed on this card."
+      ]
+    },
+    {
+      "file": "La trempette.jpg",
+      "name": "La trempette",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*C'est la.. TREMPETTTTTTTE !* C'est exact ma chère assez de trempette pour rayer Toon-Ville de la surface de la terre ! 20.000L de trempette chauffée et présurisée !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "L'arme du Juge de Mort se déverse sur le terrain, si le Juge est présent (humain ou transformé) il gagne +100 PV. De plus, TOUTES les cartes de type \"TOON\" meurts ainsi que les terrains \"TOON-VILLE\"."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact number of T in \"TREMPETTTTTTTE\" (read as 7) is not certain."
+      ]
+    },
+    {
+      "file": "Le juge humain.jpg",
+      "name": "Le Juge de mort (humain)",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "bolt",
+      "family": "traqueur",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On..rase..gratis..",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Obliges vos adversaires à vous attaquer."
+        },
+        {
+          "name": "La paRade de Bugs-Bunny, voilà un choix tout à fait loufoque pour une bande d'ivrognes Il est ici !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Le Juge cherche le lapin, il utilise de la trempette et blesse TOUS les ennemies qui le touchent : -20 PV/t. De plus \"Roger Rabbit\" meurt s'il est sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the name bar, \"(humain)\" is printed smaller than the rest."
+      ]
+    },
+    {
+      "file": "Le juge toon.jpg",
+      "name": "Le Juge de mort (transformé)",
+      "cost": null,
+      "hp": 240,
+      "atk": 5000,
+      "element": "eye",
+      "family": "toon/boss",
+      "border": "black",
+      "footer": "Carte transformée",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu te souviens de moi EDDY ?! Lorsque j'ai tué ton frère je parlais plutôt Comme CAAAAA !!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pris de frénésie Le Juge achève ses cibles à la MOINDRES blessures."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Cost coin shows \"-\".",
+        "ATQ is printed as 5000 (clearly four digits).",
+        "Family box shows \"toon / boss\" (two words separated by a slash)."
+      ]
+    },
+    {
+      "file": "Les fouines.jpg",
+      "name": "Les Fouines",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "traqueur/toon",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Fouillez la baraque les mecs",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire vous montre sa main."
+        },
+        {
+          "name": "Fais très attention Vaillant, ou on te mets toi et ta lessive à sécher Ah-Ah *Aller venez les mecs on fou l'camp*",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsqu'une fouine meurt, les autres gagnent : +10 PV / +10 ATQ."
+        }
+      ],
+      "flavor": "Les fouines se partagent les dégâts reçus.",
+      "uncertain": [
+        "PV is printed as \"40+40+40+40+40\".",
+        "ATQ is printed as \"20\", \"x\", \"5\" on three lines under the swords (20 x 5).",
+        "Family box shows \"traqueur / toon\" (two words separated by a slash)."
+      ]
+    },
+    {
+      "file": "Les gosses du tram.jpg",
+      "name": "Les gosses du tram",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Attendez moi Attendez moi !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "La prochaine carte que vous jouerez pourra être accompagnée d'une carte coûtant 3 PO max gratuitement."
+        },
+        {
+          "name": "Eh m'sieur vous avez pas une voiture ? * une voiture à LosAngeles pourquoi faire ? *",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Ramènes des cimetières toutes les cartes de type \"véhicule\" dans votre main."
+        },
+        {
+          "name": "Vous avez pas 1 clope m'sieur ?",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous grattez 70 PVJ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Tes pas mal en pinguoin.jpg",
+      "name": "T'es pas mal en pinguoin",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "T'as l'mot d'passe ? *Walt Disney m'envois* Petit Malin ! GgnEuh !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez re-organiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les vois."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

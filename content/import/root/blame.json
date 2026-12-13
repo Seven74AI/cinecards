@@ -1,0 +1,81 @@
+{
+  "folder": "Blame",
+  "cards": [
+    {
+      "file": "BLON.jpg",
+      "name": "BLON",
+      "cost": 8,
+      "hp": 230,
+      "atk": 150,
+      "element": null,
+      "family": "silicate",
+      "border": "black with yellow streaks",
+      "footer": null,
+      "note": "Passif LATENCE : les cartes du monde de BLAME sont accompagnées des cartes de leur famille lors de leur arrivée sur le terrain.",
+      "abilities": [
+        {
+          "name": "BLON est le plus faible des lieutenant de Davine Lu Linvega cependant c'est un colosse imposant et résistant qui inflige de lourds dégâts, il peut aussi se transformer",
+          "icons": 0,
+          "subtitle": null,
+          "text": "LATENCE x2."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "No element icon at the top right and none next to the ability",
+        "No footer text is visible on the bottom edge"
+      ]
+    },
+    {
+      "file": "Sauvegardes.jpg",
+      "name": "SAUVEGARDES",
+      "cost": null,
+      "hp": 40,
+      "atk": 30,
+      "element": "star",
+      "family": "sauvegarde",
+      "border": "black with yellow streaks",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Les sauvegardes sont les protecteurs des chantiers",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The cost coin shows \"-\" (no cost)",
+        "No footer text is visible on the bottom edge"
+      ]
+    },
+    {
+      "file": "Silicates.jpg",
+      "name": "Silicates",
+      "cost": null,
+      "hp": 30,
+      "atk": 40,
+      "element": null,
+      "family": "silicate",
+      "border": "black with yellow streaks",
+      "footer": null,
+      "note": null,
+      "abilities": [
+        {
+          "name": "Les silicates sont la menace des chantiers et de sa population",
+          "icons": 0,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The cost coin shows \"-\" (no cost)",
+        "No element icon at the top right and none next to the ability",
+        "No footer text is visible on the bottom edge"
+      ]
+    }
+  ]
+}

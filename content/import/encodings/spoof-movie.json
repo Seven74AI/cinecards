@@ -1,0 +1,38 @@
+{
+  "cards": {
+    "sm-cendare": {
+      "aliases": ["Cendar"]
+    },
+    "sm-cure-dent": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 5, "who": "opponentPile" }] }
+      ]
+    },
+    "sm-le-daron-a-cendare": {
+      "abilities": [
+        { "kind": "flavor" }
+      ]
+    },
+    "sm-lock-dog-le-cauchemar-de-l-amerique": {
+      "aliases": ["Lock-Dog"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] },
+        { "kind": "onDeath", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] },
+        null
+      ]
+    },
+    "sm-guns-liquor": {
+      "hp": [50, 60],
+      "atk": [20, 20],
+      "bodies": 2,
+      "checked": true
+    },
+    "sm-le-pasteur": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosen", "status": "silence", "turns": 1 }] },
+        null
+      ]
+    }
+  }
+}

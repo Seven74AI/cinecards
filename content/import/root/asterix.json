@@ -1,0 +1,97 @@
+{
+  "folder": "Asterix",
+  "cards": [
+    {
+      "file": "Cesar.jpg",
+      "name": "César",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Avez vous entendu parler d'Hercule ? * Hercule Minus le marchand d'enforts ? * NON ! noon.. Le DIEU Hercule",
+          "icons": 4,
+          "subtitle": null,
+          "text": "César va vous donner une petite leçon de mythologie, choisissez 1 de vos cartes sur le terrain, elle incarne désormais HERCULE et gagne : +100 ATQ / +200 PV de manière permanante."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le cuisto.jpg",
+      "name": "Le cuisto",
+      "cost": 4,
+      "hp": 30,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Il a tout mangé ?* TOUT TOUT !! Il ne me reste RIEN dans ma cuisine !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes gourmand et cherché de nouvelles saveurs, vous piochez jusqu'à ce que votre main soit pleine. ( x10 cartes max )"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "\"( x10 cartes max )\" at the end of the rules text is printed in small italic; kept inside text"
+      ]
+    },
+    {
+      "file": "Mais ecoutez nous sommes des fantomes.jpg",
+      "name": "Mais écoutez nous sommes des fantômes",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Mais nous n'avons pas dormis ! * Mais écoutez nous sommes des fantômes .. * SILEEEEENCE ! * AaaHh * POF *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Expules TOUT les fantômes du terrain et les prives des leurs passifs."
+        }
+      ],
+      "flavor": "Nous non plus on dorts pas beaucoup pour faire ce jeu ....",
+      "uncertain": [
+        "The bottom line is printed in small regular (not italic) type; recorded as flavor"
+      ]
+    },
+    {
+      "file": "Maison qui rend fou.jpg",
+      "name": "La maison qui rend fou",
+      "cost": 3,
+      "hp": 60,
+      "atk": 40,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Qui vous a parmis d'entrer, dans mon bureau ?!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le ministre de la maison qui rends fou attaque de sa balançoire. Il peut esquiver 1 attaque sur 2."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

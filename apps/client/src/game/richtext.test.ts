@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { CATALOG } from './catalog.ts';
 import { definition, GLOSSARY, parseGlossary, REFERENCES_NOTE } from './glossary.ts';
@@ -45,7 +47,8 @@ describe('keywords and references in card texts', () => {
  * Story 13.1: every card of the MVP that names another card, quoted or not, links to it.
  * Quotes that name no card (a world, a movie line) are listed here; so are capitalised words that only look like a card.
  */
-const NOT_A_CARD_QUOTES = new Set(['Matrix', 'MATRIX', 'Les Agents', 'Le Lazar', 'Le Lazer', 'la femme en robe rouge']);
+const MVP_SETS = ['matrix', 'holy-grail', 'hot-shots', 'white-chicks'];
+const NOT_A_CARD_QUOTES = new Set(['Matrix', 'MATRIX', 'Les Agents', 'la femme en robe rouge']);
 const NOT_A_CARD_WORDS = new Set(['Morpheus', 'Matrice']);
 const NAME_STOPWORDS = new Set(['Le', 'La', 'Les', 'Sire', 'Agent', 'Chef', 'Unité', 'Capitaine', 'Amiral', 'The']);
 /** Who cites whom in the MVP texts (card ids, either way of citing). */
@@ -54,7 +57,8 @@ const EXPECTED_REFS: Record<string, string[]> = {
   'hg-patsy': ['hg-arthur'],
   'hs-ramada': ['hs-topper'],
   'mx-apu': ['mx-iffune'],
-  'mx-emp': ['mx-sentinels', 'mx-apu', 'mx-smith'],
+  // « Le Lazar » and « Le Lazer » became real cards with the import of Root's cards (story 9.1)
+  'mx-emp': ['mx-sentinels', 'mx-apu', 'mx-smith', 'cp-le-lazar', 'cg-le-lazer-equipement'],
   'mx-tank': ['mx-dozer'],
   'mx-neo': ['mx-trinity'],
   'wc-latrell': ['wc-marcus'],
@@ -63,7 +67,7 @@ const EXPECTED_REFS: Record<string, string[]> = {
 };
 
 describe('every card cited in an MVP card text is recognised (story 13.1)', () => {
-  const cards = [...CATALOG.values()];
+  const cards = [...CATALOG.values()].filter((c) => MVP_SETS.includes(c.set));
   const refsOf = (cardId: string) => {
     const card = CATALOG.get(cardId)!;
     return card.abilities.flatMap((a) => segmentText(a.text, CATALOG, card.id)).filter((s) => s.kind === 'card' || s.kind === 'ability');
@@ -115,5 +119,30 @@ describe('every card cited in an MVP card text is recognised (story 13.1)', () =
           expect(linked, `${c.id} « ${a.name} » mentions ${m[0]}`).toContain(m[0]);
         }
       }
+  });
+});
+
+/**
+ * Story 9.1: Root's imported cards quote each other a lot (« Fort Knox », « Masque de Loki »). Every quoted name must
+ * open a card (by its name or an alias added in `content/import/encodings/<set>.json`), or be listed in that file's
+ * `notACard` (a world, a movie line, a rule word). The list of decisions goes to Root in `a-valider-par-root.md`.
+ */
+describe('every quoted name in an imported card text is recognised (story 9.1)', () => {
+  const notACard = (set: string): Set<string> => {
+    const file = fileURLToPath(new URL(`../../../../content/import/encodings/${set}.json`, import.meta.url));
+    return new Set(existsSync(file) ? ((JSON.parse(readFileSync(file, 'utf8')) as { notACard?: string[] }).notACard ?? []) : []);
+  };
+
+  it('opens a card or is a known non-card quote', () => {
+    const unknown: string[] = [];
+    const lists = new Map<string, Set<string>>();
+    for (const c of CATALOG.values()) {
+      if (MVP_SETS.includes(c.set)) continue;
+      if (!lists.has(c.set)) lists.set(c.set, notACard(c.set));
+      for (const a of c.abilities)
+        for (const m of a.text.matchAll(/«\s*([^»]+?)\s*»/g))
+          if (!lists.get(c.set)!.has(m[1]!) && !resolveReference(m[1]!, CATALOG)) unknown.push(`${c.id}: « ${m[1]} »`);
+    }
+    expect(unknown).toEqual([]);
   });
 });

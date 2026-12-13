@@ -13,7 +13,8 @@
     "build:client": "pnpm --filter @cinecards/client build",
     "e2e": "playwright test",
     "dev:server": "pnpm --filter @cinecards/server dev",
-    "smoke": "node --experimental-transform-types --no-warnings scripts/smoke.mjs"
+    "smoke": "node --experimental-transform-types --no-warnings scripts/smoke.mjs",
+    "import:cards": "node --experimental-transform-types --no-warnings scripts/import-cards.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",

@@ -1,0 +1,342 @@
+{
+  "id": "les-visiteurs",
+  "title": "Les Visiteurs",
+  "year": 1993,
+  "family": "Les Visiteurs",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "vi-dame-ginette",
+      "set": "les-visiteurs",
+      "name": "Dame Ginette",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "CASSER LA.. VOIXAHAAAH !!...",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous chantez tellement faux que TOUTES les cartes adverses perdent 1 effet.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'suis réfugiez politique enculer !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous donnez l'immunité diplomatique à une de vos cartes pendant 2 tours, elle ignore les cartes adverses.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Tiens la bonne villageoise là :) ...",
+      "image": null
+    },
+    {
+      "id": "vi-euzebius-l-enchanteur",
+      "set": "les-visiteurs",
+      "name": "Euzebius l'enchanteur",
+      "rarity": "rare",
+      "category": "character",
+      "role": "stratège",
+      "cost": 6,
+      "hp": 110,
+      "atk": 60,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Ils sont partis ! Dans les couloirs du temps, AaaAaaah ! :D",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lors de votre arrivée, vous remettez à neuf l'une de vos cartes sur le terrain et prenez 1 carte dans la main adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mais.. sur quoi as tu marchés ? *Des oeufs pourris!* J'ai omnis les oeufs d'cailles... C'est une catastrophe !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Euzebius s'est trompé dans sa formule, TOUTES les cartes de la table voient leur PV/ATQ inversés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "On t'ecmureras vivant toi et ton grimmoire :)",
+      "image": null
+    },
+    {
+      "id": "vi-jacqouille-la-fripouille",
+      "set": "les-visiteurs",
+      "name": "Jacqouille la fripouille",
+      "rarity": "rare",
+      "category": "character",
+      "role": "soutiens",
+      "cost": 4,
+      "hp": 90,
+      "atk": 40,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Pouah ! LUI un Gueux ?! Pouah ! *Nan mais oh! Y m'crache dessus mnt Tu l'vois p'têtr pas ça ?!* PROOT",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Jacqouille en fout partout il ne sait pas manger, son crachat inflige -100 PV à 1 carte tous les 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Et on lui pelleras le jonc comme au Bahi du Limousin QU'on a pendus un beau matin Qu'on a pendus avec ses tripes ! Ahahahah !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "ça ripaille à plein ventre c'est la fête, TOUTES vos cartes gagnent +100 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Oh merci messir ! Merci mon bon maître ! Silence maro !",
+      "image": null
+    },
+    {
+      "id": "vi-jacqouille",
+      "set": "les-visiteurs",
+      "name": "Jacqouille a.k.a Le gueux",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Ah la belle batarde ! Cn'est point légitime y faut la mettre au couvant * Silence marau ! *",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Jacquouille le gueu est surpris de voir la petite fillotte, il peut octroyer la moitié des PV / ATQ d'une carte à celle qu'il souhaite.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vi-jacquart",
+      "set": "les-visiteurs",
+      "name": "Jacquart",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Non je n'ai pas de POLAA ! Qu'est c'que ca peut nous foutre ?! Vous leur avez demandez des accomptes ?",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre adversaire vous verse la somme des cartes qu'il joue tant que Jacquart est sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mais c'n'est pas mon frère chiasse ! Je n'suis pas le p'tit fillot de Mr !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Ramène 2 carte de famille « snitch » des 2 cimetières sur votre terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vi-les-visiteurs",
+      "set": "les-visiteurs",
+      "name": "Les visiteurs",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "héros",
+      "cost": 10,
+      "hp": 180,
+      "atk": 110,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Les couloirs du temps",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Godefroy et Jacquouille voyagent dans le temps. S'ils commètent une erreur fatale, ils peuvent revenir sur leur décision.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mort aux gueux",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Pris de rage Godefroy frappe l'adversaire de toutes ses forces, si celui-ci meurt sur le coup; vous pouvez re-attaquer avec « Les visiteurs ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vi-l-inquisiteur",
+      "set": "les-visiteurs",
+      "name": "L'inquisiteur",
+      "rarity": "rare",
+      "category": "character",
+      "role": "snitch",
+      "cost": 5,
+      "hp": 100,
+      "atk": 50,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "REGARDEZ frère inquisiteur une petite catapulte !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "TOUTES les cartes du terrain adverse perdent : leurs EFFETS ainsi que les effets liés aux FAMILLES.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Au BÛCHET ! Le feu le purifira !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sacrifiez 1 de vos cartes présentes sur le terrain et ramenez en 1 de votre cimetière ( celle de votre choix ) avant de la placer dans votre main.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vi-postier-des-visiteurs",
+      "set": "les-visiteurs",
+      "name": "Postier des visiteurs",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "C'EST DES MALADES ! C'EST DES MALAAAADES !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Pendant les 5 prochains tours vous piocherez 2 cartes au lieu d'une.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

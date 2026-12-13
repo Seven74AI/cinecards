@@ -1,0 +1,366 @@
+{
+  "id": "h",
+  "title": "H",
+  "year": 1998,
+  "family": "H",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "hh-aime-cesair-v1",
+      "set": "h",
+      "name": "Aimé Césair.v1",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 100,
+      "atk": 60,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Tu es en mon pouvoir.. Wow !! J'ai le Fluiiiide ... Han !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous hypnotisez la carte de votre choix pendant 1 tour. ( usage unique )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Read my slips , i'm gonna living room your boys in the hood",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Aimé est sur le point de larguer toutes les femmes du terrain adverse : -80 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-jamel-1",
+      "set": "h",
+      "name": "Jamel.1",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Y'a écrit quoi là ? *Salle d'attente* ET BAH VOILA ! Y'A PAS ECRIT SALLE OU TU GUEULE TA RACE !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Empêche pendant 2 tours une carte adverse ayant 90 PV ou moins de faire d'actions.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Alors dégage maintenant monsieur l'malade !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Expulse 1 carte adverse ayant 40 PV ou moins.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-l-agent-strauss",
+      "set": "h",
+      "name": "L'agent Strauss",
+      "rarity": "rare",
+      "category": "equipment",
+      "role": "équipement",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "On m'demande souvent combien font 6x7 , FACILE avec mon Agent Strauss ! 42 !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Déjà si le porteur est de famille « casse-couilles » il voit ses stats TRIPLÉS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "L'Agent Strauss , Huh ! Pour les grands... et les petits !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous pouvez inverser les PV/ATQ du porteur OU lui donner : +50 ATQ / +90 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-le-parrain",
+      "set": "h",
+      "name": "Le parrain",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "T'es pas comme ce p'tit prétencieux.. Il a fait du mal a ma fille.. Y voulait la quitter ! Alors moi j'ai PAS AIMÉ ! T'inquiètes pas fils, t'es pas pianniste C'est l'humour ca ! T'es un marrant toi C'est bien j'aime bien, il a arrêté l'piano depuis Mais... on jettes on jettes ;)",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous ne pouvez pas attaquer les personnages féminins MAIS vous doublez vos dégâts sur les cartes de type flics.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-le-repondeur-de-jf",
+      "set": "h",
+      "name": "Le répondeur de JF",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Bonzour.. Vous zêtes bien cé Zean-François.. Je suis abesent pou le moment cependant vous pouvez me zoindre au 06 44 44 42 ..",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous infligez -70 PV à 1 carte de votre choix OU aux PV JOUEUR.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Ca sent un peu comme chez ta mère * NAAN J'ARRÊTE PAS !*",
+      "image": null
+    },
+    {
+      "id": "hh-professeur-strauss-1",
+      "set": "h",
+      "name": "Professeur Strauss.1",
+      "rarity": "common",
+      "category": "character",
+      "role": "stratège",
+      "cost": 3,
+      "hp": 60,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "2 hommes dans le plus simple appareil .. Alors comme ça Sabri vous êtes de la jaquette ? =)",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "TOUTES les cartes adverses de types communes passes sur votre table.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-professeur-strauss-3",
+      "set": "h",
+      "name": "Professeur Strauss.3",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 1,
+      "hp": 20,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Tu m'connais pas ! J'suis caillra moi j'vais t'foncer ! T'es qui toi ?! Attention j'vais t'niquer hein ! Je suis inattaquable ! Il a acheté le Napoléon sur la neige Bel éhpèbe aux yeux de braises",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous piochez 1 carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Alors comme ca Sabri vous êtes de la jaquette :) ?",
+      "image": null
+    },
+    {
+      "id": "hh-sabri",
+      "set": "h",
+      "name": "Sabri",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 1,
+      "hp": 60,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "GneuH ! Mon seigneur..",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Déstabilise 1 carte adverse par un faible postillon, elle perd -50 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "1 louis d'or ou 2 ..",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sabri casse les couilles et vient gratter pour quelques pièces, votre adversaire n'auras que 5 pièces au prochain tour; de plus Sabri vole +30 ATQ / +30 PV à 1 carte de type COMMUNE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hh-tonio-r-i-p",
+      "set": "h",
+      "name": "Tonio r.i.p",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 50,
+      "atk": 40,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "J'suis chauffeur je promène le patron *il est où ton car ?* Non mais tu t'rapproche *J'me rapr.* Mais t'arrête de m'embrouiller toi ! T'arrête de m'embrouiller ! J'tai mis sous la protection tu m'as pas ramené 1 client tu m'prends vraiment trop pour un cave toi ! *Pas un une cave* Mais t'es vraiment trop con toi !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "flavor": "Tonio y joue au steak au fond d'ma piscine !!!",
+      "image": null
+    },
+    {
+      "id": "hh-professeur-strauss-2",
+      "set": "h",
+      "name": "Professeur Strauss.2",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Tous n'aurons pas votre regard .. de Braise Sabri ! ... Oh.. Oh le bel éphèbe !! :o",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Choisissez 1 carte de type masculin ayant 90 PV ou moins sur la table adverse, elle passe sur votre table.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

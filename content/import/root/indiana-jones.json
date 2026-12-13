@@ -1,0 +1,401 @@
+{
+  "folder": "Indiana Jones",
+  "cards": [
+    {
+      "file": "Demi-Lune perso.jpg",
+      "name": "Demi-Lune",
+      "cost": 6,
+      "hp": 130,
+      "atk": 80,
+      "element": "blue drop",
+      "family": "soutien",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ahah ! Très drôle ! Ca mouille :)",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Confères +50 PV/ATQ à TOUTES les cartes de type : [blue drop icon]"
+        },
+        {
+          "name": "Ayawabi-na Aywabi-na ! Okay, tu l'auras voulu banane !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancez de dés : 1 : +10 ATQ / 6 : +60 ATQ , à TOUTES vos cartes. ( usage unqiue )"
+        },
+        {
+          "name": "Jeune débrouillard",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Demi-Lune absorbe la moitié des STATS des autres cartes de type \"épique\". (cadre violet)"
+        }
+      ],
+      "flavor": "Débrouillard ++ gros calibre",
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc (not one of the five standard icons).",
+        "First rules text ends with an inline picture of the same blue drop element icon after 'de type :'; written here as '[blue drop icon]'.",
+        "'( usage unqiue )' is printed with that spelling, in regular weight at the end of the second rules text."
+      ]
+    },
+    {
+      "file": "Demi-Lune.jpg",
+      "name": "Sort - Demi-Lune",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Dr.Jones tu triches ! Prends 4 cartes",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous sureprenez Dr.Jones en train de tricher. VOUS piochez 4 cartes."
+        },
+        {
+          "name": "Tu écoutes Demi-Lune, tu vis plus longtemps",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous écoutez Demi-Lune, grâce à ses conseils, l'adversaire ne peut attaquer au prochain tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons)."
+      ]
+    },
+    {
+      "file": "Dr Jones.jpg",
+      "name": "Dr.Jones a.k.a Indiana Jomes",
+      "cost": 11,
+      "hp": 370,
+      "atk": 140,
+      "element": "fist",
+      "family": "héros",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": "PROVOCATION",
+      "abilities": [
+        {
+          "name": "Demi Lune prends nos affaires !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si la carte \"Demi-Lune\" se trouve en dehors d'une pioche elle passe sur votre terrain, de plus, vos cartes gagnent +20 ATQ PAR cartes dans la main adverse."
+        },
+        {
+          "name": "La partie n'est pas encore jouée Law ! L'antidote !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous soignez toute votre table et ramenez 2 cartes de votre cimetière dans votre main."
+        },
+        {
+          "name": "WILLIE ! NOUS ALLONS MOURIR J'VOUS DITS !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Si vous êtes en dessous de 300 PVJ vous piochez 2 cartes par tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name bar really reads 'Indiana Jomes' (with an m), printed smaller than 'Dr.Jones'; confirmed after zooming.",
+        "Footer is printed twice, overlapping (blurred double print); read as 'Carte légendaire' but not fully legible.",
+        "The line 'PROVOCATION' above the first ability is in regular capitals (not clearly italic); recorded as note.",
+        "Next to the first ability's rules text there is an extra blue shield pictogram (not an element icon); not counted in icons.",
+        "'300 PVJ' is printed like that (PV followed by J) in the third rules text."
+      ]
+    },
+    {
+      "file": "La brute.jpg",
+      "name": "La brute",
+      "cost": 5,
+      "hp": 210,
+      "atk": 80,
+      "element": "red flame",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Overdose de sang de Kalima",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Après chaque attaque vous gagnez +20 ATQ."
+        },
+        {
+          "name": "Fléau de la mine",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Pour chaque dégâts subit vous gagnez +30 PV."
+        },
+        {
+          "name": "Coup de fouet",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vos dégâts sont doublés contre \"Dr.Jones\", \"Demi-Lune\" et \"Willy\"."
+        }
+      ],
+      "flavor": "NuuUUuuurGghhhHh !!!!!",
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "Flavor 'NuuUUuuurGghhhHh !!!!!': the exact mix of upper/lower-case letters and the number of '!' (read as 5) are hard to tell in italics."
+      ]
+    },
+    {
+      "file": "Le Maradja.jpg",
+      "name": "Le Maradja",
+      "cost": 5,
+      "hp": 70,
+      "atk": 30,
+      "element": "bolt",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'ai entendu parlez de la secte du culte des thugs .. Je sais que ce qu'ils ont faits est atroce.. Mais cela ne se reproduira plus tant que je regnerai !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "TANT que le \"Maradja\" est sur le terrain : \"Indiana-Jones\" , \"Demi-Lune\" , \"Willy\" perdent -30 PV/tours jusqu'à ce qu'ils meurent. De plus : -100 PV aux cartes de types \"héros\" Les effets et stats des cartes du Culte des Thugs sont DOUBLÉS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le culte des Thugs.jpg",
+      "name": "Le culte des Thugs",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte se place a côté de votre deck pendant 5 tours.",
+      "abilities": [
+        {
+          "name": "KALIMA SHOKTÎDE §§!*/**! KALIMAAA .............................. :(",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Pendant 5 tours vous pouvez sacrifier : _ 3 cartes communes pour en placer 1 épique sur le terrain. _ 2 cartes communes pour en placer 1 rare sur le terrain. _ 2 cartes rares pour en placer 1 épique sur le terrain. _ 2 cartes épiques pour en placer 1 légendaire sur le terrain. _ 1 carte légendaire pour en placer 1 transformée sur le terrain. Banco"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "Title second line is a long row of bold dots (about 30, exact count not certain) followed by a gap and ':('.",
+        "The rules text is a list: an intro line, a blank line, then 5 lines each starting with '_'; joined here.",
+        "'Banco' is printed in regular weight at the end of the last line after a wide gap ('sur le terrain.    Banco'); it may be meant as flavour.",
+        "'terrain' is hyphenated across two lines in the third list item ('ter-' / 'rain'); joined here."
+      ]
+    },
+    {
+      "file": "Le repas maudit.jpg",
+      "name": "Le repas maudit",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Cervelle de singe en sorbet =) ... * Aaaah ! Mon préféré ! Vous n'mangez pas =) ?* J'ai avalé assez d'couleuvres =s ..",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous offrez un buffet avarié a votre adversaire, \"Indiana Jones\" \"Willie\" \"Demi Lune\" meurt nstantanément; de plus les cartes adverses subissent -60 PV/t jusqu'à ce qu'elles tombent à 50 PV."
+        }
+      ],
+      "flavor": "Méfiez vous du sumum de l'odeur .. Nourriture locale... Intoxication alimentaire brute et réelle ! Chiasse carabinée, 40 de fièvre !",
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc (not one of the five standard icons).",
+        "'nstantanément' is printed without its initial 'i' (start of a line)."
+      ]
+    },
+    {
+      "file": "Molaham.jpg",
+      "name": "MOLAHAM !!!!",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Molaham ! Prépares toi à comparaitre devant Kali.. EN ENFER !!! * NON ne fais pas ca ! *",
+          "icons": 7,
+          "subtitle": null,
+          "text": "Vous échangez votre PIOCHE avec celle de votre adversaire. Vous prenez 2 cartes sans les regarder dans la main de votre adversaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "7 flame icons are stacked down the left column, going well below the end of the text; all attributed to the single ability."
+      ]
+    },
+    {
+      "file": "Pierre de Sankara.jpg",
+      "name": "Pierres de Sankara",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Sankara , Sankara !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "+150 PV ou choisissez +100 ATQ ou choisissez +50 ATQ / +90 PV"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The 4 bolt icons are laid out in a 2x2 block left of the title (not a single column).",
+        "The rules text is a centred column of three options ('+150 PV', '+100 ATQ', '+50 ATQ / +90 PV') separated by 'ou choisissez' in bold italics between red up/down arrows; joined here on one line."
+      ]
+    },
+    {
+      "file": "Sang de Kalima.jpg",
+      "name": "Le sang de Kalima",
+      "cost": 9,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Sang impur pour Dr.Jones",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Inverse les points d'ATQ et PV de TOUTES les cartes sur le terrain. Désolé mais si le \"Dr.Jones\" est sur le terrain il disparaît."
+        }
+      ],
+      "flavor": "Vous vous endormez.. et vous ne vous réveillez jamais, vous buvez le sang et vous buvez toujours Le cauchemar de Kalima... Et chaque soir la déesse m'appelle et je.. je bois le sang ! RIP Dr.Jones",
+      "uncertain": [
+        "The rules text is two paragraphs separated by a blank line; joined here.",
+        "Flavor is 4 italic lines, a blank line, then 'RIP Dr.Jones' on its own line; joined here."
+      ]
+    },
+    {
+      "file": "Village pauvre.jpg",
+      "name": "Village pauvre",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Lamaye ? Les pierres de Sankara, ce sont des pierres qu'ils vénèrent et protègent le village",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Les enfants du village ont été enlevés, vous prenez possession d'1 carte adverse SUR le terrain."
+        },
+        {
+          "name": "Ce qu'ils vous offrent c'est ce qu'il mangent en 2 s'maines, Aller, Mangez *Apoltokan*",
+          "icons": 2,
+          "subtitle": "(méfiez vous des odeurs)",
+          "text": "La famine s'abât sur TOUTES les cartes : -40 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Element icon is a dark drop/swirl on a blue disc (not one of the five standard icons).",
+        "'(méfiez vous des odeurs)' is printed in light italics on the same line as the end of the second title, right after '*Apoltokan*'; recorded as subtitle."
+      ]
+    },
+    {
+      "file": "WA SA LE.jpg",
+      "name": "WA SA LEEE !",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "WA SA LEEEEEEEEEEE !!!!! AHAHAH !!!",
+          "icons": 5,
+          "subtitle": null,
+          "text": "Vous tirez sur tout ce qui bouge : -200 PV aux cartes adverses et -200 PV JOUEUR."
+        }
+      ],
+      "flavor": "Bordel de merde ....",
+      "uncertain": [
+        "Element icon is a black flame on a red disc (not one of the five standard icons).",
+        "Title: the number of 'E' after 'L' (read as 11) and of '!' after it (read as 5) could be off by one.",
+        "5 flame icons are stacked down the left column, going below the end of the text; all attributed to the single ability."
+      ]
+    },
+    {
+      "file": "Wang.jpg",
+      "name": "Wang",
+      "cost": 1,
+      "hp": 40,
+      "atk": 10,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "INDI ! ... Je vous ai suivis dans toutes vos aventures.. mais aujourd'hui je prends la route du grand mystère.. et je la prends seul ... Hurgh.. X_X",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Indy vois son soit disant collègue mourir devant lui, \"Demi-Lune\" et \"Indiana-Jones\" gagnent : +150 PV / +150 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "chef du village pauvre.jpg",
+      "name": "Chef du village pauvre",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Vous irez au Palais, de Pantcote C'est Shiva qui vous as fait TOMBER du ciel :) , c'est Shiva qui veut que vous alliez au Palais de Pantcote",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Pendant les 5 prochains tours vous piocherez 2 cartes au lieu d'une."
+        }
+      ],
+      "flavor": "Non, mais vous irez au Palais des odeurs ...",
+      "uncertain": []
+    }
+  ]
+}

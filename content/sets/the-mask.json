@@ -1,0 +1,432 @@
+{
+  "id": "the-mask",
+  "title": "The Mask",
+  "year": 1994,
+  "family": "The Mask",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "tm-charlie",
+      "set": "the-mask",
+      "name": "Charlie",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "J'nous ai réservé des places aux premières loges du CocoBongo Club !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si « Charlie » n'est pas tué dans 3 tours vous jouerez gratuitement la prochaine carte de votre deck.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tm-dorian-humain",
+      "set": "the-mask",
+      "name": "Dorian (humain)",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 130,
+      "atk": 50,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Y dort déjà le Patron..",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous endormez la carte adverse avec le plus d'ATQ pour 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Les flics sont venus ce matin.. Ils avaient vrmt envie de fermer le club*",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le club est fermé, votre adversaire ne piochera pas de carte au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*cest un truc à me faire rater mon swing à TOUT les coups !",
+          "power": {
+            "icon": "flame",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Dorian à voulu faire le fou mnt il paye les pots cassés : -50 PV mais sous la colère il gagne +70 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tm-dorian-transforme",
+      "set": "the-mask",
+      "name": "Dorian (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 500,
+      "atk": 140,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses bléssées.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Explosez moi ça !!!",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Dorian éxécute sa cible en 1 coup si elle possède - de 80PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Liquidez le !!!",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Si votre cible meurt suite à votre attaque vous pouvez re-attaquer.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Cette carte ne peut être jouée qu'avec « Masque de Loki »",
+      "image": null
+    },
+    {
+      "id": "tm-larbin-de-dorian",
+      "set": "the-mask",
+      "name": "Larbin de Dorian",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 150,
+      "atk": 80,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "T'inquiète pas le Docteur s'apprète à opérer",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox » , en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayants plus de 170 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tm-masque-de-loki",
+      "set": "the-mask",
+      "name": "Masque de Loki",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": null,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Il sagit en fait du masque de Loki ... Ou alors le Masque du Masque",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Permet à la carte « Stanley Ipkiss » de se transformer en la carte « The Mask ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tm-milo",
+      "set": "the-mask",
+      "name": "Milo",
+      "rarity": "common",
+      "category": "character",
+      "role": "soutien",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Aller cherche le masque Milo !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lors de son arrivée, Milo trouve « le masque de Loki » dans votre Deck.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Grrrrrrr",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Combo « canin » activé : Milo / Kwark / Didier, STATS x3.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "vieux cleps ...",
+      "image": null
+    },
+    {
+      "id": "tm-stanley-ipkiss",
+      "set": "the-mask",
+      "name": "Stanley Ipkiss",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 80,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*Ipkiss ! La téléééé !* Je sais madame BonPOIIL !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre adversaire fait trop de bruit, vous lui coupez les vivres; TOUTES ses cartes perdent : -50 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Le CocoBongoClub, tout nouveau tout chaud!*",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Charlie vous invite à sortir ce soir, ca va zooker fort",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "La transformation en carte « The Mask » n'est possible qu'AVEC la carte « Masque de Loki »",
+      "image": null
+    },
+    {
+      "id": "tm-the-mask-transforme",
+      "set": "the-mask",
+      "name": "The Mask (transformé)",
+      "rarity": "common",
+      "category": "character",
+      "role": "boss",
+      "cost": null,
+      "hp": 400,
+      "atk": 120,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "SsssssssssPLENDIDE !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tu tombes bien mon loulou j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fou ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mr.Stanley Ipkiss",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss » , mais , un p'tit peu plus fort : +30 ATQ / +30 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tm-cocobongo-club",
+      "set": "the-mask",
+      "name": "CocoBongo Club",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Tout nouveau Tout chaud *Yé suis Sancho dé Cuba ! Et je danse la Samba ! ChickChick et Boum ChickChick et Boum !",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Vous faites danser les cartes adverses pendant 3 tours, elles ne peuvent effectuer d'action.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

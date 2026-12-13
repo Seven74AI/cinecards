@@ -1,0 +1,160 @@
+{
+  "id": "denis-la-malice",
+  "title": "Denis la Malice",
+  "year": 1993,
+  "family": "Denis la Malice",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "dm-denis-la-malice",
+      "set": "denis-la-malice",
+      "name": "Denis la malice a.k.a yung tornado",
+      "rarity": "rare",
+      "category": "character",
+      "role": "héros/casse -couilles",
+      "cost": 6,
+      "hp": 110,
+      "atk": 60,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Bonjour.. J'mappelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous paralysez la table adverse lors de votre arrivée.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Kit à malice x)",
+          "power": {
+            "icon": "flame",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perds la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but e soigner infliges des dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dm-le-cambrioleur",
+      "set": "denis-la-malice",
+      "name": "Le cambrioleur",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Qu'est c'que tu mange là mon pote .. Mmh ? *Une pomme*",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main.)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Dépêchez vous de manger les bons haricots, Aller, Aller, Aller* GniiIIieeuuUuh !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chaud, elle pète partout et gaze le terrain : -30 PV à TOUS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dm-mickey",
+      "set": "denis-la-malice",
+      "name": "Mickey",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 60,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Se lam.. Se l.. se lamen.. Se lam.. Se lamentai.. Se lamentais, Se lamentais Huffy !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Attaque bégueillante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Comment ca peut grandir un train ?",
+      "image": null
+    },
+    {
+      "id": "dm-mr-willson",
+      "set": "denis-la-malice",
+      "name": "Mr.Willson",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 3,
+      "hp": 120,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Je le hais ce Denis c'est une PLAIIIE !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sayez... Mr.Willson en a marre ! Courrez !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

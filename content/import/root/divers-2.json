@@ -1,0 +1,1149 @@
+{
+  "folder": "Divers",
+  "cards": [
+    {
+      "file": "L'oeil de Sauron.jpg",
+      "name": "L'oeil de Sauron",
+      "cost": 11,
+      "hp": 1100,
+      "atk": null,
+      "element": "eye",
+      "family": "???",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "L'Oeil maléfique du puissant Sauron s'abbât sur la table",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Tant que l'Oeil de Sauron est présent vous pouvez : Voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effet des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family box shows '???' as printed",
+        "Footer is blurred, two tiny texts seem printed on top of each other ('Carte commune' over 'Carte légendaire'); 'Carte légendaire' kept (orange border)",
+        "No swords / ATQ number printed",
+        "Rules text is four paragraphs separated by blank lines (after 'chaque tour.', 'face cachée.', 'adverses.'), joined here with spaces"
+      ]
+    },
+    {
+      "file": "La chair des anges dechus.jpg",
+      "name": "La chair des anges déchus",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'ai goûté la chair des anges déchus.. LOKI ! .. CCTHULU ! .. ERIS ! .. BAPHOMET !",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Vous pouvez jouer une carte de type \"transformée\" sans avoir besoin de ses pré-requis ( ex : Le masque ou posséder la version humaine de la carte ). De plus, enferme \"Max-Payne\" dans son CAUCHEMAR et le tue."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "La chute du faucon.jpg",
+      "name": "La chute du Faucon Noir",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Hilarant... J'ai bien crû m'entendres !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Mets un coup de pression à TOUS vos adversaires : -30 PV."
+        },
+        {
+          "name": "Tu néttoieras les chiottes jusqu'à c'que tu confonde la merde avec les pommes frites !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous obligez 1 carte adverse à néttoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lascars1.jpg",
+      "name": "Lascars",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Y'a un tabac làààà !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous piochez une carte dans la main de votre adversaire sans regarder."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lascars2.jpg",
+      "name": "Lascars.2",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Tu fumes toi ? Y fumes ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes susrpris de voir votre allié fumer sur le splifl, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes."
+        },
+        {
+          "name": "Hey eh vas-y fait tourner la Beuheur là Papi !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dés : 1 - 3 = -20 ATQ / 3 - 6 = +20 ATQ à vos cartes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Word printed 'splifl' (could be 'spliff' with a ligature), kept as it looks",
+        "Dice ranges are printed '1 - 3' and '3 - 6' (3 appears in both)"
+      ]
+    },
+    {
+      "file": "Le ballon.jpg",
+      "name": "Le B A L L O N",
+      "cost": 13,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "family": "sort",
+      "border": "green",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Que voulez vous le plus dans ce jeu ? Et ce nest pas jumanji attention ...",
+          "icons": 4,
+          "subtitle": null,
+          "text": "A part la victoire, voici ce que ne vous proposons : _ Rempli votrre table des cartes provenants de 50 % votre deck et 50 % du deck adverse. (10 cartes max) _ Vous piochez jusqu'à remplir votre main (10 cartes) et vous obtenez une bourse d'Harvard +60 PO."
+        }
+      ],
+      "flavor": "Ballon é puuh *:)",
+      "uncertain": [
+        "The two '_' items of the rules text are on separate lines; '(10 cartes max)' and '(10 cartes)' are printed in smaller type"
+      ]
+    },
+    {
+      "file": "Le charclo en GAV.jpg",
+      "name": "Le charclo en G.A.V",
+      "cost": 4,
+      "hp": 60,
+      "atk": 40,
+      "element": "blue drop",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fais moi !* \"FERME TA GUEULE ! FTG !\"",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous faites tizer votre cible puis vous lui urinez dessus ( urine 0% bio de la street/sans sulfate ) lui infligeant -30 PV/tours jusqu'à ce que cette carte soit détruite."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le keuf de The Mask.jpg",
+      "name": "Le keuf de The Mask",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ca fumier ?!*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lancez de dés : 1-2 : Lunettes de soleil, vos ennemies ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjaceantes de votre cible."
+        }
+      ],
+      "flavor": "Featuring - Thaiboy.10",
+      "uncertain": []
+    },
+    {
+      "file": "Le mechant de ong bak.jpg",
+      "name": "Le méchant de Ong Bak",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouda",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes de type \"commune\" attaques la carte à leur droite."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Le mechant.jpg",
+      "name": "Le méchant",
+      "cost": 4,
+      "hp": 50,
+      "atk": 40,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'AI DIS TOUS L'MOOONNDE !!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Placez autant de cartes sur le terrain que vous le désirez. ( vous ne pouvez pas vous retrouver avec 0 cartes en mains )"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The parenthesis '( vous ne pouvez pas vous retrouver avec 0 cartes en mains )' is printed in small italic right after the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Le roi et loiseau.jpg",
+      "name": "Le Roi et l'Oiseau",
+      "cost": 2,
+      "hp": 80,
+      "atk": 10,
+      "element": "star",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Dormez dormez petits oiseaux ... Petits oiseaux chériiis ! Petits oiseaux chériiis !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tous les 2 tours vous endormez TOUTES les cartes adverses pendant 1 tour."
+        }
+      ],
+      "flavor": "Le Roi Charles 13 et 8 onft 16 du royaume de Tacicardi ...",
+      "uncertain": []
+    },
+    {
+      "file": "les barjos punk.jpg",
+      "name": "Les barjos Punk",
+      "cost": 2,
+      "hp": 80,
+      "atk": 40,
+      "element": "eye",
+      "family": "squad",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Calmos la picouse ! Barjo-Ville est à nous ! Tire lui dans la gueule pour jamais !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Tant que vous êtes sur le terrain les cartes de type \"flics\" subissent le DOUBLE de dégâts."
+        }
+      ],
+      "flavor": "La squad du fond de la rue sa de sa mère",
+      "uncertain": []
+    },
+    {
+      "file": "Milliardaire russe.jpg",
+      "name": "Milliardaire russe",
+      "cost": 6,
+      "hp": 180,
+      "atk": 60,
+      "element": "bolt",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca c'est bien !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Argent comptant ! pendant les 3 prochains tours vole 3 pièces à votre adversaire."
+        },
+        {
+          "name": "Ca c'est pas .. bien !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Pedant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir."
+        },
+        {
+          "name": "Sacrifice paternel",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIE de vos PV à la carte de votre choix."
+        }
+      ],
+      "flavor": "Engine Start ... =s",
+      "uncertain": [
+        "Family box says 'commune' while the border is blue and the footer reads 'Carte rare' (footer is tiny)"
+      ]
+    },
+    {
+      "file": "Mimissiku.jpg",
+      "name": "Mimissiku",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "leaf",
+      "family": "guerrier",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Beau foufouillon toi !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Mimi à la dalle et intimmide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leur STATS."
+        },
+        {
+          "name": "Pépite pépite ! Baboun Baboun ! Veux aller voir Tour-Eiffel !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Piochez 1 carte OU prennez 5 pièces au joueur adverse."
+        },
+        {
+          "name": "Maïtika & Sarbaccane",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1fois)"
+        }
+      ],
+      "flavor": "Bon-Jour ! \"Y dit bonjour ) la télé xD\"",
+      "uncertain": []
+    },
+    {
+      "file": "Mr Bean.jpg",
+      "name": "Mr.Bean",
+      "cost": 6,
+      "hp": 120,
+      "atk": 50,
+      "element": "blue drop",
+      "family": "casse-couilles",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "BEAAN !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes tellement idiot que les cartes adverses vous ignores pendant 2 tours."
+        },
+        {
+          "name": "La mère de WISLER !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Le plafond des 2 joueurs passe à 12 PO."
+        },
+        {
+          "name": "Wuuhghh.. OooWhh ! o_o",
+          "icons": 1,
+          "subtitle": "*grognements incompréhensibles*",
+          "text": "Vous regardez la main adverse."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'*grognements incompréhensibles*' is printed in small bold (not italic) right under the third title; recorded as subtitle"
+      ]
+    },
+    {
+      "file": "mr kouchnoukof.jpg",
+      "name": "Mr.Kouchnoukof",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "star",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Petrouchka !! Tzizakadii Tzizakadii !!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes pris au piège chez Mr.K, votre adversaire passe 1 tour SANS piocher."
+        },
+        {
+          "name": "Moi Français MAAAL ! Petrouchka dé traduction !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Bourré vous inversez les PV/ATQ de votre cible quand vous attaquez."
+        },
+        {
+          "name": "Wodka pure Blyat !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous faites boire une carte adverse qui obtient votre 2eme effet."
+        }
+      ],
+      "flavor": "Sinon je coupe tout de doigts !",
+      "uncertain": [
+        "Family box says 'commune' while the border is blue and the footer reads 'Carte rare' (footer is tiny)"
+      ]
+    },
+    {
+      "file": "mr romano choukalesku.jpg",
+      "name": "Mr Romano Choukalesku",
+      "cost": 2,
+      "hp": 40,
+      "atk": 40,
+      "element": "star",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Mais qui êtes vous Mr.Romano Choukalesku ?* Mon grand mère, monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous êtes fou, lancez de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliés."
+        },
+        {
+          "name": "Toile pour pigeons, Paris Monaco 1-0, Plainittude amnésique, sphère pyramidale",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre Art se répends sur le eterrain,.. Rien à foutre"
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Oeuf de Sanka.jpg",
+      "name": "Oeuf de Sanka",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commence à nous gonfler avec ta tambouille ces bananes sentes le rats crevé ! *",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Quelle chance vous avez trouvé l'oeuf de Sanka , WoW :o trop bien ! Placez le prêt de votre deck pendant 10 tours, à chaque tour lancez de dés : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Ong bak Yin.jpg",
+      "name": "Ong Bak - Yïn",
+      "cost": 6,
+      "hp": 140,
+      "atk": 80,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Prière à Boudha",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Rends 60 PV à TOUTES vos cartes (usage unique)"
+        },
+        {
+          "name": "Combat à mort",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez re-attaquer 2 fois."
+        },
+        {
+          "name": "Frère Amlet ! Amlet !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Amlet est mort .... Pour chaque carte de votre terrain qui vient à mourir vous gagnez : +20 ATQ / +20 PV."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Name: the letter after 'Y' carries a diaeresis ('Yïn'), small and hard to confirm"
+      ]
+    },
+    {
+      "file": "Paysan.jpg",
+      "name": "Paysan",
+      "cost": 1,
+      "hp": 20,
+      "atk": 10,
+      "element": "blue drop",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "My life is Potatoes ....",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Nom Nom =) Vous vivez pour la pomme de terre, vous offrez 1 repas SNCF sans dessert à la carte de votre choix : +20 PV / +10 ATQ. Merci :')"
+        }
+      ],
+      "flavor": "Un cousin éloigné de l'inspecteur Asmine.",
+      "uncertain": [
+        "'Merci :')' is a separate regular-weight line after a blank line, kept at the end of the text"
+      ]
+    },
+    {
+      "file": "Pirates Somaliens.jpg",
+      "name": "Pirates Somaliens",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "family": "squad",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": "Charge",
+      "abilities": [
+        {
+          "name": "WARIYA !! WALLAH MILLION SAHAB !! Bâteau.. Amériquain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en somalie tu mangera.. la chèvre tu vas aimer..",
+          "icons": 3,
+          "subtitle": null,
+          "text": "La squad de Muse est détérminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire ne puisse piocher."
+        }
+      ],
+      "flavor": "Méfier vous des odeurs Niv.3",
+      "uncertain": [
+        "PV is printed '70+70+70+70'",
+        "ATQ is printed '40' then 'x' then '4' under the swords (40 x 4)"
+      ]
+    },
+    {
+      "file": "Quinn Mallory.jpg",
+      "name": "Quinn-Mallory",
+      "cost": 5,
+      "hp": 160,
+      "atk": 60,
+      "element": "bolt",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Slideeeeeeers",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux ci est convertie en +PV."
+        },
+        {
+          "name": "Les mondes parallèles",
+          "icons": 2,
+          "subtitle": "Attaque temporelle.",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Second ability has only the italic line 'Attaque temporelle.' under its title (recorded as subtitle, no rules text)",
+        "Family box says 'commune' while the border is blue and the footer reads 'Carte rare' (footer is tiny)"
+      ]
+    },
+    {
+      "file": "Raoul et Jack Bouillon.jpg",
+      "name": "Raoul & Jack Bouillon",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": "Cette carte se joue face cachée",
+      "abilities": [
+        {
+          "name": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vrai- ment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous copiez les STATS de la prochaine carte que votre adversaire jouera."
+        }
+      ],
+      "flavor": "Remettez le dans sa cage !! Nan, épicure !",
+      "uncertain": [
+        "'vrai-' / 'ment' is one word hyphenated at a line break (vraiment); kept as 'vrai- ment'",
+        "'Séduiiliiiit': the exact run of i / l letters is not certain (bold i's touch each other)",
+        "The asterisk opened before 'Oh ouais sympas' is never closed"
+      ]
+    },
+    {
+      "file": "Roi Heenok.jpg",
+      "name": "Roi Heenok",
+      "cost": 9,
+      "hp": 200,
+      "atk": 80,
+      "element": "eye",
+      "family": "casse-couilles",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Péter leurs chevilles !!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Prive les cartes adverses d'ATQ mais pas de leurs effets au prochain tour."
+        },
+        {
+          "name": "Le rüger de Hitler !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Double l'ATQ d'une carte de votre choix."
+        },
+        {
+          "name": "La cassette de l'heure ! Que Washington recherche",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous regardez les 4 prochaines cartes du deck adverse, en choississez 1 puis jetter les 3 autres dans VOTRE cimetière."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Scania.jpg",
+      "name": "Scania",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Scaaniaaaaa ! Ezat , vas y le frère on monte dans le camion, démarre les orteils",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Rui à démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjaceantes."
+        }
+      ],
+      "flavor": "Yanick deita !",
+      "uncertain": [
+        "Flavor read as 'Yanick deita !' (small italic; 'deita' could be 'delta')"
+      ]
+    },
+    {
+      "file": "Schneider.jpg",
+      "name": "Schneider",
+      "cost": 6,
+      "hp": 150,
+      "atk": 70,
+      "element": "bolt",
+      "family": "boss",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passez m'voir !!!!!",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous doublez l'attaque de vos cartes de type \"rare\". (bleus)"
+        },
+        {
+          "name": "Ca m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez renvoyer Schneider dans votre main quand vous le souhaitez pour le rejouer à moitié prix."
+        }
+      ],
+      "flavor": "Moi j'nai rien ! Y m'le faut , y faut que j'lattrappe !",
+      "uncertain": [
+        "The swords / ATQ 70 sit between the first and second ability icons (not at the bottom)"
+      ]
+    },
+    {
+      "file": "Sheitan.jpg",
+      "name": "Sheitan",
+      "cost": 7,
+      "hp": 270,
+      "atk": 100,
+      "element": "eye",
+      "family": "boss",
+      "border": "magenta",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "On a des bells plantes partout ici comme ça ! Aller viens à la grotte chaude, tous l'monde se baigne à poil là bas.. Même MOI ! Aller viens copain x)",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous faites tellement flipper quand vous attaquez que la carte adverse voit son ATQ réduite de -50."
+        },
+        {
+          "name": "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh hp'tite Turk !",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": "Vincent Cassel est trop chaud",
+      "uncertain": [
+        "Second ability has a bold title only, no rules text",
+        "Border is magenta/purple (pinker than the violet border of Roi Heenok); footer tiny, read as 'Carte épic'",
+        "'*Nan..N..-' ends a line with a hyphen, next line starts 'je..monsieur*'"
+      ]
+    },
+    {
+      "file": "Squalala.jpg",
+      "name": "Squalala",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "SQUALALA ! Nous sommes partis ! Tous à Whippstaff",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez placer jusqu'à 3 cartes sur votre terrain pendant ce tour."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Steve Urkl.jpg",
+      "name": "Steve Urkl",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "piège",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "CONTRE-SORT",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Annule le prochain sort que votre adversaire jouera."
+        }
+      ],
+      "flavor": "Mr Winslow... C'est moi qu'est fait ca ? Un célèbre sitcom des années 90 oublié ...",
+      "uncertain": []
+    },
+    {
+      "file": "Stew.jpg",
+      "name": "Stew",
+      "cost": 9,
+      "hp": 500,
+      "atk": 100,
+      "element": "red flame",
+      "family": "commune",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": null,
+      "abilities": [
+        {
+          "name": "J'suis coincé dans cette saloperie de cabine de pute !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Stew est patient, il peut attendre longtemps, à chaques tour il voit ses PV/ATQ augmenter de +20."
+        },
+        {
+          "name": "J'fais passer des auditions bidons à une jeune comedienne juste pour m'la taper dans un p'tit hotel miteux",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Stew double les stats de TOUTES les cartes de type \"COMMUNE\" arrogantes comme lui."
+        }
+      ],
+      "flavor": "Stew n'est pas bien du tout ...",
+      "uncertain": [
+        "Family box says 'commune' while the border is orange and the footer reads 'Carte légendaire'"
+      ]
+    },
+    {
+      "file": "Super C13.jpg",
+      "name": "Super C-13",
+      "cost": 4,
+      "hp": 100,
+      "atk": 50,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "AAArrière !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Super C-13 frappe tellement fort son adversaire qu'il l'étourdi jusqu'au prochain tour. (ne peux se cumuler 2x sur la même carte)"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "'(ne peux se cumuler 2x sur la même carte)' is printed in italic on the line right after the rules text; kept inside text"
+      ]
+    },
+    {
+      "file": "Sylvain Durriffe.jpg",
+      "name": "Sylvain Durriffe",
+      "cost": 7,
+      "hp": 180,
+      "atk": 50,
+      "element": "bolt",
+      "family": "casse-couilles",
+      "border": "magenta",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Je suis le grand monarque.",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Sylvain, le Christ Cosmique, demande aux pèlerains de lumières de détruires la 1ère carte qu'il attaquera."
+        },
+        {
+          "name": "Serai-ce le bruit d'un vaisseau ? Ahahahahah !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "First ability: 3 bolt icons laid out as two side by side next to the title and one below",
+        "Border is magenta/purple; footer tiny, read as 'Carte épic'"
+      ]
+    },
+    {
+      "file": "Tabasco.jpg",
+      "name": "Tabasco",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Une balle qui lui brûlait le ventre comme du tabasco",
+          "icons": 2,
+          "subtitle": null,
+          "text": "TOUTES les cartes adverses BLÉSSÉES subisent : -100 PV."
+        }
+      ],
+      "flavor": "Sauce piquante ...",
+      "uncertain": []
+    },
+    {
+      "file": "Taken.jpg",
+      "name": "Taken",
+      "cost": 6,
+      "hp": 190,
+      "atk": 100,
+      "element": "red flame",
+      "family": "traqueur",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bon chance...",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lyam Nesson est prêt à tout pour retrouver sa fille, lorsqu'il passe sous la MOITIÉ de ses PV il inflige le DOUBLE de ses dégâts."
+        },
+        {
+          "name": "écoutez moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous ciblez 3 cartes adverses qui seront tuées dans 3 tours TANT que vous êtes sur le terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Tilk.jpg",
+      "name": "Tilk",
+      "cost": 5,
+      "hp": 170,
+      "atk": 100,
+      "element": "eye",
+      "family": "guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Colonel Onyl j'ai accompagné le professeur Jackson sur de nombreuses planètes vous savez.. *Ok Tilk*",
+          "icons": 3,
+          "subtitle": "Vous avez la charge",
+          "text": "Tilk connait bien le terrain, il arrive par derrière et étourdis sa cible pdt 1 tour SANS subir de dégâts. ( utilisable 2 fois )"
+        },
+        {
+          "name": "Alliance Tokra",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Les Tokras vous ont donnez de la bonne echnologie, dans 2 tours vos cartes bénéficierons de : +50 PV/ +50 ATQ."
+        }
+      ],
+      "flavor": "Laissez moi rentrer sur Tchoulak...",
+      "uncertain": [
+        "The italic flavour 'Laissez moi rentrer sur Tchoulak...' is printed on the same line as the end of the last rules text"
+      ]
+    },
+    {
+      "file": "USS alabama.jpg",
+      "name": "U.S.S Alabama",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "blue drop",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est MOI qui commande ce bâtiment",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous pouvez si vous le souhaitez échanger votre main avec celle de votre adversaire."
+        }
+      ],
+      "flavor": "Eccho Eccho Charlie Delra Fox Trot",
+      "uncertain": [
+        "Flavor: 'Delra' may be 'Delta' (small italic, the 4th letter looks like an r)"
+      ]
+    },
+    {
+      "file": "Vladimir.jpg",
+      "name": "Vladimir",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "A sé géminyaaa ! Dai mis virghise",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Vous êtes tellement ridicule que vos attaques rates 1 / 2. En revanche, si vous faites face à la carte \"Les Fouines\" vous les faites MOURIR de rire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "WarBoys Squad.jpg",
+      "name": "WarBoys Squad",
+      "cost": 7,
+      "hp": 160,
+      "atk": 110,
+      "element": "star",
+      "family": "squad/guerrier",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTENDS... AU VALHALA !!!!",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous absorbez la moitié des STATS des cartes de type [bolt icon] présentes sur le terrain."
+        },
+        {
+          "name": "SOYEZ TÉMOINS ..... x_x",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leur dégâts à 1 carte."
+        }
+      ],
+      "flavor": "V-12 ... On accrochera ma poche de sang !",
+      "uncertain": [
+        "First rules text contains an inline yellow lightning (bolt) element icon after 'type'; written as '[bolt icon]'"
+      ]
+    },
+    {
+      "file": "who killed captain alex.jpg",
+      "name": "Who killed captain Alex ?",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "red flame",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "DROP THE BOMB MAN !!! The man is killing us",
+          "icons": 4,
+          "subtitle": null,
+          "text": "Lâche une frappe au napalm sur la table de votre choix : -100 PV ainsi que -30 PV pendant 3 tours."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Yojimbo.jpg",
+      "name": "Yojimbo",
+      "cost": 10,
+      "hp": 300,
+      "atk": null,
+      "element": "fist",
+      "family": "guerrier",
+      "border": "orange",
+      "footer": "Carte légendaire",
+      "note": "CHARGE",
+      "abilities": [
+        {
+          "name": "DAIGORO",
+          "icons": 1,
+          "subtitle": "( coûte 2 PO )",
+          "text": "Inflige -80 PV à une carte."
+        },
+        {
+          "name": "KOZUKA",
+          "icons": 1,
+          "subtitle": "( coûte 6 PO )",
+          "text": "Inflige -130 PV à une carte."
+        },
+        {
+          "name": "WAKIZASHI",
+          "icons": 1,
+          "subtitle": "( coûte 8 PO )",
+          "text": "Inflige -90 PV à TOUTE la table adverse."
+        },
+        {
+          "name": "ZANMATO",
+          "icons": 1,
+          "subtitle": "( coûte 12 PO, usage unique )",
+          "text": "Détruit n'importe quelle carte."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "ATQ: a '-' is printed under the swords",
+        "'CHARGE' is printed in regular capitals (not italic) above the first ability, next to a special icon (a knight on a horse with a lance) in the icon column; recorded as note",
+        "The '( coûte N PO )' mentions are printed in small regular type on the same line as each bold title; recorded as subtitle",
+        "Footer is blurred, two tiny texts seem printed on top of each other ('Carte commune' over 'Carte légendaire'); 'Carte légendaire' kept (orange border)"
+      ]
+    },
+    {
+      "file": "YTP 006.jpg",
+      "name": "YTP-006",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek! Alek ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Réduit 1 carte au SILENCE et lui enlève -80 PV."
+        },
+        {
+          "name": "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverras en enfer Bonjour James !",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Enlève -40 ATQ et rajoute +100 PV à 1 carte de votre choix."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "YTP bite parker.jpg",
+      "name": "YTP-Bite Parker",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Remanier la formule !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main; de plus vous pouvez choisir 1 carte cadeau supplémentaire."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    }
+  ]
+}

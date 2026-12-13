@@ -1,0 +1,2455 @@
+{
+  "id": "divers",
+  "title": "Divers",
+  "year": 0,
+  "family": "Divers",
+  "source": "Import des cartes papier de Root (content/import)",
+  "cards": [
+    {
+      "id": "dv-anakin",
+      "set": "divers",
+      "name": "Anakin",
+      "rarity": "common",
+      "category": "character",
+      "role": "héros",
+      "cost": 5,
+      "hp": 70,
+      "atk": 50,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Je suis une personne et mon nom est Anakin !",
+          "power": {
+            "icon": "drop",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "TOUTES vos cartes de type « communes » gagnent : +100 PV/+50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Regarde Maman j'ai vendu mon module de course, avec tout cet argent on va être ienb",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lancez de dés : 1-3 - Vous piochez le nb de carte indiqué dans la pioche ADVERSE ; 4-6 - Vous piochez le nb de pièces chez votre ADVERSAIRE.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-barris",
+      "set": "divers",
+      "name": "Barris",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 130,
+      "atk": 70,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "T'es le leader de nos chiottes !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "L'expèrience a commencée. « Barris » gagne +40 PV/ alliés BLÉSSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets moi ma musique ! x)",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "You feel the POWER ! O_O",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-bilal-sparky",
+      "set": "divers",
+      "name": "Bilal Sparky",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 3,
+      "hp": 60,
+      "atk": 30,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "92 FAR, y'a rien à faire ! Attends ! Course dans les couloiiiiirs Attends !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Bilal va trop vite , il peut attaquer 2 fois.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Avec ta touffe de mouton tout l'monde dit qu'ta une tête de con.. Attends !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Bilal provoque une carte adverse qui passe à : -20 ATQ / +20 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-borat",
+      "set": "divers",
+      "name": "Borat",
+      "rarity": "rare",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 3,
+      "hp": 110,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Tu fais ceci tu fais cela Roi dans le château, j'ai un fauteuil j'ai un fauteuil Roi dans le château",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "je borat je kazakstan. Vous echangez une carte de votre terrain avec votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Mon nom Borat jaime vous jaime sex cest niiiice",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "azaaamaat fidel producteur.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-c-14",
+      "set": "divers",
+      "name": "C-14",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 160,
+      "atk": 70,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Je suis là Sangoku",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "C-14 provoque 4 cartes aléatoires dans la main de votre adversaire. SANS les regarder vous choisissez LAQUELLE entre sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-carte-fusion-niv-1",
+      "set": "divers",
+      "name": "Carte-Fusion Niv.1",
+      "rarity": "common",
+      "category": "spell",
+      "role": "fusion",
+      "cost": 13,
+      "hp": null,
+      "atk": null,
+      "abilities": [
+        {
+          "name": "—",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-c-est-payne",
+      "set": "divers",
+      "name": "C'est PAYNE !",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Qu'est c'que c'est ? * C'est PAYNE ! * Tuez le !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Remets à NEUF la carte « Max-Payne » et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de types « flics ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Double Inigram",
+      "image": null
+    },
+    {
+      "id": "dv-cousin-skeeter",
+      "set": "divers",
+      "name": "Cousin Skeeter",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 30,
+      "atk": 10,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "BOBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vos rôts font trembler le sol du terrain adverse : -40 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-des-narcotik",
+      "set": "divers",
+      "name": "Des narcotik !",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "TinTin à fait de sacré mélange ce soir et il a perdu Milou, il devra le retrouver à la SPA de gennevilliers Il à croisé le p'tit Jamel dans les transports",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endorts TOUTES les cartes adverses présentes et entrantes .",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Monsieur Tintin... Vous allez bien ? Ca va ... ?",
+      "image": null
+    },
+    {
+      "id": "dv-didier",
+      "set": "divers",
+      "name": "Didier",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 90,
+      "atk": 30,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Nan oublis ! Oublis le Pain !",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3t.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "I I Il est joueur ! *il est surtout con oui !*",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous grognez sur les cartes adverses... sans résultats...",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Combo « Canin » activé : « Milo » « Kwark » « Didier » gagnent STATS x3.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-eclope-de-cul-de-jatte",
+      "set": "divers",
+      "name": "Éclopé de cul de jatte",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance batard ?!",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Choisissez une carte sur le terrain infèrieure à 50 PV : pile, la carte reste / face, la carte sort.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "À l'aiiiiiiiiiiide putin !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Vous permet de jouer uen autre carte pendant ce tour",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-eddy-malou",
+      "set": "divers",
+      "name": "Eddy-Malou ( aka.le savoir )",
+      "rarity": "epic",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 8,
+      "hp": 200,
+      "atk": 90,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Mais OUI c'est CLAIIIIIIIR !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Eddy peut copier les effets d'1 carte alliée. (1fois)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "La congolexicomatisation des lois du marché",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Eddy choisi 1 carte et INVERSE ses PV / ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Imposer la force verrrs l'Ovanium !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Eddy peut bloquer 1 attaque adverse. (1fois)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "A part le végétarien là , le végatalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..",
+      "image": null
+    },
+    {
+      "id": "dv-etienne-le-bolideur",
+      "set": "divers",
+      "name": "Etienne le bolideur",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Ca n'y parait pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici , ca pousse ! Ici vous avez .. les hauts vents , les béqués..",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts , les cartes de type dégât soignent.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Méfiez vous des odeurs niveaux 6.. Un cousin éloigné d'Eddy",
+      "image": null
+    },
+    {
+      "id": "dv-fire-in-the-booth",
+      "set": "divers",
+      "name": "Fire in the booth",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 5,
+      "hp": 70,
+      "atk": 30,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "That's Fire in the Booth My God ! THAT'S FIIIRE IN THE BOOTH !!!! C'MOOON !! *Brrrr* WOW !! *Brrrr*",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédants des points d'ATQ/PV ne peuvent êtres jouées avant 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-francois-l-embrouille",
+      "set": "divers",
+      "name": "François l'embrouille",
+      "rarity": "rare",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 6,
+      "hp": 150,
+      "atk": 0,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Le gars j'lai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut re-attaquer 2 fois de suite.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-gohou",
+      "set": "divers",
+      "name": "Gohou",
+      "rarity": "rare",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 5,
+      "hp": 130,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "L'oiseau rare ! *Monsieur svp* Laissez moi travailler !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Gohou viens de recevoir un mail plutôt hot, une sorte de gazelle, il gagne +10 ATQ pour chaque carte de type « féminin » sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ce cyber je vais le fermer !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous menacez l'adveraire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-i-m-a-banana",
+      "set": "divers",
+      "name": "I'M A BANANA",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 0,
+      "atk": 0,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "LOOK AT MY MOVES !!! BANANA POWER !!!",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-jarod",
+      "set": "divers",
+      "name": "Jarod a.k.a Le caméléon",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 0,
+      "atk": 0,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Je sors du centre d'expérimentation Sidney expliquez lui",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-je-veux-de-l-ordre",
+      "set": "divers",
+      "name": "Je veux de l'ordre",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 12,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "JE VEUX DE L'ORDRE ICI ! J'AI DIS JE VEUX DE L'ORDRE",
+          "power": {
+            "icon": "drop",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Equilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. ( jets de dés pour choisir 1 carte ) En cas de nombre impair, 1 carte adverse est sortie.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-l-oeil-de-sauron",
+      "set": "divers",
+      "name": "L'oeil de Sauron",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "???",
+      "cost": 11,
+      "hp": 1100,
+      "atk": 0,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "L'Oeil maléfique du puissant Sauron s'abbât sur la table",
+          "power": {
+            "icon": "eye",
+            "count": 4
+          },
+          "kind": "passive",
+          "text": "Tant que l'Oeil de Sauron est présent vous pouvez : Voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effet des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-la-chair-des-anges-dechus",
+      "set": "divers",
+      "name": "La chair des anges déchus",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 11,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "J'ai goûté la chair des anges déchus.. LOKI ! .. CCTHULU ! .. ERIS ! .. BAPHOMET !",
+          "power": {
+            "icon": "eye",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses pré-requis ( ex : Le masque ou posséder la version humaine de la carte ). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-la-chute-du-faucon-noir",
+      "set": "divers",
+      "name": "La chute du Faucon Noir",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Hilarant... J'ai bien crû m'entendres !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Mets un coup de pression à TOUS vos adversaires : -30 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Tu néttoieras les chiottes jusqu'à c'que tu confonde la merde avec les pommes frites !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous obligez 1 carte adverse à néttoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-lascars",
+      "set": "divers",
+      "name": "Lascars",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Y'a un tabac làààà !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous piochez une carte dans la main de votre adversaire sans regarder.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-lascars-2",
+      "set": "divers",
+      "name": "Lascars.2",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Tu fumes toi ? Y fumes ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous êtes susrpris de voir votre allié fumer sur le splifl, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Hey eh vas-y fait tourner la Beuheur là Papi !",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "active",
+          "text": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dés : 1 - 3 = -20 ATQ / 3 - 6 = +20 ATQ à vos cartes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-le-b-a-l-l-o-n",
+      "set": "divers",
+      "name": "Le B A L L O N",
+      "rarity": "legendary",
+      "category": "spell",
+      "role": "sort",
+      "cost": 13,
+      "hp": null,
+      "atk": null,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Que voulez vous le plus dans ce jeu ? Et ce nest pas jumanji attention ...",
+          "power": {
+            "icon": "bolt",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "A part la victoire, voici ce que ne vous proposons : _ Rempli votrre table des cartes provenants de 50 % votre deck et 50 % du deck adverse. (10 cartes max) _ Vous piochez jusqu'à remplir votre main (10 cartes) et vous obtenez une bourse d'Harvard +60 PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Ballon é puuh *:)",
+      "image": null
+    },
+    {
+      "id": "dv-le-charclo-en-g-a-v",
+      "set": "divers",
+      "name": "Le charclo en G.A.V",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 4,
+      "hp": 60,
+      "atk": 40,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fais moi !* « FERME TA GUEULE ! FTG ! »",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous faites tizer votre cible puis vous lui urinez dessus ( urine 0% bio de la street/sans sulfate ) lui infligeant -30 PV/tours jusqu'à ce que cette carte soit détruite.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-le-keuf-de-the-mask",
+      "set": "divers",
+      "name": "Le keuf de The Mask",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 3,
+      "hp": 50,
+      "atk": 30,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ca fumier ?!*",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lancez de dés : 1-2 : Lunettes de soleil, vos ennemies ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjaceantes de votre cible.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Featuring - Thaiboy.10",
+      "image": null
+    },
+    {
+      "id": "dv-le-mechant-de-ong-bak",
+      "set": "divers",
+      "name": "Le méchant de Ong Bak",
+      "rarity": "common",
+      "category": "character",
+      "role": "snitch",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouda",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "TOUTES les cartes de type « commune » attaques la carte à leur droite.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-le-mechant",
+      "set": "divers",
+      "name": "Le méchant",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 4,
+      "hp": 50,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "J'AI DIS TOUS L'MOOONNDE !!!!",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Placez autant de cartes sur le terrain que vous le désirez. ( vous ne pouvez pas vous retrouver avec 0 cartes en mains )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-le-roi-et-l-oiseau",
+      "set": "divers",
+      "name": "Le Roi et l'Oiseau",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 2,
+      "hp": 80,
+      "atk": 10,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Dormez dormez petits oiseaux ... Petits oiseaux chériiis ! Petits oiseaux chériiis !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tous les 2 tours vous endormez TOUTES les cartes adverses pendant 1 tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Le Roi Charles 13 et 8 onft 16 du royaume de Tacicardi ...",
+      "image": null
+    },
+    {
+      "id": "dv-les-barjos-punk",
+      "set": "divers",
+      "name": "Les barjos Punk",
+      "rarity": "common",
+      "category": "character",
+      "role": "squad",
+      "cost": 2,
+      "hp": 80,
+      "atk": 40,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Calmos la picouse ! Barjo-Ville est à nous ! Tire lui dans la gueule pour jamais !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Tant que vous êtes sur le terrain les cartes de type « flics » subissent le DOUBLE de dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "La squad du fond de la rue sa de sa mère",
+      "image": null
+    },
+    {
+      "id": "dv-milliardaire-russe",
+      "set": "divers",
+      "name": "Milliardaire russe",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 6,
+      "hp": 180,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Ca c'est bien !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Argent comptant ! pendant les 3 prochains tours vole 3 pièces à votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ca c'est pas .. bien !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Pedant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Sacrifice paternel",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIE de vos PV à la carte de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Engine Start ... =s",
+      "image": null
+    },
+    {
+      "id": "dv-mimissiku",
+      "set": "divers",
+      "name": "Mimissiku",
+      "rarity": "common",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "leaf",
+      "abilities": [
+        {
+          "name": "Beau foufouillon toi !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Mimi à la dalle et intimmide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leur STATS.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Pépite pépite ! Baboun Baboun ! Veux aller voir Tour-Eiffel !",
+          "power": {
+            "icon": "leaf",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Piochez 1 carte OU prennez 5 pièces au joueur adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Maïtika & Sarbaccane",
+          "power": {
+            "icon": "leaf",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1fois)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Bon-Jour ! « Y dit bonjour ) la télé xD »",
+      "image": null
+    },
+    {
+      "id": "dv-mr-bean",
+      "set": "divers",
+      "name": "Mr.Bean",
+      "rarity": "rare",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 6,
+      "hp": 120,
+      "atk": 50,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "BEAAN !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous êtes tellement idiot que les cartes adverses vous ignores pendant 2 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "La mère de WISLER !",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Le plafond des 2 joueurs passe à 12 PO.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Wuuhghh.. OooWhh ! o_o",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "*grognements incompréhensibles*. Vous regardez la main adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-mr-kouchnoukof",
+      "set": "divers",
+      "name": "Mr.Kouchnoukof",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 140,
+      "atk": 70,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Petrouchka !! Tzizakadii Tzizakadii !!",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous êtes pris au piège chez Mr.K, votre adversaire passe 1 tour SANS piocher.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Moi Français MAAAL ! Petrouchka dé traduction !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Bourré vous inversez les PV/ATQ de votre cible quand vous attaquez.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Wodka pure Blyat !",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous faites boire une carte adverse qui obtient votre 2eme effet.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Sinon je coupe tout de doigts !",
+      "image": null
+    },
+    {
+      "id": "dv-mr-romano-choukalesku",
+      "set": "divers",
+      "name": "Mr Romano Choukalesku",
+      "rarity": "common",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 2,
+      "hp": 40,
+      "atk": 40,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "*Mais qui êtes vous Mr.Romano Choukalesku ?* Mon grand mère, monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous êtes fou, lancez de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliés.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Toile pour pigeons, Paris Monaco 1-0, Plainittude amnésique, sphère pyramidale",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Votre Art se répends sur le eterrain,.. Rien à foutre",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-oeuf-de-sanka",
+      "set": "divers",
+      "name": "Oeuf de Sanka",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 8,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commence à nous gonfler avec ta tambouille ces bananes sentes le rats crevé ! *",
+          "power": {
+            "icon": "drop",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Quelle chance vous avez trouvé l'oeuf de Sanka , WoW :o trop bien ! Placez le prêt de votre deck pendant 10 tours, à chaque tour lancez de dés : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-ong-bak-yin",
+      "set": "divers",
+      "name": "Ong Bak - Yïn",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 6,
+      "hp": 140,
+      "atk": 80,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Prière à Boudha",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Rends 60 PV à TOUTES vos cartes (usage unique)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Combat à mort",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez re-attaquer 2 fois.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Frère Amlet ! Amlet !",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Amlet est mort .... Pour chaque carte de votre terrain qui vient à mourir vous gagnez : +20 ATQ / +20 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-paysan",
+      "set": "divers",
+      "name": "Paysan",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 20,
+      "atk": 10,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "My life is Potatoes ....",
+          "power": {
+            "icon": "drop",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Nom Nom =) Vous vivez pour la pomme de terre, vous offrez 1 repas SNCF sans dessert à la carte de votre choix : +20 PV / +10 ATQ. Merci :')",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Un cousin éloigné de l'inspecteur Asmine.",
+      "image": null
+    },
+    {
+      "id": "dv-pirates-somaliens",
+      "set": "divers",
+      "name": "Pirates Somaliens",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad",
+      "cost": 6,
+      "hp": 0,
+      "atk": 0,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Charge",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "WARIYA !! WALLAH MILLION SAHAB !! Bâteau.. Amériquain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en somalie tu mangera.. la chèvre tu vas aimer..",
+          "power": {
+            "icon": "fist",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "La squad de Muse est détérminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire ne puisse piocher.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Méfier vous des odeurs Niv.3",
+      "image": null
+    },
+    {
+      "id": "dv-quinn-mallory",
+      "set": "divers",
+      "name": "Quinn-Mallory",
+      "rarity": "rare",
+      "category": "character",
+      "role": "commune",
+      "cost": 5,
+      "hp": 160,
+      "atk": 60,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Slideeeeeeers",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux ci est convertie en +PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Les mondes parallèles",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Attaque temporelle.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-raoul-jack-bouillon",
+      "set": "divers",
+      "name": "Raoul & Jack Bouillon",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "piège",
+      "cost": 5,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "star",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Cette carte se joue face cachée",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vrai- ment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous copiez les STATS de la prochaine carte que votre adversaire jouera.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Remettez le dans sa cage !! Nan, épicure !",
+      "image": null
+    },
+    {
+      "id": "dv-roi-heenok",
+      "set": "divers",
+      "name": "Roi Heenok",
+      "rarity": "epic",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 9,
+      "hp": 200,
+      "atk": 80,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Péter leurs chevilles !!!",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Prive les cartes adverses d'ATQ mais pas de leurs effets au prochain tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Le rüger de Hitler !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Double l'ATQ d'une carte de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "La cassette de l'heure ! Que Washington recherche",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous regardez les 4 prochaines cartes du deck adverse, en choississez 1 puis jetter les 3 autres dans VOTRE cimetière.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-scania",
+      "set": "divers",
+      "name": "Scania",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 6,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Scaaniaaaaa ! Ezat , vas y le frère on monte dans le camion, démarre les orteils",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Rui à démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjaceantes.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Yanick deita !",
+      "image": null
+    },
+    {
+      "id": "dv-schneider",
+      "set": "divers",
+      "name": "Schneider",
+      "rarity": "rare",
+      "category": "character",
+      "role": "boss",
+      "cost": 6,
+      "hp": 150,
+      "atk": 70,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passez m'voir !!!!!",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous doublez l'attaque de vos cartes de type « rare ». (bleus)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ca m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !",
+          "power": {
+            "icon": "bolt",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous pouvez renvoyer Schneider dans votre main quand vous le souhaitez pour le rejouer à moitié prix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Moi j'nai rien ! Y m'le faut , y faut que j'lattrappe !",
+      "image": null
+    },
+    {
+      "id": "dv-sheitan",
+      "set": "divers",
+      "name": "Sheitan",
+      "rarity": "epic",
+      "category": "character",
+      "role": "boss",
+      "cost": 7,
+      "hp": 270,
+      "atk": 100,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "On a des bells plantes partout ici comme ça ! Aller viens à la grotte chaude, tous l'monde se baigne à poil là bas.. Même MOI ! Aller viens copain x)",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Vous faites tellement flipper quand vous attaquez que la carte adverse voit son ATQ réduite de -50.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh hp'tite Turk !",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "flavor",
+          "text": "Réplique seule (aucun effet de jeu)."
+        }
+      ],
+      "flavor": "Vincent Cassel est trop chaud",
+      "image": null
+    },
+    {
+      "id": "dv-squalala",
+      "set": "divers",
+      "name": "Squalala",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "SQUALALA ! Nous sommes partis ! Tous à Whippstaff",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous pouvez placer jusqu'à 3 cartes sur votre terrain pendant ce tour.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-steve-urkl",
+      "set": "divers",
+      "name": "Steve Urkl",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "piège",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "CONTRE-SORT",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Annule le prochain sort que votre adversaire jouera.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Mr Winslow... C'est moi qu'est fait ca ? Un célèbre sitcom des années 90 oublié ...",
+      "image": null
+    },
+    {
+      "id": "dv-stew",
+      "set": "divers",
+      "name": "Stew",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "commune",
+      "cost": 9,
+      "hp": 500,
+      "atk": 100,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "J'suis coincé dans cette saloperie de cabine de pute !",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Stew est patient, il peut attendre longtemps, à chaques tour il voit ses PV/ATQ augmenter de +20.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'fais passer des auditions bidons à une jeune comedienne juste pour m'la taper dans un p'tit hotel miteux",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Stew double les stats de TOUTES les cartes de type « COMMUNE » arrogantes comme lui.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Stew n'est pas bien du tout ...",
+      "image": null
+    },
+    {
+      "id": "dv-super-c-13",
+      "set": "divers",
+      "name": "Super C-13",
+      "rarity": "common",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 4,
+      "hp": 100,
+      "atk": 50,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "AAArrière !",
+          "power": {
+            "icon": "fist",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Super C-13 frappe tellement fort son adversaire qu'il l'étourdi jusqu'au prochain tour. (ne peux se cumuler 2x sur la même carte)",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-sylvain-durriffe",
+      "set": "divers",
+      "name": "Sylvain Durriffe",
+      "rarity": "epic",
+      "category": "character",
+      "role": "casse-couilles",
+      "cost": 7,
+      "hp": 180,
+      "atk": 50,
+      "element": "bolt",
+      "abilities": [
+        {
+          "name": "Je suis le grand monarque.",
+          "power": {
+            "icon": "bolt",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Sylvain, le Christ Cosmique, demande aux pèlerains de lumières de détruires la 1ère carte qu'il attaquera.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Serai-ce le bruit d'un vaisseau ? Ahahahahah !",
+          "power": {
+            "icon": "bolt",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-tabasco",
+      "set": "divers",
+      "name": "Tabasco",
+      "rarity": "rare",
+      "category": "spell",
+      "role": "sort",
+      "cost": 4,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Une balle qui lui brûlait le ventre comme du tabasco",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "TOUTES les cartes adverses BLÉSSÉES subisent : -100 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Sauce piquante ...",
+      "image": null
+    },
+    {
+      "id": "dv-taken",
+      "set": "divers",
+      "name": "Taken",
+      "rarity": "rare",
+      "category": "character",
+      "role": "traqueur",
+      "cost": 6,
+      "hp": 190,
+      "atk": 100,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "Bon chance...",
+          "power": {
+            "icon": "flame",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lyam Nesson est prêt à tout pour retrouver sa fille, lorsqu'il passe sous la MOITIÉ de ses PV il inflige le DOUBLE de ses dégâts.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "écoutez moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai",
+          "power": {
+            "icon": "flame",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous ciblez 3 cartes adverses qui seront tuées dans 3 tours TANT que vous êtes sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-tilk",
+      "set": "divers",
+      "name": "Tilk",
+      "rarity": "rare",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 5,
+      "hp": 170,
+      "atk": 100,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Colonel Onyl j'ai accompagné le professeur Jackson sur de nombreuses planètes vous savez.. *Ok Tilk*",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous avez la charge. Tilk connait bien le terrain, il arrive par derrière et étourdis sa cible pdt 1 tour SANS subir de dégâts. ( utilisable 2 fois )",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "Alliance Tokra",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Les Tokras vous ont donnez de la bonne echnologie, dans 2 tours vos cartes bénéficierons de : +50 PV/ +50 ATQ.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Laissez moi rentrer sur Tchoulak...",
+      "image": null
+    },
+    {
+      "id": "dv-u-s-s-alabama",
+      "set": "divers",
+      "name": "U.S.S Alabama",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "drop",
+      "abilities": [
+        {
+          "name": "C'est MOI qui commande ce bâtiment",
+          "power": {
+            "icon": "drop",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Vous pouvez si vous le souhaitez échanger votre main avec celle de votre adversaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "Eccho Eccho Charlie Delra Fox Trot",
+      "image": null
+    },
+    {
+      "id": "dv-vladimir",
+      "set": "divers",
+      "name": "Vladimir",
+      "rarity": "common",
+      "category": "character",
+      "role": "commune",
+      "cost": 1,
+      "hp": 50,
+      "atk": 20,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "A sé géminyaaa ! Dai mis virghise",
+          "power": {
+            "icon": "eye",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "Vous êtes tellement ridicule que vos attaques rates 1 / 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-warboys-squad",
+      "set": "divers",
+      "name": "WarBoys Squad",
+      "rarity": "rare",
+      "category": "character",
+      "role": "squad/guerrier",
+      "cost": 7,
+      "hp": 160,
+      "atk": 110,
+      "element": "star",
+      "abilities": [
+        {
+          "name": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTENDS... AU VALHALA !!!!",
+          "power": {
+            "icon": "star",
+            "count": 3
+          },
+          "kind": "passive",
+          "text": "Vous absorbez la moitié des STATS des cartes de type [bolt icon] présentes sur le terrain.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "SOYEZ TÉMOINS ..... x_x",
+          "power": {
+            "icon": "star",
+            "count": 2
+          },
+          "kind": "passive",
+          "text": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leur dégâts à 1 carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "flavor": "V-12 ... On accrochera ma poche de sang !",
+      "image": null
+    },
+    {
+      "id": "dv-who-killed-captain-alex",
+      "set": "divers",
+      "name": "Who killed captain Alex ?",
+      "rarity": "epic",
+      "category": "spell",
+      "role": "sort",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "flame",
+      "abilities": [
+        {
+          "name": "DROP THE BOMB MAN !!! The man is killing us",
+          "power": {
+            "icon": "flame",
+            "count": 4
+          },
+          "kind": "active",
+          "text": "Lâche une frappe au napalm sur la table de votre choix : -100 PV ainsi que -30 PV pendant 3 tours.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-yojimbo",
+      "set": "divers",
+      "name": "Yojimbo",
+      "rarity": "legendary",
+      "category": "character",
+      "role": "guerrier",
+      "cost": 10,
+      "hp": 300,
+      "atk": 0,
+      "element": "fist",
+      "abilities": [
+        {
+          "name": "Règle de la carte",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "CHARGE",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "DAIGORO",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "( coûte 2 PO ). Inflige -80 PV à une carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "KOZUKA",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "( coûte 6 PO ). Inflige -130 PV à une carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "WAKIZASHI",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "( coûte 8 PO ). Inflige -90 PV à TOUTE la table adverse.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "ZANMATO",
+          "power": {
+            "icon": "fist",
+            "count": 1
+          },
+          "kind": "passive",
+          "text": "( coûte 12 PO, usage unique ). Détruit n'importe quelle carte.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-ytp-006",
+      "set": "divers",
+      "name": "YTP-006",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 3,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek! Alek ?",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Réduit 1 carte au SILENCE et lui enlève -80 PV.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        },
+        {
+          "name": "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverras en enfer Bonjour James !",
+          "power": {
+            "icon": "eye",
+            "count": 3
+          },
+          "kind": "active",
+          "text": "Enlève -40 ATQ et rajoute +100 PV à 1 carte de votre choix.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dv-ytp-bite-parker",
+      "set": "divers",
+      "name": "YTP-Bite Parker",
+      "rarity": "common",
+      "category": "spell",
+      "role": "sort",
+      "cost": 1,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "abilities": [
+        {
+          "name": "Remanier la formule !",
+          "power": {
+            "icon": "eye",
+            "count": 2
+          },
+          "kind": "active",
+          "text": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main; de plus vous pouvez choisir 1 carte cadeau supplémentaire.",
+          "effects": [
+            {
+              "op": "unsupported",
+              "note": "À traduire"
+            }
+          ]
+        }
+      ],
+      "image": null
+    }
+  ]
+}

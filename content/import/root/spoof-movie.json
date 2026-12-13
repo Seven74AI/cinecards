@@ -1,0 +1,314 @@
+{
+  "folder": "Spoof Movie",
+  "cards": [
+    {
+      "file": "Cendare.jpg",
+      "name": "Cendare",
+      "cost": 6,
+      "hp": 200,
+      "atk": 100,
+      "element": "fist",
+      "family": "commune",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "C'est pas la taille du bateau qui compte, c'est comment y bouge dans l'océan !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Cendare veut se faire respecter dans le ghetto, pour cela il va tabasser ses ennemis les plus faibles. Vous étourdissez vos cibles avec moins de 120 PV."
+        },
+        {
+          "name": "Même si on quittais le ghetto on serait toujours des esclaves quelque part dans nos coeurs... *MESSAGE !*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Vous piochez 1 carte pour chacune de vos cartes qui vient à mourir ou être sortie du terrain."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family is \"commune\" while the border is purple and the footer says \"Carte épic\".",
+        "The crossed swords / ATQ 100 sit next to the first ability's text, not at the bottom."
+      ]
+    },
+    {
+      "file": "Codetenu.jpg",
+      "name": "Co-détenu fou",
+      "cost": 7,
+      "hp": null,
+      "atk": null,
+      "element": "eye",
+      "family": "sort",
+      "border": "red",
+      "footer": "Carte sort",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Du porc mon frère ?",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vieux bacon pourri et périmé, même les asticots n'en veulent pas ! Trop tard, pendant les 6 prochains tours tout ce qui a pour but de SOIGNER une carte lui infligera des DÉGÂTS à la place."
+        }
+      ],
+      "flavor": "Je vais te dire quelque chose.. si tu frappe un homme.. avec le temps ses blessures guerirons.. Comme le grand MoHAMED ALI ! Vol comme le papillon et PIQUE comme une abeille ! A la claire fontaine ... 32658 OOPS c'est trop tard mon bacon sent le lard .... AUSECOUR !!!",
+      "uncertain": [
+        "The italic flavour is a 5-line block followed, after a blank line, by a separate italic line \"AUSECOUR !!!\"; both joined in flavor."
+      ]
+    },
+    {
+      "file": "Cure dent.jpg",
+      "name": "Cure dent",
+      "cost": 5,
+      "hp": 110,
+      "atk": 70,
+      "element": "fist",
+      "family": "commune",
+      "border": "blue",
+      "footer": "Carte rare",
+      "note": null,
+      "abilities": [
+        {
+          "name": "File moi une lame man ! File moi une lame ! PUTIN PLUS BAS ! Plus baaas .. Putin j'lui éclate l'os à c'con ! Ahah ! Combien y faut mettre ? \" 5 $ mec ! \" J'les ai les 5 ... Quoi ? Elle est pas bonne ma tune ? Man tu sais combien de savonette j'peux avoir ? Combien d'barres chocolaté ? Donne les cartes négros ! DONE DONE DONE !!!! Comment tu vas p\"tite pute ?! P* !!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Vous piochez les 5 prochaines cartes de la pioche adverse. BANGA"
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Family is \"commune\" while the border is blue and the footer says \"Carte rare\".",
+        "In the title, \"combien\" is hyphenated across lines twice (\"combi-en\", \"Combi-en\"); joined here.",
+        "\"p\"tite\" is printed with a double quote mark instead of an apostrophe.",
+        "The crossed swords / ATQ 70 sit next to the title, under the two icons."
+      ]
+    },
+    {
+      "file": "Le daron a cendare.jpg",
+      "name": "Le daron à Cendare",
+      "cost": 1,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Eh les gars d'géova j'vous ai dis que j'voulais pas vous voir ! Eh wazza Man ! *Yo wazza Pa! T'as vachement grandit* Eh Eh ! Pose ton cul sur l'plastique, tu va m'ranger toutes ces petites voitures machbox, tu vas m'retrouver toutes ces foutus cartouches séga et tu vas faire mes devoirs puisse que t'es si balèze comme mec et si tu ramène une seule de ces grosse pétasse ici j'te jure que j'me la tape en premier",
+          "icons": 2,
+          "subtitle": "Vous êtes les Daron à Cendare",
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The card has no regular-weight rules text: only the bold title and, under it, the italic line \"Vous êtes les Daron à Cendare\" (stored as subtitle; it could also be read as flavour)."
+      ]
+    },
+    {
+      "file": "Le keuf de Spoof Movie.jpg",
+      "name": "Le keuf de Spoof-Movie",
+      "cost": 2,
+      "hp": 50,
+      "atk": 20,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Espèce de N* ! J'vous hais ! Vous PUEZ ! Je hais votre peau noir ! Je hais la couleur noir ! Je hais les touches noires sur le piano ! Je hais les lèvres de Woopy Goldberg ! Je hais la nuque de Forest Witeker AH ! Et par dessus tout, je hais ce N* de Wesley Snipes ! DÉGAGE !!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Les cartes de type noires perdent 50 PV/ 50 ATQ et leurs effets."
+        }
+      ],
+      "flavor": "Argent comptant",
+      "uncertain": [
+        "\"N*\" is printed twice exactly like that (letter N followed by an asterisk)."
+      ]
+    },
+    {
+      "file": "Le nettoyeur.jpg",
+      "name": "Le nettoyeur",
+      "cost": 2,
+      "hp": 60,
+      "atk": 30,
+      "element": "eye",
+      "family": "commune",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Le nettoyeur !* Ah j'oubliais ! Et bonne journée *Il est fort !*",
+          "icons": 3,
+          "subtitle": null,
+          "text": "Le nettoyeur connait son travail, il ne laisse pas de traces, si \"Guns&Liquor\" est sur le terrain il vole les EFFETS et STATS de la carte avant de la détruire; de plus si \"Cendar\" ou \"Lock-Dog\" sont sur le terrain ils perdent la MOITIE de leur STATS."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Lock Dog.jpg",
+      "name": "Lock-Dog \"le cauchemar de l'amérique\"",
+      "cost": 7,
+      "hp": 240,
+      "atk": 100,
+      "element": "fist",
+      "family": "commune",
+      "border": "purple",
+      "footer": "Carte épic",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ca va être Hiroshima et Negrozaki !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Quand vous jouez Lock-Dog, TOUTES les cartes sur le terrain subbissent -30 PV."
+        },
+        {
+          "name": "T'es jamais aller à centrale ? Taille ? 1.87 poulette Sex ? Ouaiiis Negrooo",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Lorsqu'il meurt, Lock-Dog inflige -30 PV à TOUTES les cartes présentes sur le terrain."
+        },
+        {
+          "name": "Vas y grand mère bouge ton cul d'la avant que j'fume ta carcasse !",
+          "icons": 1,
+          "subtitle": null,
+          "text": null
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "In the name bar, \"le cauchemar de l'amérique\" (in quotes) is printed smaller than \"Lock-Dog\".",
+        "Family is \"commune\" while the border is purple and the footer says \"Carte épic\".",
+        "The third ability has a bold title only, no rules text."
+      ]
+    },
+    {
+      "file": "Moniteur auto ecole.jpg",
+      "name": "Moniteur auto-école",
+      "cost": 2,
+      "hp": 40,
+      "atk": 20,
+      "element": "fist",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Bonjour je suis votre instructeur, mettez votre ceinture, réglez votre rétroviseur et allons y.. Tournez à droite là .. Puis tournez à gauche.. Arrêtez vous là.. Attendez ici DÉMARRE CONNARD ALLER DÉPÊCHE TOI ROULE !!!!",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Au prochain tour toutes les cartes adverses couterons 2 PO de plus."
+        }
+      ],
+      "flavor": null,
+      "uncertain": []
+    },
+    {
+      "file": "Pate Folle.jpg",
+      "name": "Pate Folle",
+      "cost": 1,
+      "hp": 30,
+      "atk": 20,
+      "element": "star",
+      "family": "soutien",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ouais c'est ca les gars ! Faites le transpirer ! Belle éxécution ca vaut bien un 8 !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Si Pate Folle est présent au prochain tour et que vous possédez 8 PO ou + en banque vous gagnez le DOUBLE de PO."
+        },
+        {
+          "name": "Le docteur a dit que j'marcherai plus jamais T_T !!! *NoooOoon !! .. Lâche MOI BOUFON ! T'as jamais marché !* Ah ouais c'est vrai :D !",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Attaque bélier, vous infligez vos dégâts aux PVJ à chaque attaque également."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "The crossed swords / ATQ 20 sit next to the first ability's text, not at the bottom."
+      ]
+    },
+    {
+      "file": "gunsandliquor.jpg",
+      "name": "Guns&Liquor",
+      "cost": 2,
+      "hp": null,
+      "atk": null,
+      "element": "star",
+      "family": "snitch",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "*Eh eh ! Madame la bridé.. OH J'te Parle !* Vous aimez pas vous achetez pas !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Votre aclool est mauvais, au prochain tour l'adversaire avec le plus d'ATQ fera un lancé de dés."
+        },
+        {
+          "name": "*Soda 5$ ! Donne moi argent donne moi argent tout de suite ! Chemise !*",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Au prochain tour votre adversaire vous donnera 2 de ses PIÈCES."
+        }
+      ],
+      "flavor": "Ze pleint sincèrement votre mère ...",
+      "uncertain": [
+        "PV is printed as \"50 + 60\".",
+        "ATQ is printed as \"20\", \"+\", \"20\" on three lines under the swords (20 + 20), next to the first ability."
+      ]
+    },
+    {
+      "file": "le pasteur.jpg",
+      "name": "Le pasteur",
+      "cost": 4,
+      "hp": 70,
+      "atk": 40,
+      "element": "fist",
+      "family": "casse-couilles",
+      "border": "grey",
+      "footer": "Carte commune",
+      "note": null,
+      "abilities": [
+        {
+          "name": "Ce que le seigneur.. veut qu'vous fassiez.. que vous vous montrez générEuuUux envers son église OoH",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Votre plafond passe à 12 pièces pdt 2 tours."
+        },
+        {
+          "name": "Comment s'fait il que le pasteur roule dans une belle voiture Han ! N'dites rien ! J'ai dis... n'Diiilites rieeen OoOh",
+          "icons": 2,
+          "subtitle": null,
+          "text": "Réduit 1 carte au silence pdt 1 tour."
+        },
+        {
+          "name": "Fais passer la quête dans l'allée droite Dans l'allée droite je t'ai dis Négro !",
+          "icons": 1,
+          "subtitle": null,
+          "text": "Les 2 cartes à l'extrémité droite de la table s'affrontes."
+        }
+      ],
+      "flavor": null,
+      "uncertain": [
+        "Exact letters in \"n'Diiilites\" are not certain (i and l look alike in the bold font)."
+      ]
+    }
+  ]
+}

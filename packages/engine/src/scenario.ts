@@ -4,7 +4,11 @@ import { apply } from './apply.ts';
 import { createGame } from './state/create.ts';
 import type { Action, ApplyResult, Catalog, GameEvent, GameState, PlayerId } from './types.ts';
 
-export const MVP: Catalog = loadSetsFromDir(fileURLToPath(new URL('../../../content/sets', import.meta.url))).catalog;
+/** Every card of the game: the MVP sets and Root's imported cards (story 9.1). */
+export const ALL: Catalog = loadSetsFromDir(fileURLToPath(new URL('../../../content/sets', import.meta.url))).catalog;
+export const MVP_SETS = ['matrix', 'holy-grail', 'hot-shots', 'white-chicks'];
+/** The 51 cards of the MVP: the per-card rules tests are written against them and must not move when cards are imported. */
+export const MVP: Catalog = new Map([...ALL].filter(([, c]) => MVP_SETS.includes(c.set)));
 
 interface Side {
   chars?: string[];

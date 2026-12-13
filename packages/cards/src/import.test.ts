@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { importSet, NO_COST_TEXT, slug, tidy, type RawCard, type RawFile, type SetConfig, type SetEncoding } from './import.ts';
@@ -136,5 +136,16 @@ describe("Root's 420 cards (content/import)", () => {
 
   it('content/sets holds exactly what the import produces (run `pnpm import:cards` after changing content/import)', () => {
     for (const r of results) expect(json(`sets/${r.set.id}.json`), r.set.id).toEqual(JSON.parse(JSON.stringify(r.set)));
+  });
+
+  it('every imported card has its illustration, cut from its scan, of at most 60 KB (story 9.2, `pnpm import:art`)', () => {
+    for (const r of results) {
+      expect(Object.keys(r.scans).sort(), r.set.id).toEqual(r.set.cards.map((c) => c.id).sort());
+      for (const c of r.set.cards) {
+        const art = dir(`art/${r.set.id}/${c.id}.webp`);
+        expect(existsSync(art), art).toBe(true);
+        expect(statSync(art).size, art).toBeLessThanOrEqual(60 * 1024);
+      }
+    }
   });
 });

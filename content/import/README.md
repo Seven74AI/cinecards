@@ -62,3 +62,14 @@ nombre (« 80+80 », « ? », « - ») vaut `null` et son détail est dans `unce
 
 Par set : cartes, cartes jouables, capacités à traduire, valeurs à préciser, lectures à vérifier ; puis les noms cités
 entre guillemets (alias, « pas une carte », sans carte trouvée) et les capacités traduites, pour relecture par Root.
+
+## Illustrations (story 9.2)
+
+```bash
+pnpm import:art <dossier des images de Root> [<autre dossier>…] [--force]
+```
+
+Le dossier contient un sous-dossier par film, tel que Root l'a envoyé (`Willow/Airk.jpg`). L'outil découpe le cadre
+de l'illustration de chaque carte, la réduit (480 px de large, WebP de 60 Ko au plus) et l'écrit dans
+`content/art/<set>/<id de la carte>.webp` ; le jeu la trouve par ce nom. Les illustrations déjà présentes sont gardées
+(`--force` pour les refaire) et les images introuvables sont listées. Les images d'origine restent hors du dépôt.

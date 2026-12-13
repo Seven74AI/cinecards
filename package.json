@@ -14,11 +14,13 @@
     "e2e": "playwright test",
     "dev:server": "pnpm --filter @cinecards/server dev",
     "smoke": "node --experimental-transform-types --no-warnings scripts/smoke.mjs",
-    "import:cards": "node --experimental-transform-types --no-warnings scripts/import-cards.mjs"
+    "import:cards": "node --experimental-transform-types --no-warnings scripts/import-cards.mjs",
+    "import:art": "node --experimental-transform-types --no-warnings scripts/import-art.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
     "@types/node": "^22.20.5",
+    "sharp": "^0.35.6",
     "typescript": "^7.0.2",
     "vitest": "^5.1.1"
   }

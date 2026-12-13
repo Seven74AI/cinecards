@@ -96,7 +96,7 @@ development_status:
   epic-8-retrospective: done
   epic-9: in-progress  # cartes de Root reçues le 2026-12-13 (420 images)
   9-1-import-des-cartes-de-root: done
-  9-2-illustrations: backlog
+  9-2-illustrations: done
   9-3-options-de-familles: backlog
   epic-9-retrospective: optional
   # epic-10 : 50 cartes exactement, un exemplaire de chaque (Root, 2026-11-22) ; après 8, avant 9
@@ -220,4 +220,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-13-2026 04:00
+last_updated: 12-13-2026 05:00

@@ -108,6 +108,8 @@ export interface ImportResult {
   orphans: string[];
   /** Abilities that got their effects from the encoding file, for review. */
   translated: ImportNote[];
+  /** Card id → the scan it was transcribed from ("Willow/Airk.jpg"), for the illustration tool (story 9.2). */
+  scans: Record<string, string>;
 }
 
 export const UNTRANSLATED_NOTE = 'À traduire';
@@ -198,14 +200,16 @@ export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncod
     uncertain: [],
     orphans: [],
     translated: [],
+    scans: {},
   };
   const used = new Set<string>();
-  for (const raw of raws.flatMap((f) => f.cards)) {
+  for (const { folder, raw } of raws.flatMap((f) => f.cards.map((raw) => ({ folder: f.folder, raw })))) {
     // "Benny a.k.a vieux taco" → "rr-benny": the nickname stays in the name, not in the id
     const base = `${config.prefix}-${slug(raw.name.split(/\s+\(?\s*a\.?k\.?a\b/i)[0]!) || 'carte'}`;
     let id = base;
     for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
     used.add(id);
+    result.scans[id] = `${folder}/${raw.file}`;
     const enc = encoding.cards[id] ?? {};
     const note = (message: string, ability?: string): ImportNote => ({ card: id, name: raw.name, file: raw.file, ...(ability ? { ability } : {}), message });
 

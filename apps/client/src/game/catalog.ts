@@ -18,7 +18,7 @@ const ROLE_FILE: Record<string, string> = { héros: 'heros', heros: 'heros', gue
 
 /** Picture for a card: its own illustration when we have one, else the emblem of its set and role. */
 export function cardArt(card: Card): string | undefined {
-  const own = artByName.get(`${card.set}/${card.id}.jpg`) ?? (card.image ? artByName.get(card.image) : undefined);
+  const own = artByName.get(`${card.set}/${card.id}.webp`) ?? artByName.get(`${card.set}/${card.id}.jpg`) ?? (card.image ? artByName.get(card.image) : undefined);
   if (own) return own;
   const roleKey = card.category === 'spell' || card.category === 'equipment' ? 'sort' : card.category === 'terrain' ? 'terrain' : ROLE_FILE[card.role.split('/')[0]!] ?? 'guerrier';
   return artByName.get(`emblems/${card.set}--${roleKey}.svg`);

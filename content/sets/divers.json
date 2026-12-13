@@ -83,14 +83,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "You feel the POWER ! O_O",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "You feel the POWER ! O_O"
         }
       ],
       "image": null
@@ -99,6 +93,9 @@
       "id": "dv-bilal-sparky",
       "set": "divers",
       "name": "Bilal Sparky",
+      "aliases": [
+        "Bilal"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -117,8 +114,8 @@
           "text": "Bilal va trop vite , il peut attaquer 2 fois.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
             }
           ]
         },
@@ -128,12 +125,14 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Bilal provoque une carte adverse qui passe à : -20 ATQ / +20 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenEnemy",
+              "atk": -20,
+              "hp": 20
             }
           ]
         }
@@ -173,14 +172,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "azaaamaat fidel producteur.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "azaaamaat fidel producteur."
         }
       ],
       "image": null
@@ -293,12 +286,13 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos rôts font trembler le sol du terrain adverse : -40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 40
             }
           ]
         }
@@ -369,14 +363,8 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
-          "text": "Vous grognez sur les cartes adverses... sans résultats...",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Vous grognez sur les cartes adverses... sans résultats..."
         },
         {
           "name": "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*",
@@ -445,6 +433,10 @@
       "id": "dv-eddy-malou",
       "set": "divers",
       "name": "Eddy-Malou ( aka.le savoir )",
+      "aliases": [
+        "Eddy",
+        "Eddy-Malou"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "casse-couilles",
@@ -567,6 +559,9 @@
       "id": "dv-francois-l-embrouille",
       "set": "divers",
       "name": "François l'embrouille",
+      "aliases": [
+        "François"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -810,8 +805,9 @@
           "text": "Mets un coup de pression à TOUS vos adversaires : -30 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 30
             }
           ]
         },
@@ -885,8 +881,11 @@
           "text": "Vous êtes susrpris de voir votre allié fumer sur le splifl, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "count": 2,
+              "atk": 30,
+              "hp": 30
             }
           ]
         },
@@ -1187,6 +1186,9 @@
       "id": "dv-mimissiku",
       "set": "divers",
       "name": "Mimissiku",
+      "aliases": [
+        "Mimi"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "guerrier",
@@ -1308,6 +1310,9 @@
       "id": "dv-mr-kouchnoukof",
       "set": "divers",
       "name": "Mr.Kouchnoukof",
+      "aliases": [
+        "Mr.K"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -1398,14 +1403,8 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Votre Art se répends sur le eterrain,.. Rien à foutre",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Votre Art se répends sur le eterrain,.. Rien à foutre"
         }
       ],
       "image": null
@@ -1518,12 +1517,14 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Nom Nom =) Vous vivez pour la pomme de terre, vous offrez 1 repas SNCF sans dessert à la carte de votre choix : +20 PV / +10 ATQ. Merci :')",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosen",
+              "atk": 10,
+              "hp": 20
             }
           ]
         }
@@ -1539,8 +1540,18 @@
       "category": "character",
       "role": "squad",
       "cost": 6,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "atk": [
+        40,
+        40,
+        40,
+        40
+      ],
       "element": "fist",
       "abilities": [
         {
@@ -1553,8 +1564,7 @@
           "text": "Charge",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         },
@@ -1575,12 +1585,16 @@
         }
       ],
       "flavor": "Méfier vous des odeurs Niv.3",
-      "image": null
+      "image": null,
+      "bodies": 4
     },
     {
       "id": "dv-quinn-mallory",
       "set": "divers",
       "name": "Quinn-Mallory",
+      "aliases": [
+        "Quinn"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -1610,14 +1624,8 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
-          "text": "Attaque temporelle.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Attaque temporelle."
         }
       ],
       "image": null
@@ -1750,8 +1758,10 @@
           "text": "Rui à démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjaceantes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 160,
+              "adjacent": 80
             }
           ]
         }
@@ -1823,12 +1833,13 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Vous faites tellement flipper quand vous attaquez que la carte adverse voit son ATQ réduite de -50.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "defender",
+              "atk": -50
             }
           ]
         },
@@ -1924,12 +1935,14 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Stew est patient, il peut attendre longtemps, à chaques tour il voit ses PV/ATQ augmenter de +20.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": 20,
+              "hp": 20
             }
           ]
         },
@@ -1986,6 +1999,9 @@
       "id": "dv-sylvain-durriffe",
       "set": "divers",
       "name": "Sylvain Durriffe",
+      "aliases": [
+        "Sylvain"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "casse-couilles",
@@ -2015,14 +2031,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !"
         }
       ],
       "image": null
@@ -2214,6 +2224,9 @@
       "id": "dv-warboys-squad",
       "set": "divers",
       "name": "WarBoys Squad",
+      "aliases": [
+        "WarBoys"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad/guerrier",
@@ -2308,8 +2321,7 @@
           "text": "CHARGE",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         },
@@ -2398,8 +2410,14 @@
           "text": "Réduit 1 carte au SILENCE et lui enlève -80 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "silence"
+            },
+            {
+              "op": "damage",
+              "target": "previous",
+              "amount": 80
             }
           ]
         },
@@ -2413,8 +2431,10 @@
           "text": "Enlève -40 ATQ et rajoute +100 PV à 1 carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosen",
+              "atk": -40,
+              "hp": 100
             }
           ]
         }

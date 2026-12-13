@@ -1,0 +1,59 @@
+{
+  "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
+  "cards": {
+    "dv-barris": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-bilal-sparky": {
+      "aliases": ["Bilal"],
+      "checked": true,
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }] },
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "atk": -20, "hp": 20 }] }
+      ]
+    },
+    "dv-borat": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-cousin-skeeter": {
+      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 40 }] }]
+    },
+    "dv-didier": { "abilities": [null, { "kind": "flavor" }, null] },
+    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"] },
+    "dv-francois-l-embrouille": { "aliases": ["François"] },
+    "dv-la-chute-du-faucon-noir": {
+      "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 30 }] }, null]
+    },
+    "dv-lascars-2": {
+      "abilities": [{ "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "count": 2, "atk": 30, "hp": 30 }] }, null]
+    },
+    "dv-mimissiku": { "aliases": ["Mimi"] },
+    "dv-mr-kouchnoukof": { "aliases": ["Mr.K"] },
+    "dv-mr-romano-choukalesku": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-paysan": {
+      "checked": true,
+      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosen", "atk": 10, "hp": 20 }] }]
+    },
+    "dv-pirates-somaliens": {
+      "hp": [70, 70, 70, 70], "atk": [40, 40, 40, 40], "bodies": 4,
+      "checked": true,
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+    },
+    "dv-quinn-mallory": { "aliases": ["Quinn"], "abilities": [null, { "kind": "flavor" }] },
+    "dv-scania": {
+      "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "chosenEnemy", "amount": 160, "adjacent": 80 }] }]
+    },
+    "dv-sheitan": {
+      "checked": true,
+      "abilities": [{ "kind": "onAttack", "effects": [{ "op": "modify", "target": "defender", "atk": -50 }] }, null]
+    },
+    "dv-stew": {
+      "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, null]
+    },
+    "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [null, { "kind": "flavor" }] },
+    "dv-warboys-squad": { "aliases": ["WarBoys"] },
+    "dv-yojimbo": { "note": { "kind": "passive", "effects": [{ "op": "haste" }] } },
+    "dv-ytp-006": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosen", "status": "silence" }, { "op": "damage", "target": "previous", "amount": 80 }] },
+        { "kind": "active", "effects": [{ "op": "modify", "target": "chosen", "atk": -40, "hp": 100 }] }
+      ]
+    }
+  }
+}

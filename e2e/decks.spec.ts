@@ -66,10 +66,11 @@ test('build a deck with filters, save it, copy it and delete it', async ({ brows
 
   // add every card but one: 50 / 50, "Valide"
   const adds = grid.getByRole('button', { name: /^Ajouter / });
+  const left = (await adds.count()) - 49; // the catalog grows with each imported set
   for (let n = 1; n < 50; n++) await adds.first().click();
   await expect(page.locator('.deck-dock')).toContainText('50 / 50');
   await expect(page.locator('.deck-dock')).toContainText('Valide');
-  await expect(adds).toHaveCount(1);
+  await expect(adds).toHaveCount(left);
 
   // "Voir le deck": the sheet groups the cards; touching one removes it
   await page.getByRole('button', { name: 'Voir le deck ›' }).click();

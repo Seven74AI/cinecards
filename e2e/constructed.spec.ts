@@ -48,7 +48,7 @@ test('two accounts play their own decks online; the guest picks theirs in the wa
   const cards = await playable(alice);
   await saveDeck(a, 'Les élus', cards.slice(0, 50));
   await saveDeck(b, 'Graal', cards.slice(-50));
-  await saveDeck(b, 'Bis', cards.slice(1));
+  await saveDeck(b, 'Bis', cards.slice(1, 51));
   await alice.reload(); // the home screen reads the decks when it opens
 
   await alice.getByRole('tab', { name: 'En ligne' }).click();
@@ -119,7 +119,7 @@ test('without a valid deck the option is greyed with a link to "Mes decks"; solo
   await expect(page.getByRole('heading', { name: 'Mes decks' })).toBeVisible();
 
   // a deck saved meanwhile: back on the home screen the option opens
-  await saveDeck(a, 'Solo', (await playable(page)).slice(1));
+  await saveDeck(a, 'Solo', (await playable(page)).slice(1, 51));
   await page.getByRole('button', { name: 'Retour au menu' }).click();
   await expect(option).toBeEnabled();
   await option.check();

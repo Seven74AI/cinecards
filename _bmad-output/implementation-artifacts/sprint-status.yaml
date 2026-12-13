@@ -95,7 +95,7 @@ development_status:
   8-7-test-en-direct-apres-deploiement: done  # ajoutée le 2026-11-23 (rétrospective + demande de Root)
   epic-8-retrospective: done
   epic-9: in-progress  # cartes de Root reçues le 2026-12-13 (420 images)
-  9-1-import-des-cartes-de-root: in-progress
+  9-1-import-des-cartes-de-root: done
   9-2-illustrations: backlog
   9-3-options-de-familles: backlog
   epic-9-retrospective: optional
@@ -220,4 +220,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-13-2026 02:00
+last_updated: 12-13-2026 04:00

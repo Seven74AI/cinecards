@@ -1,4 +1,4 @@
-Status: in-progress
+Status: done
 
 # Story 9.1: Import des cartes de Root
 
@@ -80,6 +80,7 @@ Root) ; la story 9.2 en tirera les illustrations.
 - Les renvois acceptent maintenant un alias cité entre guillemets quand une seule carte le porte ; « Le Lazar » et
   « Le Lazer » de l'E.M.P ouvrent les cartes de Root.
 - Décisions à valider : section « Story 9.1 » de `a-valider-par-root.md` ; `[ASSUMPTION]` ajoutée au GDD et à son index.
+- e2e : trois tests de decks supposaient 51 cartes jouables (`decks.spec.ts`, `constructed.spec.ts`) ; ils ne dépendent plus de la taille du catalogue. Suite complète : 81 tests verts (`play-draw` a expiré une fois sur une exécution chargée, 3 passages verts seul).
 - Les images sources ne sont pas dans le dépôt (demande de Root).
 - Suite : stories à proposer pour les mécaniques absentes du moteur (liste dans `a-valider-par-root.md`).
 ### File List

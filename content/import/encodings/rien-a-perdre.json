@@ -1,0 +1,23 @@
+{
+  "cards": {
+    "rp-le-depaneur-fou": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] },
+        null
+      ]
+    },
+    "rp-gardien-de-nuit": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "highestAtkEnemy", "status": "stunned", "turns": 1 }] },
+        { "kind": "passive", "effects": [{ "op": "haste" }] }
+      ]
+    },
+    "rp-nick-beam": { "aliases": ["Nick"] },
+    "rp-terrens": {
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "haste" }] }
+      ]
+    }
+  }
+}

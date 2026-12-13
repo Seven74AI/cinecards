@@ -1,0 +1,20 @@
+{
+  "cards": {
+    "pv-directeur-adjoint": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }, { "op": "draw", "count": 1, "who": "opponentPile" }] }
+      ]
+    },
+    "pv-jeronimo": {
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "atk": 20, "hp": 10 }] }
+      ]
+    },
+    "pv-rony": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }] }
+      ]
+    }
+  }
+}

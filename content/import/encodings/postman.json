@@ -1,0 +1,32 @@
+{
+  "notACard": ["8"],
+  "cards": {
+    "pm-aby": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 40 }] }
+      ]
+    },
+    "pm-colonel-guetti": { "aliases": ["Colonel-Guetti", "C.Guetti"] },
+    "pm-ford-lincoln-mercury": {
+      "aliases": ["Ford"],
+      "abilities": [null, { "kind": "flavor" }]
+    },
+    "pm-general-bethleem": { "aliases": ["Général-Béthleem", "Béthléem"] },
+    "pm-le-vieux-postier": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "chosenEnemy", "amount": 50 }] }
+      ]
+    },
+    "pm-shakespear": { "aliases": ["Postman", "The Postman"] },
+    "pm-sheriff-brisco": { "aliases": ["Sherif Briscot"] },
+    "pm-terebenthine": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "heal", "target": "allAllies", "amount": 50 }] },
+        null
+      ]
+    }
+  }
+}

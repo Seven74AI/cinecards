@@ -1,0 +1,28 @@
+{
+  "notACard": ["épique", "héros", "Willy", "Willie"],
+  "cards": {
+    "ij-demi-lune": {
+      "aliases": ["Demi Lune"]
+    },
+    "ij-sort-demi-lune": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "draw", "count": 4 }] },
+        { "kind": "active", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }
+      ]
+    },
+    "ij-dr-jones": {
+      "aliases": ["Indiana-Jones", "Indiana Jones", "Indy"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 9999 }, { "op": "lookAndPick", "from": "graveyard", "pick": 2 }] },
+        null
+      ]
+    },
+    "ij-village-pauvre": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 40 }] }
+      ]
+    }
+  }
+}

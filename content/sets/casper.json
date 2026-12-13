@@ -9,6 +9,9 @@
       "id": "cp-bill-case",
       "set": "casper",
       "name": "Bill-Case",
+      "aliases": [
+        "Bill"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -23,12 +26,12 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Lorsque vous attaquez vous infligez -20 PV à TOUS les adversaires.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageEnemies",
+              "amount": 20
             }
           ]
         },
@@ -38,12 +41,12 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Bill veut tout faire péter, lorsqu'il meurt TOUTES les cartes seront détruites.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "allBoard"
             }
           ]
         }
@@ -129,6 +132,9 @@
       "id": "cp-casper-1995-r-i-p",
       "set": "casper",
       "name": "Casper-1995 r.i.p",
+      "aliases": [
+        "Casper"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros",
@@ -174,6 +180,10 @@
       "id": "cp-chris-carson",
       "set": "casper",
       "name": "Chris Carson",
+      "aliases": [
+        "Chris-Carson",
+        "Chris"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "héros",
@@ -188,12 +198,13 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Chris est vnr et veut casser des gueules ! À chaques attaques, Chris gagne : +30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": 30
             }
           ]
         },
@@ -249,6 +260,9 @@
       "id": "cp-dr-james-harvey",
       "set": "casper",
       "name": "Dr.James-Harvey",
+      "aliases": [
+        "Dr.James-H"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien",
@@ -457,8 +471,16 @@
       "category": "character",
       "role": "commune",
       "cost": 5,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        90,
+        90,
+        90
+      ],
+      "atk": [
+        60,
+        60,
+        60
+      ],
       "element": "eye",
       "abilities": [
         {
@@ -482,12 +504,13 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Réduit 1 carte au silence définitivement.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "silence"
             }
           ]
         },
@@ -507,7 +530,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 3
     },
     {
       "id": "cp-l-uniforme-du-jour",
@@ -543,6 +567,9 @@
       "id": "cp-sheila-fistergraff",
       "set": "casper",
       "name": "Sheila Fistergraff",
+      "aliases": [
+        "Sheila"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -588,6 +615,9 @@
       "id": "cp-tim-carson",
       "set": "casper",
       "name": "Tim-Carson",
+      "aliases": [
+        "Tim"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -692,12 +722,11 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "reaction",
           "text": "Vous pouvez attaquer pendant le tour adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "counterAttack"
             }
           ]
         }
@@ -722,12 +751,11 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque vous jouez « Crapule » vous pouvez jouer 1 carte gratuitement.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playFree"
             }
           ]
         },

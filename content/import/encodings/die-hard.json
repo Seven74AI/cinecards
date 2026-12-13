@@ -1,0 +1,226 @@
+{
+  "notACard": [
+    "Die Hard",
+    "Y a énormément de gens ici on a pas l'intention de fuir"
+  ],
+  "cards": {
+    "dh-charlie": {
+      "checked": true
+    },
+    "dh-hans-gruber": {
+      "aliases": [
+        "Hans"
+      ],
+      "checked": true
+    },
+    "dh-lieutenant-mc-clane": {
+      "aliases": [
+        "Lieutenant-Mc-Clane",
+        "Lieutenant-McClane",
+        "Lieutnant-McClane",
+        "John-McClane",
+        "John-McClaine",
+        "McClane"
+      ],
+      "abilities": [
+        null,
+        null,
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "atk": 50,
+              "hp": 70
+            }
+          ]
+        }
+      ]
+    },
+    "dh-simon-peter-gruber": {
+      "aliases": [
+        "Simon"
+      ]
+    },
+    "dh-le-samaritain": {
+      "aliases": [
+        "Zeus"
+      ]
+    },
+    "dh-inspecteur-walter-cobb": {
+      "aliases": [
+        "Walter"
+      ],
+      "abilities": [
+        null,
+        null,
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "status",
+              "target": "chosen",
+              "status": "silence"
+            }
+          ]
+        }
+      ]
+    },
+    "dh-harry-ellis": {
+      "aliases": [
+        "Ellis"
+      ]
+    },
+    "dh-sergent-al-powell": {
+      "aliases": [
+        "Powell"
+      ],
+      "abilities": [
+        {
+          "kind": "startOfTurn",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "self",
+              "hp": 30
+            }
+          ]
+        },
+        null
+      ]
+    },
+    "dh-harlem-squad": {
+      "abilities": [
+        {
+          "kind": "flavor"
+        },
+        {
+          "kind": "onAttack",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "defender",
+              "hp": -10,
+              "atk": -20
+            }
+          ]
+        }
+      ]
+    },
+    "dh-jerry-le-camioneur": {
+      "aliases": [
+        "Jerry"
+      ],
+      "abilities": [
+        null,
+        {
+          "kind": "active",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane",
+                  "dh-le-samaritain"
+                ]
+              },
+              "atk": 80,
+              "hp": 100
+            }
+          ]
+        }
+      ]
+    },
+    "dh-lambert": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane"
+                ]
+              },
+              "hp": 50
+            }
+          ]
+        }
+      ]
+    },
+    "dh-le-frere-de-karl": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "chooseOne",
+              "options": [
+                [
+                  {
+                    "op": "damage",
+                    "target": "chosenEnemy",
+                    "amount": 80
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenEnemy",
+                    "atk": -80
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "flavor"
+        }
+      ]
+    },
+    "dh-les-neveux-de-zeus": {
+      "abilities": [
+        {
+          "kind": "active",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "atk": 20
+            }
+          ]
+        },
+        null
+      ]
+    },
+    "dh-targo": {
+      "abilities": [
+        null,
+        {
+          "kind": "flavor"
+        }
+      ]
+    },
+    "dh-theo": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "turns": 2
+            }
+          ]
+        },
+        null
+      ]
+    }
+  }
+}

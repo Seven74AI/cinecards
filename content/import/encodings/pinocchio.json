@@ -1,0 +1,19 @@
+{
+  "cards": {
+    "pi-feline-renard": {
+      "hp": [60, 40],
+      "atk": [30, 40],
+      "bodies": 2,
+      "checked": true
+    },
+    "pi-gepetto": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "ids": ["pi-pinocchio"] }, "atk": 40, "hp": 60 }] }
+      ]
+    },
+    "pi-lorenzini-humain": {
+      "aliases": ["Lorenzini"]
+    }
+  }
+}

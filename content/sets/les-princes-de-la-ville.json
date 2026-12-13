@@ -115,12 +115,17 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos piochez 1 carte dans votre pioche et 1 carte dans la pioche adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
+            },
+            {
+              "op": "draw",
+              "count": 1,
+              "who": "opponentPile"
             }
           ]
         }
@@ -150,8 +155,7 @@
           "text": "CHARGE",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         },
@@ -161,12 +165,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous augmentez VOS CARTES : +20 ATQ / +10 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "atk": 20,
+              "hp": 10
             }
           ]
         }
@@ -253,12 +259,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous piochez 1 carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
             }
           ]
         }

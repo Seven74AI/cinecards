@@ -1,0 +1,44 @@
+{
+  "notACard": ["L'Imperatrice"],
+  "cards": {
+    "hf-bastien": {
+      "abilities": [
+        { "kind": "onDeath", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "l-histoire-sans-fin" }, "hp": 200, "atk": 200 }] },
+        null
+      ]
+    },
+    "hf-engywok-urgl": {
+      "aliases": ["Engywok", "Urgl"],
+      "hp": [120, 120], "atk": [20, 30], "bodies": 2,
+      "checked": true
+    },
+    "hf-falkor": {
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "allies", "filter": { "ids": ["hf-atreyu", "hf-falkor"] }, "hp": 50, "atk": 50, "if": { "allyOnBoard": "hf-atreyu" } }] }
+      ]
+    },
+    "hf-le-prefet": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 150, "atk": 150 }] }
+      ]
+    },
+    "hf-les-marecages-de-la-melancolie": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 200, "atk": 200 }] }
+      ]
+    },
+    "hf-morla-le-venerable": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [
+          { "op": "damage", "target": "allEnemies", "amount": 50 },
+          { "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 70, "atk": 50 }
+        ] }
+      ]
+    },
+    "hf-terrain-fantasia": {
+      "aliases": ["Terrain-Fantasia"]
+    }
+  }
+}

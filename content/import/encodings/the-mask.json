@@ -1,0 +1,39 @@
+{
+  "notACard": ["canin"],
+  "cards": {
+    "tm-dorian-humain": {
+      "aliases": ["Dorian"],
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "self", "amount": 50 }, { "op": "modify", "target": "self", "atk": 70 }] }
+      ]
+    },
+    "tm-dorian-transforme": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "passive", "effects": [{ "op": "onKill", "reattack": true }] }
+      ]
+    },
+    "tm-stanley-ipkiss": {
+      "aliases": ["Stanley", "Ipkiss"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "damageEnemies", "amount": 50 }] },
+        { "kind": "flavor" }
+      ]
+    },
+    "tm-the-mask-transforme": {
+      "aliases": ["The Mask"],
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }] },
+        null
+      ]
+    },
+    "tm-cocobongo-club": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 3 }] }
+      ]
+    }
+  }
+}

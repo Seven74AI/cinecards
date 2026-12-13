@@ -42,8 +42,12 @@
           "text": "Angelo se pose des questions. La bouche pleine d'oeufs il postillone sur TOUTES les cartes du monde de « Roger-Rabbit » leurs infligeant -20 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "all",
+              "filter": {
+                "set": "roger-rabbit"
+              },
+              "amount": 20
             }
           ]
         }
@@ -54,6 +58,9 @@
       "id": "rr-sort-baby-erman",
       "set": "roger-rabbit",
       "name": "Sort - Baby-Erman",
+      "aliases": [
+        "Baby-Erman"
+      ],
       "rarity": "rare",
       "category": "spell",
       "role": "sort",
@@ -189,12 +196,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque « Droopy » arrive sur le terain, toutes les cartes adverses sont étourdies pour les 2 prochains tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 2
             }
           ]
         }
@@ -205,6 +214,10 @@
       "id": "rr-eddie-vaillant",
       "set": "roger-rabbit",
       "name": "Eddie Vaillant",
+      "aliases": [
+        "Vaillant",
+        "Eddie"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "héros",
@@ -343,8 +356,28 @@
           "text": "L'arme du Juge de Mort se déverse sur le terrain, si le Juge est présent (humain ou transformé) il gagne +100 PV. De plus, TOUTES les cartes de type « TOON » meurts ainsi que les terrains « TOON-VILLE ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "rr-le-juge-de-mort-humain",
+                  "rr-le-juge-de-mort-transforme"
+                ]
+              },
+              "hp": 100
+            },
+            {
+              "op": "destroy",
+              "target": "all",
+              "filter": {
+                "role": "toon"
+              }
+            },
+            {
+              "op": "destroyWhere",
+              "ids": [
+                "te-terrain-toon-ville"
+              ]
             }
           ]
         }
@@ -355,6 +388,10 @@
       "id": "rr-le-juge-de-mort-humain",
       "set": "roger-rabbit",
       "name": "Le Juge de mort (humain)",
+      "aliases": [
+        "Le Juge",
+        "Juge de Mort"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "traqueur",
@@ -449,8 +486,20 @@
       "category": "character",
       "role": "traqueur/toon",
       "cost": 4,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "atk": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
       "element": "flame",
       "abilities": [
         {
@@ -485,7 +534,8 @@
         }
       ],
       "flavor": "Les fouines se partagent les dégâts reçus.",
-      "image": null
+      "image": null,
+      "bodies": 5
     },
     {
       "id": "rr-les-gosses-du-tram",

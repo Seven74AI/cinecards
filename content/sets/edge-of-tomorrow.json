@@ -39,6 +39,9 @@
       "id": "et-escouade-j",
       "set": "edge-of-tomorrow",
       "name": "Escouade-J",
+      "aliases": [
+        "Escouade J"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad",

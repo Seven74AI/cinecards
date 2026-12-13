@@ -9,6 +9,9 @@
       "id": "ij-demi-lune",
       "set": "indiana-jones",
       "name": "Demi-Lune",
+      "aliases": [
+        "Demi Lune"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -88,8 +91,8 @@
           "text": "Vous sureprenez Dr.Jones en train de tricher. VOUS piochez 4 cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 4
             }
           ]
         },
@@ -103,8 +106,10 @@
           "text": "Vous écoutez Demi-Lune, grâce à ses conseils, l'adversaire ne peut attaquer au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         }
@@ -115,6 +120,11 @@
       "id": "ij-dr-jones",
       "set": "indiana-jones",
       "name": "Dr.Jones a.k.a Indiana Jomes",
+      "aliases": [
+        "Indiana-Jones",
+        "Indiana Jones",
+        "Indy"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -159,12 +169,18 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous soignez toute votre table et ramenez 2 cartes de votre cimetière dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 9999
+            },
+            {
+              "op": "lookAndPick",
+              "from": "graveyard",
+              "pick": 2
             }
           ]
         },
@@ -481,8 +497,9 @@
           "text": "(méfiez vous des odeurs). La famine s'abât sur TOUTES les cartes : -40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "all",
+              "amount": 40
             }
           ]
         }

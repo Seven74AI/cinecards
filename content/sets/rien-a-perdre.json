@@ -68,12 +68,13 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque vous arrivez sur le terrain, vous infligez -30 PV à TOUTES les cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "all",
+              "amount": 30
             }
           ]
         },
@@ -113,12 +114,14 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le gardien bloque l'accés, au prochain tour la carte adverse ayant l'ATQ la plus élevée ne pourra attaquer.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "highestAtkEnemy",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         },
@@ -132,8 +135,7 @@
           "text": "Vous pouvez charger.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         }
@@ -144,6 +146,9 @@
       "id": "rp-nick-beam",
       "set": "rien-a-perdre",
       "name": "Nick Beam",
+      "aliases": [
+        "Nick"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "héros",
@@ -267,8 +272,7 @@
           "text": "Vous êtes armé et pouvez Charger.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         }

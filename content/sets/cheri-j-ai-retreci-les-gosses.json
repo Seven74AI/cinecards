@@ -13,8 +13,14 @@
       "category": "character",
       "role": "casse-couilles",
       "cost": 1,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        20,
+        50
+      ],
+      "atk": [
+        20,
+        10
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -23,14 +29,8 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Gloria est sous traitement ca va pas fort",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Gloria est sous traitement ca va pas fort"
         },
         {
           "name": "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était",
@@ -49,7 +49,8 @@
         }
       ],
       "flavor": "De lamentable campeur.. Dis bonjour Gigi ! Vieux cleps !",
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "cg-ferme-la",
@@ -73,8 +74,9 @@
           "text": "Réduit une carte adverse au SILENCE. (annule ses effets)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "silence"
             }
           ]
         }
@@ -99,12 +101,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque « Kwark » arrive sur le terrain TOUTES les cartes adverses sont étourdies pendant 1 tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         }
@@ -134,8 +138,8 @@
           "text": "Détruit TOUTES les cartes sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "allBoard"
             }
           ]
         }
@@ -147,6 +151,9 @@
       "id": "cg-le-lazer-equipement",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Le lazer - équipement",
+      "aliases": [
+        "Le Lazer"
+      ],
       "rarity": "legendary",
       "category": "spell",
       "role": "sort",
@@ -195,8 +202,9 @@
           "text": "Rends +80 PV à TOUTES vos cartes. (bléssées ou non)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "hp": 80
             }
           ]
         }
@@ -211,8 +219,14 @@
       "category": "character",
       "role": "casse-couilles",
       "cost": 1,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        20,
+        20
+      ],
+      "atk": [
+        10,
+        10
+      ],
       "element": "star",
       "abilities": [
         {
@@ -231,7 +245,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "cg-nicky-extreme-abeille",
@@ -360,6 +375,9 @@
       "id": "cg-zalinski",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Zalinski",
+      "aliases": [
+        "Mr.Zalinski"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -374,12 +392,12 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Zalinski cherche son divan, vous piochez 3 cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 3
             }
           ]
         },

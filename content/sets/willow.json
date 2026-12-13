@@ -84,6 +84,9 @@
       "id": "wi-burglekutt",
       "set": "willow",
       "name": "Burglekutt",
+      "aliases": [
+        "Burgelkut"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -113,14 +116,8 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
-          "text": "*Le laisse pas t'parler comme ça burglekutt!* Écoutes demi portion ! Penses un peu à ça ! Tu va faire QUOI ?! M'Hahahah !",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "*Le laisse pas t'parler comme ça burglekutt!* Écoutes demi portion ! Penses un peu à ça ! Tu va faire QUOI ?! M'Hahahah !"
         }
       ],
       "image": null
@@ -129,12 +126,21 @@
       "id": "wi-des-brownies",
       "set": "willow",
       "name": "Des Brownies",
+      "aliases": [
+        "Brownies"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
       "cost": 5,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        100,
+        100
+      ],
+      "atk": [
+        40,
+        40
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -153,7 +159,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "wi-fees-des-bois",
@@ -189,6 +196,10 @@
       "id": "wi-fin-razel",
       "set": "willow",
       "name": "Fin-Razel",
+      "aliases": [
+        "Fin Razel",
+        "Razel"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -203,12 +214,18 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Razel se déchaine, vous infligez -100 PV aux adversaires et les étourdissez pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageEnemies",
+              "amount": 100
+            },
+            {
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 2
             }
           ]
         },
@@ -249,6 +266,10 @@
       "id": "wi-general-kael",
       "set": "willow",
       "name": "Général-Kael",
+      "aliases": [
+        "Kael",
+        "Général-Khaël"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -294,6 +315,9 @@
       "id": "wi-grand-aldwin",
       "set": "willow",
       "name": "Grand-Aldwin",
+      "aliases": [
+        "Aldwin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "soutien",
@@ -323,14 +347,8 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Caca de pigeon sur Burgelkut.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Caca de pigeon sur Burgelkut."
         }
       ],
       "image": null
@@ -343,8 +361,14 @@
       "category": "character",
       "role": "boss",
       "cost": 9,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        250,
+        250
+      ],
+      "atk": [
+        80,
+        80
+      ],
       "element": "drop",
       "abilities": [
         {
@@ -363,7 +387,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "wi-le-lac",
@@ -402,8 +427,13 @@
           "text": "TOUTES vos cartes du monde de « WILLOW » gagnent : +50 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "set": "willow"
+              },
+              "atk": 50,
+              "hp": 50
             }
           ]
         }
@@ -504,12 +534,22 @@
       "id": "wi-mims-ranon",
       "set": "willow",
       "name": "Mims & Ranon",
+      "aliases": [
+        "Mims",
+        "Ranon"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
       "cost": 2,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        60,
+        70
+      ],
+      "atk": [
+        70,
+        60
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -518,14 +558,8 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
-          "text": "Enfants de Kata et Willow, Mims & Ranon formes un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Enfants de Kata et Willow, Mims & Ranon formes un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ."
         },
         {
           "name": "Et les brownies ? Et les dragons Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'jai horreur des trolls*",
@@ -543,12 +577,16 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "wi-nellwins-rock-band",
       "set": "willow",
       "name": "Nellwins-Rock-Band",
+      "aliases": [
+        "Nellwins RockBand"
+      ],
       "rarity": "common",
       "category": "spell",
       "role": "sort",
@@ -609,6 +647,9 @@
       "id": "wi-reine-bavmorda-normale",
       "set": "willow",
       "name": "Reine-Bavmorda (normale)",
+      "aliases": [
+        "Bavmorda"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "boss",
@@ -865,14 +906,8 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Le plus puissant des Nelwins fait son apparition.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Le plus puissant des Nelwins fait son apparition."
         },
         {
           "name": "Donne m'en une bien mûre,PARFAIT !",
@@ -897,6 +932,9 @@
       "id": "wi-willow-uffgood",
       "set": "willow",
       "name": "WIllow-Uffgood",
+      "aliases": [
+        "Willow"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -911,12 +949,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous réduisez au SILENCE vos adversaires pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "silence",
+              "turns": 2
             }
           ]
         },

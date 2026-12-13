@@ -163,8 +163,9 @@
           "text": "De telles choses n'existent pas sur l'île Magique. Choisissez 1 carte adverse, elle perd ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "silence"
             }
           ]
         }
@@ -249,12 +250,73 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "« Y t'faut combien ? ». Lacritia rêve de sa cabane où elle se plaît tant, vous piochez autant de cartes qu'indique votre lancez de dés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 1
+                    }
+                  ]
+                },
+                {
+                  "min": 2,
+                  "max": 2,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 2
+                    }
+                  ]
+                },
+                {
+                  "min": 3,
+                  "max": 3,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 3
+                    }
+                  ]
+                },
+                {
+                  "min": 4,
+                  "max": 4,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 4
+                    }
+                  ]
+                },
+                {
+                  "min": 5,
+                  "max": 5,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 5
+                    }
+                  ]
+                },
+                {
+                  "min": 6,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 6
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -325,12 +387,14 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "American prototype... Grâce à son super Coca Light vous faites perdre -30 ATQ à 2 cartes adverses.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenEnemy",
+              "count": 2,
+              "atk": -30
             }
           ]
         }
@@ -482,8 +546,14 @@
       "category": "character",
       "role": "casse-couilles",
       "cost": 3,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        40,
+        40
+      ],
+      "atk": [
+        20,
+        30
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -517,7 +587,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     }
   ]
 }

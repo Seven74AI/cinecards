@@ -54,6 +54,9 @@
       "id": "el-agent-kruger",
       "set": "elysium",
       "name": "Agent Krüger",
+      "aliases": [
+        "Krüger"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "guerrier/traqueur",
@@ -72,8 +75,7 @@
           "text": "CHARGE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         },
@@ -175,12 +177,15 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si Max est sur le terrain il meurt.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroyWhere",
+              "ids": [
+                "el-max-dacosta",
+                "el-max-dacosta-transforme"
+              ]
             }
           ]
         }
@@ -205,12 +210,14 @@
             "icon": "bolt",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous donnez un bouclier pouvant encaisser 80 de dégâts à TOUTES vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allAllies",
+              "status": "shield",
+              "amount": 80
             }
           ]
         },
@@ -240,8 +247,14 @@
       "category": "character",
       "role": "squad/guerrier",
       "cost": 7,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        120,
+        120
+      ],
+      "atk": [
+        90,
+        90
+      ],
       "element": "star",
       "abilities": [
         {
@@ -250,12 +263,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous faites la connaissances de la team, réduit TOUTES les cartes adverses au SILENCE au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "silence",
+              "turns": 1
             }
           ]
         },
@@ -265,17 +280,19 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous ramenez 1 carte de votre cimetière dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAndPick",
+              "from": "graveyard",
+              "pick": 1
             }
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "el-madame-delacourt",
@@ -325,12 +342,13 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous piochez 3 cartes dans le deck adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 3,
+              "who": "opponentPile"
             }
           ]
         }
@@ -370,12 +388,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "À chaque fois que vous attaquez 1 cible, TOUTES les cartes adverses subissent -80 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageEnemies",
+              "amount": 80
             }
           ]
         },
@@ -385,12 +403,18 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "À chaque tour Max perd -40 PV MAIS gagne +30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "self",
+              "amount": 40
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": 30
             }
           ]
         },
@@ -400,12 +424,14 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Lorsqu'il meurt, Max empoisonne le terrain adverse : -60 PV/t.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "poison",
+              "amount": 60
             }
           ]
         }
@@ -416,6 +442,9 @@
       "id": "el-max-dacosta",
       "set": "elysium",
       "name": "Max DaCosta",
+      "aliases": [
+        "Max"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros",
@@ -434,8 +463,7 @@
           "text": "Charge",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         },
@@ -551,14 +579,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "RÂLE D'AGONIE.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "RÂLE D'AGONIE."
         },
         {
           "name": "Baissez vos armes !",
@@ -566,12 +588,14 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Un des modèle de la chaine de production d'Armadin , numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à ca cible et -20 PV aux cartes adjacentes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50,
+              "adjacent": 20
             }
           ]
         }
@@ -611,14 +635,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2."
         }
       ],
       "image": null
@@ -779,6 +797,9 @@
       "id": "el-terrain-elysium",
       "set": "elysium",
       "name": "Terrain - Elysium",
+      "aliases": [
+        "Terrain- Elysium"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",

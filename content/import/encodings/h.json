@@ -1,0 +1,51 @@
+{
+  "notACard": [
+    "casse-couilles"
+  ],
+  "cards": {
+    "hh-aime-cesair-v1": {
+      "aliases": [
+        "Aimé Césair",
+        "Aimé"
+      ]
+    },
+    "hh-jamel-1": {
+      "aliases": [
+        "Jamel"
+      ]
+    },
+    "hh-tonio-r-i-p": {
+      "aliases": [
+        "Tonio"
+      ]
+    },
+    "hh-professeur-strauss-3": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "draw",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "hh-sabri": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50
+            }
+          ]
+        },
+        null
+      ]
+    }
+  }
+}

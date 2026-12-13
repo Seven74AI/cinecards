@@ -1,0 +1,46 @@
+{
+  "notACard": ["Chérie j'ai rétréci les gosses"],
+  "cards": {
+    "cg-donald-gloria": {
+      "hp": [20, 50], "atk": [20, 10], "bodies": 2,
+      "checked": true,
+      "abilities": [
+        { "kind": "flavor" },
+        null
+      ]
+    },
+    "cg-ferme-la": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "silence" }] }
+      ]
+    },
+    "cg-kwark": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }
+      ]
+    },
+    "cg-la-tondeuse": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "destroy", "target": "allBoard" }] }
+      ]
+    },
+    "cg-le-lazer-equipement": { "aliases": ["Le Lazer"] },
+    "cg-le-cookie": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "hp": 80 }] }
+      ]
+    },
+    "cg-les-banstein": {
+      "hp": [20, 20], "atk": [10, 10], "bodies": 2,
+      "checked": true
+    },
+    "cg-zalinski": {
+      "aliases": ["Mr.Zalinski"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 3 }] },
+        null,
+        null
+      ]
+    }
+  }
+}

@@ -53,12 +53,13 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lors de son arrivée, Aby SOIGNE toutes vos cartes de 40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 40
             }
           ]
         }
@@ -115,6 +116,10 @@
       "id": "pm-colonel-guetti",
       "set": "postman",
       "name": "Colonel Guetti",
+      "aliases": [
+        "Colonel-Guetti",
+        "C.Guetti"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -221,6 +226,9 @@
       "id": "pm-ford-lincoln-mercury",
       "set": "postman",
       "name": "Ford-Lincoln-Mercury",
+      "aliases": [
+        "Ford"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -250,14 +258,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Ford veut en découdre avec Béthléem, mais le Sherif Briscot l'en empêche.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Ford veut en découdre avec Béthléem, mais le Sherif Briscot l'en empêche."
         }
       ],
       "image": null
@@ -266,6 +268,10 @@
       "id": "pm-general-bethleem",
       "set": "postman",
       "name": "Général-Bethléem",
+      "aliases": [
+        "Général-Béthleem",
+        "Béthléem"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -420,12 +426,13 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte adverse : -50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50
             }
           ]
         }
@@ -521,6 +528,10 @@
       "id": "pm-shakespear",
       "set": "postman",
       "name": "Shakespear a.k.a The Postman",
+      "aliases": [
+        "Postman",
+        "The Postman"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -581,6 +592,9 @@
       "id": "pm-sheriff-brisco",
       "set": "postman",
       "name": "Sheriff Brisco",
+      "aliases": [
+        "Sherif Briscot"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -644,8 +658,9 @@
           "text": "Rends +50 PV à TOUTES vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 50
             }
           ]
         },

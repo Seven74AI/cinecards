@@ -9,6 +9,9 @@
       "id": "dm-denis-la-malice",
       "set": "denis-la-malice",
       "name": "Denis la malice a.k.a yung tornado",
+      "aliases": [
+        "Denis"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros/casse -couilles",
@@ -144,14 +147,8 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Sayez... Mr.Willson en a marre ! Courrez !",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Sayez... Mr.Willson en a marre ! Courrez !"
         }
       ],
       "image": null

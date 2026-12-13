@@ -9,6 +9,9 @@
       "id": "ho-agent-de-vigilance-biglestein",
       "set": "how-high",
       "name": "Agent de vigilance Biglestein",
+      "aliases": [
+        "Biglestein"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",

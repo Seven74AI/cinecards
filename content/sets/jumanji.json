@@ -9,6 +9,11 @@
       "id": "ju-alan-parrish",
       "set": "jumanji",
       "name": "Alan Parrish",
+      "aliases": [
+        "Allan-Parrish",
+        "Alan",
+        "Allan"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros",
@@ -193,12 +198,22 @@
       "id": "ju-peter-judy",
       "set": "jumanji",
       "name": "Peter & Judy",
+      "aliases": [
+        "Peter&Judy",
+        "Peter"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "héros",
       "cost": 3,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        60,
+        70
+      ],
+      "atk": [
+        40,
+        50
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -207,12 +222,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Pas d'trouillards ici, TOUTES les cartes du monde de « JUMANJI » gagnent : +50 PV / +40 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "set": "jumanji"
+              },
+              "hp": 50,
+              "atk": 40
             }
           ]
         },
@@ -247,7 +267,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "ju-peter-transforme",

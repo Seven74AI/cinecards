@@ -1,0 +1,18 @@
+{
+  "notACard": ["Jumanji", "JUMANJI"],
+  "cards": {
+    "ju-alan-parrish": {
+      "aliases": ["Allan-Parrish", "Alan", "Allan"]
+    },
+    "ju-peter-judy": {
+      "aliases": ["Peter&Judy", "Peter"],
+      "hp": [60, 70], "atk": [40, 50], "bodies": 2,
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "jumanji" }, "hp": 50, "atk": 40 }] },
+        null,
+        null
+      ]
+    }
+  }
+}

@@ -13,8 +13,14 @@
       "category": "character",
       "role": "snitch",
       "cost": 3,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        60,
+        40
+      ],
+      "atk": [
+        30,
+        40
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -33,7 +39,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "pi-gepetto",
@@ -68,12 +75,19 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Pinocchio est privé de sortie et de déssert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "pi-pinocchio"
+                ]
+              },
+              "atk": 40,
+              "hp": 60
             }
           ]
         }
@@ -85,6 +99,9 @@
       "id": "pi-lorenzini-humain",
       "set": "pinocchio",
       "name": "Lorenzini (humain)",
+      "aliases": [
+        "Lorenzini"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "stratège",

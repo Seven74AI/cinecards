@@ -9,6 +9,10 @@
       "id": "hh-aime-cesair-v1",
       "set": "h",
       "name": "Aimé Césair.v1",
+      "aliases": [
+        "Aimé Césair",
+        "Aimé"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -54,6 +58,9 @@
       "id": "hh-jamel-1",
       "set": "h",
       "name": "Jamel.1",
+      "aliases": [
+        "Jamel"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -249,12 +256,12 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous piochez 1 carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
             }
           ]
         }
@@ -280,12 +287,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Déstabilise 1 carte adverse par un faible postillon, elle perd -50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50
             }
           ]
         },
@@ -311,6 +319,9 @@
       "id": "hh-tonio-r-i-p",
       "set": "h",
       "name": "Tonio r.i.p",
+      "aliases": [
+        "Tonio"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",

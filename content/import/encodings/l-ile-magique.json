@@ -1,0 +1,34 @@
+{
+  "notACard": ["soins", "Y t'faut combien ?"],
+  "cards": {
+    "im-l-equipage-de-madjack": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "silence" }] }
+      ]
+    },
+    "im-lacritia": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [
+          { "min": 1, "max": 1, "effects": [{ "op": "draw", "count": 1 }] },
+          { "min": 2, "max": 2, "effects": [{ "op": "draw", "count": 2 }] },
+          { "min": 3, "max": 3, "effects": [{ "op": "draw", "count": 3 }] },
+          { "min": 4, "max": 4, "effects": [{ "op": "draw", "count": 4 }] },
+          { "min": 5, "max": 5, "effects": [{ "op": "draw", "count": 5 }] },
+          { "min": 6, "max": 6, "effects": [{ "op": "draw", "count": 6 }] }
+        ] }] }
+      ]
+    },
+    "im-madjack": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "count": 2, "atk": -30 }] }
+      ]
+    },
+    "im-johly-bob-courtepaille": {
+      "hp": [40, 40], "atk": [20, 30], "bodies": 2,
+      "checked": true
+    }
+  }
+}

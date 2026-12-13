@@ -1,0 +1,62 @@
+{
+  "notACard": ["WILLOW", "Nelwins", "Nellwins"],
+  "cards": {
+    "wi-burglekutt": {
+      "aliases": ["Burgelkut"],
+      "abilities": [null, { "kind": "flavor" }]
+    },
+    "wi-des-brownies": {
+      "aliases": ["Brownies"],
+      "hp": [100, 100], "atk": [40, 40], "bodies": 2,
+      "checked": true
+    },
+    "wi-fin-razel": {
+      "aliases": ["Fin Razel", "Razel"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "damageEnemies", "amount": 100 }, { "op": "status", "target": "allEnemies", "status": "stunned", "turns": 2 }] },
+        null,
+        null
+      ]
+    },
+    "wi-general-kael": {
+      "aliases": ["Kael", "Général-Khaël"]
+    },
+    "wi-grand-aldwin": {
+      "aliases": ["Aldwin"],
+      "abilities": [null, { "kind": "flavor" }]
+    },
+    "wi-hydre-vorace": {
+      "hp": [250, 250], "atk": [80, 80], "bodies": 2,
+      "checked": true
+    },
+    "wi-le-lac": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "set": "willow" }, "atk": 50, "hp": 50 }] }
+      ]
+    },
+    "wi-mims-ranon": {
+      "aliases": ["Mims", "Ranon"],
+      "hp": [60, 70], "atk": [70, 60], "bodies": 2,
+      "checked": true,
+      "abilities": [{ "kind": "flavor" }, null]
+    },
+    "wi-nellwins-rock-band": {
+      "aliases": ["Nellwins RockBand"]
+    },
+    "wi-reine-bavmorda-normale": {
+      "aliases": ["Bavmorda"]
+    },
+    "wi-vohnkar": {
+      "abilities": [{ "kind": "flavor" }, null]
+    },
+    "wi-willow-uffgood": {
+      "aliases": ["Willow"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "silence", "turns": 2 }] },
+        null,
+        null
+      ]
+    }
+  }
+}

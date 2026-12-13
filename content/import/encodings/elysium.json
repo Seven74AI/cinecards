@@ -1,0 +1,60 @@
+{
+  "notACard": ["Robots d'Armadin", "Robots D'Armadin", "BLAME"],
+  "cards": {
+    "el-agent-kruger": {
+      "aliases": ["Krüger"],
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+    },
+    "el-contremaitre": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["el-max-dacosta", "el-max-dacosta-transforme"] }] }
+      ]
+    },
+    "el-jhon-carlyle": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allAllies", "status": "shield", "amount": 80 }] },
+        null
+      ]
+    },
+    "el-kruger-squad": {
+      "hp": [120, 120],
+      "atk": [90, 90],
+      "bodies": 2,
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "silence", "turns": 1 }] },
+        { "kind": "onPlay", "effects": [{ "op": "lookAndPick", "from": "graveyard", "pick": 1 }] }
+      ]
+    },
+    "el-madame-delacourt": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 3, "who": "opponentPile" }] }
+      ]
+    },
+    "el-max-dacosta-transforme": {
+      "abilities": [
+        { "kind": "onAttack", "effects": [{ "op": "damageEnemies", "amount": 80 }] },
+        { "kind": "startOfTurn", "effects": [{ "op": "damage", "target": "self", "amount": 40 }, { "op": "modify", "target": "self", "atk": 30 }] },
+        { "kind": "onDeath", "effects": [{ "op": "status", "target": "allEnemies", "status": "poison", "amount": 60 }] }
+      ]
+    },
+    "el-max-dacosta": {
+      "aliases": ["Max"],
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+    },
+    "el-robot-d-armadin-dore": {
+      "note": { "kind": "flavor" },
+      "abilities": [
+        { "kind": "onDeath", "effects": [{ "op": "damage", "target": "chosenEnemy", "amount": 50, "adjacent": 20 }] }
+      ]
+    },
+    "el-robot-d-armadin-noir": {
+      "abilities": [{ "kind": "flavor" }]
+    },
+    "el-terrain-elysium": {
+      "aliases": ["Terrain- Elysium"]
+    }
+  }
+}

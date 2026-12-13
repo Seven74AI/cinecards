@@ -190,6 +190,9 @@
       "id": "dh-hans-gruber",
       "set": "die-hard",
       "name": "Hans-Grüber",
+      "aliases": [
+        "Hans"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -249,14 +252,8 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
-          "text": "T'es tombé dans le mauvais hood",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "T'es tombé dans le mauvais hood"
         },
         {
           "name": "*J'ai une migraine j..* Putin mais tu va la fermer ! T'es en train d'faire une connerie monumentale « Vas y bousi le ! » Eh les meeecs !",
@@ -264,12 +261,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Lorsque le mob attaque, ils la rackettent : -10 PV / -20 ATQ en + de leurs dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "defender",
+              "hp": -10,
+              "atk": -20
             }
           ]
         }
@@ -280,6 +279,9 @@
       "id": "dh-harry-ellis",
       "set": "die-hard",
       "name": "Harry-Ellis",
+      "aliases": [
+        "Ellis"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -311,6 +313,9 @@
       "id": "dh-inspecteur-walter-cobb",
       "set": "die-hard",
       "name": "Inspecteur Walter-Cobb",
+      "aliases": [
+        "Walter"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -355,12 +360,13 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous réduisez 1 carte au silence.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "silence"
             }
           ]
         }
@@ -371,6 +377,9 @@
       "id": "dh-jerry-le-camioneur",
       "set": "die-hard",
       "name": "Jerry le camioneur",
+      "aliases": [
+        "Jerry"
+      ],
       "rarity": "epic",
       "category": "spell",
       "role": "sort",
@@ -404,8 +413,16 @@
           "text": "Jeery boost « Lieutnant-McClane » & « Le samaritain » : +80 ATQ / +100 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane",
+                  "dh-le-samaritain"
+                ]
+              },
+              "atk": 80,
+              "hp": 100
             }
           ]
         }
@@ -596,12 +613,18 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lambert va chercher McClane, si celui-ci est sur le terrain il lui enlève sa gueule de bois. Ce qui lui done +50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane"
+                ]
+              },
+              "hp": 50
             }
           ]
         }
@@ -626,12 +649,27 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez trafiquer les informations des cartes adverses. Vous enlevez -80 PV OU ATQ à celle de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "options": [
+                [
+                  {
+                    "op": "damage",
+                    "target": "chosenEnemy",
+                    "amount": 80
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenEnemy",
+                    "atk": -80
+                  }
+                ]
+              ]
             }
           ]
         },
@@ -641,14 +679,8 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Technicien de la Nakatomi Squad.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Technicien de la Nakatomi Squad."
         }
       ],
       "image": null
@@ -657,6 +689,9 @@
       "id": "dh-le-samaritain",
       "set": "die-hard",
       "name": "Le samaritain",
+      "aliases": [
+        "Zeus"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -720,8 +755,9 @@
           "text": "Se méfiant de tous le monde, les enfants propagent des rumeurs et cotroient : +20 ATQ à TOUTES vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "atk": 20
             }
           ]
         },
@@ -747,6 +783,14 @@
       "id": "dh-lieutenant-mc-clane",
       "set": "die-hard",
       "name": "Lieutenant Mc-Clane",
+      "aliases": [
+        "Lieutenant-Mc-Clane",
+        "Lieutenant-McClane",
+        "Lieutnant-McClane",
+        "John-McClane",
+        "John-McClaine",
+        "McClane"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -791,12 +835,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "McClane pousse un cri de guerre : +50 ATQ / +70 PV à TOUTES vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "atk": 50,
+              "hp": 70
             }
           ]
         }
@@ -882,6 +928,9 @@
       "id": "dh-sergent-al-powell",
       "set": "die-hard",
       "name": "Sergent Al Powell",
+      "aliases": [
+        "Powell"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutiens",
@@ -896,12 +945,13 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Powell à faim, il gagne +30 PV/tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "hp": 30
             }
           ]
         },
@@ -927,6 +977,9 @@
       "id": "dh-simon-peter-gruber",
       "set": "die-hard",
       "name": "Simon-Peter-Gruber",
+      "aliases": [
+        "Simon"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -1001,14 +1054,8 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Tu veux me passer les menottes ?",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Tu veux me passer les menottes ?"
         }
       ],
       "image": null
@@ -1031,12 +1078,14 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte adverse elle est étourdie pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "turns": 2
             }
           ]
         },

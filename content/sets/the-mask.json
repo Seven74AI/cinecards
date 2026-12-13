@@ -39,6 +39,9 @@
       "id": "tm-dorian-humain",
       "set": "the-mask",
       "name": "Dorian (humain)",
+      "aliases": [
+        "Dorian"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -83,12 +86,18 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Dorian à voulu faire le fou mnt il paye les pots cassés : -50 PV mais sous la colère il gagne +70 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "self",
+              "amount": 50
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": 70
             }
           ]
         }
@@ -162,8 +171,8 @@
           "text": "Si votre cible meurt suite à votre attaque vous pouvez re-attaquer.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "onKill",
+              "reattack": true
             }
           ]
         }
@@ -296,6 +305,10 @@
       "id": "tm-stanley-ipkiss",
       "set": "the-mask",
       "name": "Stanley Ipkiss",
+      "aliases": [
+        "Stanley",
+        "Ipkiss"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -310,12 +323,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire fait trop de bruit, vous lui coupez les vivres; TOUTES ses cartes perdent : -50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageEnemies",
+              "amount": 50
             }
           ]
         },
@@ -325,14 +338,8 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Charlie vous invite à sortir ce soir, ca va zooker fort",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Charlie vous invite à sortir ce soir, ca va zooker fort"
         }
       ],
       "flavor": "La transformation en carte « The Mask » n'est possible qu'AVEC la carte « Masque de Loki »",
@@ -342,6 +349,9 @@
       "id": "tm-the-mask-transforme",
       "set": "the-mask",
       "name": "The Mask (transformé)",
+      "aliases": [
+        "The Mask"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -375,8 +385,8 @@
           "text": "Tu tombes bien mon loulou j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fou ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
             }
           ]
         },
@@ -420,8 +430,10 @@
           "text": "Vous faites danser les cartes adverses pendant 3 tours, elles ne peuvent effectuer d'action.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 3
             }
           ]
         }

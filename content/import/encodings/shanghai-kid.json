@@ -1,0 +1,19 @@
+{
+  "notACard": ["Shangai-Kid"],
+  "cards": {
+    "sk-le-chef-de-tribu": {
+      "abilities": [
+        {
+          "kind": "active",
+          "effects": [
+            { "op": "modify", "target": "chosenAlly", "hp": 100, "atk": 60 },
+            { "op": "modify", "target": "allAllies", "filter": { "set": "shanghai-kid" }, "hp": 150, "atk": 100 }
+          ]
+        }
+      ]
+    },
+    "sk-marchal-natan-van-cleef": { "aliases": ["Van Cleef"] },
+    "sk-roy-o-bannon": { "aliases": ["Roy O'Banon", "Roy"] },
+    "sk-shangai-kid": { "aliases": ["Shangai Kid", "Shangaï Kid"] }
+  }
+}

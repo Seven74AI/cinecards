@@ -9,6 +9,9 @@
       "id": "te-terrain-desert",
       "set": "terrains",
       "name": "Terrain - Désert",
+      "aliases": [
+        "Terrain-Désert"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",
@@ -27,8 +30,31 @@
           "text": "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shangai-Kid / Rien à perdre / The Postman , gagnent : + 20 ATQ / + 10 PV .",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "shanghai-kid"
+              },
+              "atk": 20,
+              "hp": 10
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "rien-a-perdre"
+              },
+              "atk": 20,
+              "hp": 10
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "postman"
+              },
+              "atk": 20,
+              "hp": 10
             }
           ]
         }
@@ -39,6 +65,9 @@
       "id": "te-terrain-ville",
       "set": "terrains",
       "name": "Terrain - Ville",
+      "aliases": [
+        "Terrain-Ville"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",
@@ -57,8 +86,60 @@
           "text": "« Terrain-Ville » confère à TOUTES vos cartes du monde de : VISITEURS / HAROLD&KUMAR / THE MASK / DIE HARD / MARIO BROS / PHONE GAME / HOW HIGH / SPOOF MOVIE : +30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "les-visiteurs"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "harold-et-kumar"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "the-mask"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "die-hard"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "mario-bros"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "how-high"
+              },
+              "atk": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "spoof-movie"
+              },
+              "atk": 30
             }
           ]
         }
@@ -69,6 +150,9 @@
       "id": "te-terrain-foret",
       "set": "terrains",
       "name": "Terrain - Fôret",
+      "aliases": [
+        "Terrain-Fôret"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",
@@ -87,8 +171,40 @@
           "text": "« Terrain-Fôret » confère à TOUTES vos cartes du monde de : WILLOW / LILE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "willow"
+              },
+              "atk": 20,
+              "hp": 20
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "l-ile-magique"
+              },
+              "atk": 20,
+              "hp": 20
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "jumanji"
+              },
+              "atk": 20,
+              "hp": 20
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "indiana-jones"
+              },
+              "atk": 20,
+              "hp": 20
             }
           ]
         }
@@ -99,6 +215,9 @@
       "id": "te-terrain-maison",
       "set": "terrains",
       "name": "Terrain - Maison",
+      "aliases": [
+        "Terrain-Maison"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",
@@ -117,8 +236,36 @@
           "text": "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN JAI RATÉ L'AVION / MAMAN J'AI RÉTRÉCIS LES GOSSES : +40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "denis-la-malice"
+              },
+              "hp": 40
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "casper"
+              },
+              "hp": 40
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "maman-j-ai-rate-l-avion"
+              },
+              "hp": 40
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "cheri-j-ai-retreci-les-gosses"
+              },
+              "hp": 40
             }
           ]
         }
@@ -129,6 +276,9 @@
       "id": "te-terrain-toon-ville",
       "set": "terrains",
       "name": "Terrain - Toon-Ville",
+      "aliases": [
+        "Terrain-Toon-Ville"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",
@@ -147,8 +297,22 @@
           "text": "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTERIX ET OBELIX / DBZ / LES LASCARS : +30 PV / + 10 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "roger-rabbit"
+              },
+              "atk": 10,
+              "hp": 30
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "asterix"
+              },
+              "atk": 10,
+              "hp": 30
             }
           ]
         }

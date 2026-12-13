@@ -159,12 +159,17 @@
             "icon": "star",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Si « Bastien » vient à mourir, TOUTES les cartes du monde de FANTASIA gagnent : +200 PV / +200 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "set": "l-histoire-sans-fin"
+              },
+              "hp": 200,
+              "atk": 200
             }
           ]
         },
@@ -190,12 +195,22 @@
       "id": "hf-engywok-urgl",
       "set": "l-histoire-sans-fin",
       "name": "Engywok & Urgl",
+      "aliases": [
+        "Engywok",
+        "Urgl"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutiens",
       "cost": 6,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        120,
+        120
+      ],
+      "atk": [
+        20,
+        30
+      ],
       "element": "leaf",
       "abilities": [
         {
@@ -229,7 +244,8 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "hf-escargot-de-course",
@@ -298,8 +314,19 @@
           "text": "Falkor cherche Atreyu à travers le Néant, sans lui, il serait déjà mort dans ce Foutu Marrécage ! S'il est sur le terrain Atreyu et Falkor gagnent : +50 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "hf-atreyu",
+                  "hf-falkor"
+                ]
+              },
+              "hp": 50,
+              "atk": 50,
+              "if": {
+                "allyOnBoard": "hf-atreyu"
+              }
             }
           ]
         }
@@ -415,12 +442,19 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si vous possédez « Atreyu », lui confère : +150 PV / +150 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "hf-atreyu"
+                ]
+              },
+              "hp": 150,
+              "atk": 150
             }
           ]
         }
@@ -450,8 +484,15 @@
           "text": "Artax s'en est allé ... Pris de rage « Atreyu » gagne : +200 PV / +200 ATQ. (cette carte ne fonctionne qu'avec « Atreyu »)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "hf-atreyu"
+                ]
+              },
+              "hp": 200,
+              "atk": 200
             }
           ]
         }
@@ -612,12 +653,24 @@
             "icon": "leaf",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Morla éternu projettant TOUS vos adversaires à terre qui subissent -50 PV. Si « Atreyu » est sur le terrain il gagne : +70 PV / +50 ATQ. (effet permanent)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 50
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "hf-atreyu"
+                ]
+              },
+              "hp": 70,
+              "atk": 50
             }
           ]
         }
@@ -690,6 +743,9 @@
       "id": "hf-terrain-fantasia",
       "set": "l-histoire-sans-fin",
       "name": "Terrain - Fantasia",
+      "aliases": [
+        "Terrain-Fantasia"
+      ],
       "rarity": "common",
       "category": "terrain",
       "role": "terrain",

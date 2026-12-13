@@ -1,0 +1,10 @@
+{
+  "cards": {
+    "dm-denis-la-malice": { "aliases": ["Denis"] },
+    "dm-mr-willson": {
+      "abilities": [
+        { "kind": "flavor" }
+      ]
+    }
+  }
+}

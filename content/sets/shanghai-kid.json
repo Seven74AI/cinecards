@@ -177,8 +177,19 @@
           "text": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes,elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangai-Kid » gagnent : +150 PV / +100 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "hp": 100,
+              "atk": 60
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "set": "shanghai-kid"
+              },
+              "hp": 150,
+              "atk": 100
             }
           ]
         }
@@ -189,6 +200,9 @@
       "id": "sk-marchal-natan-van-cleef",
       "set": "shanghai-kid",
       "name": "Marchal Natan Van Cleef",
+      "aliases": [
+        "Van Cleef"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "traqueur",
@@ -295,6 +309,10 @@
       "id": "sk-roy-o-bannon",
       "set": "shanghai-kid",
       "name": "Roy O'bannon",
+      "aliases": [
+        "Roy O'Banon",
+        "Roy"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -355,6 +373,10 @@
       "id": "sk-shangai-kid",
       "set": "shanghai-kid",
       "name": "Shangaï-Kid",
+      "aliases": [
+        "Shangai Kid",
+        "Shangaï Kid"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",

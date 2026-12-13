@@ -1,0 +1,37 @@
+{
+  "notACard": ["Roger-Rabbit", "Roger Rabbit", "toon", "TOON", "transformées", "véhicule"],
+  "cards": {
+    "rr-angelo": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "damage", "target": "all", "filter": { "set": "roger-rabbit" }, "amount": 20 }] }
+      ]
+    },
+    "rr-sort-baby-erman": { "aliases": ["Baby-Erman"] },
+    "rr-droopy": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 2 }] }
+      ]
+    },
+    "rr-eddie-vaillant": { "aliases": ["Vaillant", "Eddie"] },
+    "rr-la-trempette": {
+      "abilities": [
+        {
+          "kind": "active",
+          "effects": [
+            { "op": "modify", "target": "all", "filter": { "ids": ["rr-le-juge-de-mort-humain", "rr-le-juge-de-mort-transforme"] }, "hp": 100 },
+            { "op": "destroy", "target": "all", "filter": { "role": "toon" } },
+            { "op": "destroyWhere", "ids": ["te-terrain-toon-ville"] }
+          ]
+        }
+      ]
+    },
+    "rr-le-juge-de-mort-humain": { "aliases": ["Le Juge", "Juge de Mort"] },
+    "rr-les-fouines": {
+      "hp": [40, 40, 40, 40, 40],
+      "atk": [20, 20, 20, 20, 20],
+      "bodies": 5,
+      "checked": true
+    }
+  }
+}

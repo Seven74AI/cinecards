@@ -1,0 +1,134 @@
+{
+  "notACard": [
+    "charge"
+  ],
+  "cards": {
+    "mb-iggy": {
+      "abilities": [
+        null,
+        {
+          "kind": "passive",
+          "effects": [
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "mb-iggy",
+                  "mb-spike"
+                ]
+              },
+              "atk": 50,
+              "if": {
+                "allyOnBoard": "mb-spike"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "mb-spike": {
+      "abilities": [
+        {
+          "kind": "flavor"
+        },
+        {
+          "kind": "passive",
+          "effects": [
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "mb-iggy",
+                  "mb-spike"
+                ]
+              },
+              "hp": 50,
+              "if": {
+                "allyOnBoard": "mb-iggy"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "mb-le-chef-des-keufs": {
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "draw",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "mb-le-collier-de-daisy": {
+      "checked": true
+    },
+    "mb-le-musicien-transforme": {
+      "checked": true
+    },
+    "mb-mario-luigi": {
+      "aliases": [
+        "Frères Mario",
+        "Mario&Luigi",
+        "Luigi & Mario"
+      ],
+      "hp": [
+        250,
+        200
+      ],
+      "atk": [
+        100,
+        150
+      ],
+      "bodies": 2,
+      "checked": true,
+      "abilities": [
+        null,
+        null,
+        {
+          "kind": "attack",
+          "effects": [
+            {
+              "op": "oncePerGame"
+            },
+            {
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 70
+            }
+          ]
+        }
+      ]
+    },
+    "mb-pizza-boa": {
+      "checked": true
+    },
+    "mb-princesse-daisy": {
+      "aliases": [
+        "Daisy"
+      ],
+      "checked": true
+    },
+    "mb-roi-koopa": {
+      "aliases": [
+        "Koopa"
+      ],
+      "checked": true
+    },
+    "mb-yoshi": {
+      "checked": true
+    },
+    "mb-les-deux-gars-du-fond": {
+      "checked": true
+    },
+    "mb-roi-koopa-transforme": {
+      "checked": true
+    }
+  }
+}

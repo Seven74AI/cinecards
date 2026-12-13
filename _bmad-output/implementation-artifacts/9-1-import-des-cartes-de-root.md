@@ -38,12 +38,12 @@ Root) ; la story 9.2 en tirera les illustrations.
 - [x] Schéma : icônes d'élément `leaf`, `flame`, `drop` (présentes sur les cartes de Root), icône et couleur côté client.
 - [x] Tests : `import.test.ts` (règles d'import, 420 cartes valides, sets à jour) ; catalogue `MVP` des tests du moteur
       limité aux 4 sets du MVP, `ALL` pour la simulation ; test des cartes importées (encodage connu ou en attente).
-- [ ] `docs/effect-dsl.md` : référence du vocabulaire d'effets pour les encodeurs.
-- [ ] Encodages par set (`content/import/encodings/<set>.json`) : PV / ATQ des cartes à plusieurs corps, alias,
+- [x] `docs/effect-dsl.md` : référence du vocabulaire d'effets pour les encodeurs.
+- [x] Encodages par set (`content/import/encodings/<set>.json`) : PV / ATQ des cartes à plusieurs corps, alias,
       capacités exprimables aujourd'hui, citations « pas une carte ».
-- [ ] Test des renvois étendu aux sets importés (`richtext.test.ts`) ; alias cités entre guillemets reconnus.
-- [ ] Rapport, `a-valider-par-root.md`, GDD (`[ASSUMPTION]`), `content/sets/README.md`, `sprint-status.yaml`.
-- [ ] `pnpm typecheck`, `pnpm test`, simulation, e2e.
+- [x] Test des renvois étendu aux sets importés (`richtext.test.ts`) ; alias cités entre guillemets reconnus.
+- [x] Rapport, `a-valider-par-root.md`, GDD (`[ASSUMPTION]`), `content/sets/README.md`, `sprint-status.yaml`.
+- [x] `pnpm typecheck`, `pnpm test`, simulation, e2e.
 
 ## Dev Notes
 - **Trois sources, un résultat.** `content/import/root/*.json` = ce qui est imprimé, sans interprétation.
@@ -70,4 +70,23 @@ Root) ; la story 9.2 en tirera les illustrations.
 
 ## Dev Agent Record
 ### Completion Notes List
+- 420 cartes importées en 35 sets ; 47 jouables, 583 capacités en attente de traduction (cartes hors des decks),
+  25 valeurs à préciser, 354 doutes de lecture. Tout est listé dans `content/import/rapport-import.md`.
+- Encodage en 10 lots parallèles, à partir de `docs/effect-dsl.md` ; `--only <set>` ajouté à l'import pour que des
+  lots simultanés ne réécrivent pas les sets des autres.
+- Piège trouvé : une opération réservée aux passifs placée dans un effet d'arrivée passe le contrôle de support mais
+  lève une erreur en partie. `packages/engine/src/imported.test.ts` joue chaque carte importée jouable sur une table
+  chargée (3 graines, puis 6 tours de bot).
+- Les renvois acceptent maintenant un alias cité entre guillemets quand une seule carte le porte ; « Le Lazar » et
+  « Le Lazer » de l'E.M.P ouvrent les cartes de Root.
+- Décisions à valider : section « Story 9.1 » de `a-valider-par-root.md` ; `[ASSUMPTION]` ajoutée au GDD et à son index.
+- Les images sources ne sont pas dans le dépôt (demande de Root).
+- Suite : stories à proposer pour les mécaniques absentes du moteur (liste dans `a-valider-par-root.md`).
 ### File List
+- Créés : `packages/cards/src/import.ts`, `packages/cards/src/import.test.ts`, `scripts/import-cards.mjs`,
+  `content/import/` (`root/*.json`, `sets.json`, `encodings/*.json`, `rapport-import.md`, `README.md`),
+  `content/sets/<35 sets importés>.json`, `docs/effect-dsl.md`, `packages/engine/src/imported.test.ts`.
+- Modifiés : `packages/cards/src/index.ts`, `schema.ts`, `parse.test.ts` ; `packages/engine/src/scenario.ts`,
+  `engine.test.ts`, `simulate.test.ts`, `cards.test.ts` ; `apps/client/src/game/richtext.ts`, `richtext.test.ts`,
+  `apps/client/src/ui/Icon.tsx`, `apps/client/src/styles/sheet.css` ; `package.json` ; `content/sets/README.md` ;
+  GDD, `a-valider-par-root.md`, `sprint-status.yaml`.

@@ -9,6 +9,10 @@
       "id": "ma-buzz-mccallister",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Buzz-McCallister",
+      "aliases": [
+        "Buzz",
+        "Buzz-McCallister"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -54,6 +58,10 @@
       "id": "ma-coffre-a-jouets-de-duncan",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Coffre à jouets de Duncan",
+      "aliases": [
+        "Coffre à jouet de Duncan",
+        "Le coffre à jouet de Duncan"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "soutien",
@@ -84,6 +92,9 @@
       "id": "ma-fuller",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Fuller",
+      "aliases": [
+        "Fuller-McCallister"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -143,12 +154,13 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Gus déchaîne ses tubes qui ont le mieux marchés blessants TOUS les ennemis : -90 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 90
             }
           ]
         }
@@ -295,6 +307,9 @@
       "id": "ma-johny-le-mafieu",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Johny le mafieu",
+      "aliases": [
+        "Johny"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -340,12 +355,19 @@
             "icon": "star",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous vous rendez compte que vous avez encore oublié Kévin, si celui-ci est sur le terrain il agne : +150 ATQ / +150 PV. (ne fonctionne qu'avec « Kévin-McCallister »)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ma-kevin-mccallister"
+                ]
+              },
+              "atk": 150,
+              "hp": 150
             }
           ]
         },
@@ -355,14 +377,8 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Kévin se fait remonter les bretelles.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Kévin se fait remonter les bretelles."
         }
       ],
       "image": null
@@ -401,6 +417,9 @@
       "id": "ma-kevin-mccallister",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Kévin-McCallister",
+      "aliases": [
+        "Kévin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -431,7 +450,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous cherchez votre pizza, si « Buzz-McCallis- ter » est sur le terrain vous lui prenez son ATQ et « Roi-Koopa » perds ses effets.",
+          "text": "Vous cherchez votre pizza, si « Buzz-McCallister » est sur le terrain vous lui prenez son ATQ et « Roi-Koopa » perds ses effets.",
           "effects": [
             {
               "op": "unsupported",
@@ -494,8 +513,33 @@
           "text": "C'est la panique à table, TOUTES vos cartes du monde de « Maman j'ai raté l'avion » gagnent : +150 PV / +100 ATQ. De plus si vous possédez « Fuller-McCallister » il perds -50 PV mais gagne +60 ATQ supplémentaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "set": "maman-j-ai-rate-l-avion"
+              },
+              "hp": 150,
+              "atk": 100
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "ma-fuller"
+                ]
+              },
+              "atk": 60
+            },
+            {
+              "op": "damage",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "ma-fuller"
+                ]
+              },
+              "amount": 50
             }
           ]
         }
@@ -506,6 +550,9 @@
       "id": "ma-linnie-mccallister",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Linnie-McCallister",
+      "aliases": [
+        "Linnie"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -551,6 +598,10 @@
       "id": "ma-marley",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Marley a.k.a la pelle sanglante",
+      "aliases": [
+        "Le père Marley",
+        "Père Marley"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -584,8 +635,7 @@
           "text": "Vous chargez « Marley » attaque avec sa pelle dés son arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
             }
           ]
         }
@@ -670,12 +720,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous vous renseignez sur l'ennemie et piocherez sa prochaine carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1,
+              "who": "opponentPile"
             }
           ]
         }

@@ -300,13 +300,13 @@
           "name": "A-t-on commandé ma pizza au fromage ?",
           "icons": 1,
           "subtitle": null,
-          "text": "Vous cherchez votre pizza, si \"Buzz-McCallis- ter\" est sur le terrain vous lui prenez son ATQ et \"Roi-Koopa\" perds ses effets."
+          "text": "Vous cherchez votre pizza, si \"Buzz-McCallister\" est sur le terrain vous lui prenez son ATQ et \"Roi-Koopa\" perds ses effets."
         }
       ],
       "flavor": null,
       "uncertain": [
         "'(quand vous le souhaitez)' is in small italics at the end of the first ability's text; kept inside text",
-        "'Buzz-McCallis- ter' is 'Buzz-McCallister' hyphenated across a line break"
+        "'Buzz-McCallister' is 'Buzz-McCallister' hyphenated across a line break"
       ]
     },
     {

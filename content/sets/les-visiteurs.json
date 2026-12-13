@@ -55,6 +55,9 @@
       "id": "vi-euzebius-l-enchanteur",
       "set": "les-visiteurs",
       "name": "Euzebius l'enchanteur",
+      "aliases": [
+        "Euzebius"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "stratège",
@@ -115,12 +118,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Jacqouille en fout partout il ne sait pas manger, son crachat inflige -100 PV à 1 carte tous les 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 2
+            },
+            {
+              "op": "damage",
+              "target": "chosen",
+              "amount": 100
             }
           ]
         },
@@ -130,12 +138,13 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "ça ripaille à plein ventre c'est la fête, TOUTES vos cartes gagnent +100 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "hp": 100
             }
           ]
         }
@@ -255,8 +264,8 @@
           "text": "Pris de rage Godefroy frappe l'adversaire de toutes ses forces, si celui-ci meurt sur le coup; vous pouvez re-attaquer avec « Les visiteurs ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "onKill",
+              "reattack": true
             }
           ]
         }

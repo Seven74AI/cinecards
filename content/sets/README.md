@@ -4,6 +4,8 @@ Fichiers de données : `content/sets/*.json`. Illustrations : à fournir (champ 
 
 33 cartes au total.
 
+> Ce fichier décrit les trois sets écrits par Claude. Les 35 sets importés des cartes papier de Root (story 9.1) sont produits par `pnpm import:cards` et ne se modifient pas à la main : voir `content/import/README.md`.
+
 
 ## Monty Python : Sacré Graal ! (1975) — famille « Sacré Graal »
 

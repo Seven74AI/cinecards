@@ -1,0 +1,165 @@
+{
+  "notACard": [
+    "Maman j'ai raté l'avion"
+  ],
+  "cards": {
+    "ma-buzz-mccallister": {
+      "aliases": [
+        "Buzz",
+        "Buzz-McCallister"
+      ]
+    },
+    "ma-coffre-a-jouets-de-duncan": {
+      "checked": true,
+      "aliases": [
+        "Coffre à jouet de Duncan",
+        "Le coffre à jouet de Duncan"
+      ]
+    },
+    "ma-fuller": {
+      "aliases": [
+        "Fuller-McCallister"
+      ],
+      "checked": true
+    },
+    "ma-gus-polinski": {
+      "checked": true,
+      "abilities": [
+        null,
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 90
+            }
+          ]
+        }
+      ]
+    },
+    "ma-harry": {
+      "checked": true
+    },
+    "ma-hotel-ding-ding-dong": {
+      "checked": true
+    },
+    "ma-johny-le-mafieu": {
+      "aliases": [
+        "Johny"
+      ]
+    },
+    "ma-kate-mccallister": {
+      "checked": true,
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ma-kevin-mccallister"
+                ]
+              },
+              "atk": 150,
+              "hp": 150
+            }
+          ]
+        },
+        {
+          "kind": "flavor"
+        }
+      ]
+    },
+    "ma-kevin-mccallister": {
+      "aliases": [
+        "Kévin"
+      ],
+      "checked": true
+    },
+    "ma-le-repas": {
+      "abilities": [
+        {
+          "kind": "active",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "set": "maman-j-ai-rate-l-avion"
+              },
+              "hp": 150,
+              "atk": 100
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "ma-fuller"
+                ]
+              },
+              "atk": 60
+            },
+            {
+              "op": "damage",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "ma-fuller"
+                ]
+              },
+              "amount": 50
+            }
+          ]
+        }
+      ]
+    },
+    "ma-linnie-mccallister": {
+      "aliases": [
+        "Linnie"
+      ]
+    },
+    "ma-marley": {
+      "aliases": [
+        "Le père Marley",
+        "Père Marley"
+      ],
+      "checked": true,
+      "abilities": [
+        null,
+        {
+          "kind": "passive",
+          "effects": [
+            {
+              "op": "haste"
+            }
+          ]
+        }
+      ]
+    },
+    "ma-marvin": {
+      "checked": true
+    },
+    "ma-mitch-murphy": {
+      "abilities": [
+        null,
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "draw",
+              "count": 1,
+              "who": "opponentPile"
+            }
+          ]
+        }
+      ]
+    },
+    "ma-oncle-franck": {
+      "checked": true
+    }
+  }
+}

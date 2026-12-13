@@ -1,0 +1,59 @@
+{
+  "notACard": [
+    "snitch"
+  ],
+  "cards": {
+    "vi-euzebius-l-enchanteur": {
+      "aliases": [
+        "Euzebius"
+      ],
+      "checked": true
+    },
+    "vi-jacqouille": {
+      "checked": true
+    },
+    "vi-jacqouille-la-fripouille": {
+      "abilities": [
+        {
+          "kind": "attack",
+          "effects": [
+            {
+              "op": "cooldown",
+              "every": 2
+            },
+            {
+              "op": "damage",
+              "target": "chosen",
+              "amount": 100
+            }
+          ]
+        },
+        {
+          "kind": "onPlay",
+          "effects": [
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "hp": 100
+            }
+          ]
+        }
+      ]
+    },
+    "vi-les-visiteurs": {
+      "checked": true,
+      "abilities": [
+        null,
+        {
+          "kind": "passive",
+          "effects": [
+            {
+              "op": "onKill",
+              "reattack": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

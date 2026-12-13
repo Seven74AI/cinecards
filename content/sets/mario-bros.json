@@ -72,8 +72,18 @@
           "text": "Si « Iggy » et « Spike » se retrouvent sur le terrain, ils gagnent +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "mb-iggy",
+                  "mb-spike"
+                ]
+              },
+              "atk": 50,
+              "if": {
+                "allyOnBoard": "mb-spike"
+              }
             }
           ]
         }
@@ -158,12 +168,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous piochez 1 carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
             }
           ]
         }
@@ -310,12 +320,23 @@
       "id": "mb-mario-luigi",
       "set": "mario-bros",
       "name": "Mario & Luigi",
+      "aliases": [
+        "Frères Mario",
+        "Mario&Luigi",
+        "Luigi & Mario"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
       "cost": 8,
-      "hp": 0,
-      "atk": 0,
+      "hp": [
+        250,
+        200
+      ],
+      "atk": [
+        100,
+        150
+      ],
       "element": "fist",
       "abilities": [
         {
@@ -354,17 +375,22 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Les petits dinosaures attaquent TOUTES les cartes adverses -70 PV. (usage unique)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "oncePerGame"
+            },
+            {
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 70
             }
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "bodies": 2
     },
     {
       "id": "mb-pizza-boa",
@@ -401,6 +427,9 @@
       "id": "mb-princesse-daisy",
       "set": "mario-bros",
       "name": "Princesse Daisy",
+      "aliases": [
+        "Daisy"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -461,6 +490,9 @@
       "id": "mb-roi-koopa",
       "set": "mario-bros",
       "name": "Roi-Koopa",
+      "aliases": [
+        "Koopa"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -535,14 +567,8 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Mr Spike veux jouer les intellos, calcul dans ta gueule !",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Mr Spike veux jouer les intellos, calcul dans ta gueule !"
         },
         {
           "name": "Ah ! Ne l'écoutez pas cousin ! Y'a pas 1g de matière grise là d'dans !",
@@ -554,8 +580,18 @@
           "text": "Si « Iggy » et « Spike » se retrouvent sur le terrain, ils gagnent +50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "mb-iggy",
+                  "mb-spike"
+                ]
+              },
+              "hp": 50,
+              "if": {
+                "allyOnBoard": "mb-iggy"
+              }
             }
           ]
         }

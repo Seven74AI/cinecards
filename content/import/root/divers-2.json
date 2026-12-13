@@ -610,7 +610,7 @@
       "note": "Cette carte se joue face cachée",
       "abilities": [
         {
-          "name": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vrai- ment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
+          "name": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
           "icons": 2,
           "subtitle": null,
           "text": "Vous copiez les STATS de la prochaine carte que votre adversaire jouera."
@@ -618,7 +618,7 @@
       ],
       "flavor": "Remettez le dans sa cage !! Nan, épicure !",
       "uncertain": [
-        "'vrai-' / 'ment' is one word hyphenated at a line break (vraiment); kept as 'vrai- ment'",
+        "'vrai-' / 'ment' is one word hyphenated at a line break (vraiment); kept as 'vraiment'",
         "'Séduiiliiiit': the exact run of i / l letters is not certain (bold i's touch each other)",
         "The asterisk opened before 'Oh ouais sympas' is never closed"
       ]

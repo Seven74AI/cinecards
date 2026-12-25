@@ -1,4 +1,4 @@
-Status: in-progress
+Status: done
 
 # Story 15.6: Conditions, effets retardés et répétés
 
@@ -16,7 +16,7 @@ As a joueur, I want que les cartes qui agissent « dans 2 tours », « tous les 
 - [x] Déclencheurs `onAllyDeath`, `onEnemyDeath`, `onDamaged`, `afterAttack`, `onAllyAttack`, `onEnemyAttack` (prévus en 15.7, nécessaires ici).
 - [x] Corrigé en chemin : pioche adverse avec un nombre calculé, `previous` quand la cible est la carte elle-même, effets sur une carte qui a quitté la table, immunité aux sorts contre un effet retardé.
 - [x] Tests `ongoing.test.ts`, référence `docs/effect-dsl.md`, encodage des cartes (4 lots parallèles).
-- [ ] `pnpm typecheck`, `pnpm test` (simulation comprise), e2e.
+- [x] `pnpm typecheck`, `pnpm test` (simulation comprise), e2e.
 
 ## Dev Notes
 - `GameState.ongoing` (optionnel) porte les effets en attente. Rien ne les affiche sur la table : un affichage demanderait une maquette.
@@ -24,5 +24,6 @@ As a joueur, I want que les cartes qui agissent « dans 2 tours », « tous les 
 
 ## Dev Agent Record
 ### Completion Notes List
+- e2e : 81 sur 81. La couche de mise en avant ne reste pas bloquée (54 mesurées, 4,8 s au plus, processeur ralenti 8 fois compris).
 - 166 cartes jouables (114 avant), 316 capacités en attente.
 - Lectures et questions : section « Story 15.6 » de `a-valider-par-root.md`.

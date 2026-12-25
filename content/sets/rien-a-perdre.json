@@ -26,12 +26,25 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onEnemyAttack",
           "text": "Tant que Charly est sur le terrain vos adversaires subissent -20 PV/action.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "event",
+              "amount": 20
+            }
+          ],
+          "also": [
+            {
+              "kind": "onEnemyPlayed",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "event",
+                  "amount": 20
+                }
+              ]
             }
           ]
         },
@@ -106,12 +119,19 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Le dépanneur fou n'en a plus rien à foutre, il vous fonce dessus armé de son canon scié, infligeant un max de dégâts sur son passage.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "oncePerGame"
+            },
+            {
+              "op": "damageEnemies",
+              "amount": {
+                "pct": 100,
+                "stat": "atk",
+                "of": "self"
+              }
             }
           ]
         }

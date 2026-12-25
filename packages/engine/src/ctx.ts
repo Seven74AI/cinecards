@@ -1,5 +1,5 @@
 import type { Ability, Card } from '@cinecards/cards';
-import type { Catalog, CardInstance, GameEvent, GameState, Modifier, PlayerId, SlotKind, Status } from './types.ts';
+import type { Catalog, CardInstance, GameEvent, GameState, Modifier, PlayerId, PlayerState, SlotKind, Status } from './types.ts';
 import { computeStats, roundDamage, type ComputedStats } from './state/compute-stats.ts';
 import { SLOT_KINDS } from './state/helpers.ts';
 
@@ -65,7 +65,7 @@ export const isSilenced = (g: G, iid: string): boolean => hasStatus(g, iid, 'sil
 
 /** Effects of a card's passive abilities with a given op (empty when silenced). */
 export function passives(g: G, iid: string, op: string): (Eff & { _ability: Ability; _index: number })[] {
-  if (isSilencedRaw(g, iid) || inst(g, iid).faceDown) return [];
+  if (isSilencedRaw(g, iid) || inst(g, iid).faceDown || muted(g, iid)) return [];
   const card = cardOf(g, iid);
   const out: (Eff & { _ability: Ability; _index: number })[] = [];
   card.abilities.forEach((ab, index) => {
@@ -75,6 +75,13 @@ export function passives(g: G, iid: string, op: string): (Eff & { _ability: Abil
     }
   });
   return out;
+}
+
+/** Is this terrain switched off by a card of the other side? (`muteTerrains`, story 15.12) */
+export function muted(g: G, iid: string): boolean {
+  if (g.catalog.get(inst(g, iid).cardId)?.category !== 'terrain') return false;
+  const me = onBoard(g, iid)?.player;
+  return me !== undefined && characters(g).some((b) => b.player !== me && passives(g, b.iid, 'muteTerrains').length > 0);
 }
 
 /** The rules of a printed ability: its own, then those of `also` (story 15.6). */
@@ -91,8 +98,11 @@ export function formsOf(card: Card): string[] | null {
 /** A card that only another card can bring (`token`): in no pile, and gone when it leaves the table (story 15.10). */
 export const isToken = (card: Card): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === 'tokenOnly'));
 
+/** Does a card carry this op as printed? */
+export const hasOp = (card: Card, op: string): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === op));
+
 /** Is this card laid face down when it is played? (`faceDown` passive, story 15.11) */
-export const laidFaceDown = (card: Card): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === 'faceDown'));
+export const laidFaceDown = (card: Card): boolean => hasOp(card, 'faceDown');
 export const turnKey = (g: G): string => `${g.s.active}:${g.s.players[g.s.active].turnNumber}`;
 
 /** Is a conditional passive on now? `every: N` = one of its controller's turns in N; `if` = a condition (see `holds`). */
@@ -181,6 +191,10 @@ export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: str
   if (cond.lent !== undefined && !!g.s.instances[source]?.control !== cond.lent) return false;
   // an equipment that found its bearer (story 15.10)
   if (cond.worn !== undefined && !!g.s.instances[source]?.wornBy !== cond.worn) return false;
+  // story 15.12: turns since its last attack; the die it keeps; terrains on the controller's table
+  if (cond.quiet !== undefined && inst(g, source).lastAttackTurn !== undefined && g.s.players[player].turnNumber - inst(g, source).lastAttackTurn! < cond.quiet) return false;
+  if (cond.rolled && !((inst(g, source).rolled ?? 0) >= cond.rolled[0] && (inst(g, source).rolled ?? 0) <= cond.rolled[1])) return false;
+  if (cond.terrains && g.s.players[player].terrains.filter((t) => t && (cond.terrains.ids as string[]).includes(inst(g, t).cardId)).length < (cond.terrains.min ?? 1)) return false;
   if (cond.playerHpBelow !== undefined && g.s.players[player].hp >= cond.playerHpBelow) return false;
   if (cond.minCoins !== undefined && g.s.players[player].coins < cond.minCoins) return false;
   if (cond.not && holds(g, cond.not, player, source)) return false;
@@ -212,6 +226,8 @@ export function cardMatches(card: Card, f: Eff['filter'], source?: Card): boolea
   if (f.category && !listOf(f.category).includes(card.category)) return false;
   if (f.element && !listOf(f.element === 'same' ? source?.element ?? '' : f.element).includes(card.element ?? '')) return false;
   if (f.printedHp !== undefined && (Array.isArray(card.hp) ? card.hp.reduce((a, b) => a + b, 0) : card.hp ?? 0) < f.printedHp) return false;
+  if (f.printedHpMax !== undefined && (Array.isArray(card.hp) ? card.hp.reduce((a, b) => a + b, 0) : card.hp ?? Infinity) > f.printedHpMax) return false;
+  if (f.hasEffects && !card.abilities.some((ab) => ab.kind !== 'flavor')) return false;
   if (f.minCost !== undefined && (card.cost ?? 0) < f.minCost) return false;
   if (f.maxCost !== undefined && (card.cost ?? 0) > f.maxCost) return false;
   return true;
@@ -230,6 +246,9 @@ export function auraModifiers(g: G, iid: string): Modifier[] {
       const hit = matches(g, src.player, src.iid, target, a.who ?? 'allies', a.filter);
       inAura = false;
       if (!hit) continue;
+      // the effects a card gives to a family, switched off or turned around by the other side (story 15.12)
+      const family = a.filter?.set || a.filter?.role ? characters(g).filter((b) => b.player !== src.player).flatMap((b) => passives(g, b.iid, 'familyAuras')) : [];
+      if (family.some((e) => e.mode !== 'invert')) continue;
       const cond = a.if as Eff | undefined;
       if (cond?.allyOnBoard && !cardOnBoard(g, src.player, cond.allyOnBoard)) continue;
       if (cond?.enemyOnBoard && !cardOnBoard(g, (1 - src.player) as PlayerId, cond.enemyOnBoard)) continue;
@@ -244,9 +263,14 @@ export function auraModifiers(g: G, iid: string): Modifier[] {
       inAura = false;
       if (!on) continue;
       // `atkPct` / `hpPct`: a share of the card's stats without auras (100 = doubled while the aura is on)
+      // `per`: that much for each matching character, counted at all times (story 15.12)
+      inAura = true;
+      const times = (a.per ? characters(g).filter((b) => matches(g, src.player, src.iid, b, a.per.who ?? 'all', a.per.filter)).length : 1) * (family.length ? -1 : 1);
+      inAura = false;
+      if (!times) continue;
       const base = a.atkPct || a.hpPct ? computeStats(g.catalog, g.s, iid) : null;
       const share = (v: number, pct: number) => Math.sign(pct) * roundDamage((v * Math.abs(pct)) / 100);
-      out.push({ source: src.iid, label: a._ability.name, atk: (a.atk ?? 0) + (base ? share(base.atk, a.atkPct ?? 0) : 0), hp: (a.hp ?? 0) + (base ? share(base.maxHp, a.hpPct ?? 0) : 0) });
+      out.push({ source: src.iid, label: a._ability.name, atk: times * (a.atk ?? 0) + (base ? share(base.atk, a.atkPct ?? 0) : 0), hp: times * (a.hp ?? 0) + (base ? share(base.maxHp, a.hpPct ?? 0) : 0) });
     }
   }
   // "elles ne peuvent dépasser les 90 d'ATQ" (story 15.10): the lowest cap set by the other side, read last
@@ -289,18 +313,21 @@ export function coinCap(g: G, player: PlayerId): number {
  * (`who`: "allies" = the cards of the carrier's player, "enemies" = the opponent's), the player's timed changes,
  * the discount on the next card, and free plays. Multipliers first, then additions; never below 0.
  */
+/** Is a card of this printed cost free this turn? (`playFree` with `maxCost`; `count` and `keepHand`: story 15.12) Each card is free once: one that comes back to the hand would loop for ever. */
+export const freeNow = (p: PlayerState, iid: string, printed: number): boolean => !!p.freeUnder && !p.freeUnder.used?.includes(iid) && p.freeUnder.turn === p.turnNumber && printed <= p.freeUnder.maxCost && p.freeUnder.left !== 0 && p.hand.length > (p.freeUnder.keep ?? 0);
+
 export function playCost(g: G, player: PlayerId, iid: string): number {
   const p = g.s.players[player];
   const card = cardOf(g, iid);
   const printed = card.cost ?? 0;
   if (p.freePlay) return 0;
-  if (p.freeUnder && p.freeUnder.turn === p.turnNumber && printed <= p.freeUnder.maxCost) return 0;
+  if (freeNow(p, iid, printed)) return 0;
   let mult = (inst(g, iid).replay?.costPct ?? 100) / 100;
   let add = 0;
   for (const b of board(g)) {
     for (const e of passives(g, b.iid, 'costMod')) {
       if (((e.who ?? 'enemies') === 'allies') !== (b.player === player)) continue;
-      if (!cardMatches(card, e.filter, cardOf(g, b.iid))) continue;
+      if (!cardMatches(card, e.filter, cardOf(g, b.iid)) || !isLive(g, e, b.iid)) continue;
       mult *= e.multiplier ?? 1;
       add += e.add ?? 0;
     }

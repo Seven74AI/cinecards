@@ -407,8 +407,41 @@
           "text": "TANT que le « Maradja » est sur le terrain : « Indiana-Jones », « Demi-Lune », « Willy » perdent -30 PV/tour jusqu'à ce qu'ils meurent. De plus : -100 PV aux cartes de type « héros ». Les effets et stats des cartes du Culte des Thugs sont DOUBLÉS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "enemies",
+              "filter": {
+                "role": "héros"
+              },
+              "hp": -100
+            },
+            {
+              "op": "aura",
+              "who": "all",
+              "filter": {
+                "ids": [
+                  "ij-la-brute"
+                ]
+              },
+              "atkPct": 100,
+              "hpPct": 100
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "all",
+                  "filter": {
+                    "ids": [
+                      "ij-dr-jones",
+                      "ij-demi-lune"
+                    ]
+                  },
+                  "amount": 30
+                }
+              ]
             }
           ]
         }
@@ -433,14 +466,8 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Cette carte se place à côté de votre deck pendant 5 tours.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Cette carte se place à côté de votre deck pendant 5 tours."
         },
         {
           "name": "KALIMA SHOKTÎDE §§!*/**! KALIMAAA .............................. :(",
@@ -452,8 +479,75 @@
           "text": "Pendant 5 tours vous pouvez sacrifier : _ 3 cartes communes pour en placer 1 épique sur le terrain. _ 2 cartes communes pour en placer 1 rare sur le terrain. _ 2 cartes rares pour en placer 1 épique sur le terrain. _ 2 cartes épiques pour en placer 1 légendaire sur le terrain. _ 1 carte légendaire pour en placer 1 transformée sur le terrain. Banco",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "tribute",
+              "target": "chosenAlly",
+              "count": 3,
+              "recipes": [
+                [
+                  "common",
+                  3,
+                  "epic"
+                ],
+                [
+                  "common",
+                  2,
+                  "rare"
+                ],
+                [
+                  "rare",
+                  2,
+                  "epic"
+                ],
+                [
+                  "epic",
+                  2,
+                  "legendary"
+                ],
+                [
+                  "legendary",
+                  1,
+                  "transforme"
+                ]
+              ]
+            },
+            {
+              "op": "schedule",
+              "in": 1,
+              "times": 4,
+              "effects": [
+                {
+                  "op": "tribute",
+                  "target": "chosenAlly",
+                  "count": 3,
+                  "recipes": [
+                    [
+                      "common",
+                      3,
+                      "epic"
+                    ],
+                    [
+                      "common",
+                      2,
+                      "rare"
+                    ],
+                    [
+                      "rare",
+                      2,
+                      "epic"
+                    ],
+                    [
+                      "epic",
+                      2,
+                      "legendary"
+                    ],
+                    [
+                      "legendary",
+                      1,
+                      "transforme"
+                    ]
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -565,8 +659,36 @@
           "text": "+150 PV ou choisissez +100 ATQ ou choisissez +50 ATQ / +90 PV",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "+150 PV",
+                "+100 ATQ",
+                "+50 ATQ / +90 PV"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "hp": 150
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "atk": 100
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "atk": 50,
+                    "hp": 90
+                  }
+                ]
+              ]
             }
           ]
         }

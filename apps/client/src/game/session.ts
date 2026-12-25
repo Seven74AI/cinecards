@@ -176,6 +176,8 @@ export function localSession(
     seed?: number;
     /** Constructed mode (story 10.3, solo only): each player's 50 cards. */
     decks?: [string[], string[]];
+    /** Story 9.3: the cards of the chosen films. */
+    cardIds?: string[];
     names?: [string, string];
     turnMs?: number;
     reactionMs?: number;
@@ -184,7 +186,7 @@ export function localSession(
 ): Session {
   const seed = opts.seed ?? Math.floor(Math.random() * 2 ** 31);
   // `initial`: a prepared position (dev test scenes only)
-  const { state, events } = opts.initial ? { state: opts.initial, events: [] as GameEvent[] } : createGame(catalog, { seed, mode: opts.mode, ...(opts.decks ? { decks: opts.decks } : {}) });
+  const { state, events } = opts.initial ? { state: opts.initial, events: [] as GameEvent[] } : createGame(catalog, { seed, mode: opts.mode, ...(opts.decks ? { decks: opts.decks } : {}), ...(opts.cardIds ? { cardIds: opts.cardIds } : {}) });
   const names: [string, string] = opts.names ?? (opts.kind === 'bot' ? ['Joueur', 'Le Grimoire'] : ['Joueur 1', 'Joueur 2']);
   const viewerOf = (s: GameState): PlayerId => (opts.kind === 'bot' ? 0 : (s.pending?.player ?? s.active));
   const base: Snapshot = { state, events, seq: 1, log: [], error: null, viewer: viewerOf(state), names, turnEndsAt: null, reactionEndsAt: null, status: 'playing' };

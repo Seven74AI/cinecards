@@ -1,6 +1,22 @@
 {
   "notACard": ["épique", "héros", "Willy", "Willie"],
   "cards": {
+    "ij-pierres-de-sankara": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "chooseOne", "labels": ["+150 PV", "+100 ATQ", "+50 ATQ / +90 PV"], "options": [[{"op": "modify", "target": "chosenAlly", "hp": 150}], [{"op": "modify", "target": "chosenAlly", "atk": 100}], [{"op": "modify", "target": "chosenAlly", "atk": 50, "hp": 90}]]}]}
+      ]
+    },
+    "ij-le-culte-des-thugs": {
+      "note": {"kind": "flavor"},
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "tribute", "target": "chosenAlly", "count": 3, "recipes": [["common", 3, "epic"], ["common", 2, "rare"], ["rare", 2, "epic"], ["epic", 2, "legendary"], ["legendary", 1, "transforme"]]}, {"op": "schedule", "in": 1, "times": 4, "effects": [{"op": "tribute", "target": "chosenAlly", "count": 3, "recipes": [["common", 3, "epic"], ["common", 2, "rare"], ["rare", 2, "epic"], ["epic", 2, "legendary"], ["legendary", 1, "transforme"]]}]}]}
+      ]
+    },
+    "ij-le-maradja": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "enemies", "filter": {"role": "héros"}, "hp": -100}, {"op": "aura", "who": "all", "filter": {"ids": ["ij-la-brute"]}, "atkPct": 100, "hpPct": 100}], "also": [{"kind": "startOfTurn", "effects": [{"op": "damage", "target": "all", "filter": {"ids": ["ij-dr-jones", "ij-demi-lune"]}, "amount": 30}]}]}
+      ]
+    },
     "ij-wa-sa-leee": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "damage", "target": "allEnemies", "amount": 200}, {"op": "damagePlayer", "amount": 200}]}

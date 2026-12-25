@@ -79,8 +79,16 @@
           "text": "Grâce aux relations de Baby-Erman vous pouvez ajouter une nouvelle carte de 70 PV max sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "count": 1,
+              "filter": {
+                "category": "character",
+                "printedHpMax": 70
+              }
+            },
+            {
+              "op": "putPlay",
+              "target": "previous"
             }
           ]
         },
@@ -675,8 +683,9 @@
           "text": "La prochaine carte que vous jouerez pourra être accompagnée d'une carte coûtant 3 PO max gratuitement.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playFree",
+              "maxCost": 3,
+              "count": 1
             }
           ]
         },
@@ -690,8 +699,14 @@
           "text": "Ramène des cimetières toutes les cartes de type « véhicule » dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 10,
+              "from": "anyGraveyard",
+              "order": "last",
+              "to": "hand",
+              "filter": {
+                "tag": "vehicule"
+              }
             }
           ]
         },
@@ -705,8 +720,12 @@
           "text": "Vous grattez 70 PVJ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damagePlayer",
+              "amount": 70
+            },
+            {
+              "op": "healPlayer",
+              "amount": 70
             }
           ]
         }

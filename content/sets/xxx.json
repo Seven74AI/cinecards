@@ -237,8 +237,7 @@
           "text": "Si « Xender Cage » est sur le terrain vous lui mettez la pression au cul, lui permettant d'attaquer 2 fois/tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "none"
             }
           ]
         },
@@ -307,8 +306,39 @@
           "text": "Vous êtes amoureux et gagnez +30 PV/ATQ pour CHAQUE personnage féminin présent sur le terrain ; cependant vous ne pouvez pas les attaquer et l'effet est doublé si « Illiana » est présente.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atk": 30,
+              "hp": 30,
+              "per": {
+                "who": "all",
+                "filter": {
+                  "tag": "feminin"
+                }
+              }
+            },
+            {
+              "op": "aura",
+              "who": "self",
+              "atk": 30,
+              "hp": 30,
+              "per": {
+                "who": "all",
+                "filter": {
+                  "tag": "feminin"
+                }
+              },
+              "if": {
+                "onBoard": [
+                  "xx-illiana"
+                ]
+              }
+            },
+            {
+              "op": "cannotTarget",
+              "filter": {
+                "tag": "feminin"
+              }
             }
           ]
         },
@@ -318,12 +348,12 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Tabagisme passif, vous emportez avec vous votre dernière cible.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "defender"
             }
           ]
         }
@@ -468,8 +498,7 @@
           "text": "Kolia est un grand fan de Xender Cage : s'il est sur le terrain, Kolia gagne le TRIPLE de ses stats.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "none"
             }
           ]
         },
@@ -479,12 +508,15 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les personnages féminins des 2 cimetières reviennent sur leurs terrains.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "home": true,
+              "filter": {
+                "tag": "feminin"
+              }
             }
           ]
         }
@@ -597,12 +629,13 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Après 1 bouteille de Wodka vous infligez -50 PV lors de votre arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50
             }
           ]
         },

@@ -355,8 +355,8 @@
           "text": "Vous ciblez 1 attaque sur 2 les PV JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "onAttack",
+              "playerEvery": 2
             }
           ]
         },
@@ -366,12 +366,29 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Fait perdre la moitié de ses stats à Bavmorda, de plus BOOSTE les « Nellwins » : +50 ATQ / +80 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "atkPct": -50,
+              "hpPct": -50,
+              "filter": {
+                "ids": [
+                  "wi-reine-bavmorda-normale",
+                  "wi-reine-bavmorda-transformee"
+                ]
+              }
+            },
+            {
+              "op": "modify",
+              "target": "all",
+              "atk": 50,
+              "hp": 80,
+              "filter": {
+                "tag": "nellwin"
+              }
             }
           ]
         }
@@ -403,12 +420,20 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque « Kael » rentre sur le terrain, il peut être accompagné de 2 cartes (max ou moins) ayant 100 PV max.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "count": 2,
+              "filter": {
+                "category": "character",
+                "printedHpMax": 100
+              }
+            },
+            {
+              "op": "putPlay",
+              "target": "previous"
             }
           ]
         },
@@ -422,8 +447,38 @@
           "text": "Si Kael est SEUL sur le terrain, il devient alors extrêmement dangereux, gagnant : +100 ATQ / ET fait disparaître TOUS les « Nellwins » présents.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atk": 100,
+              "if": {
+                "count": {
+                  "who": "allies",
+                  "max": 1
+                }
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "when",
+                  "cond": {
+                    "count": {
+                      "who": "allies",
+                      "max": 1
+                    }
+                  }
+                },
+                {
+                  "op": "destroy",
+                  "target": "all",
+                  "filter": {
+                    "tag": "nellwin"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -582,8 +637,14 @@
           "text": "Vous volez le lait d'Elora, choisissez 1 carte adverse, vous lui ôtez 50 PV et les distribuez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 50
+            },
+            {
+              "op": "modify",
+              "target": "chosenAlly",
+              "hp": 50
             }
           ]
         },
@@ -631,12 +692,26 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TRIPLE les stats de TOUS les Nellwins et fait revenir ceux morts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 10,
+              "from": "anyGraveyard",
+              "order": "last",
+              "filter": {
+                "tag": "nellwin"
+              }
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "atkPct": 200,
+              "hpPct": 200,
+              "filter": {
+                "tag": "nellwin"
+              }
             }
           ]
         },
@@ -802,8 +877,19 @@
           "text": "Vous doublez le lancer de dés de « Nellwins RockBand » en plus d'augmenter vos stats de +50 PAR « Nellwins » présents sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atk": 50,
+              "hp": 50,
+              "per": {
+                "who": "all",
+                "filter": {
+                  "tag": "nellwin",
+                  "notIds": [
+                    "wi-mims-ranon"
+                  ]
+                }
+              }
             }
           ]
         }
@@ -836,8 +922,47 @@
           "text": "Ce soir c'est soirée spéciale Nellwins, même Ranon est sur le dance floor : + de joie de vivre / jet de dés (1= +10 PV / 6= +60 PV).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "if",
+                      "cond": {
+                        "onBoard": [
+                          "wi-mims-ranon"
+                        ]
+                      },
+                      "effects": [
+                        {
+                          "op": "modify",
+                          "target": "all",
+                          "hp": {
+                            "roll": 20
+                          },
+                          "filter": {
+                            "tag": "nellwin"
+                          }
+                        }
+                      ],
+                      "else": [
+                        {
+                          "op": "modify",
+                          "target": "all",
+                          "hp": {
+                            "roll": 10
+                          },
+                          "filter": {
+                            "tag": "nellwin"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1358,12 +1483,17 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous utilisez la magie de Fin-Razel qui booste TOUS les « Nellwins » : +70 ATQ / +70 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "atk": 70,
+              "hp": 70,
+              "filter": {
+                "tag": "nellwin"
+              }
             }
           ]
         },

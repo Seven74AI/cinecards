@@ -66,8 +66,29 @@
           "text": "Votre adversaire perd 10 PVJ par carte présente dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le « Coffret Jumanji ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "count": 8,
+              "by": "ju-coffret-jumanji",
+              "while": "onBoard"
+            },
+            {
+              "op": "status",
+              "target": "previous",
+              "status": "poison",
+              "amount": 50,
+              "by": "ju-coffret-jumanji",
+              "while": "onBoard"
+            },
+            {
+              "op": "damagePlayer",
+              "amount": {
+                "n": 10,
+                "per": {
+                  "zone": "enemyGraveyard"
+                }
+              }
             }
           ]
         }
@@ -245,8 +266,7 @@
           "text": "Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribuent de manière aléatoire, chaque joueur doit retrouver son nombre de cartes initial sur le terrain avant l'utilisation de cette carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "reshuffleTable"
             }
           ]
         }
@@ -306,12 +326,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Booste TOUS les personnages féminins : +50 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "atk": 50,
+              "hp": 50,
+              "filter": {
+                "tag": "feminin"
+              }
             }
           ]
         },
@@ -363,11 +388,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Peter & Judy » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "ju-peter-judy"
+              ]
             }
           ]
         },
@@ -377,12 +404,22 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez TRICHER pendant ce tour, excepté piocher + de 15 cartes dans le deck adverse, inventer ou rajouter des EFFETS à vos cartes, voler des cartes sur le terrain adverse, voler 4 cartes MAX dans la main adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "from": "enemyHand",
+              "count": 4
+            },
+            {
+              "op": "take",
+              "target": "previous"
+            },
+            {
+              "op": "draw",
+              "who": "opponentPile",
+              "fill": true
             }
           ]
         }

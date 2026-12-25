@@ -1,6 +1,11 @@
 {
   "notACard": ["L'Impératrice"],
   "cards": {
+    "hf-sort-le-libraire-chelou": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "pickCards", "from": "enemy", "count": 2}, {"op": "discardCards", "target": "previous", "board": true}]}
+      ]
+    },
     "hf-bastien-s-revenge": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
@@ -102,7 +107,10 @@
       ]
     },
     "hf-terrain-fantasia": {
-      "aliases": ["Terrain-Fantasia"]
+      "aliases": ["Terrain-Fantasia"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "allies", "filter": {"set": "l-histoire-sans-fin"}, "atk": 50}], "also": [{"kind": "startOfTurn", "effects": [{"op": "heal", "target": "allAllies", "filter": {"set": "l-histoire-sans-fin"}, "amount": 10}]}]}
+      ]
     }
   }
 }

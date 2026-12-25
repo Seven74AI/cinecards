@@ -1,5 +1,10 @@
 {
   "cards": {
+    "ax-mais-ecoutez-nous-sommes-des-fantomes": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "status", "target": "all", "status": "silence", "filter": {"tag": "fantome"}}, {"op": "destroy", "target": "all", "filter": {"tag": "fantome"}}]}
+      ]
+    },
     "ax-la-maison-qui-rend-fou": {
       "abilities": [
         {"kind": "passive", "effects": [{"op": "dodge", "oneIn": 2}]}

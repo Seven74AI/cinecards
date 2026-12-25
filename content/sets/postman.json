@@ -48,8 +48,15 @@
           "text": "À l'aide de son M4, Aby vise habilement 2 adversaires, s'ils sont du « 8 » les dégâts sont doublés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
+            },
+            {
+              "op": "attackBonusVs",
+              "filter": {
+                "tag": "huit"
+              },
+              "multiplier": 2
             }
           ]
         },
@@ -142,8 +149,11 @@
           "text": "L'hygiène buccale du pauvre Bill laisse à désirer. Les Olnistes ne laisseront pas passer une telle chiotte. Bill gagne dégâts x2 face aux « 8 ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "tag": "huit"
+              },
+              "multiplier": 2
             }
           ]
         }
@@ -283,12 +293,34 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Fait disparaître « Bill » du terrain, enlève la moitié des stats de « Postman », BOOSTE toutes les cartes du « 8 » : +50 ATQ/+50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroyWhere",
+              "ids": [
+                "pm-bill"
+              ]
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "atkPct": -50,
+              "hpPct": -50,
+              "filter": {
+                "ids": [
+                  "pm-shakespear"
+                ]
+              }
+            },
+            {
+              "op": "modify",
+              "target": "all",
+              "atk": 50,
+              "hp": 50,
+              "filter": {
+                "tag": "huit"
+              }
             }
           ]
         }
@@ -812,12 +844,26 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDamaged",
           "text": "Lancer de dés pour CHAQUE dégât subi (ATQ).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "self",
+                      "atk": {
+                        "roll": 10
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }

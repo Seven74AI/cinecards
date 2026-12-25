@@ -137,8 +137,22 @@
           "text": "Je vais vous transmettre le trésor des Grosdésirs : DOUBLE les stats de tous les personnages féminins, de plus place les plafonds des 2 joueurs à 12 PO tandis que votre adversaire repasse à 6 PO quand même.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "atkPct": 100,
+              "hpPct": 100,
+              "filter": {
+                "tag": "feminin"
+              }
+            },
+            {
+              "op": "raiseCap",
+              "amount": 2,
+              "who": "both"
+            },
+            {
+              "op": "setCoins",
+              "amount": 6
             }
           ]
         }

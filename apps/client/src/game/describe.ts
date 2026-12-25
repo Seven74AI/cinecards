@@ -12,6 +12,8 @@ const STATUS_FR: Record<string, string> = {
   spellImmune: 'intouchable par les sorts',
   dodge: 'esquive',
   asleep: 'endormi',
+  sealed: 'privé de soins et de bonus',
+  vulnerable: 'vulnérable (dégâts doublés)',
   untouchable: 'hors d’atteinte',
   hitsAtk: 'attaque les points d’ATQ',
 };

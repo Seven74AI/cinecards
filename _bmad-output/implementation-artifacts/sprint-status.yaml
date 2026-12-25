@@ -97,7 +97,7 @@ development_status:
   epic-9: in-progress  # cartes de Root reçues le 2026-12-13 (420 images)
   9-1-import-des-cartes-de-root: done
   9-2-illustrations: done
-  9-3-options-de-familles: backlog
+  9-3-options-de-familles: in-progress  # règles et serveur faits ; écran en attente du choix de Root sur maquette
   epic-9-retrospective: optional
   # epic-10 : 50 cartes exactement, un exemplaire de chaque (Root, 2026-11-22) ; après 8, avant 9
   epic-10: done
@@ -143,7 +143,7 @@ development_status:
   14-6-finitions-de-la-table-telephone: done
   epic-14-retrospective: done
   # epic-15 (mécaniques des cartes de Root) : ouvert le 2026-12-25 à la demande de Root, ordre = cartes rendues jouables
-  epic-15: in-progress
+  epic-15: done
   15-1-encoder-ce-que-le-moteur-sait-deja-faire: done
   15-2-main-pioche-et-cimetiere: done
   15-3-montants-variables-et-valeurs-fixees: done
@@ -155,7 +155,7 @@ development_status:
   15-9-prise-de-controle-copie-d-effets-choix-de-l-adversaire: done
   15-10-transformations-fusions-et-equipement-porte: done
   15-11-cartes-face-cachee-pieges-et-contre-sorts: done
-  15-12-regles-de-tour-cas-particuliers-et-textes-a-preciser: backlog
+  15-12-regles-de-tour-cas-particuliers-et-textes-a-preciser: done
   15-13-orthographe-des-cartes: done # demandée par Root le 2026-12-25
   epic-15-retrospective: optional
 action_items:
@@ -236,4 +236,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-25-2026 19:15
+last_updated: 12-25-2026 22:00

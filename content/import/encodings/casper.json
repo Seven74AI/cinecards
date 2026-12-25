@@ -1,6 +1,16 @@
 {
   "notACard": ["rare"],
   "cards": {
+    "cp-l-uniforme-du-jour": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 3, "effects": [{"op": "status", "target": "all", "status": "vulnerable", "filter": {"tag": "fantome"}}]}, {"min": 4, "max": 6, "effects": [{"op": "scale", "target": "all", "atkPct": 100, "filter": {"tag": "fantome"}}]}]}]}
+      ]
+    },
+    "cp-la-gare-du-cortege": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "revive", "count": 10, "from": "anyGraveyard", "order": "last", "filter": {"tag": "fantome"}}]}
+      ]
+    },
     "cp-la-demeure-applegate": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "untouchable", "filter": {"ids": ["cp-chris-carson"]}, "while": "onBoard"}], "also": [{"kind": "onAllyPlayed", "effects": [{"op": "status", "target": "event", "status": "untouchable", "filter": {"ids": ["cp-chris-carson"]}, "while": "onBoard"}]}, {"kind": "startOfTurn", "effects": [{"op": "cleanse", "target": "allAllies", "filter": {"tag": "fantome"}}]}]}
@@ -26,8 +36,8 @@
     "cp-casper-1995-r-i-p": {
       "aliases": ["Casper"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 10, "while": "onBoard", "effects": [{"op": "destroy", "target": "self"}]}]},
+        {"kind": "onPlay", "effects": [{"op": "lookAtHand"}]}
       ]
     },
     "cp-chris-carson": {
@@ -40,8 +50,8 @@
     "cp-dr-james-harvey": {
       "aliases": ["Dr.James-H"],
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "who": "allies", "filter": { "rarity": "rare" }, "multiplier": 2 }] },
+        {"kind": "onAllyDeath", "effects": [{"op": "take", "target": "event", "to": "board"}], "also": [], "filter": {"tag": "fantome"}},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "who": "allies", "filter": {"rarity": "rare"}, "multiplier": 2}]},
         null
       ]
     },
@@ -51,16 +61,29 @@
       ]
     },
     "cp-les-cleons-de-casper": {
-      "hp": [90, 90, 90], "atk": [60, 60, 60], "bodies": 3,
+      "hp": [90, 90, 90],
+      "atk": [60, 60, 60],
+      "bodies": 3,
       "checked": true,
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] },
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosen", "status": "silence" }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "returnToHand", "target": "chosen", "filter": {"wounded": true}}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "chosen", "status": "silence"}]},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "allies", "filter": {"tag": "fantome"}, "atkPct": 100, "hpPct": 100, "if": {"count": {"who": "allies", "filter": {"tag": "fantome"}, "min": 3}}}]}
       ]
     },
-    "cp-sheila-fistergraff": { "aliases": ["Sheila"] },
-    "cp-tim-carson": { "aliases": ["Tim"] },
+    "cp-sheila-fistergraff": {
+      "aliases": ["Sheila"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "all", "filter": {"tag": "masculin"}, "atk": -100}]},
+        {"kind": "startOfTurn", "effects": [{"op": "draw", "count": {"n": 1, "per": {"who": "enemies", "filter": {"tag": "masculin"}}}}]}
+      ]
+    },
+    "cp-tim-carson": {
+      "aliases": ["Tim"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "convertDamage", "to": "self", "if": {"onBoard": ["cp-chris-carson", "cp-casper-1995-r-i-p"]}}, {"op": "aura", "who": "allies", "filter": {"ids": ["cp-tim-carson", "cp-chris-carson"]}, "atk": 20, "hp": 40, "if": {"onBoard": ["cp-chris-carson", "cp-casper-1995-r-i-p"]}}]}
+      ]
+    },
     "cp-carrigan-transformee": {
       "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["cp-carrigan"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Carrigan » déjà sur ta table, et prend sa place."},
       "note": {"kind": "passive", "effects": [{"op": "surviveDeath", "times": 1, "statsPct": -50, "turns": 5}]},
@@ -72,9 +95,9 @@
     },
     "cp-crapule": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "playFree" }] },
-        { "kind": "onPlay", "effects": [{ "op": "stealFromHand", "count": 1 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "playFree"}]},
+        {"kind": "onPlay", "effects": [{"op": "stealFromHand", "count": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "allEnemies", "filter": {"tag": "fantome"}}, {"op": "revive", "count": 10, "from": "anyGraveyard", "order": "last", "filter": {"tag": "fantome"}}]}
       ]
     },
     "cp-le-lazar": {

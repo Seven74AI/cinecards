@@ -31,12 +31,17 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous doublez les stats des cartes de type flics sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "atkPct": 100,
+              "hpPct": 100,
+              "filter": {
+                "tag": "flic"
+              }
             }
           ]
         }
@@ -514,12 +519,19 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Neil fait un trip aux acides avant de s'en aller sur sa licorne magique.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "returnToDeck",
+                  "target": "self"
+                }
+              ]
             }
           ]
         }
@@ -548,8 +560,16 @@
           "text": "Envoie toutes les cartes adverses coûtant 3 PO ou moins dans votre cimetière.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "take",
+              "target": "allEnemyBoard",
+              "to": "graveyard",
+              "filter": {
+                "category": [
+                  "character",
+                  "equipment"
+                ],
+                "maxCost": 3
+              }
             }
           ]
         },

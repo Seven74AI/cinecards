@@ -1,5 +1,10 @@
 {
   "cards": {
+    "ho-oh-merde-ma-beuh": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "fillHand", "max": 11}]}
+      ]
+    },
     "ho-bufu": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [

@@ -46,12 +46,66 @@
             "icon": "flame",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perd la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but de soigner infligent des dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Détergent : −20 ATQ par tour (minimum 40)",
+                "Aspirine : −50 % des stats, 2 tours",
+                "Haricots : −60 PV puis −20 PV, 2 tours",
+                "Aspi peinture : les soins blessent, 2 tours"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "schedule",
+                    "target": "chosenEnemy",
+                    "in": 1,
+                    "times": 99,
+                    "effects": [
+                      {
+                        "op": "modify",
+                        "target": "previous",
+                        "atk": -20,
+                        "floorAtk": 40
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "op": "scale",
+                    "target": "chosenEnemy",
+                    "atkPct": -50,
+                    "hpPct": -50,
+                    "turns": 2
+                  }
+                ],
+                [
+                  {
+                    "op": "damage",
+                    "target": "chosenEnemy",
+                    "amount": 60
+                  },
+                  {
+                    "op": "status",
+                    "target": "previous",
+                    "status": "poison",
+                    "amount": 20,
+                    "turns": 2
+                  }
+                ],
+                [
+                  {
+                    "op": "healRule",
+                    "mode": "invert",
+                    "who": "enemies",
+                    "turns": 2
+                  }
+                ]
+              ]
             }
           ]
         }

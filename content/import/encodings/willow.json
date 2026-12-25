@@ -72,9 +72,9 @@
     "wi-fin-razel": {
       "aliases": ["Fin Razel", "Razel"],
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "damageEnemies", "amount": 100 }, { "op": "status", "target": "allEnemies", "status": "stunned", "turns": 2 }] },
-        null,
-        null
+        {"kind": "onPlay", "effects": [{"op": "damageEnemies", "amount": 100}, {"op": "status", "target": "allEnemies", "status": "stunned", "turns": 2}]},
+        {"kind": "passive", "effects": [{"op": "onAttack", "playerEvery": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "all", "atkPct": -50, "hpPct": -50, "filter": {"ids": ["wi-reine-bavmorda-normale", "wi-reine-bavmorda-transformee"]}}, {"op": "modify", "target": "all", "atk": 50, "hp": 80, "filter": {"tag": "nellwin"}}]}
       ]
     },
     "wi-airk": {
@@ -87,13 +87,9 @@
     },
     "wi-madmartigan": {
       "abilities": [
-        null,
-        {
-          "kind": "passive",
-          "effects": [{ "op": "multiAttack", "count": 3, "every": 3 }],
-          "also": [{ "kind": "onPlay", "effects": [{ "op": "when", "cond": { "onBoard": ["wi-airk"] } }, { "op": "modify", "target": "self", "atk": 30 }] }]
-        },
-        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 2 }, { "op": "modify", "target": "self", "hp": 30 }, { "op": "modify", "target": "chosenAlly", "filter": { "notIds": ["wi-madmartigan"] }, "hp": 30 }] }
+        {"kind": "onPlay", "effects": [{"op": "revive", "count": 10, "from": "anyGraveyard", "order": "last", "filter": {"tag": "nellwin"}}, {"op": "scale", "target": "all", "atkPct": 200, "hpPct": 200, "filter": {"tag": "nellwin"}}]},
+        {"kind": "passive", "effects": [{"op": "multiAttack", "count": 3, "every": 3}], "also": [{"kind": "onPlay", "effects": [{"op": "when", "cond": {"onBoard": ["wi-airk"]}}, {"op": "modify", "target": "self", "atk": 30}]}]},
+        {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 2}, {"op": "modify", "target": "self", "hp": 30}, {"op": "modify", "target": "chosenAlly", "filter": {"notIds": ["wi-madmartigan"]}, "hp": 30}]}
       ]
     },
     "wi-reine-bavmorda-transformee": {
@@ -104,7 +100,11 @@
       ]
     },
     "wi-general-kael": {
-      "aliases": ["Kael", "Général-Khaël"]
+      "aliases": ["Kael", "Général-Khaël"],
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "count": 2, "filter": {"category": "character", "printedHpMax": 100}}, {"op": "putPlay", "target": "previous"}]},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "atk": 100, "if": {"count": {"who": "allies", "max": 1}}}], "also": [{"kind": "startOfTurn", "effects": [{"op": "when", "cond": {"count": {"who": "allies", "max": 1}}}, {"op": "destroy", "target": "all", "filter": {"tag": "nellwin"}}]}]}
+      ]
     },
     "wi-grand-aldwin": {
       "aliases": ["Aldwin"],
@@ -124,18 +124,26 @@
     },
     "wi-le-lac": {
       "abilities": [
-        null,
-        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "set": "willow" }, "atk": 50, "hp": 50 }] }
+        {"kind": "active", "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 50}, {"op": "modify", "target": "chosenAlly", "hp": 50}]},
+        {"kind": "active", "effects": [{"op": "modify", "target": "allAllies", "filter": {"set": "willow"}, "atk": 50, "hp": 50}]}
       ]
     },
     "wi-mims-ranon": {
       "aliases": ["Mims", "Ranon"],
-      "hp": [60, 70], "atk": [70, 60], "bodies": 2,
+      "hp": [60, 70],
+      "atk": [70, 60],
+      "bodies": 2,
       "checked": true,
-      "abilities": [{ "kind": "flavor" }, null]
+      "abilities": [
+        {"kind": "flavor"},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "atk": 50, "hp": 50, "per": {"who": "all", "filter": {"tag": "nellwin", "notIds": ["wi-mims-ranon"]}}}]}
+      ]
     },
     "wi-nellwins-rock-band": {
-      "aliases": ["Nellwins RockBand"]
+      "aliases": ["Nellwins RockBand"],
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 6, "effects": [{"op": "if", "cond": {"onBoard": ["wi-mims-ranon"]}, "effects": [{"op": "modify", "target": "all", "hp": {"roll": 20}, "filter": {"tag": "nellwin"}}], "else": [{"op": "modify", "target": "all", "hp": {"roll": 10}, "filter": {"tag": "nellwin"}}]}]}]}]}
+      ]
     },
     "wi-reine-bavmorda-normale": {
       "aliases": ["Bavmorda"],
@@ -150,8 +158,8 @@
     "wi-willow-uffgood": {
       "aliases": ["Willow"],
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "silence", "turns": 2 }] },
-        null,
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allEnemies", "status": "silence", "turns": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "all", "atk": 70, "hp": 70, "filter": {"tag": "nellwin"}}]},
         null
       ]
     }

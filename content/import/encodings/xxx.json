@@ -1,6 +1,18 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-kolia": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "none"}]},
+        {"kind": "onPlay", "effects": [{"op": "revive", "home": true, "filter": {"tag": "feminin"}}]}
+      ]
+    },
+    "xx-fumeur-a-yorgi": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "atk": 30, "hp": 30, "per": {"who": "all", "filter": {"tag": "feminin"}}}, {"op": "aura", "who": "self", "atk": 30, "hp": 30, "per": {"who": "all", "filter": {"tag": "feminin"}}, "if": {"onBoard": ["xx-illiana"]}}, {"op": "cannotTarget", "filter": {"tag": "feminin"}}]},
+        {"kind": "onDeath", "effects": [{"op": "destroy", "target": "defender"}]}
+      ]
+    },
     "xx-illiana": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
@@ -40,16 +52,16 @@
     },
     "xx-augustus-gibons": {
       "abilities": [
-        { "kind": "passive", "effects": [{ "op": "haste" }], "also": [{ "kind": "onPlay", "effects": [{ "op": "extraAttack", "target": "self", "count": 1, "turns": 1 }] }] },
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["-80 PV aux adversaires", "+40 ATQ à mes cartes"], "options": [[{ "op": "damage", "target": "allEnemies", "amount": 80 }], [{ "op": "modify", "target": "allAllies", "atk": 40 }]] }] }
+        {"kind": "passive", "effects": [{"op": "haste"}], "also": [{"kind": "onPlay", "effects": [{"op": "extraAttack", "target": "self", "count": 1, "turns": 1}]}]},
+        {"kind": "passive", "effects": [{"op": "none"}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["-80 PV aux adversaires", "+40 ATQ à mes cartes"], "options": [[{"op": "damage", "target": "allEnemies", "amount": 80}], [{"op": "modify", "target": "allAllies", "atk": 40}]]}]}
       ]
     },
     "xx-lieutenant-de-yorgi": {
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "haste" }] },
-        { "kind": "onAttack", "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 6, "effects": [{ "op": "modify", "target": "self", "atk": { "roll": 10 }, "turns": 1 }] }] }] }
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 50}]},
+        {"kind": "passive", "effects": [{"op": "haste"}]},
+        {"kind": "onAttack", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 6, "effects": [{"op": "modify", "target": "self", "atk": {"roll": 10}, "turns": 1}]}]}]}
       ]
     }
   }

@@ -1,5 +1,10 @@
 {
   "cards": {
+    "sm-le-keuf-de-spoof-movie": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "allEnemies", "filter": {"element": "star"}, "atk": -50, "hp": -50}, {"op": "loseEffects", "target": "allEnemies", "filter": {"element": "star"}}]}
+      ]
+    },
     "sm-le-nettoyeur": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "copyEffects", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}}, {"op": "drain", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}, "atkPct": 100, "hpPct": 100}, {"op": "destroy", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}}, {"op": "scale", "target": "all", "filter": {"ids": ["sm-cendare", "sm-lock-dog-le-cauchemar-de-l-amerique"]}, "atkPct": -50, "hpPct": -50}]}
@@ -52,8 +57,8 @@
       "bodies": 2,
       "checked": true,
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "nextIncome", "who": "opponent", "give": 2 }] }
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 1, "who": "opponent", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 3, "effects": [{"op": "status", "target": "strongestEnemy", "status": "stunned", "turns": 1}]}]}]}]},
+        {"kind": "onPlay", "effects": [{"op": "nextIncome", "who": "opponent", "give": 2}]}
       ]
     },
     "sm-le-pasteur": {

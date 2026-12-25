@@ -20,6 +20,8 @@ export function resetInstance(g: G, iid: string): void {
   delete i.lastHitBy;
   delete i.wornBy;
   delete i.faceDown;
+  delete i.lastAttackTurn;
+  delete i.rolled;
   delete i.linked;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
@@ -175,15 +177,30 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
       }
     }
   }
+  if (t.statuses.some((s) => s.kind === 'vulnerable')) amount *= 2;
   amount = roundDamage(amount);
+  // "les cartes de type dégât soignent" (story 15.12): what an effect deals heals instead
+  if (amount > 0 && !opts.fromAttack && opts.source && (g.s.healRules ?? []).some((r) => r.mode === 'swap' && g.s.players[r.owner].turnNumber < r.until)) {
+    if (t.bodyDamage) t.bodyDamage = t.bodyDamage.map((d, i) => (t.deadBodies?.[i] ? d : Math.max(0, d - amount)));
+    else t.damage = Math.max(0, t.damage - amount);
+    g.ev.push({ type: 'healed', target, amount });
+    return 0;
+  }
   // "vous AJOUTEZ des PV à votre adversaire" (story 15.11)
   if (amount > 0 && where && where.player !== opts.sourcePlayer && inverted(g, opts.sourcePlayer)) {
     t.modifiers.push({ source: opts.source ?? 'rule', label: 'Dégâts inversés', atk: 0, hp: amount });
     g.ev.push({ type: 'modified', target, atk: 0, hp: amount, label: 'Dégâts inversés' });
     return 0;
   }
+  // "les PV - passent à +" (story 15.12)
+  const turned = amount > 0 && where ? passives(g, target, 'convertDamage').find((e) => e.to === 'self' && isLive(g, e, target)) : undefined;
+  if (turned) {
+    t.modifiers.push({ source: target, label: turned._ability.name, atk: 0, hp: amount });
+    g.ev.push({ type: 'modified', target, atk: 0, hp: amount, label: turned._ability.name });
+    return 0;
+  }
   // "les dégâts que vous subissez sont convertis en points de vie joueur" (story 15.8)
-  if (amount > 0 && where && passives(g, target, 'convertDamage').some((e) => isLive(g, e, target))) {
+  if (amount > 0 && where && passives(g, target, 'convertDamage').some((e) => e.to !== 'self' && isLive(g, e, target))) {
     g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount: 0, absorbed: amount });
     healPlayer(g, where.player, amount);
     return 0;
@@ -224,6 +241,7 @@ export const inverted = (g: G, side: PlayerId): boolean => g.s.invertDamage?.sid
 
 export function heal(g: G, target: string, amount: number): void {
   const t = inst(g, target);
+  if (hasStatus(g, target, 'sealed')) return;
   // healing that is blocked, or that hurts (story 15.8)
   const side = onBoard(g, target)?.player;
   const rules = (g.s.healRules ?? []).filter((r) => g.s.players[r.owner].turnNumber < r.until && (r.side === undefined || r.side === side));

@@ -3,6 +3,11 @@
     "Maman, j'ai raté l'avion"
   ],
   "cards": {
+    "ma-le-livreur-de-pizza": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "atk": 20, "per": {"who": "all", "filter": {"hasEffects": true}}}, {"op": "aura", "who": "allies", "filter": {"ids": ["ma-snakes", "ma-le-livreur-de-pizza"]}, "atkPct": 100, "hpPct": 100, "if": {"inGraveyard": ["ma-johny-le-mafieu"]}}]}
+      ]
+    },
     "ma-kevin-fait-les-courses": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "pickCards", "from": "enemyHand", "count": 3}, {"op": "take", "target": "previous"}, {"op": "pickCards", "count": "previous", "exactly": true, "except": "previous"}, {"op": "give", "target": "previous"}]}
@@ -62,8 +67,9 @@
       "abilities": [{ "kind": "active", "effects": [{ "op": "swapHands" }] }]
     },
     "ma-johny-le-mafieu": {
-      "aliases": [
-        "Johny"
+      "aliases": ["Johny"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "stealBoost"}]}
       ]
     },
     "ma-kate-mccallister": {
@@ -197,9 +203,9 @@
     },
     "ma-jeff-mccallister": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["ma-linnie-mccallister"], "zones": ["anyDeck", "anyGraveyard", "enemyHand", "anyBoard"] }] },
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "filter": { "ids": ["ma-kevin-mccallister"] }, "status": "silence" }] }
+        {"kind": "onPlay", "effects": [{"op": "fetch", "ids": ["ma-linnie-mccallister"], "zones": ["anyDeck", "anyGraveyard", "enemyHand", "anyBoard"]}]},
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 60}, {"op": "modify", "target": "chosenEnemy", "atk": -60}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allEnemies", "filter": {"ids": ["ma-kevin-mccallister"]}, "status": "silence"}]}
       ]
     }
   }

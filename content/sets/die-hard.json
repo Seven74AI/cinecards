@@ -272,12 +272,42 @@
             "icon": "star",
             "count": 4
           },
-          "kind": "active",
+          "kind": "passive",
           "text": "Placez cette carte aux côtés de vos terrains, elle vous permet de prendre 1 PIÈCE supplémentaire par tour jusqu'à un maximum de 20 PIÈCES ; la carte « Fort Knox » rejoint alors le cimetière.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stays"
+            },
+            {
+              "op": "coinCap",
+              "amount": 10
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "coinBonus",
+                  "amount": 1,
+                  "keep": true
+                }
+              ]
+            },
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "when",
+                  "cond": {
+                    "minCoins": 20
+                  }
+                },
+                {
+                  "op": "destroy",
+                  "target": "self"
+                }
+              ]
             }
           ]
         }
@@ -309,12 +339,22 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 2 cartes, vous copiez la somme des 2 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "mark",
+              "target": "chosen",
+              "count": 2
+            },
+            {
+              "op": "setStats",
+              "target": "self",
+              "atk": {
+                "pct": 100,
+                "stat": "atk",
+                "of": "previous"
+              }
             }
           ]
         },
@@ -324,12 +364,19 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire vous montre les cartes qu'il pioche pour les 3 prochains tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "times": 3,
+              "effects": [
+                {
+                  "op": "lookAtHand",
+                  "pick": 0
+                }
+              ]
             }
           ]
         }
@@ -582,8 +629,8 @@
           "text": "Vous pouvez placer autant de cartes sur le terrain que vous le souhaitez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playFree",
+              "maxCost": 99
             }
           ]
         },
@@ -1025,12 +1072,13 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "McClane prend des stéroïdes, quand vous attaquez, vos adversaires perdent -50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "defender",
+              "atk": -50
             }
           ]
         },

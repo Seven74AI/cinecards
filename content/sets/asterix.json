@@ -92,8 +92,19 @@
           "text": "Expulse TOUS les fantômes du terrain et les prive de leurs passifs.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "status": "silence",
+              "filter": {
+                "tag": "fantome"
+              }
+            },
+            {
+              "op": "destroy",
+              "target": "all",
+              "filter": {
+                "tag": "fantome"
+              }
             }
           ]
         }

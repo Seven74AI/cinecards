@@ -1,6 +1,11 @@
 {
   "notACard": ["Robots d'Armadin", "Robots D'Armadin", "BLAME"],
   "cards": {
+    "el-miporol": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "scale", "target": "chosen", "atkPct": 100, "hpPct": 100}, {"op": "schedule", "target": "previous", "in": 1, "effects": [{"op": "explode", "target": "previous"}]}, {"op": "if", "cond": {"onBoard": ["el-max-dacosta"]}, "effects": [{"op": "scale", "target": "all", "atkPct": 200, "hpPct": 200, "filter": {"ids": ["el-max-dacosta"]}}]}, {"op": "if", "cond": {"inGraveyard": ["el-max-dacosta"]}, "effects": [{"op": "summonFrom", "ids": ["el-max-dacosta"], "zones": ["graveyard", "anyGraveyard"]}, {"op": "schedule", "in": 2, "effects": [{"op": "destroyWhere", "ids": ["el-max-dacosta"]}]}]}]}
+      ]
+    },
     "el-agent-kruger-transforme": {
       "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["el-agent-kruger"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Agent Krüger » déjà sur ta table, et prend sa place."},
       "abilities": [
@@ -33,7 +38,12 @@
         {"kind": "onPlay", "effects": [{"op": "setStats", "target": "chosen", "filter": {"minAtk": 100}, "atk": 100}, {"op": "destroy", "target": "chosen", "filter": {"maxHp": 120}}]}
       ]
     },
-    "el-sandro": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "giveTop" }] }] },
+    "el-sandro": {
+      "abilities": [
+        {"kind": "onDamaged", "effects": [{"op": "limit", "times": 1}, {"op": "when", "cond": {"selfHpBelow": 30}}, {"op": "heal", "target": "self", "amount": 9999}]},
+        {"kind": "onPlay", "effects": [{"op": "giveTop"}]}
+      ]
+    },
     "el-contremaitre": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "control", "target": "allEnemies", "filter": {"maxCost": 3}}]},
@@ -42,8 +52,8 @@
     },
     "el-jhon-carlyle": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allAllies", "status": "shield", "amount": 80 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "shield", "amount": 80}]},
+        {"kind": "onPlay", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 2, "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 30}]}, {"min": 3, "max": 4, "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 70}]}, {"min": 5, "max": 6, "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 120}]}]}]}
       ]
     },
     "el-kruger-squad": {
@@ -91,7 +101,10 @@
       ]
     },
     "el-terrain-elysium": {
-      "aliases": ["Terrain- Elysium"]
+      "aliases": ["Terrain- Elysium"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "allies", "filter": {"set": "elysium"}, "atk": 30, "hp": 50}, {"op": "costMod", "who": "allies", "multiplier": 0, "filter": {"ids": ["el-robot-d-armadin-doc", "el-robot-d-armadin-dore", "el-robot-d-armadin-noir", "el-robot-d-armadin-rouge"]}, "if": {"terrains": {"ids": ["el-terrain-elysium"], "min": 2}}}]}
+      ]
     },
     "el-robot-d-armadin-doc": {
       "note": { "kind": "flavor" },

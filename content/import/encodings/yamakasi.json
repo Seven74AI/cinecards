@@ -1,6 +1,17 @@
 {
   "notACard": ["YAMAKSI", "YAMAKASI", "FLIC", "flics"],
   "cards": {
+    "ya-sac-de-cambriolage-de-yamakasi": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "pot", "open": true}, {"op": "schedule", "in": 10, "effects": [{"op": "dice", "branches": [{"min": 1, "max": 3, "effects": [{"op": "coinBonus", "amount": {"pot": 1}}]}, {"min": 4, "max": 6, "effects": [{"op": "nextIncome", "who": "opponent", "add": {"pot": 1}}]}]}, {"op": "pot"}]}]}
+      ]
+    },
+    "ya-medecin-yamakasi": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "gather", "filter": {"tag": "flic"}}]},
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 4, "effects": [{"op": "scale", "target": "all", "atkPct": 100, "hpPct": 100, "filter": {"tag": "flic"}}]}]}
+      ]
+    },
     "ya-aller-casse-toi-j-men-occupe": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "returnToHand", "target": "chosenAllyCard", "costPct": 0}]}
@@ -8,7 +19,10 @@
     },
     "ya-inspecteur-asmine": {
       "aliases": ["Asmine"],
-      "abilities": [null, { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "element": "same" }, "multiplier": 2 }] }]
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "all", "atkPct": -50, "hpPct": -50, "filter": {"set": "yamakasi", "notTag": "flic"}}, {"op": "modify", "target": "all", "atk": 50, "hp": 50, "filter": {"tag": "flic"}}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"element": "same"}, "multiplier": 2}]}
+      ]
     },
     "ya-l-arbre-de-yamakasi": {
       "abilities": [
@@ -18,8 +32,8 @@
     },
     "ya-le-chef-du-gign": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["ya-inspecteur-asmine"] }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "destroyWhere", "ids": ["ya-inspecteur-asmine"]}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"set": "yamakasi", "notTag": "flic"}, "multiplier": 2}]}
       ]
     },
     "ya-le-comissaire": {

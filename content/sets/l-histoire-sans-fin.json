@@ -531,8 +531,14 @@
           "text": "Votre adversaire vient de se faire jeter de la librairie méchamment, choisissez deux de ses cartes (sur le terrain OU dans sa main) avant de les sortir.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "from": "enemy",
+              "count": 2
+            },
+            {
+              "op": "discardCards",
+              "target": "previous",
+              "board": true
             }
           ]
         }
@@ -984,8 +990,27 @@
           "text": "« Terrain-Fantasia » confère à TOUTES vos cartes du monde de : HISTOIRE SANS FIN : +50 ATQ et vous octroie +10 PV de soin par tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "l-histoire-sans-fin"
+              },
+              "atk": 50
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "allAllies",
+                  "filter": {
+                    "set": "l-histoire-sans-fin"
+                  },
+                  "amount": 10
+                }
+              ]
             }
           ]
         }

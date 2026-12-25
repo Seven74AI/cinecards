@@ -261,12 +261,11 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Le géant protège le trésor, lorsqu'il meurt, placez le « Géant de pierre » à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "protectCoins"
             }
           ]
         }
@@ -552,8 +551,10 @@
           "text": "Le requin des sables reste sous terre jusqu'à ce que vous attaquiez. Après avoir attaqué, il doit attendre 1 tour avant de pouvoir retourner sous terre.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "untouchable",
+              "if": {
+                "quiet": 1
+              }
             }
           ]
         },
@@ -563,12 +564,13 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "afterAttack",
           "text": "Pizza au chewing-gum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "defender",
+              "status": "sealed"
             }
           ]
         }

@@ -1,6 +1,22 @@
 {
   "notACard": ["Jumanji", "JUMANJI"],
   "cards": {
+    "ju-peter-transforme": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["ju-peter-judy"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Peter & Judy » déjà sur ta table, et prend sa place."},
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "from": "enemyHand", "count": 4}, {"op": "take", "target": "previous"}, {"op": "draw", "who": "opponentPile", "fill": true}]}
+      ]
+    },
+    "ju-les-barjos-singes": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "reshuffleTable"}]}
+      ]
+    },
+    "ju-caleb-5-a-m": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "status", "target": "chosenEnemy", "status": "stunned", "count": 8, "by": "ju-coffret-jumanji", "while": "onBoard"}, {"op": "status", "target": "previous", "status": "poison", "amount": 50, "by": "ju-coffret-jumanji", "while": "onBoard"}, {"op": "damagePlayer", "amount": {"n": 10, "per": {"zone": "enemyGraveyard"}}}]}
+      ]
+    },
     "ju-le-keuf-de-jumanji": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
@@ -35,12 +51,14 @@
     },
     "ju-peter-judy": {
       "aliases": ["Peter&Judy", "Peter"],
-      "hp": [60, 70], "atk": [40, 50], "bodies": 2,
+      "hp": [60, 70],
+      "atk": [40, 50],
+      "bodies": 2,
       "checked": true,
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "jumanji" }, "hp": 50, "atk": 40 }] },
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["ju-coffret-jumanji"], "zones": ["deck", "graveyard"] }] }
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "all", "filter": {"set": "jumanji"}, "hp": 50, "atk": 40}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "all", "atk": 50, "hp": 50, "filter": {"tag": "feminin"}}]},
+        {"kind": "onPlay", "effects": [{"op": "fetch", "ids": ["ju-coffret-jumanji"], "zones": ["deck", "graveyard"]}]}
       ]
     }
   }

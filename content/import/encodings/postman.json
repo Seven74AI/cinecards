@@ -1,6 +1,11 @@
 {
   "notACard": ["8"],
   "cards": {
+    "pm-cuisto-du-8": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "destroyWhere", "ids": ["pm-bill"]}, {"op": "scale", "target": "all", "atkPct": -50, "hpPct": -50, "filter": {"ids": ["pm-shakespear"]}}, {"op": "modify", "target": "all", "atk": 50, "hp": 50, "filter": {"tag": "huit"}}]}
+      ]
+    },
     "pm-le-traitre": {
       "abilities": [
         {"kind": "onDeath", "effects": [{"op": "control", "target": "event"}]},
@@ -9,9 +14,9 @@
     },
     "pm-aby": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenEnemyCard", "filter": { "category": "terrain" } }] },
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 40 }] }
+        {"kind": "onPlay", "effects": [{"op": "destroy", "target": "chosenEnemyCard", "filter": {"category": "terrain"}}]},
+        {"kind": "passive", "effects": [{"op": "multiAttack", "count": 2}, {"op": "attackBonusVs", "filter": {"tag": "huit"}, "multiplier": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "heal", "target": "allAllies", "amount": 40}]}
       ]
     },
     "pm-courrier-18": {
@@ -22,8 +27,8 @@
     },
     "pm-bill": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "onBoard": ["pm-shakespear"] }, "effects": [{ "op": "scale", "target": "self", "atkPct": 200, "hpPct": 200 }], "else": [{ "op": "if", "cond": { "inGraveyard": ["pm-shakespear"] }, "effects": [{ "op": "scale", "target": "self", "atkPct": 200, "hpPct": 200 }] }] }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "if", "cond": {"onBoard": ["pm-shakespear"]}, "effects": [{"op": "scale", "target": "self", "atkPct": 200, "hpPct": 200}], "else": [{"op": "if", "cond": {"inGraveyard": ["pm-shakespear"]}, "effects": [{"op": "scale", "target": "self", "atkPct": 200, "hpPct": 200}]}]}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"tag": "huit"}, "multiplier": 2}]}
       ]
     },
     "pm-colonel-guetti": { "aliases": ["Colonel-Guetti", "C.Guetti"], "abilities": [{ "kind": "passive", "effects": [{ "op": "aura", "who": "self", "atk": 50, "hp": -50, "if": { "onBoard": ["pm-general-bethleem"] } }, { "op": "multiAttack", "count": 2, "if": { "onBoard": ["pm-shakespear"] } }] }] },
@@ -69,12 +74,9 @@
     "pm-shakespear": {
       "aliases": ["Postman", "The Postman"],
       "abilities": [
-        { "kind": "onPlay", "effects": [
-          { "op": "status", "target": "all", "filter": { "ids": ["pm-general-bethleem"] }, "status": "silence" },
-          { "op": "scale", "target": "all", "filter": { "ids": ["pm-general-bethleem"] }, "atkPct": -50, "hpPct": -50 }
-        ] },
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "self", "status": "immune" }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "all", "filter": {"ids": ["pm-general-bethleem"]}, "status": "silence"}, {"op": "scale", "target": "all", "filter": {"ids": ["pm-general-bethleem"]}, "atkPct": -50, "hpPct": -50}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "self", "status": "immune"}]},
+        {"kind": "onDamaged", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 6, "effects": [{"op": "modify", "target": "self", "atk": {"roll": 10}}]}]}]}
       ]
     },
     "pm-sheriff-brisco": {

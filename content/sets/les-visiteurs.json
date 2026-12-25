@@ -304,8 +304,9 @@
           "text": "Godefroy et Jacquouille voyagent dans le temps. S'ils commettent une erreur fatale, ils peuvent revenir sur leur décision.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "surviveDeath",
+              "times": 1,
+              "hp": 180
             }
           ]
         },

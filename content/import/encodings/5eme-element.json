@@ -1,6 +1,11 @@
 {
   "notACard": ["sort"],
   "cards": {
+    "ce-barrage-de-keufs": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "destroy", "target": "allBoard", "filter": {"category": ["character", "equipment"], "maxCost": 3}}, {"op": "stealCoins", "amount": 1}, {"op": "raiseCap", "amount": 1}, {"op": "showCards", "look": 5}]}
+      ]
+    },
     "ce-chang-le-vieux-cuisto": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
@@ -35,15 +40,9 @@
       ]
     },
     "ce-pierres-du-5eme-element": {
+      "arrival": {"kind": "passive", "effects": [{"op": "none"}], "text": "Carte sans coût : elle se pose gratuitement depuis la main."},
       "abilities": [
-        {
-          "kind": "passive",
-          "effects": [{ "op": "aura", "who": "allies", "atk": 100, "hp": 150, "if": { "allyOnBoard": "ce-lilou" } }],
-          "also": [
-            { "kind": "onPlay", "effects": [{ "op": "when", "cond": { "allyOnBoard": "ce-lilou" } }, { "op": "destroyWhere", "ids": ["ce-le-mal"] }] },
-            { "kind": "onAllyPlayed", "filter": { "ids": ["ce-lilou"] }, "effects": [{ "op": "destroyWhere", "ids": ["ce-le-mal"] }] }
-          ]
-        }
+        {"kind": "passive", "effects": [{"op": "aura", "who": "allies", "atk": 100, "hp": 150, "if": {"allyOnBoard": "ce-lilou"}}], "also": [{"kind": "onPlay", "effects": [{"op": "when", "cond": {"allyOnBoard": "ce-lilou"}}, {"op": "destroyWhere", "ids": ["ce-le-mal"]}]}, {"kind": "onAllyPlayed", "filter": {"ids": ["ce-lilou"]}, "effects": [{"op": "destroyWhere", "ids": ["ce-le-mal"]}]}]}
       ]
     },
     "ce-korben-dallas": {
@@ -57,9 +56,9 @@
     "ce-lilou": {
       "aliases": ["Lilou"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allAllies", "status": "shield", "amount": 100 }] },
-        null
+        {"kind": "passive", "effects": [{"op": "guard", "once": true, "reflectAbove": 0}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "shield", "amount": 100}]},
+        {"kind": "onPlay", "effects": [{"op": "fetch", "ids": ["ce-pierres-du-5eme-element"]}, {"op": "draw", "count": 1}]}
       ]
     },
     "ce-ruby-rhod": {
@@ -97,9 +96,9 @@
     },
     "ce-zorg": {
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "costMod", "who": "enemies", "multiplier": 3 }] },
-        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 2, "effects": [{ "op": "draw", "count": 4 }] }] }
+        {"kind": "passive", "effects": [{"op": "familyAuras", "mode": "invert"}]},
+        {"kind": "passive", "effects": [{"op": "costMod", "who": "enemies", "multiplier": 3}]},
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 2, "effects": [{"op": "draw", "count": 4}]}]}
       ]
     }
   }

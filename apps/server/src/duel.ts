@@ -43,7 +43,7 @@ export class Duel {
 
   constructor(
     private readonly catalog: Catalog,
-    opts: { seed: number; mode: DeckMode; firstPlayer?: PlayerId; decks?: [string[], string[]]; hides?: [boolean, boolean] },
+    opts: { seed: number; mode: DeckMode; firstPlayer?: PlayerId; decks?: [string[], string[]]; cardIds?: string[]; hides?: [boolean, boolean] },
     public names: [string, string],
     private readonly out: DuelOutput,
     private readonly clock: Clock = realClock,
@@ -52,7 +52,7 @@ export class Duel {
   ) {
     this.hides = opts.hides ?? [true, true];
     this.startedAt = clock.now();
-    const { state, events } = createGame(catalog, { seed: opts.seed, mode: opts.mode, ...(opts.decks ? { decks: opts.decks } : {}) });
+    const { state, events } = createGame(catalog, { seed: opts.seed, mode: opts.mode, ...(opts.decks ? { decks: opts.decks } : {}), ...(opts.cardIds ? { cardIds: opts.cardIds } : {}) });
     this.state = state;
     this.armTimers(true);
     this.broadcast(events);

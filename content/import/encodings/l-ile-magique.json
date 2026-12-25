@@ -1,6 +1,12 @@
 {
   "notACard": ["soins", "Y t'faut combien ?"],
   "cards": {
+    "im-requin-des-sables-5-30-a-m": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "untouchable", "if": {"quiet": 1}}]},
+        {"kind": "afterAttack", "effects": [{"op": "status", "target": "defender", "status": "sealed"}]}
+      ]
+    },
     "im-prince-morgan": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "cooldown", "every": 1, "firstTurns": 1}, {"op": "cost", "coins": 3}, {"op": "draw", "count": 1}]},
@@ -32,8 +38,8 @@
     },
     "im-geant-de-pierre": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 3, "while": "onBoard", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 3, "while": "onBoard", "effects": [{"op": "status", "target": "allEnemies", "status": "stunned", "turns": 1}]}]},
+        {"kind": "onDeath", "effects": [{"op": "protectCoins"}]}
       ]
     },
     "im-lacritia": {

@@ -1,6 +1,6 @@
 import type { Card } from '@cinecards/cards';
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { board, laidFaceDown, formsOf, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
+import { board, freeNow, hasOp, laidFaceDown, formsOf, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { toGraveyard } from '../effects/core.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
@@ -16,7 +16,8 @@ function slotKindFor(card: Card): SlotKind | 'resolved' {
     case 'equipment':
       return 'spells';
     default:
-      if (laidFaceDown(card)) return 'spells'; // a trap waits in a spell slot (story 15.11)
+      // a card that waits or works from a spell slot (stories 15.11, 15.12)
+      if (laidFaceDown(card) || hasOp(card, 'stays')) return 'spells'; // a trap waits in a spell slot (story 15.11)
       return 'resolved'; // instant spell: resolved then sent to the graveyard
   }
 }
@@ -46,6 +47,7 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   if (handIdx < 0) return err('CARD_NOT_IN_HAND');
   const card = cardOf(g, iid);
   const cost = playCost(g, player, iid);
+  const gift = !p.freePlay && freeNow(p, iid, card.cost ?? 0);
   const locked = playBlocked(g, player, iid);
   if (locked) return { ok: false, error: locked };
   if (cost > p.coins) return err('NOT_ENOUGH_COINS', { cost, coins: p.coins });
@@ -72,6 +74,11 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   else if (formsOf(card)) delete p.freeForm;
   p.coins -= cost;
   p.bonusCoins = Math.max(0, p.bonusCoins - cost);
+  if (g.s.pot !== undefined) g.s.pot += cost;
+  if (gift) {
+    (p.freeUnder!.used ??= []).push(iid);
+    if (p.freeUnder!.left !== undefined) p.freeUnder!.left -= 1;
+  }
   if (p.freePlay) p.freePlay = false;
   else if (p.discountNext) p.discountNext = 0;
   enterPlay(g, player, iid, chosen, cost, targets, option);

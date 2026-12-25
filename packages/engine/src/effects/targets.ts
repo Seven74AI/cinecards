@@ -23,6 +23,8 @@ export interface EffectCtx {
   marked?: string;
   /** How many cards the previous effect selected (`{ previous: n }`). */
   previousCount?: number;
+  /** Those cards (story 15.12): `{ pct, stat, of: "previous" }`. */
+  previousList?: string[];
   /** The last die rolled in this ability (story 15.3), for amounts written `{ roll: n }`. */
   roll?: number;
   /** Targets chosen at trigger time, per effect (story 11.4); consumed one list per resolution. */

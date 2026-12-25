@@ -1,9 +1,9 @@
 import { RULES } from '../rules.ts';
-import { randomInt, rollD6 } from '../rng.ts';
+import { randomInt, rollD6, shuffleInPlace } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { newInstance, ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
-import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, rulesOf, stats, turnKey, type Eff, type G } from '../ctx.ts';
+import { board, hasStatus, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, passives, rulesOf, stats, turnKey, type Eff, type G } from '../ctx.ts';
 import { drawAndTell, pileOf } from '../turn/turn.ts';
 import { emit, queueOf } from './triggers.ts';
 import { changeSide, checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, homeOf, processDeaths, resetInstance, summon, toGraveyard, toHand } from './core.ts';
@@ -23,6 +23,7 @@ export function runEffects(g: G, effects: Eff[], ctx: EffectCtx): void {
       g.ev.push({ type: 'chainLimitReached' });
       return;
     }
+    ctx.previousList = ctx.last ?? [];
     ctx.previousCount = ctx.last?.length ?? 0; // read before this effect resolves its own targets
     runOne(g, e, ctx);
     // the effects written after a `pickCards` wait for the answer (story 15.9)
@@ -74,6 +75,18 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'take':
+      // `to: "graveyard"`: into my graveyard, without dying (story 15.12)
+      if (e.to === 'graveyard') {
+        for (const t of resolveTargets(g, e, ctx)) {
+          const owner = inst(g, t).owner;
+          if (!detach(g, t)) continue;
+          resetInstance(g, t);
+          inst(g, t).owner = ctx.player;
+          g.s.players[ctx.player].graveyard.push(t);
+          g.ev.push({ type: 'cardDestroyed', iid: t, owner });
+        }
+        return;
+      }
       // the target cards go to my hand, wherever they are (with `target: "event"`: the card that just died)
       // with `to: "board"` a character comes back on my table when there is room
       for (const t of resolveTargets(g, e, ctx)) {
@@ -203,6 +216,9 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'modify': {
       for (const t of resolveTargets(g, e, ctx)) {
         const m = { source: ctx.source, label, atk: num(g, e.atk, ctx, t), hp: num(g, e.hp, ctx, t), ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        // "jusqu'à un minimum de 40" (story 15.12)
+        if (e.floorAtk !== undefined && m.atk < 0) m.atk = -Math.min(-m.atk, Math.max(0, stats(g, t).atk - e.floorAtk));
+        if ((m.atk > 0 || m.hp > 0) && (hasStatus(g, t, 'sealed') || poached(g, ctx, t))) continue;
         inst(g, t).modifiers.push(m);
         g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
       }
@@ -216,6 +232,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       for (const t of resolveTargets(g, e, ctx)) {
         const cur = stats(g, t);
         const m = { source: ctx.source, label, atk: roundDamage(Math.abs(cur.atk * (e.atkPct ?? 0)) / 100) * Math.sign(e.atkPct ?? 0), hp: roundDamage(Math.abs(cur.hp * (e.hpPct ?? 0)) / 100) * Math.sign(e.hpPct ?? 0), ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        if ((m.atk > 0 || m.hp > 0) && (hasStatus(g, t, 'sealed') || poached(g, ctx, t))) continue;
         inst(g, t).modifiers.push(m);
         g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
       }
@@ -303,19 +320,23 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'heal':
-      for (const t of resolveTargets(g, e, ctx)) heal(g, t, num(g, e.amount, ctx, t));
+      for (const t of resolveTargets(g, e, ctx)) if (stats(g, t).hp >= stats(g, t).maxHp || !poached(g, ctx, t)) heal(g, t, num(g, e.amount, ctx, t));
       processDeaths(g); // healing may hurt (story 15.8)
       return;
 
-    case 'status':
+    case 'status': {
+      // `by`: another card of my table holds them (its `while: "onBoard"`); nothing without it (story 15.12)
+      const by = e.by ? board(g).find((b) => b.player === ctx.player && inst(g, b.iid).cardId === e.by)?.iid : ctx.source;
+      if (!by) return;
       for (const t of resolveTargets(g, e, ctx)) {
         // a card immune to this harm does not get it (story 15.10)
         if (NEGATIVE.includes(e.status) && e.status !== 'silence' && immuneTo(g, t, e.status)) continue;
-        const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.attackOnly ? { attackOnly: true as const } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
+        const st: Status = { kind: e.status, source: by, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.attackOnly ? { attackOnly: true as const } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
         inst(g, t).statuses.push(st);
         g.ev.push({ type: 'statusApplied', target: t, status: st.kind, ...(e.turns !== undefined ? { turns: e.turns } : {}) });
       }
       return;
+    }
 
     case 'cleanse':
       for (const t of resolveTargets(g, e, ctx)) {
@@ -351,7 +372,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       if (e.who === 'opponentPile' && ownPiles(g.s.mode)) {
         // "deck ADVERSE": draw from the opponent's pile
         const pile = g.s.players[other(ctx.player)].deck;
-        const n = e.count === undefined ? 1 : num(g, e.count, ctx);
+        const n = e.fill ? Math.max(0, RULES.MAX_HAND - p.hand.length) : e.count === undefined ? 1 : num(g, e.count, ctx);
         for (let k = 0; k < n && pile.length > 0; k++) {
           const iid = pile.shift()!;
           inst(g, iid).owner = ctx.player;
@@ -383,7 +404,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'returnToHand':
       for (const t of resolveTargets(g, e, ctx)) {
-        if (inst(g, t).owner !== ctx.player && immuneTo(g, t, 'bounce')) continue;
+        if (hasStatus(g, t, 'sealed') || (inst(g, t).owner !== ctx.player && immuneTo(g, t, 'bounce'))) continue;
         toHand(g, t);
         // how it can be played again (story 15.7): a share of its cost, a change of its printed stats
         if (e.costPct !== undefined || e.statsPct !== undefined) inst(g, t).replay = { ...(e.costPct !== undefined ? { costPct: e.costPct } : {}), ...(e.statsPct !== undefined ? { statsPct: e.statsPct } : {}) };
@@ -416,6 +437,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'dice': {
       const value = rollD6(g.s);
       ctx.roll = value;
+      if (e.keep) inst(g, ctx.source).rolled = value; // read later by `if: { rolled }` (story 15.12)
       g.ev.push({ type: 'diceRolled', player: ctx.player, value, label });
       const branch = (e.branches as { min: number; max: number; effects: Eff[] }[]).find((b) => value >= b.min && value <= b.max);
       if (branch) runEffects(g, branch.effects, ctx);
@@ -524,7 +546,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'playFree':
       // the next card is free; with `maxCost`, every card of that cost or less is free until the end of this turn
-      if (e.maxCost !== undefined) g.s.players[ctx.player].freeUnder = { maxCost: e.maxCost, turn: g.s.players[ctx.player].turnNumber };
+      if (e.maxCost !== undefined) g.s.players[ctx.player].freeUnder = { maxCost: e.maxCost, turn: g.s.players[ctx.player].turnNumber, ...(e.count ? { left: e.count } : {}), ...(e.keepHand ? { keep: e.keepHand } : {}) };
       else g.s.players[ctx.player].freePlay = true;
       return;
 
@@ -537,7 +559,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const me = g.s.players[ctx.player];
       const foe = g.s.players[other(ctx.player)];
       const amount = Math.min(num(g, e.amount, ctx), foe.coins);
-      if (!amount) return;
+      if (!amount || foe.coinsSafe) return;
       foe.coins -= amount;
       me.coins += amount;
       me.bonusCoins += Math.max(0, me.coins - Math.max(coinCap(g, ctx.player), me.coins - amount));
@@ -549,7 +571,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       // `who` ("opponent" by default, or "me") falls to `amount` coins if it has more
       const who = e.who === 'me' ? ctx.player : other(ctx.player);
       const p = g.s.players[who];
-      if (p.coins <= e.amount) return;
+      if (p.coins <= e.amount || (p.coinsSafe && who !== ctx.player)) return;
       g.ev.push({ type: 'coinsLost', player: who, amount: p.coins - e.amount });
       p.coins = e.amount;
       p.bonusCoins = Math.min(p.bonusCoins, p.coins);
@@ -560,9 +582,10 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       // at the start of the next turn of `who` ("me" by default, or "opponent"): `add` coins for that turn,
       // `max` a ceiling on the stock, `give` coins handed to the other player
       const p = g.s.players[e.who === 'opponent' ? other(ctx.player) : ctx.player];
+      if (p.coinsSafe && e.who === 'opponent' && (e.max !== undefined || e.give || e.lose)) return;
       const cur = p.nextIncome ?? {};
       p.nextIncome = {
-        add: (cur.add ?? 0) + (e.add ?? 0) || undefined,
+        add: (cur.add ?? 0) + num(g, e.add, ctx) || undefined,
         max: e.max !== undefined ? Math.min(cur.max ?? Infinity, e.max) : cur.max,
         give: (cur.give ?? 0) + (e.give ?? 0) || undefined,
         lose: (cur.lose ?? 0) + (e.lose ?? 0) || undefined,
@@ -642,7 +665,9 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'lookAtHand': {
       // the opponent's hand is shown; up to `pick` cards of it are taken (0 = only look)
-      const options = [...g.s.players[other(ctx.player)].hand];
+      // `show: 1`: one card of it at random (story 15.12)
+      const all = [...g.s.players[other(ctx.player)].hand];
+      const options = e.show ? shuffleInPlace(g.s, all).slice(0, e.show) : all;
       if (options.length === 0) return;
       const count = Math.min(e.pick ?? 0, options.length);
       g.s.pending = { kind: 'pick', player: ctx.player, options, count, min: minOf(e, count), source: ctx.source, label, from: 'enemyHand' };
@@ -693,6 +718,11 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'revive': {
       // cards of the graveyard(s) come back: characters onto my table (`to: "board"`, the default) or any card to my hand
       const toBoard = e.to !== 'hand';
+      if (e.home) {
+        // "reviennent sur leurs terrains" (story 15.12): each player gets their own back
+        for (const p of [ctx.player, other(ctx.player)]) for (const iid of g.s.players[p].graveyard.filter((x) => cardOf(g, x).category === 'character' && cardMatches(cardOf(g, x), e.filter))) if (summon(g, iid, p, 'graveyard')) emit(g, { type: 'revived', iid, by: ctx.source });
+        return;
+      }
       const pool = reviveOptions(g, e, ctx.player, toBoard);
       const room = toBoard ? g.s.players[ctx.player].characters.filter((x) => x === null).length : RULES.MAX_HAND - g.s.players[ctx.player].hand.length;
       const count = Math.min(e.count ?? 1, pool.length, room);
@@ -707,7 +737,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       while (picked.length < count && left.length) picked.push(...left.splice(e.order === 'random' ? randomInt(g.s, left.length) : left.length - 1, 1));
       for (const iid of picked) {
         if (toBoard) {
-          if (summon(g, iid, ctx.player, 'graveyard')) emit(g, { type: 'revived', iid, by: ctx.source });
+          if (summon(g, iid, ctx.player, 'graveyard') && !poached(g, ctx, iid)) emit(g, { type: 'revived', iid, by: ctx.source });
         } else take(g, iid, ctx.player);
       }
       return;
@@ -805,14 +835,17 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       // as `previous`. `from: "enemyHand"` is the other player's hand, shown to the one who chooses
       const who = e.who === 'opponent' ? other(ctx.player) : ctx.player;
       const last = ctx.last ?? [];
-      const options = g.s.players[e.from === 'enemyHand' ? other(who) : who].hand.filter((iid) => !(e.except === 'previous' && last.includes(iid)) && cardMatches(cardOf(g, iid), e.filter));
+      // `from: "graveyard"` (mine) or `"enemy"` (the other player's hand and table): story 15.12
+      const foe = g.s.players[other(who)];
+      const pool = e.from === 'graveyard' ? g.s.players[who].graveyard.filter((x) => x !== ctx.source) : e.from === 'enemy' ? [...foe.characters, ...foe.terrains, ...foe.spells, ...foe.hand].filter((x): x is string => !!x) : g.s.players[e.from === 'enemyHand' ? other(who) : who].hand;
+      const options = pool.filter((iid) => !(e.except === 'previous' && last.includes(iid)) && cardMatches(cardOf(g, iid), e.filter));
       const count = Math.min(e.count === 'previous' ? last.length : (e.count ?? 1), options.length);
       if (count <= 0) {
         ctx.last = [];
         return;
       }
       g.s.pending = {
-        kind: 'pick', player: who, options, count, min: minOf(e, count), source: ctx.source, label, from: e.from === 'enemyHand' ? 'enemyHand' : 'hand',
+        kind: 'pick', player: who, options, count, min: minOf(e, count), source: ctx.source, label, from: e.from === 'graveyard' ? 'graveyard' : e.from === 'enemyHand' || e.from === 'enemy' ? 'enemyHand' : 'hand',
         then: { source: ctx.source, ability: Math.max(0, cardOf(g, ctx.source).abilities.findIndex((a) => a.name === label)), player: ctx.player, trigger: 'choice', detached: true, effects: e.effects ?? [], ...(ctx.fromSpell ? { fromSpell: true } : {}) },
       };
       g.ev.push({ type: 'pickOffered', player: who, count });
@@ -826,7 +859,8 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'discardCards':
       for (const t of resolveTargets(g, e, ctx)) {
-        const was = onBoard(g, t) ? null : detach(g, t);
+        if (e.board && onBoard(g, t)) destroy(g, t);
+        const was = onBoard(g, t) || e.board && zoneOf(g, t)?.zone === 'graveyard' ? null : detach(g, t);
         if (!was) continue;
         g.s.players[was.player].graveyard.push(t);
         g.ev.push({ type: 'cardDiscarded', player: was.player, iid: t });
@@ -976,6 +1010,134 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       g.s.invertDamage = { side: other(ctx.player), turn: turnKey(g) };
       return;
 
+    // --- story 15.12
+    case 'showCards': {
+      // the opponent's hand, the next `look` cards of their pile and of mine, side by side: nothing is taken
+      const n = e.look ?? 5;
+      const options = [...new Set([...g.s.players[other(ctx.player)].hand, ...pileOf(g.s, other(ctx.player)).slice(0, n), ...pileOf(g.s, ctx.player).slice(0, n)])];
+      if (!options.length) return;
+      g.s.pending = { kind: 'pick', player: ctx.player, options, count: 0, min: 0, source: ctx.source, label, from: 'enemyHand' };
+      g.ev.push({ type: 'pickOffered', player: ctx.player, count: 0 });
+      return;
+    }
+
+    case 'copyPrinted': {
+      // the source takes the printed stats of the card just chosen, wherever that one is
+      const model = (ctx.previousList ?? [])[0];
+      if (!model || !onBoard(g, ctx.source)) return;
+      const [to, cur] = [stats(g, model), stats(g, ctx.source)];
+      const m = { source: ctx.source, label, atk: to.atk - cur.atk, hp: to.hp - cur.hp };
+      inst(g, ctx.source).modifiers.push(m);
+      g.ev.push({ type: 'modified', target: ctx.source, atk: m.atk, hp: m.hp, label });
+      return;
+    }
+
+    case 'protectCoins':
+      g.s.players[ctx.player].coinsSafe = true;
+      return;
+
+    case 'balance':
+      // enemy characters leave at random until there are as many as mine
+      for (let n = characters(g, other(ctx.player)).length - characters(g, ctx.player).length; n > 0; n--) {
+        const pool = characters(g, other(ctx.player));
+        if (pool.length) destroy(g, pool[randomInt(g.s, pool.length)]!.iid);
+      }
+      return;
+
+    case 'fillBoard': {
+      // characters of my pile and of the opponent's, in turn, until my table is full
+      for (let k = 0; g.s.players[ctx.player].characters.includes(null); k++) {
+        const piles = [pileOf(g.s, ctx.player), pileOf(g.s, other(ctx.player))];
+        const next = [piles[k % 2]!, piles[(k + 1) % 2]!].map((p) => p.find((x) => cardOf(g, x).category === 'character')).find((x) => x);
+        if (!next || !summon(g, next, ctx.player, 'deck')) return;
+      }
+      return;
+    }
+
+    case 'fillHand': {
+      // cards of my pile and of the opponent's, in turn, until I hold `max` of them
+      const { hand } = g.s.players[ctx.player];
+      for (let k = 0; hand.length < (e.max ?? RULES.MAX_HAND); k++) {
+        const iid = pileOf(g.s, k % 2 ? other(ctx.player) : ctx.player)[0] ?? pileOf(g.s, k % 2 ? ctx.player : other(ctx.player))[0];
+        if (!iid) return;
+        detach(g, iid);
+        inst(g, iid).owner = ctx.player;
+        hand.push(iid);
+        g.ev.push({ type: 'cardDrawn', player: ctx.player, iid });
+      }
+      return;
+    }
+
+    case 'reshuffleTable': {
+      // both hands and all the characters are mixed and dealt again; each player keeps as many of each
+      const size = g.s.players.map((p, k) => ({ board: characters(g, k as PlayerId).length, hand: p.hand.length }));
+      const pool = [...characters(g).map((b) => b.iid), ...g.s.players.flatMap((p) => p.hand)];
+      for (const iid of pool) {
+        detach(g, iid);
+        resetInstance(g, iid);
+      }
+      shuffleInPlace(g.s, pool);
+      for (const p of [0, 1] as PlayerId[])
+        for (let k = 0; k < size[p]!.board; k++) {
+          const at = pool.findIndex((x) => cardOf(g, x).category === 'character');
+          if (at >= 0) summon(g, pool.splice(at, 1)[0]!, p, 'hand');
+        }
+      for (const p of [0, 1] as PlayerId[])
+        for (const iid of pool.splice(0, size[p]!.hand)) {
+          inst(g, iid).owner = p;
+          g.s.players[p].hand.push(iid);
+        }
+      return;
+    }
+
+    case 'tribute': {
+      // the target cards are given up for one of my pile: `recipes` = [rarity, how many, rarity or tag received]
+      const given = resolveTargets(g, e, ctx);
+      const recipe = (e.recipes as [string, number, string][]).find(([r, n]) => given.length === n && given.every((t) => cardOf(g, t).rarity === r));
+      if (!recipe) return;
+      const next = [...pileOf(g.s, ctx.player), ...g.s.players[ctx.player].graveyard].find((x) => cardOf(g, x).category === 'character' && (cardOf(g, x).rarity === recipe[2] || cardOf(g, x).tags?.includes(recipe[2])));
+      if (!next) return;
+      for (const t of given) destroy(g, t);
+      detach(g, next);
+      resetInstance(g, next);
+      if (!enterPlay(g, ctx.player, next, undefined, 0)) g.s.players[ctx.player].graveyard.push(next);
+      return;
+    }
+
+    case 'gather':
+      // the matching characters of both hands and both graveyards come to my table, while there is room
+      for (const iid of g.s.players.flatMap((p) => [...p.hand, ...p.graveyard]).filter((x) => cardOf(g, x).category === 'character' && cardMatches(cardOf(g, x), e.filter))) summon(g, iid, ctx.player, zoneOf(g, iid)?.zone ?? 'graveyard');
+      return;
+
+    case 'replayRandom': {
+      // random cards of my graveyard come back: a character on my table, anything else is played again for free
+      const pool = shuffleInPlace(g.s, g.s.players[ctx.player].graveyard.filter((x) => x !== ctx.source));
+      for (const iid of pool.slice(0, e.count ?? 1)) {
+        if (cardOf(g, iid).category === 'character') {
+          summon(g, iid, ctx.player, 'graveyard');
+          continue;
+        }
+        detach(g, iid);
+        resetInstance(g, iid);
+        if (!enterPlay(g, ctx.player, iid, undefined, 0)) g.s.players[ctx.player].graveyard.push(iid);
+      }
+      return;
+    }
+
+    case 'explode':
+      // the targets are destroyed with every character of their side
+      for (const t of resolveTargets(g, e, ctx)) {
+        const side = onBoard(g, t)?.player;
+        if (side !== undefined) for (const b of characters(g, side)) destroy(g, b.iid);
+      }
+      return;
+
+    case 'pot':
+      // `open`: from now on, the coins spent on cards go into the pot; else it closes
+      if (e.open) g.s.pot ??= 0;
+      else delete g.s.pot;
+      return;
+
     // attack-time ops used inside onAttacked / onAttack passives
     case 'cancelAttack':
       ctx.cancelAttack = true;
@@ -994,6 +1156,21 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 }
 
 export const capOf = coinCap;
+
+/** "Vous l'en empêchez et prenez le contrôle de celle-ci" (`stealBoost`, story 15.12): a player helps their card, a thief on the other side takes it. */
+function poached(g: G, ctx: EffectCtx, t: string): boolean {
+  const where = onBoard(g, t);
+  if (!where || where.kind !== 'characters' || where.player !== ctx.player) return false;
+  for (const b of characters(g, other(ctx.player))) {
+    const i = inst(g, b.iid);
+    const e = passives(g, b.iid, 'stealBoost').find((x) => !i.fired?.[x._index]);
+    if (!e || !changeSide(g, t, b.player)) continue;
+    (i.fired ??= {})[e._index] = { n: 1, turn: turnKey(g) };
+    g.ev.push({ type: 'abilityUsed', iid: b.iid, ability: e._index, name: e._ability.name, player: b.player });
+    return true;
+  }
+  return false;
+}
 
 const t0 = (list: string[]): string => list[0]!;
 type Origin = { cardId: string; ability: number };
@@ -1064,18 +1241,23 @@ const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? 
 export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (typeof v === 'number') return v;
   if (!v || typeof v !== 'object') return 0;
-  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number; coins?: number; double?: { card: string; first: number; turns: number } };
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked' | 'previous'; eventCost?: number; sumAtk?: string; pot?: number; coins?: number; double?: { card: string; first: number; turns: number } };
   if (x.double) {
     const worn = Object.values(g.s.instances).find((i) => i.cardId === x.double!.card && i.wornBy === ctx.source);
     const n = worn ? g.s.players[worn.owner].turnNumber - worn.playedOnTurn : Infinity;
     return n < x.double.turns ? x.double.first * 2 ** n : 0;
   }
+  // the ATK of every character of a side added up (`all`, `allies`, `enemies`), story 15.12
+  if (x.sumAtk !== undefined) return characters(g).filter((b) => matches(g, ctx.player, ctx.source, b, x.sumAtk!)).reduce((n, b) => n + stats(g, b.iid).atk, 0);
+  if (x.pot !== undefined) return x.pot * (g.s.pot ?? 0);
   if (x.coins !== undefined) return x.coins * g.s.players[ctx.player].coins;
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
   if (x.eventPct !== undefined) return roundDamage(((ctx.amount ?? 0) * x.eventPct) / 100);
   if (x.eventCost !== undefined) return ctx.event && g.s.instances[ctx.event] ? x.eventCost * (cardOf(g, ctx.event).cost ?? 0) : 0;
   if (x.previous !== undefined) return x.previous * (ctx.previousCount ?? 0);
   if (x.pct !== undefined) {
+    // the sum over the cards of the previous effect, on the table or not (story 15.12)
+    if (x.of === 'previous') return roundDamage(((ctx.previousList ?? []).filter((t) => g.s.instances[t]).reduce((n, t) => n + stats(g, t)[x.stat ?? 'atk'], 0) * x.pct) / 100);
     const iid = x.of === 'target' ? target : x.of === 'event' ? ctx.event : x.of === 'marked' ? ctx.marked : ctx.source;
     // a source that has just died still counts, with its printed stats ("à sa mort, inflige le double de son ATQ")
     if (!iid || !g.s.instances[iid] || (x.of === 'target' && !onBoard(g, iid))) return 0;

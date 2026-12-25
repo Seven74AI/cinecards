@@ -223,8 +223,17 @@
           "text": "Vous ne pouvez pas attaquer les personnages féminins MAIS vous doublez vos dégâts sur les cartes de type flics.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cannotTarget",
+              "filter": {
+                "tag": "feminin"
+              }
+            },
+            {
+              "op": "attackBonusVs",
+              "filter": {
+                "tag": "flic"
+              },
+              "multiplier": 2
             }
           ]
         }

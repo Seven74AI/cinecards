@@ -119,8 +119,27 @@
           "text": "Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du vôtre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclues, vous prenez un pot-de-vin dans la banque adverse de 1 PO DÉFINITIF augmentant votre plafond de +1 PO. (le joueur adverse, lui, retrouve son PO au tour suivant mais reste à un plafond de 11 PO)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "allBoard",
+              "filter": {
+                "category": [
+                  "character",
+                  "equipment"
+                ],
+                "maxCost": 3
+              }
+            },
+            {
+              "op": "stealCoins",
+              "amount": 1
+            },
+            {
+              "op": "raiseCap",
+              "amount": 1
+            },
+            {
+              "op": "showCards",
+              "look": 5
             }
           ]
         }
@@ -394,8 +413,9 @@
           "text": "Miroir, renvoie les dégâts que votre prochaine carte doit subir.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "guard",
+              "once": true,
+              "reflectAbove": 0
             }
           ]
         },
@@ -422,12 +442,18 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous allez chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "ce-pierres-du-5eme-element"
+              ]
+            },
+            {
+              "op": "draw",
+              "count": 1
             }
           ]
         }
@@ -484,11 +510,10 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "none"
             }
           ]
         },
@@ -845,8 +870,8 @@
           "text": "Vous inversez les EFFETS des FAMILLES des cartes adverses.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "familyAuras",
+              "mode": "invert"
             }
           ]
         },

@@ -184,6 +184,22 @@ describe('6.1 / 6.6 duel room over WebSocket', () => {
   }, 20000);
 
   const url = () => `ws://localhost:${port}`;
+
+  it('9.3: the creator picks the films; a choice too small falls back to all of them', async () => {
+    for (const [films, kept] of [[['matrix', 'nope', 'divers'], ['divers', 'matrix']], [['matrix'], undefined]] as const) {
+      const a = await new Client(url()).create('duel', { mode: 'randomSplit', nickname: 'A', films });
+      const lobby = new Promise<LobbyMessage>((res) => a.onMessage('lobby', res));
+      const view = new Promise<ViewMessage>((res) => a.onMessage('view', res));
+      expect((await lobby).films).toEqual(kept);
+      const b = await new Client(url()).joinById(a.roomId, { nickname: 'B' });
+      b.onMessage('lobby', () => {});
+      b.onMessage('view', () => {});
+      const { state } = (await view).view;
+      const films1 = new Set(state.players[0].hand.map((x) => catalog.get(state.instances[x]!.cardId)!.set));
+      if (kept) for (const f of films1) expect(kept).toContain(f);
+      await Promise.all([a.leave(true), b.leave(true)]);
+    }
+  }, 20000);
   const pair = async () => {
     const roomA = await new Client(url()).create('duel', { mode: 'shared', nickname: 'Hôte' });
     roomA.onMessage('lobby', () => {});

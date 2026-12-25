@@ -956,6 +956,34 @@ Face-down cards and traps. Tests: `traps.test.ts`; hiding: `hidden.ts`.
 - `{ "op": "invertDamage" }`: until the end of the turn, what the opponent deals to you adds PV.
 - `link` with `reverse`: the source dies with its targets. Filter `printedHp`: at least that many printed PV.
 
+### Story 15.12
+
+The last mechanics. Tests: `last-mechanics.test.ts`.
+
+Passive ops
+- `muteTerrains`: the terrains of the other side do nothing. `familyAuras` (`mode?: "invert"`): the auras the other side
+  gives by film or family (`filter.set` / `filter.role`) are off, or count backwards.
+- `cannotTarget` (`filter`): this card cannot attack those cards. `stealBoost`: the first time an opponent heals, revives
+  or boosts a character, this card takes it instead (once).
+- `aura.per` `{ who?, filter? }`: `atk` / `hp` times the number of matching characters, counted at all times.
+- `convertDamage` with `to: "self"`: damage becomes max HP. `onAttack` with `playerEvery: n`: every n-th attack hits the player.
+- `stays`: a spell that keeps a spell slot. `splash.who: "adjacent"`; `splash`, `costMod` accept `if`.
+
+Executable ops
+- `playFree` with `maxCost`: also `count` (how many cards) and `keepHand` (never below that many cards in hand). A card is
+  free **once** per turn: one that returns to the hand would otherwise loop for ever.
+- `showCards` (`look`), `lookAtHand.show`, `fillBoard`, `fillHand` (`max`), `balance`, `reshuffleTable`, `gather` (`filter`),
+  `replayRandom` (`count`), `explode` (T), `tribute` (T, `recipes`: `[rarity, number, rarity or tag received]`),
+  `protectCoins`, `pot` (`open?`), `copyPrinted` (the source takes the stats of the card just picked).
+- `take.to: "graveyard"` (mine), `revive.home` (each player gets theirs), `pickCards.from: "graveyard" | "enemy"`,
+  `discardCards.board`, `modify.floorAtk`, `status.by` (another card holds the status), `dice.keep`.
+- Statuses `sealed` (no healing, no bonus, no return to hand) and `vulnerable` (damage doubled).
+- `healRule.mode: "swap"`: healing hurts and effect damage heals. Attacks are not changed.
+
+Amounts: `{ pct, stat, of: "previous" }` (sum), `{ sumAtk: "all" }`, `{ pot: 1 }`.
+Conditions: `quiet` (turns since its last attack), `rolled: [min, max]` (kept die), `terrains: { ids, min }`.
+Filters: `printedHpMax`, `hasEffects`.
+
 ## 6. Ops — passive and reaction only
 
 Valid **only at the top level of a `kind: "passive"` ability** (the last three: `kind: "reaction"`).
@@ -1359,26 +1387,11 @@ Unless said otherwise the kind follows the text: "À l'arrivée" → `onPlay`; a
 
 ## 9. Not expressible today
 
-Mark these abilities `{ "op": "unsupported", "note": … }`. "Close" names what exists, when it is an
-acceptable reading only if Root agrees (it changes the rule).
+No card of the current sets is left `unsupported` (story 15.12). What the language still cannot say:
 
-| Mechanic | Status | Close |
-|---|---|---|
-| Attack restrictions by target ("cannot attack X") | Missing | `cannotAttack` (any target) |
-| Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
-| Searching the deck for a card **type**; milling | Missing (a **named** card: `fetch`) | `lookAndPick`, `reorder`, `fetch`, `playTop` |
-| Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |
-| Reviving a spell so that it resolves again; reviving onto the opponent's table | Missing (characters: `revive`) | `revive` `to: "hand"` |
-| Effects lasting "until X dies / leaves" on other cards | Only as an `aura` (or `damageTaken`, `coinCap`) carried by X itself | Fixed `turns`, or permanent |
-| "Until the start of your next turn" (opponent's turn only) | Missing | `turns: 2` on your card (also covers your next turn) |
-| Conditions on one-shot effects: "si X est en jeu", "si vous avez moins de PV", "si la cible est blessée", "si votre main est vide" | Missing: no `if` on executable ops | `aura.if` (`allyOnBoard`, `enemyOnBoard`, `selfHpBelow`), `haste.ifAlly`, `summonFrom` … `else`, `dice` |
-| Variable amounts: "par carte en jeu", "autant que son ATQ", "la moitié de ses PV", dice result as a number, ×2 of a stat | Missing: every amount is a constant | `absorb` (percent), `copyStats`, `cycleAtkDouble`, `enemiesHitAdjacent`, `summonFrom.double` |
-| Setting or swapping stats (ATQ = 0, échange ATQ/PV, PV = 10) | Missing | `modify` with constants; `copyStats` (to the source's stats) |
-| Target by status, "la plus faible", random ally, lowest ATK | Missing (stat, cost, rarity, category, wounded: filters of §3.2) | `highestAtkEnemy`, `randomEnemy` |
-| Restricting a target to terrains or to equipment only | Missing (no `category` in effect filters) | `chosenCard` (any card on the table), `destroyWhere` by ids |
-| Triggers: a card is healed, discarded, returned to hand; start / end of the **opponent's** turn; a player loses HP | Missing | `onDraw`, `onDamaged`, `onAllyDeath`… |
-| "Every N turns" automatic effects other than ATK doubling, insensibility, lethal strikes | Missing | `cooldown` on a player-used ability; `startOfTurn` every turn |
-| Always-lethal attacks; ignoring shields; unpreventable or unreducible damage | Missing | `cycleLethal`; `destroy` (never prevented) |
-| Per-card damage reduction or vulnerability, flat reduction ("−20 dégâts reçus") | Missing: `damageTaken` is a multiplier by side and set | `shield`, `insensible` |
-| Changing hand size or slots, moving a card to another slot | Missing | — |
-| A `chooseOne` nested in a die branch or in another effect | Missing (top level only; more than two options need `labels`) | — |
+| Mechanic | Close |
+|---|---|
+| Triggers: a card is healed, discarded or returned to hand; a player loses HP | `onDamaged`, `onAllyDeath`, `stealBoost` |
+| Cards played outside your own turn | traps (story 15.11), `beforeEnemyAttack` |
+| Moving a card to another slot | — |
+| A `chooseOne` nested in a die branch or in another effect | top level only |

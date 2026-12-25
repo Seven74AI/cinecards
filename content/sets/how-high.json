@@ -195,8 +195,8 @@
           "text": "Vous remplissez votre main (11 cartes max) moitié de votre deck, moitié du deck adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fillHand",
+              "max": 11
             }
           ]
         }

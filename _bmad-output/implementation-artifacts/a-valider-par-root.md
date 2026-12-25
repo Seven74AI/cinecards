@@ -446,3 +446,21 @@ Détail carte par carte : `content/import/rapport-import.md` (produit par `pnpm 
 - [ ] Story 15.11 — **Bastien's Revenge** : part à la première attaque adverse ; jusqu'à la fin de ce tour, tous les dégâts de l'adversaire contre toi ajoutent des PV. `[ASSUMPTION]`
 - [ ] Story 15.11 — **Nakatomi Plaza** reste sur la table et agit à chaque personnage posé, sans limite de durée. **Illiana** : contrôle 2 tours. **Troll** : 150 PV imprimés ou plus ; il frappe sa cible à chaque tour et meurt avec elle. **Pinocchio** : seulement ta prochaine carte personnage. **Côtelette pourrie** : « à n'importe quel moment » n'est pas joué hors de ton tour. `[ASSUMPTION]`
 - [ ] Story 15.11 — **Apparence à choisir** : le dos de carte sur la table reprend celui de la main adverse, en attendant une maquette.
+
+### Story 15.12 — dernières capacités (2026-12-25)
+
+84 cartes de plus jouables : les 420 le sont. Lectures à confirmer ou corriger ; les plus douteuses sont aussi sur la page de retours.
+
+- [ ] Story 15.12 — **Le keuf de Spoof-Movie** : « type noires » = les cartes adverses à l'icône étoile noire, comme lui (« même type » veut déjà dire même icône) ; −50/−50 et effets perdus à son arrivée. Question déjà posée sur la page. `[ASSUMPTION]`
+- [ ] Story 15.12 — **« Autant de cartes que vous voulez »** (John au Nakatomi, Le méchant, Squalala 3 cartes) : les cartes posées ce tour sont gratuites, chacune une seule fois. Sans ce dernier point, Schneider revenait en main et se rejouait sans fin. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Cartes citées absentes** : Kolia et Augustus Gibbons sont jouables mais leur phrase sur Xander Cage ne fait rien ; C'est Payne ne fait que −30/−30 aux flics (Max-Payne absent) ; Le Maradja ignore Willy et ne double que La brute, seule carte du Culte qui soit un personnage. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Peter transformé (« tricher »)** : à son arrivée, jusqu'à 4 cartes de la main adverse, puis ta main se remplit depuis le deck adverse. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Les visiteurs** : « revenir sur leur décision » = ils survivent une fois à la mort. **Sandro** : sous 30 PV mais encore vivant, il retrouve tous ses PV, une fois ; il ne quitte pas la table. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Barris** : la carte choisie est frappée par une autre de son camp tout de suite, pas au prochain tour. **Neil** repart dans la pioche après 3 tours. **Casper** reste 10 tours puis meurt. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Le culte des Thugs** : à la pose puis au début de tes 4 tours suivants, un sacrifice au choix ; la carte reçue vient de ta pioche ou de ton cimetière, au hasard. **Caleb** : n'enferme des cartes que si le Coffret Jumanji est sur ta table. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Hans Gruber** : 3 tours de suite tu vois toute la main adverse, pas seulement la carte piochée. **Barrage de keufs** : la main adverse et les 5 prochaines cartes des deux decks sont montrées ensemble ; « exclues » = au cimetière. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Johny le mafieu** agit une fois, sur le premier soin, bonus ou retour du cimetière adverse. **Shakespear** : +10 à +60 ATQ à chaque dégât subi. **Charly** : −20 PV à chaque carte adverse posée ou qui attaque. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Guns&Liquor** : dé 1-3, la carte adverse la plus forte rate son tour. **Roy O'Bannon** : le texte dit « 1-6 » pour les dégâts à soi-même, lu « 4-6 ». **Le keuf de The Mask** : esquive une attaque sur deux, sans dé. `[ASSUMPTION]`
+- [ ] Story 15.12 — **Des deux côtés ou pas** : les bonus et malus par mot (flics, Nellwins, femmes, fantômes) touchent les deux tables ; exceptions, seulement la table adverse : Mimissiku (femmes), Les barjos punk (flics), Le Maradja (héros). `[ASSUMPTION]`
+- [ ] Story 15.12 — **Sac de cambriolage** : les pièces dépensées par les deux joueurs pendant 10 tours ; les 60 pièces du Ballon et la cagnotte dépassent le plafond pour ce tour seulement. `[ASSUMPTION]`
+- [ ] Story 9.3 — **Choix des films** : il faut au moins 40 cartes jouables dans les films choisis ; sans effet avec les decks construits. `[ASSUMPTION]`

@@ -4,6 +4,11 @@
     "commune"
   ],
   "cards": {
+    "hh-le-parrain": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "cannotTarget", "filter": {"tag": "feminin"}}, {"op": "attackBonusVs", "filter": {"tag": "flic"}, "multiplier": 2}]}
+      ]
+    },
     "hh-l-agent-strauss": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true}, {"op": "scale", "target": "bearer", "filter": {"role": "casse-couilles"}, "atkPct": 200, "hpPct": 200}]},

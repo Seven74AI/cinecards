@@ -34,6 +34,8 @@ export interface LobbyMessage {
   seats: [string | null, string | null];
   you: PlayerId;
   mode: DeckMode;
+  /** Story 9.3: the films of the deck; absent = all of them. */
+  films?: string[];
   /** Story 10.3, constructed rooms only: you still have to choose your deck (`chooseDeck`) before the duel starts. */
   needDeck?: boolean;
   /** Story 10.3, constructed rooms only: which seats have a checked deck. */
@@ -105,6 +107,8 @@ export interface RoomOptions {
   nickname?: string;
   /** Account session token (story 8.1); the server then uses the account's nickname. Absent = guest. */
   session?: string;
+  /** Story 9.3: the films (set ids) whose cards make the deck, chosen by the creator. Absent = all of them; ignored in a constructed room. */
+  films?: string[];
   /** Story 10.3: one of the account's saved decks, for a `constructed` room (the server loads and checks it). */
   deckId?: number;
   /**

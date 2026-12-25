@@ -309,12 +309,46 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lancer de dés : 1-2 : -30 PV adverse / 3-4 : -70 PV / 5-6 : -120 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 2,
+                  "effects": [
+                    {
+                      "op": "damage",
+                      "target": "chosenEnemy",
+                      "amount": 30
+                    }
+                  ]
+                },
+                {
+                  "min": 3,
+                  "max": 4,
+                  "effects": [
+                    {
+                      "op": "damage",
+                      "target": "chosenEnemy",
+                      "amount": 70
+                    }
+                  ]
+                },
+                {
+                  "min": 5,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "damage",
+                      "target": "chosenEnemy",
+                      "amount": 120
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -628,8 +662,74 @@
           "text": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DÉTRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "chosen",
+              "atkPct": 100,
+              "hpPct": 100
+            },
+            {
+              "op": "schedule",
+              "target": "previous",
+              "in": 1,
+              "effects": [
+                {
+                  "op": "explode",
+                  "target": "previous"
+                }
+              ]
+            },
+            {
+              "op": "if",
+              "cond": {
+                "onBoard": [
+                  "el-max-dacosta"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "all",
+                  "atkPct": 200,
+                  "hpPct": 200,
+                  "filter": {
+                    "ids": [
+                      "el-max-dacosta"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "op": "if",
+              "cond": {
+                "inGraveyard": [
+                  "el-max-dacosta"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "summonFrom",
+                  "ids": [
+                    "el-max-dacosta"
+                  ],
+                  "zones": [
+                    "graveyard",
+                    "anyGraveyard"
+                  ]
+                },
+                {
+                  "op": "schedule",
+                  "in": 2,
+                  "effects": [
+                    {
+                      "op": "destroyWhere",
+                      "ids": [
+                        "el-max-dacosta"
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -836,12 +936,23 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDamaged",
           "text": "Vous détalez du terrain lorsqu'il vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "limit",
+              "times": 1
+            },
+            {
+              "op": "when",
+              "cond": {
+                "selfHpBelow": 30
+              }
+            },
+            {
+              "op": "heal",
+              "target": "self",
+              "amount": 9999
             }
           ]
         },
@@ -974,8 +1085,34 @@
           "text": "« Terrain - Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV / +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "set": "elysium"
+              },
+              "atk": 30,
+              "hp": 50
+            },
+            {
+              "op": "costMod",
+              "who": "allies",
+              "multiplier": 0,
+              "filter": {
+                "ids": [
+                  "el-robot-d-armadin-doc",
+                  "el-robot-d-armadin-dore",
+                  "el-robot-d-armadin-noir",
+                  "el-robot-d-armadin-rouge"
+                ]
+              },
+              "if": {
+                "terrains": {
+                  "ids": [
+                    "el-terrain-elysium"
+                  ],
+                  "min": 2
+                }
+              }
             }
           ]
         }

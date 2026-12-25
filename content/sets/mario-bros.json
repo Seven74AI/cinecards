@@ -431,8 +431,8 @@
           "text": "Au hasard vous ramenez 3 cartes de votre cimetière sur le terrain, s'il s'agit d'un sort, il s'activera directement.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "replayRandom",
+              "count": 3
             }
           ]
         }

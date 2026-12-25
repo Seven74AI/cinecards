@@ -1,6 +1,51 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-squalala": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "playFree", "maxCost": 99, "count": 3}]}
+      ]
+    },
+    "dv-les-barjos-punk": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "damageTaken", "who": "enemies", "filter": {"tag": "flic"}, "multiplier": 2}]}
+      ]
+    },
+    "dv-le-mechant": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "playFree", "maxCost": 99, "keepHand": 1}]}
+      ]
+    },
+    "dv-le-keuf-de-the-mask": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "dice", "keep": true, "branches": [{"min": 1, "max": 2, "effects": [{"op": "status", "target": "self", "status": "dodge", "oneIn": 2}]}]}], "also": [{"kind": "passive", "effects": [{"op": "guard", "if": {"rolled": [3, 4]}}, {"op": "splash", "who": "adjacent", "pct": 50, "if": {"rolled": [5, 6]}}]}]}
+      ]
+    },
+    "dv-le-b-a-l-l-o-n": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "chooseOne", "labels": ["Remplir ta table", "Remplir ta main et +60 pièces"], "options": [[{"op": "fillBoard"}], [{"op": "draw", "fill": true}, {"op": "coinBonus", "amount": 60}]]}]}
+      ]
+    },
+    "dv-l-oeil-de-sauron": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "muteTerrains"}, {"op": "familyAuras", "mode": "none"}, {"op": "aura", "who": "enemies", "atk": -30, "hp": -60}], "also": [{"kind": "startOfTurn", "effects": [{"op": "lookAtHand", "pick": 0, "show": 1}]}]}
+      ]
+    },
+    "dv-je-veux-de-l-ordre": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "balance"}]}
+      ]
+    },
+    "dv-etienne-le-bolideur": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "healRule", "mode": "swap", "turns": 3}]}
+      ]
+    },
+    "dv-c-est-payne": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "modify", "target": "all", "atk": -30, "hp": -30, "filter": {"tag": "flic"}}]}
+      ]
+    },
     "dv-steve-urkl": {
       "abilities": [
         {"kind": "passive", "effects": [{"op": "faceDown"}], "also": [{"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap"}, {"op": "counterPlay", "to": "graveyard"}]}]}
@@ -92,7 +137,12 @@
         ] }] }
       ]
     },
-    "dv-barris": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-barris": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "hp": 40, "per": {"who": "otherAllies", "filter": {"wounded": true}}}], "also": [{"kind": "onPlay", "effects": [{"op": "fight", "target": "chosenEnemy", "count": 2}]}]},
+        {"kind": "flavor"}
+      ]
+    },
     "dv-bilal-sparky": {
       "aliases": ["Bilal"],
       "checked": true,
@@ -118,7 +168,10 @@
       ]
     },
     "dv-eclope-de-cul-de-jatte": {
-      "abilities": [{ "kind": "active", "effects": [{ "op": "dice", "branches": [{ "min": 4, "max": 6, "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 49 } }] }] }] }, null]
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "dice", "branches": [{"min": 4, "max": 6, "effects": [{"op": "destroy", "target": "chosen", "filter": {"maxHp": 49}}]}]}]},
+        {"kind": "active", "effects": [{"op": "playFree"}]}
+      ]
     },
     "dv-eddy-malou": {
       "aliases": ["Eddy", "Eddy-Malou"],
@@ -134,7 +187,10 @@
       "abilities": [{ "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }, { "op": "onKill", "effects": [{ "op": "extraAttack", "target": "self", "count": 2, "turns": 1 }] }] }]
     },
     "dv-gohou": {
-      "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1, "who": "opponentPile" }] }]
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "atk": 10, "per": {"who": "all", "filter": {"tag": "feminin"}}}]},
+        {"kind": "onPlay", "effects": [{"op": "draw", "count": 1, "who": "opponentPile"}]}
+      ]
     },
     "dv-la-chute-du-faucon-noir": {
       "abilities": [
@@ -151,9 +207,9 @@
     "dv-mimissiku": {
       "aliases": ["Mimi"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Piocher 1 carte", "Prendre 5 pièces à l'adversaire"], "options": [[{ "op": "draw", "count": 1 }], [{ "op": "stealCoins", "amount": 5 }]] }] },
-        { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "status", "target": "chosenEnemy", "status": "poison", "amount": 30 }] }
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "allEnemies", "atkPct": -50, "hpPct": -50, "filter": {"tag": "feminin"}}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Piocher 1 carte", "Prendre 5 pièces à l'adversaire"], "options": [[{"op": "draw", "count": 1}], [{"op": "stealCoins", "amount": 5}]]}]},
+        {"kind": "attack", "effects": [{"op": "oncePerGame"}, {"op": "status", "target": "chosenEnemy", "status": "poison", "amount": 30}]}
       ]
     },
     "dv-milliardaire-russe": {

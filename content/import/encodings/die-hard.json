@@ -4,6 +4,11 @@
     "Y a énormément de gens ici on a pas l'intention de fuir"
   ],
   "cards": {
+    "dh-fort-knox": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "stays"}, {"op": "coinCap", "amount": 10}], "also": [{"kind": "startOfTurn", "effects": [{"op": "coinBonus", "amount": 1, "keep": true}]}, {"kind": "startOfTurn", "effects": [{"op": "when", "cond": {"minCoins": 20}}, {"op": "destroy", "target": "self"}]}]}
+      ]
+    },
     "dh-soldats-bilingues": {
       "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
@@ -49,34 +54,19 @@
       ]
     },
     "dh-hans-gruber": {
-      "aliases": [
-        "Hans"
-      ],
-      "checked": true
+      "aliases": ["Hans"],
+      "checked": true,
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "mark", "target": "chosen", "count": 2}, {"op": "setStats", "target": "self", "atk": {"pct": 100, "stat": "atk", "of": "previous"}}]},
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 1, "times": 3, "effects": [{"op": "lookAtHand", "pick": 0}]}]}
+      ]
     },
     "dh-lieutenant-mc-clane": {
-      "aliases": [
-        "Lieutenant-Mc-Clane",
-        "Lieutenant-McClane",
-        "Lieutnant-McClane",
-        "John-McClane",
-        "John-McClaine",
-        "McClane"
-      ],
+      "aliases": ["Lieutenant-Mc-Clane", "Lieutenant-McClane", "Lieutnant-McClane", "John-McClane", "John-McClaine", "McClane"],
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenCard", "filter": { "notRarity": "legendary" } }] },
-        null,
-        {
-          "kind": "onPlay",
-          "effects": [
-            {
-              "op": "modify",
-              "target": "allAllies",
-              "atk": 50,
-              "hp": 70
-            }
-          ]
-        }
+        {"kind": "onPlay", "effects": [{"op": "destroy", "target": "chosenCard", "filter": {"notRarity": "legendary"}}]},
+        {"kind": "onAttack", "effects": [{"op": "modify", "target": "defender", "atk": -50}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "allAllies", "atk": 50, "hp": 70}]}
       ]
     },
     "dh-simon-peter-gruber": {
@@ -255,8 +245,8 @@
     },
     "dh-john-au-nakatomi": {
       "abilities": [
-        null,
-        { "kind": "active", "effects": [{ "op": "scale", "target": "allEnemies", "atkPct": -50 }] }
+        {"kind": "active", "effects": [{"op": "playFree", "maxCost": 99}]},
+        {"kind": "active", "effects": [{"op": "scale", "target": "allEnemies", "atkPct": -50}]}
       ]
     },
     "dh-karl": {

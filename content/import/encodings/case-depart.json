@@ -1,6 +1,11 @@
 {
   "notACard": ["rare"],
   "cards": {
+    "cd-le-tresors-des-grosdesirs": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "scale", "target": "all", "atkPct": 100, "hpPct": 100, "filter": {"tag": "feminin"}}, {"op": "raiseCap", "amount": 2, "who": "both"}, {"op": "setCoins", "amount": 6}]}
+      ]
+    },
     "cd-gaspard": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "copyStats", "target": "allAllies", "model": {"target": "strongestEnemy", "rank": 2}}]},

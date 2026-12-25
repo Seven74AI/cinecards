@@ -15,7 +15,7 @@ export interface Modifier {
 }
 
 export interface Status {
-  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste' | 'dodge' | 'asleep' | 'untouchable' | 'hitsAtk';
+  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste' | 'dodge' | 'sealed' | 'vulnerable' | 'asleep' | 'untouchable' | 'hitsAtk';
   amount?: number; // shield points / poison damage
   /** `dodge` (story 15.7): attacks still avoided, or one attack avoided in N. */
   times?: number;
@@ -51,6 +51,9 @@ export interface CardInstance {
   control?: { home: PlayerId; until?: number };
   /** Story 15.11: laid face down; it does nothing but wait for its trap, and shows itself when it acts or is hurt. */
   faceDown?: true;
+  /** Story 15.12: its player's turn when it last attacked; the last die it keeps (`dice.keep`). */
+  lastAttackTurn?: number;
+  rolled?: number;
   /** Story 15.10: the character that wears this equipment; cards that die with this one. */
   wornBy?: string;
   linked?: string[];
@@ -83,7 +86,7 @@ export interface PlayerState {
   bonusCoins: number; // coins granted for this turn only (may exceed the cap)
   freePlay: boolean; // next card costs nothing
   /** Story 15.5 (all optional: absent in older states). Cards of `maxCost` or less are free during turn `turn`. */
-  freeUnder?: { maxCost: number; turn: number };
+  freeUnder?: { maxCost: number; turn: number; left?: number; keep?: number; used?: string[] };
   /** Coins taken off the cost of the next card played. */
   discountNext?: number;
   /** Timed cost changes for the cards this player plays, while turnNumber <= until. */
@@ -101,6 +104,8 @@ export interface PlayerState {
   boardLimit?: { max: number; until: number };
   noActionUntil?: number;
   extraTurns?: number;
+  /** Story 15.12: nothing takes its coins any more. */
+  coinsSafe?: true;
   /** Story 15.11: its next character is laid face down. */
   nextFaceDown?: true;
   /** Story 15.10: its next transformed card may be played without its first form. */
@@ -218,7 +223,9 @@ export interface GameState {
   /** Delayed, repeated and watching effects (story 15.6). Absent when there is none. */
   ongoing?: OngoingEffect[];
   /** Story 15.8: cards are not healed any more, or healing hurts them, while `owner`'s turnNumber < until (`side`: that player's cards only). */
-  healRules?: { mode: 'none' | 'invert'; side?: PlayerId; owner: PlayerId; until: number }[];
+  healRules?: { mode: 'none' | 'invert' | 'swap'; side?: PlayerId; owner: PlayerId; until: number }[];
+  /** Story 15.12: the coins spent on cards go in here, until the die gives them away. */
+  pot?: number;
   /** Story 15.11: during this turn (`turnKey`), what `side` deals adds PV instead of taking them. */
   invertDamage?: { side: PlayerId; turn: string };
   /** The active player ended the turn; it passes once the end-of-turn triggers are resolved. */

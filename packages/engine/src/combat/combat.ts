@@ -2,7 +2,7 @@ import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { randomInt } from '../rng.ts';
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
-import { actionsLocked, attackable, board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, untouchable, type G } from '../ctx.ts';
+import { cardMatches, actionsLocked, attackable, board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, untouchable, type G } from '../ctx.ts';
 import { checkWinner, damage, damagePlayer, heal, healPlayer, inverted, processDeaths } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import type { EffectCtx } from '../effects/targets.ts';
@@ -67,6 +67,7 @@ export function validateTarget(g: G, attacker: string, player: PlayerId, target:
   const tloc = onBoard(g, target.iid);
   if (!tloc || tloc.kind !== 'characters' || tloc.player !== foe) return { code: 'INVALID_TARGET' };
   if (untouchable(g, target.iid, 'attack')) return { code: 'UNTOUCHABLE', params: { name: cardOf(g, target.iid).name } };
+  if (passives(g, attacker, 'cannotTarget').some((e) => cardMatches(cardOf(g, target.iid), e.filter))) return { code: 'UNTOUCHABLE', params: { name: cardOf(g, target.iid).name } };
   if (taunted && !taunting.some((b) => b.iid === target.iid)) return taunted;
   return null;
 }
@@ -106,6 +107,7 @@ function guardOf(g: G, iid: string): { iid: string; reflectAbove?: number } {
 export function strike(g: G, player: PlayerId, attacker: string, target: Target): void {
   const a = inst(g, attacker);
   a.attackCount = (a.attackCount ?? 0) + 1;
+  a.lastAttackTurn = g.s.players[player].turnNumber;
   reveal(g, attacker);
   g.ev.push({ type: 'attackDeclared', player, attacker, target });
   springTraps(g, player, attacker);
@@ -132,6 +134,8 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     }
   }
 
+  // "1 attaque sur 2 cible les PV du joueur" (story 15.12): the 2nd, the 4th…
+  if (passives(g, attacker, 'onAttack').some((e) => e.playerEvery && (a.attackCount ?? 1) % e.playerEvery === 0)) finalTarget = { kind: 'player', player: other(player) };
   // "vos attaques ratent 1 fois sur 2" (story 15.7): the 2nd, the 4th…
   const miss = passives(g, attacker, 'miss').find((e) => (a.attackCount ?? 1) % (e.oneIn ?? 2) === 0);
   if (miss) {
@@ -215,12 +219,13 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
   if (retaliation > 0 && onBoard(g, attacker)) damage(g, attacker, retaliation, { source: defender, fromAttack: true, sourcePlayer: dloc.player, retaliation: true });
   // a share of the hit on the other cards of that side, or on the nearest one (story 15.7)
   for (const e of passives(g, attacker, 'splash')) {
+    if (!isLive(g, e, attacker)) continue;
     if (e.who === 'player') {
       damagePlayer(g, dloc.player, (atk * (e.pct ?? 100)) / 100);
       continue;
     }
     const others = characters(g, dloc.player).filter((b) => b.iid !== defender && b.iid !== attacker).sort((x, y) => Math.abs(x.slot - dloc.slot) - Math.abs(y.slot - dloc.slot));
-    for (const b of e.who === 'others' ? others : others.slice(0, 1)) damage(g, b.iid, (atk * (e.pct ?? 100)) / 100, { source: attacker, fromAttack: false, sourcePlayer: player });
+    for (const b of e.who === 'others' ? others : e.who === 'adjacent' ? others.filter((x) => Math.abs(x.slot - dloc.slot) === 1) : others.slice(0, 1)) damage(g, b.iid, (atk * (e.pct ?? 100)) / 100, { source: attacker, fromAttack: false, sourcePlayer: player });
   }
 
   const haste = hasHaste(g, attacker);

@@ -3,6 +3,11 @@
     "charge"
   ],
   "cards": {
+    "mb-les-miracles-de-l-unnivers": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "replayRandom", "count": 3}]}
+      ]
+    },
     "mb-un-p-tit-singe": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "setStats", "target": "chosen", "atk": 10, "hp": 10}, {"op": "loseEffects", "target": "previous"}, {"op": "scale", "target": "all", "filter": {"ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"]}, "atkPct": -50, "hpPct": -50}]}

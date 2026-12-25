@@ -39,7 +39,14 @@
         { "kind": "active", "effects": [{ "op": "modify", "target": "all", "filter": { "ids": ["sk-roy-o-bannon", "sk-shangai-kid"] }, "atk": 100, "hp": 100 }] }
       ]
     },
-    "sk-roy-o-bannon": { "aliases": ["Roy O'Banon", "Roy"] },
+    "sk-roy-o-bannon": {
+      "aliases": ["Roy O'Banon", "Roy"],
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "count": 1, "filter": {"category": "character", "printedHpMax": 100}}, {"op": "putPlay", "target": "previous"}], "also": [{"kind": "passive", "effects": [{"op": "haste"}]}]},
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "from": "graveyard", "count": 1, "filter": {"category": "character"}}, {"op": "copyPrinted", "target": "self"}]},
+        {"kind": "onPlay", "effects": [{"op": "dice", "branches": [{"min": 1, "max": 3, "effects": [{"op": "extraAttack", "target": "self", "count": 1}]}, {"min": 4, "max": 6, "effects": [{"op": "damagePlayer", "who": "me", "amount": {"pct": 100, "stat": "atk", "of": "self"}}]}]}]}
+      ]
+    },
     "sk-shangai-kid": {
       "aliases": ["Shangai Kid", "Shangaï Kid"],
       "abilities": [

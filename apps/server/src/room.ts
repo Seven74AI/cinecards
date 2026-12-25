@@ -1,5 +1,5 @@
 import { Room, ServerError, type Client } from '@colyseus/core';
-import { RULES, type Action, type Catalog, type DeckMode, type PlayerId } from '@cinecards/engine';
+import { filmCardIds, knownFilms, RULES, type Action, type Catalog, type DeckMode, type PlayerId } from '@cinecards/engine';
 import { DECK_REFUSED_CODE, EMOTE_COOLDOWN_MS, isEmoteId, type AwayMessage, type DeckRefusedMessage, type EmoteMessage, type LobbyMessage, type RoomOptions } from '@cinecards/protocol';
 import { Duel } from './duel.ts';
 import { uniqueCode } from './codes.ts';
@@ -58,6 +58,8 @@ export class DuelRoom extends Room {
   autoDispose = false;
   private expiry: ReturnType<typeof setTimeout> | null = null;
   private mode: DeckMode = 'shared';
+  /** Story 9.3: the films of the deck; null = all of them. */
+  private films: string[] | null = null;
   private seats: [Client | null, Client | null] = [null, null];
   private names: [string, string] = ['Joueur 1', 'Joueur 2'];
   /** Account id of each seat, null for a guest (story 8.1; used by the history, story 8.4). */
@@ -78,6 +80,8 @@ export class DuelRoom extends Room {
     openRooms.set(this.roomId, this);
     // story 10.3: older clients only send `shared` / `randomSplit`; `constructed` needs the server's saved decks
     this.mode = options?.mode === 'constructed' && roomConfig.decks ? 'constructed' : options?.mode === 'randomSplit' ? 'randomSplit' : 'shared';
+    // story 9.3: a choice that is empty, unknown or too small falls back to every film
+    if (this.mode !== 'constructed' && roomConfig.catalog && filmCardIds(roomConfig.catalog, options?.films)) this.films = knownFilms(roomConfig.catalog, options.films);
     this.onMessage('action', (client: Client, action: Action) => {
       const seat = this.seatOf(client);
       if (seat === null || !this.duel || !action || typeof action !== 'object') return;
@@ -284,7 +288,7 @@ export class DuelRoom extends Room {
 
   private sendLobby() {
     this.seats.forEach((c, you) => {
-      const msg: LobbyMessage = { code: this.roomId, seats: [this.seats[0] ? this.names[0] : null, this.seats[1] ? this.names[1] : null], you: you as PlayerId, mode: this.mode };
+      const msg: LobbyMessage = { code: this.roomId, seats: [this.seats[0] ? this.names[0] : null, this.seats[1] ? this.names[1] : null], you: you as PlayerId, mode: this.mode, ...(this.films ? { films: this.films } : {}) };
       if (this.mode === 'constructed') {
         // story 10.3: only whether a deck is chosen, never which cards
         msg.needDeck = this.deckIds[you] === null;
@@ -305,7 +309,7 @@ export class DuelRoom extends Room {
     const seed = Math.floor(Math.random() * 2 ** 31);
     this.duel = new Duel(
       roomConfig.catalog,
-      { seed, mode: this.mode, hides: this.hides, ...(decks ? { decks } : {}) },
+      { seed, mode: this.mode, hides: this.hides, ...(decks ? { decks } : {}), ...(this.films ? { cardIds: filmCardIds(roomConfig.catalog, this.films)! } : {}) },
       this.names,
       {
         view: (p, msg) => {

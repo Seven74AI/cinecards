@@ -423,12 +423,18 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous infligez -60 PV à 1 carte adverse de votre choix et -60 ATQ à 1 autre.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 60
+            },
+            {
+              "op": "modify",
+              "target": "chosenEnemy",
+              "atk": -60
             }
           ]
         },
@@ -484,8 +490,7 @@
           "text": "La prochaine fois que votre adversaire souhaite soigner/réanimer/augmenter une de ses cartes, vous l'en empêchez et prenez le contrôle de celle-ci.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealBoost"
             }
           ]
         }
@@ -696,8 +701,32 @@
           "text": "Cette carte gagne +20 ATQ pour chaque carte avec UN ou PLUSIEURS effets sur le terrain, de plus si « Johny le mafieu » est mort : « Snakes » et « Le livreur de Pizza » voient leurs stats DOUBLÉES.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atk": 20,
+              "per": {
+                "who": "all",
+                "filter": {
+                  "hasEffects": true
+                }
+              }
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "ma-snakes",
+                  "ma-le-livreur-de-pizza"
+                ]
+              },
+              "atkPct": 100,
+              "hpPct": 100,
+              "if": {
+                "inGraveyard": [
+                  "ma-johny-le-mafieu"
+                ]
+              }
             }
           ]
         }

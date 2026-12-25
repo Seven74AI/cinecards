@@ -2,8 +2,8 @@
   "cards": {
     "rp-le-depaneur-fou": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "all", "amount": 30}]},
+        {"kind": "attack", "effects": [{"op": "oncePerGame"}, {"op": "damageEnemies", "amount": {"pct": 100, "stat": "atk", "of": "self"}}]}
       ]
     },
     "rp-gardien-de-nuit": {
@@ -27,11 +27,8 @@
     },
     "rp-charly": {
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [
-          { "op": "aura", "who": "self", "hp": 220, "atk": 80, "if": { "allyOnBoard": "rp-rig" } },
-          { "op": "aura", "who": "allies", "filter": { "ids": ["rp-rig"] }, "hp": 200, "atk": 80 }
-        ] }
+        {"kind": "onEnemyAttack", "effects": [{"op": "damage", "target": "event", "amount": 20}], "also": [{"kind": "onEnemyPlayed", "effects": [{"op": "damage", "target": "event", "amount": 20}]}]},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "self", "hp": 220, "atk": 80, "if": {"allyOnBoard": "rp-rig"}}, {"op": "aura", "who": "allies", "filter": {"ids": ["rp-rig"]}, "hp": 200, "atk": 80}]}
       ]
     },
     "rp-rig": {

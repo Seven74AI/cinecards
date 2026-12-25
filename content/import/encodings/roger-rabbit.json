@@ -1,6 +1,13 @@
 {
   "notACard": ["Roger-Rabbit", "Roger Rabbit", "toon", "TOON", "transformées", "véhicule"],
   "cards": {
+    "rr-les-gosses-du-tram": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "playFree", "maxCost": 3, "count": 1}]},
+        {"kind": "active", "effects": [{"op": "revive", "count": 10, "from": "anyGraveyard", "order": "last", "to": "hand", "filter": {"tag": "vehicule"}}]},
+        {"kind": "active", "effects": [{"op": "damagePlayer", "amount": 70}, {"op": "healPlayer", "amount": 70}]}
+      ]
+    },
     "rr-la-machine-infernale-du-juge": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "destroy", "target": "all", "filter": {"role": "toon"}}, {"op": "discardHand", "who": "both", "filter": {"role": "toon"}}, {"op": "modify", "target": "chosenAlly", "atk": 50, "hp": 100, "filter": {"notIds": ["rr-la-machine-infernale-du-juge"]}}], "also": [{"kind": "passive", "effects": [{"op": "attackBonusVs", "who": "allies", "filter": {"tag": "transforme"}, "multiplier": 2}]}, {"kind": "onDeath", "effects": [{"op": "damageEnemies", "amount": 170}]}]}
@@ -28,7 +35,13 @@
         {"kind": "onPlay", "effects": [{"op": "modify", "target": "chosenAlly", "atk": 50, "hp": 200, "filter": {"notIds": ["rr-benny"]}}, {"op": "link", "target": "previous"}]}
       ]
     },
-    "rr-sort-baby-erman": { "aliases": ["Baby-Erman"], "abilities": [null, { "kind": "active", "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 70 } }] }] },
+    "rr-sort-baby-erman": {
+      "aliases": ["Baby-Erman"],
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "pickCards", "count": 1, "filter": {"category": "character", "printedHpMax": 70}}, {"op": "putPlay", "target": "previous"}]},
+        {"kind": "active", "effects": [{"op": "destroy", "target": "chosen", "filter": {"maxHp": 70}}]}
+      ]
+    },
     "rr-droopy": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 2 }] }

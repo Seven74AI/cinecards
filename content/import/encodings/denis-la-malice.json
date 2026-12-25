@@ -4,8 +4,8 @@
       "aliases": ["Denis"],
       "role": "héros/casse-couilles",
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allEnemies", "status": "stunned", "turns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Détergent : −20 ATQ par tour (minimum 40)", "Aspirine : −50 % des stats, 2 tours", "Haricots : −60 PV puis −20 PV, 2 tours", "Aspi peinture : les soins blessent, 2 tours"], "options": [[{"op": "schedule", "target": "chosenEnemy", "in": 1, "times": 99, "effects": [{"op": "modify", "target": "previous", "atk": -20, "floorAtk": 40}]}], [{"op": "scale", "target": "chosenEnemy", "atkPct": -50, "hpPct": -50, "turns": 2}], [{"op": "damage", "target": "chosenEnemy", "amount": 60}, {"op": "status", "target": "previous", "status": "poison", "amount": 20, "turns": 2}], [{"op": "healRule", "mode": "invert", "who": "enemies", "turns": 2}]]}]}
       ]
     },
     "dm-le-cambrioleur": {

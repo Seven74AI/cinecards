@@ -1,6 +1,6 @@
 import type { Ability, Card } from '@cinecards/cards';
 import type { OngoingEffect, PlayerId, QueuedAbility, Target, TriggerKind } from '../types.ts';
-import { board, cardMatches, cardOf, cycleActive, holds, inst, isSilenced, onBoard, rulesOf, turnKey, type Eff, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, cycleActive, holds, inst, isSilenced, onBoard, rulesOf, muted, turnKey, type Eff, type G } from '../ctx.ts';
 import { checkWinner, processDeaths, toGraveyard } from './core.ts';
 import { activeAbilities, runEffects } from './run.ts';
 import { resolveTargets, targetRequests, type EffectCtx } from './targets.ts';
@@ -120,6 +120,7 @@ function subscribed(g: G, iid: string, kind: TriggerKind, event?: string): Rule[
       // a trap works while face down, or as its marker says; anything else once the card is face up (story 15.11)
       const t = r.effects.find((e) => e.op === 'trap');
       const down = !!inst(g, iid).faceDown;
+      if (muted(g, iid)) continue;
       if (t ? t.when !== 'any' && down === (t.when === 'open') : down) continue;
       if (event && r.filter && !cardMatches(cardOf(g, event), r.filter as Eff['filter'], cardOf(g, iid))) continue;
       out.push({ index, effects: r.effects, extra: r.extra });

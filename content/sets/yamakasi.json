@@ -27,8 +27,9 @@
           "text": "Avec ma grosse moustache, eh ! ... Tu l'as vu ma grosse moustache. Le p'tit Jamel a été enrôlé dans le four et doit se rendre à Aulnay-sous-Bois, le vieux paye le billet de RER oklm, renvoyez 1 de vos cartes dans votre main pour la rejouer instantanément et gratuitement, comme neuve.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "chosenAllyCard",
+              "costPct": 0
             }
           ]
         }

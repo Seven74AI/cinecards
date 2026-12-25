@@ -27,8 +27,16 @@
           "text": "Pendant les 3 prochains tours vous recevrez 1 PO pour chaque carte que vous piocherez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onDraw",
+              "turns": 4,
+              "effects": [
+                {
+                  "op": "coinBonus",
+                  "amount": 1,
+                  "keep": true
+                }
+              ]
             }
           ]
         }

@@ -1,5 +1,17 @@
 {
   "cards": {
+    "ho-chope-le": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "setStats", "target": "allEnemies", "filter": {"minHp": 90}, "hp": 80, "turns": 1}]},
+        {"kind": "active", "effects": [{"op": "setStats", "target": "allEnemies", "filter": {"minAtk": 90}, "atk": 80, "turns": 1}]}
+      ]
+    },
+    "ho-proviseur-adjoint-powell": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "enemiesHitAdjacent", "who": "all", "filter": {"maxAtk": 80}}]},
+        {"kind": "onPlay", "effects": [{"op": "revive", "to": "hand", "order": "chosen", "costPct": 50}]}
+      ]
+    },
     "ho-agent-de-vigilance-biglestein": {
       "aliases": ["Biglestein"],
       "abilities": [

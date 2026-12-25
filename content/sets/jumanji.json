@@ -28,12 +28,13 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Alan vient du « Jumanji », il est brave ; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "self",
+              "statsPct": -50
             }
           ]
         }
@@ -340,12 +341,24 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Van Pelt est un chasseur peu commun car il séjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu. Quand il meurt, sa dernière cible subit ses dégâts au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "target": "defender",
+              "in": 1,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "previous",
+                  "amount": {
+                    "pct": 100,
+                    "stat": "atk",
+                    "of": "self"
+                  }
+                }
+              ]
             }
           ]
         },

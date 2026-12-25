@@ -123,8 +123,8 @@
           "text": "Le ministre de la maison qui rend fou attaque de sa balançoire. Il peut esquiver 1 attaque sur 2.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dodge",
+              "oneIn": 2
             }
           ]
         }

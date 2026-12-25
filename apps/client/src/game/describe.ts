@@ -10,6 +10,7 @@ const STATUS_FR: Record<string, string> = {
   extraAttack: 'gagne une attaque',
   precision: 'vise juste',
   spellImmune: 'intouchable par les sorts',
+  dodge: 'esquive',
 };
 
 /** "de Tim", "d’Epok", "du maître des clés", "des Sentinelles", "de la …". */
@@ -54,6 +55,10 @@ export function triggerPhrase(trigger: TriggerKind | undefined, name: string): s
       return `${name}, quand une carte de son camp attaque`;
     case 'onEnemyAttack':
       return `${name}, quand une carte adverse attaque`;
+    case 'onDraw':
+      return `${name}, quand son camp pioche`;
+    case 'onBodyDeath':
+      return `${name} perd un des siens`;
     case 'attack':
       return `Attaque ${deName(name)}`;
     case 'reaction':

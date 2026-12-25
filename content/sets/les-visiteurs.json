@@ -188,8 +188,22 @@
           "text": "Jacquouille le gueux est surpris de voir la petite fillotte, il peut octroyer la moitié des PV / ATQ d'une carte à celle qu'il souhaite.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "mark",
+              "target": "chosen"
+            },
+            {
+              "op": "modify",
+              "target": "chosenAlly",
+              "atk": {
+                "pct": 50,
+                "stat": "atk",
+                "of": "marked"
+              },
+              "hp": {
+                "pct": 50,
+                "stat": "hp",
+                "of": "marked"
+              }
             }
           ]
         }
@@ -217,12 +231,15 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "Votre adversaire vous verse la somme des cartes qu'il joue tant que Jacquart est sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "coinBonus",
+              "amount": {
+                "eventCost": 1
+              },
+              "keep": true
             }
           ]
         },

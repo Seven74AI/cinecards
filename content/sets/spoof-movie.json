@@ -465,12 +465,12 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les 2 cartes à l'extrémité droite de la table s'affrontent.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fight",
+              "target": "rightmost"
             }
           ]
         }

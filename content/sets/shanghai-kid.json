@@ -260,8 +260,9 @@
           "text": "Van Cleef est vénère : lorsqu'il inflige des dégâts, il blesse la carte adverse la plus proche de sa cible, lui infligeant la moitié de ses dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "splash",
+              "who": "nearest",
+              "pct": 50
             }
           ]
         },

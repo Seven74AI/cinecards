@@ -40,12 +40,15 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onKill",
           "text": "Vous encaissez la VALEUR des cartes que VOUS tuez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "coinBonus",
+              "amount": {
+                "eventCost": 1
+              },
+              "keep": true
             }
           ]
         }
@@ -74,8 +77,16 @@
           "text": "Choisissez 1 carte, elle soignera TOUTES vos cartes de 70 PV à chaque fois qu'elle attaquera, jusqu'à ce qu'elle meurt.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "target": "chosenAlly",
+              "on": "onAllyAttack",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "allAllies",
+                  "amount": 70
+                }
+              ]
             }
           ]
         }

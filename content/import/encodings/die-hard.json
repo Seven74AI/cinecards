@@ -63,12 +63,10 @@
       ]
     },
     "dh-simon-peter-gruber": {
-      "aliases": [
-        "Simon"
-      ],
+      "aliases": ["Simon"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "schedule", "target": "chosenEnemy", "filter": { "wounded": true }, "times": 99, "effects": [{ "op": "draw", "count": 1 }] }] }
+        {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 2}, {"op": "chooseOne", "labels": ["Esquiver la prochaine attaque", "Attaquer 2 fois ce tour"], "options": [[{"op": "status", "target": "self", "status": "dodge", "times": 1}], [{"op": "extraAttack", "target": "self"}]]}]},
+        {"kind": "onPlay", "effects": [{"op": "schedule", "target": "chosenEnemy", "filter": {"wounded": true}, "times": 99, "effects": [{"op": "draw", "count": 1}]}]}
       ]
     },
     "dh-le-samaritain": {
@@ -100,8 +98,9 @@
       ]
     },
     "dh-harry-ellis": {
-      "aliases": [
-        "Ellis"
+      "aliases": ["Ellis"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "surviveDeath", "sacrifice": true, "times": 99, "hp": 10}]}
       ]
     },
     "dh-sergent-al-powell": {

@@ -373,12 +373,41 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "<PASSIF>. Aldwin est dans la place, tous les 4 tours il peut octroyer SOIT +60 PV ou +30 ATQ à la carte de son choix. (Ne peut s'appliquer 2x sur la même carte)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 4
+            },
+            {
+              "op": "chooseOne",
+              "labels": [
+                "+60 PV à une carte",
+                "+30 ATQ à une carte"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "filter": {
+                      "untouched": true
+                    },
+                    "hp": 60
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "filter": {
+                      "untouched": true
+                    },
+                    "atk": 30
+                  }
+                ]
+              ]
             }
           ]
         },
@@ -418,12 +447,30 @@
             "icon": "drop",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onKill",
           "text": "Lorsqu'une des têtes achève 1 cible, elle la mange, lui rendant +70 PV. Si une tête vient à mourir, elle repousse après 4 tours avec le total de ses PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "self",
+              "amount": 70
+            }
+          ],
+          "also": [
+            {
+              "kind": "onBodyDeath",
+              "effects": [
+                {
+                  "op": "schedule",
+                  "in": 4,
+                  "while": "onBoard",
+                  "effects": [
+                    {
+                      "op": "regrow"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -712,8 +759,9 @@
           "text": "Vous menacez la carte adverse la plus forte sur le terrain qui adopte les PV/ATQ de la carte la plus faible actuellement sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyStats",
+              "target": "strongestEnemy",
+              "model": "weakest"
             }
           ]
         }
@@ -873,8 +921,23 @@
           "text": "Sorsha perce TOUS les blindages et peut détruire le « Coffre à jouet de Duncan » et le « Fort Knox » en 1 attaque ; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pierce"
+            },
+            {
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "ma-coffre-a-jouets-de-duncan"
+                ]
+              },
+              "atk": 9999
+            },
+            {
+              "op": "attackBonusVs",
+              "filter": {
+                "minHp": 360
+              },
+              "multiplier": 2
             }
           ]
         },

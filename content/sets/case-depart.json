@@ -68,12 +68,13 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les 2 cartes les plus faibles du terrain se battent.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fight",
+              "target": "weakest",
+              "count": 2
             }
           ]
         },

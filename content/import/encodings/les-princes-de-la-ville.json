@@ -1,5 +1,10 @@
 {
   "cards": {
+    "pv-argent-des-paris-de-la-onda": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "watch", "on": "onDraw", "turns": 4, "effects": [{"op": "coinBonus", "amount": 1, "keep": true}]}]}
+      ]
+    },
     "pv-directeur-adjoint": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }, { "op": "draw", "count": 1, "who": "opponentPile" }] }

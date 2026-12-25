@@ -31,6 +31,8 @@ export const TRIGGERS: Record<TriggerKind, { label: string; fires: 'player' | 'e
   afterAttack: { label: 'Après chaque attaque', fires: 'event' },
   onAllyAttack: { label: 'Quand une autre de vos cartes attaque', fires: 'event' },
   onEnemyAttack: { label: 'Quand une carte adverse attaque', fires: 'event' },
+  onDraw: { label: 'Quand vous piochez', fires: 'event' },
+  onBodyDeath: { label: 'Quand l’un d’eux meurt', fires: 'event' },
   reaction: { label: 'Réaction', fires: 'player' },
 };
 
@@ -41,7 +43,9 @@ export const isKnownKind = (kind: string): boolean => kind in TRIGGERS || (OTHER
 /** Engine events that can wake abilities. */
 export type TriggerEvent =
   | { type: 'played'; iid: string; player: PlayerId; option?: number; targets?: Target[] }
-  | { type: 'died'; iid: string; owner: PlayerId; silenced?: boolean }
+  | { type: 'died'; iid: string; owner: PlayerId; silenced?: boolean; lastTarget?: string }
+  | { type: 'drew'; iid: string; player: PlayerId }
+  | { type: 'bodyDied'; iid: string; player: PlayerId }
   | { type: 'damaged'; iid: string; player: PlayerId; amount: number; by?: string }
   | { type: 'attacked'; attacker: string; player: PlayerId; defender?: string }
   | { type: 'turnStarted'; player: PlayerId }
@@ -141,7 +145,7 @@ export function emit(g: G, ev: TriggerEvent): void {
     case 'died':
       if (!ev.silenced)
         cardOf(g, ev.iid).abilities.forEach((ab, index) => {
-          for (const r of rulesOf(ab)) if (r.kind === 'onDeath') q.push({ source: ev.iid, ability: index, player: ev.owner, trigger: 'onDeath', ...(r.extra ? { effects: r.effects } : {}) });
+          for (const r of rulesOf(ab)) if (r.kind === 'onDeath') q.push({ source: ev.iid, ability: index, player: ev.owner, trigger: 'onDeath', ...(ev.lastTarget ? { defender: ev.lastTarget } : {}), ...(r.extra ? { effects: r.effects } : {}) });
         });
       for (const b of board(g)) push(b.iid, b.player, b.player === ev.owner ? 'onAllyDeath' : 'onEnemyDeath', { event: ev.iid });
       wakeWatchers(g, (p) => (p === ev.owner ? 'onAllyDeath' : 'onEnemyDeath'), { event: ev.iid });
@@ -153,6 +157,13 @@ export function emit(g: G, ev: TriggerEvent): void {
       if (ev.type === 'turnStarted') tickOngoing(g, ev.player);
       return;
     }
+    case 'drew':
+      for (const b of board(g)) if (b.player === ev.player) push(b.iid, b.player, 'onDraw', { event: ev.iid });
+      wakeWatchers(g, (p) => (p === ev.player ? 'onDraw' : null), { event: ev.iid });
+      return;
+    case 'bodyDied':
+      push(ev.iid, ev.player, 'onBodyDeath');
+      return;
     case 'killed':
       push(ev.attacker, ev.player, 'onKill', ev.victim ? { event: ev.victim } : {});
       return;
@@ -204,7 +215,7 @@ function tickOngoing(g: G, player: PlayerId): void {
 }
 
 /** An event happened: `kindFor` names it from each player's side. */
-function wakeWatchers(g: G, kindFor: (p: PlayerId) => TriggerKind, info: EventInfo & { event: string }): void {
+function wakeWatchers(g: G, kindFor: (p: PlayerId) => TriggerKind | null, info: EventInfo & { event: string }): void {
   if (!g.s.ongoing?.length) return;
   const turn = turnKey(g);
   g.s.ongoing = g.s.ongoing.filter((o) => {
@@ -212,6 +223,8 @@ function wakeWatchers(g: G, kindFor: (p: PlayerId) => TriggerKind, info: EventIn
     if (!sourceHolds(g, o)) return false;
     if (info.event === o.source && o.on === 'onAllyPlayed') return true; // not for the card that set it
     if (o.targets && !o.targets.some((t) => t.iid === info.event)) return true;
+    // a watched card that left the table and came back is a new one (a death is seen after it left)
+    if (o.targets && o.on !== 'onAllyDeath' && o.on !== 'onEnemyDeath' && !stillThere(g, o.targets).includes(info.event)) return false;
     if (o.filter && !cardMatches(cardOf(g, info.event), o.filter as Eff['filter'], cardOf(g, o.source))) return true;
     const n = o.firedOn?.turn === turn ? o.firedOn.n : 0;
     if (o.perTurn !== undefined && n >= o.perTurn) return true;
@@ -249,6 +262,11 @@ const needsOption = (effects: Eff[]): number => {
   return 0;
 };
 
+const labelsOf = (effects: Eff[]): { labels?: string[] } => {
+  const labels = effects.find((e) => e.op === 'chooseOne')?.labels;
+  return Array.isArray(labels) ? { labels: labels.map(String) } : {};
+};
+
 /** Is the queued ability still meaningful? Board triggers need their card on the table and not silenced. */
 function stillValid(g: G, item: QueuedAbility): boolean {
   if (!g.s.instances[item.source]) return false;
@@ -283,10 +301,15 @@ function step(g: G): void {
     q.shift();
     return;
   }
+  // "racheter": not offered when its player cannot pay for the card of the event (story 15.7)
+  if (item.event && effects.some((e) => e.op === 'when' && e.canPayEvent) && g.s.players[item.player].coins < (cardOf(g, item.event).cost ?? 0)) {
+    q.shift();
+    return;
+  }
   const declared = !!item.targets?.length;
   const choices = needsOption(effects);
   if (!declared && item.option === undefined && choices > 0) {
-    g.s.pending = { kind: 'option', player: item.player, source: item.source, ability: item.ability, label: ab.name, trigger: item.trigger, choices };
+    g.s.pending = { kind: 'option', player: item.player, source: item.source, ability: item.ability, label: ab.name, trigger: item.trigger, choices, ...labelsOf(effects) };
     g.ev.push({ type: 'targetsOffered', player: item.player, iid: item.source, name: ab.name, trigger: item.trigger });
     return;
   }

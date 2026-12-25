@@ -341,12 +341,30 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Falkor porte chance à 1 de vos cartes, tant qu'il reste dessus il lui restaure +50 PV / 2 tours et permet à cette carte d'esquiver 1 attaque sur 3.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "target": "chosenAlly",
+              "in": 2,
+              "every": 2,
+              "times": 99,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "previous",
+                  "amount": 50
+                }
+              ]
+            },
+            {
+              "op": "status",
+              "target": "previous",
+              "status": "dodge",
+              "oneIn": 3,
+              "while": "onBoard"
             }
           ]
         },
@@ -780,8 +798,20 @@
           "text": "Vous regardez la main de votre adversaire ainsi que les 6 prochaines cartes de sa pioche tout en piochant une de celles-ci. *BANKAÏ*",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAtHand"
+            }
+          ],
+          "also": [
+            {
+              "kind": "active",
+              "effects": [
+                {
+                  "op": "lookAndPick",
+                  "who": "opponentPile",
+                  "look": 6,
+                  "pick": 1
+                }
+              ]
             }
           ]
         }

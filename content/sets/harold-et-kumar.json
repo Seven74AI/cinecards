@@ -57,12 +57,13 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous réorganisez les 5 prochaines cartes de la pioche adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "reorder",
+              "who": "opponentPile",
+              "look": 5
             }
           ]
         }

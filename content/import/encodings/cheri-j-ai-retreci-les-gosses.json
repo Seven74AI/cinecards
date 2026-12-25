@@ -1,6 +1,11 @@
 {
   "notACard": ["Chérie, j'ai rétréci les gosses"],
   "cards": {
+    "cg-ross-thomson": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "lookAndPick", "who": "opponentPile", "look": 1, "pick": 0}]}
+      ]
+    },
     "cg-donald-gloria": {
       "hp": [20, 50], "atk": [20, 10], "bodies": 2,
       "checked": true,
@@ -34,7 +39,12 @@
       "hp": [20, 20], "atk": [10, 10], "bodies": 2,
       "checked": true
     },
-    "cg-nicky-extreme-abeille": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "modify", "target": "self", "atk": { "n": 10, "per": { "who": "all", "filter": { "role": "commune" } } }, "hp": { "n": 10, "per": { "who": "all", "filter": { "role": "commune" } } } }] }] },
+    "cg-nicky-extreme-abeille": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "watch", "on": "onEnemyPlayed", "times": 1, "turns": 1, "effects": [{"op": "coinBonus", "amount": {"eventCost": 1}, "keep": true}]}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "self", "atk": {"n": 10, "per": {"who": "all", "filter": {"role": "commune"}}}, "hp": {"n": 10, "per": {"who": "all", "filter": {"role": "commune"}}}}]}
+      ]
+    },
     "cg-rossel": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "schedule", "in": 1, "while": "onBoard", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }] }, { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] }] },
     "cg-zalinski": {
       "aliases": ["Mr.Zalinski"],

@@ -1,6 +1,11 @@
 {
   "notACard": ["soins", "Y t'faut combien ?"],
   "cards": {
+    "im-beusasse-magique": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "status", "target": "chosenAlly", "status": "dodge", "times": 1}, {"op": "status", "target": "chosenEnemy", "status": "silence"}, {"op": "status", "target": "chosenEnemy", "status": "stunned", "turns": 1}]}
+      ]
+    },
     "im-l-equipage-de-madjack": {
       "abilities": [
         null,
@@ -38,8 +43,8 @@
     },
     "im-madjack": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "count": 2, "atk": -30 }] }
+        {"kind": "onPlay", "effects": [{"op": "fight", "target": "chosenEnemy", "count": 2, "against": "strongestAlly"}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "chosenEnemy", "count": 2, "atk": -30}]}
       ]
     },
     "im-johly-bob-courtepaille": {

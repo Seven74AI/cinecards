@@ -15,9 +15,9 @@
     "sk-marchal-natan-van-cleef": {
       "aliases": ["Van Cleef"],
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["sk-roy-o-bannon", "sk-shangai-kid"] }, "multiplier": 2 }] },
-        { "kind": "onPlay", "effects": [{ "op": "nextIncome", "add": 3 }] }
+        {"kind": "passive", "effects": [{"op": "splash", "who": "nearest", "pct": 50}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"ids": ["sk-roy-o-bannon", "sk-shangai-kid"]}, "multiplier": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "nextIncome", "add": 3}]}
       ]
     },
     "sk-lao-fang": {

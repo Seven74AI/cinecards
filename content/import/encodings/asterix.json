@@ -1,5 +1,10 @@
 {
   "cards": {
+    "ax-la-maison-qui-rend-fou": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "dodge", "oneIn": 2}]}
+      ]
+    },
     "ax-le-cuisto": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "draw", "fill": true }] }] },
     "ax-cesar": {
       "abilities": [

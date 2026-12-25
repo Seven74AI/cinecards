@@ -1,6 +1,11 @@
 {
   "notACard": ["YAMAKSI", "YAMAKASI", "FLIC", "flics"],
   "cards": {
+    "ya-aller-casse-toi-j-men-occupe": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "returnToHand", "target": "chosenAllyCard", "costPct": 0}]}
+      ]
+    },
     "ya-inspecteur-asmine": {
       "aliases": ["Asmine"],
       "abilities": [null, { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "element": "same" }, "multiplier": 2 }] }]

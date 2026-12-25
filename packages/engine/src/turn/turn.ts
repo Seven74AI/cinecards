@@ -21,6 +21,8 @@ function refill(state: GameState, player: PlayerId, events: GameEvent[]): boolea
   for (const iid of cards) {
     const inst = state.instances[iid]!;
     Object.assign(inst, { damage: 0, modifiers: [], statuses: [], usedAbilities: [], playedOnTurn: 0, attacksUsed: 0 });
+    delete inst.deadBodies;
+    delete inst.replay;
     if (inst.bodyDamage) inst.bodyDamage = inst.bodyDamage.map(() => 0);
   }
   pile.push(...shuffleInPlace(state, cards));
@@ -45,6 +47,13 @@ export function drawCard(state: GameState, player: PlayerId, events: GameEvent[]
   }
   p.hand.push(iid);
   events.push({ type: 'cardDrawn', player, iid });
+}
+
+/** Draws a card during the game and wakes the `onDraw` abilities (story 15.7). A burned card is not a drawn card. */
+export function drawAndTell(g: G, player: PlayerId, overLimit = false): void {
+  drawCard(g.s, player, g.ev, overLimit);
+  const last = g.ev[g.ev.length - 1];
+  if (last?.type === 'cardDrawn') emit(g, { type: 'drew', iid: last.iid, player });
 }
 
 /** Start of a player's turn: counter, income, poison, start-of-turn passives, draw, attack reset. */
@@ -103,9 +112,13 @@ export function startTurn(g: G, player: PlayerId): void {
   processDeaths(g);
   checkWinner(g);
   if (state.phase === 'finished') return;
+  const at = events.length;
   if ((p.noDrawUntil ?? 0) < p.turnNumber) drawCard(state, player, events);
-  // start-of-turn triggers (story 11.4): queued, resolved by drain()
+  const drawn = events.slice(at).find((e) => e.type === 'cardDrawn');
+  // start-of-turn triggers (story 11.4): queued, resolved by drain(). They come before `onDraw`, so that an effect
+  // that ends with this turn's start does not see the draw (story 15.7)
   emit(g, { type: 'turnStarted', player });
+  if (drawn?.type === 'cardDrawn') emit(g, { type: 'drew', iid: drawn.iid, player });
 }
 
 /**

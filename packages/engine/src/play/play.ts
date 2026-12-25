@@ -1,5 +1,6 @@
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { cardOf, inst, passives, playCost, type G } from '../ctx.ts';
+import { cardOf, inst, passives, playCost, stats, type G } from '../ctx.ts';
+import { roundDamage } from '../state/compute-stats.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
@@ -63,8 +64,10 @@ export function enterPlay(g: G, player: PlayerId, iid: string, slot: number | un
   const card = cardOf(g, iid);
   const zone = slotKindFor(card.category);
   const i = inst(g, iid);
+  const back = i.replay?.statsPct;
   if (zone === 'resolved') {
     i.owner = player;
+    delete i.replay;
     g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, cost });
     p.graveyard.push(iid);
   } else {
@@ -74,6 +77,13 @@ export function enterPlay(g: G, player: PlayerId, iid: string, slot: number | un
     p[zone][at] = iid;
     i.playedOnTurn = p.turnNumber;
     i.attacksUsed = 0;
+    delete i.replay;
+    if (back) {
+      // "peut revenir avec la moitié de ses stats" (story 15.7)
+      const st = stats(g, iid);
+      const share = (v: number) => Math.sign(back) * roundDamage((v * Math.abs(back)) / 100);
+      i.modifiers.push({ source: iid, label: card.abilities[0]?.name ?? card.name, atk: share(st.baseAtk), hp: share(Array.isArray(card.hp) ? Math.min(...card.hp) : st.baseHp) });
+    }
     g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, slot: at, cost });
     for (const e of passives(g, iid, 'spellImmuneAfterPlay')) i.statuses.push({ kind: 'spellImmune', turnsLeft: e.turns ?? 2, source: iid });
   }

@@ -8,6 +8,8 @@ export const KNOWN_OPS = new Set([
   'none', 'cooldown', 'oncePerGame', 'chooseOne', 'modify', 'damage', 'damageEnemies', 'heal', 'status', 'cleanse', 'reset', 'draw',
   'lookAndPick', 'returnToHand', 'summonFrom', 'destroyWhere', 'destroy', 'dice', 'copyStats', 'absorb', 'absorbAllyAtk', 'coinBonus',
   'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'if', 'every', 'limit', 'when', 'schedule', 'watch', 'take', 'cost', 'stealCoins', 'setCoins', 'nextIncome', 'raiseCap', 'costChange', 'discountNext', 'scale', 'setStats', 'swapStats', 'drain', 'playFree', 'duel', 'lockTerrain', 'lockDraw', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
+  // story 15.7
+  'reorder', 'fight', 'mark', 'pay', 'discardHand', 'regrow', 'dodge', 'miss', 'splash', 'ignoreEffects', 'pierce',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',

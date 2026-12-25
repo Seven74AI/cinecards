@@ -274,12 +274,23 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Au prochain tour, votre adversaire vous donne la somme des pièces de la 1ère carte qu'il jouera.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyPlayed",
+              "times": 1,
+              "turns": 1,
+              "effects": [
+                {
+                  "op": "coinBonus",
+                  "amount": {
+                    "eventCost": 1
+                  },
+                  "keep": true
+                }
+              ]
             }
           ]
         },
@@ -338,12 +349,14 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous regardez la prochaine carte que pioche votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAndPick",
+              "who": "opponentPile",
+              "look": 1,
+              "pick": 0
             }
           ]
         }

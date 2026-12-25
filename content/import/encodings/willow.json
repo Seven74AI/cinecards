@@ -1,6 +1,11 @@
 {
   "notACard": ["WILLOW", "Nelwins", "Nellwins"],
   "cards": {
+    "wi-peck": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "copyStats", "target": "strongestEnemy", "model": "weakest"}]}
+      ]
+    },
     "wi-les-ossements": {
       "abilities": [
         {
@@ -33,22 +38,9 @@
     },
     "wi-sorsha": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["wi-madmartigan"] }, "status": "silence" }, { "op": "scale", "target": "all", "filter": { "ids": ["wi-madmartigan"] }, "atkPct": -50, "hpPct": -50 }] },
-        {
-          "kind": "onDeath",
-          "effects": [
-            { "op": "when", "cond": { "count": { "who": "allies", "min": 1 } } },
-            {
-              "op": "chooseOne",
-              "labels": ["Sacrifier 1 de mes cartes et reprendre Sorsha en main", "Ne rien faire"],
-              "options": [
-                [{ "op": "destroy", "target": "chosenAlly", "exactly": true }, { "op": "revive", "to": "hand", "filter": { "ids": ["wi-sorsha"] } }],
-                [{ "op": "none" }]
-              ]
-            }
-          ]
-        }
+        {"kind": "passive", "effects": [{"op": "pierce"}, {"op": "attackBonusVs", "filter": {"ids": ["ma-coffre-a-jouets-de-duncan"]}, "atk": 9999}, {"op": "attackBonusVs", "filter": {"minHp": 360}, "multiplier": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "all", "filter": {"ids": ["wi-madmartigan"]}, "status": "silence"}, {"op": "scale", "target": "all", "filter": {"ids": ["wi-madmartigan"]}, "atkPct": -50, "hpPct": -50}]},
+        {"kind": "onDeath", "effects": [{"op": "when", "cond": {"count": {"who": "allies", "min": 1}}}, {"op": "chooseOne", "labels": ["Sacrifier 1 de mes cartes et reprendre Sorsha en main", "Ne rien faire"], "options": [[{"op": "destroy", "target": "chosenAlly", "exactly": true}, {"op": "revive", "to": "hand", "filter": {"ids": ["wi-sorsha"]}}], [{"op": "none"}]]}]}
       ]
     },
     "wi-fin-razel": {
@@ -89,11 +81,19 @@
     },
     "wi-grand-aldwin": {
       "aliases": ["Aldwin"],
-      "abilities": [null, { "kind": "flavor" }]
+      "abilities": [
+        {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 4}, {"op": "chooseOne", "labels": ["+60 PV à une carte", "+30 ATQ à une carte"], "options": [[{"op": "modify", "target": "chosenAlly", "filter": {"untouched": true}, "hp": 60}], [{"op": "modify", "target": "chosenAlly", "filter": {"untouched": true}, "atk": 30}]]}]},
+        {"kind": "flavor"}
+      ]
     },
     "wi-hydre-vorace": {
-      "hp": [250, 250], "atk": [80, 80], "bodies": 2,
-      "checked": true
+      "hp": [250, 250],
+      "atk": [80, 80],
+      "bodies": 2,
+      "checked": true,
+      "abilities": [
+        {"kind": "onKill", "effects": [{"op": "heal", "target": "self", "amount": 70}], "also": [{"kind": "onBodyDeath", "effects": [{"op": "schedule", "in": 4, "while": "onBoard", "effects": [{"op": "regrow"}]}]}]}
+      ]
     },
     "wi-le-lac": {
       "abilities": [

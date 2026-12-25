@@ -22,7 +22,7 @@ export interface ComputedStats {
   baseHp: number;
   sources: StatSource[];
   /** Multi-body cards: per-body current hp and atk (living and dead). */
-  bodies?: { hp: number; atk: number; alive: boolean }[];
+  bodies?: { hp: number; maxHp?: number; atk: number; alive: boolean }[];
 }
 
 /**
@@ -43,8 +43,8 @@ export function computeStats(catalog: Catalog, state: GameState, iid: string, ex
   if (Array.isArray(card.hp) && Array.isArray(card.atk) && inst.bodyDamage) {
     const bodies = card.hp.map((h, i) => {
       const maxHp = Math.max(0, h + dHp);
-      const hp = Math.max(0, maxHp - (inst.bodyDamage![i] ?? 0));
-      return { hp, atk: Math.max(0, (card.atk as number[])[i]! + dAtk), alive: hp > 0 };
+      const hp = inst.deadBodies?.[i] ? 0 : Math.max(0, maxHp - (inst.bodyDamage![i] ?? 0));
+      return { hp, maxHp, atk: Math.max(0, (card.atk as number[])[i]! + dAtk), alive: hp > 0 };
     });
     const alive = bodies.filter((b) => b.alive);
     const baseHp = card.hp.reduce((a, b) => a + b, 0);

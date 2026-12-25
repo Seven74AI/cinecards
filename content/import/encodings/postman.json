@@ -10,8 +10,8 @@
     },
     "pm-courrier-18": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["pm-ford-lincoln-mercury", "pm-shakespear"] }, "status": "stunned", "turns": 2 }] }
+        {"kind": "passive", "effects": [{"op": "noRetaliation", "firstTurns": 3}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "all", "filter": {"ids": ["pm-ford-lincoln-mercury", "pm-shakespear"]}, "status": "stunned", "turns": 2}]}
       ]
     },
     "pm-bill": {
@@ -23,9 +23,18 @@
     "pm-colonel-guetti": { "aliases": ["Colonel-Guetti", "C.Guetti"], "abilities": [{ "kind": "passive", "effects": [{ "op": "aura", "who": "self", "atk": 50, "hp": -50, "if": { "onBoard": ["pm-general-bethleem"] } }, { "op": "multiAttack", "count": 2, "if": { "onBoard": ["pm-shakespear"] } }] }] },
     "pm-ford-lincoln-mercury": {
       "aliases": ["Ford"],
-      "abilities": [null, { "kind": "flavor" }]
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Copier l’ATQ d’une carte", "Copier les PV d’une carte"], "options": [[{"op": "mark", "target": "chosen", "filter": {"notIds": ["pm-ford-lincoln-mercury"]}}, {"op": "copyStats", "target": "chosenAlly", "model": "marked", "only": "atk"}], [{"op": "mark", "target": "chosen", "filter": {"notIds": ["pm-ford-lincoln-mercury"]}}, {"op": "copyStats", "target": "chosenAlly", "model": "marked", "only": "hp"}]]}]},
+        {"kind": "flavor"}
+      ]
     },
-    "pm-general-bethleem": { "aliases": ["Général-Béthleem", "Béthléem"], "abilities": [null, { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2, "if": { "selfHpBelow": 130 } }] }] },
+    "pm-general-bethleem": {
+      "aliases": ["Général-Béthleem", "Béthléem"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "splash", "who": "others", "pct": 100}]},
+        {"kind": "passive", "effects": [{"op": "multiAttack", "count": 2, "if": {"selfHpBelow": 130}}]}
+      ]
+    },
     "pm-le-gars-sur": { "abilities": [{ "kind": "onDamaged", "effects": [{ "op": "heal", "target": "allAllies", "amount": 20 }] }, null] },
     "pm-sort-mardi-mardi-soir": {
       "abilities": [

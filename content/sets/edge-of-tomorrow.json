@@ -65,8 +65,10 @@
           "text": "L'escouade J ne subit que la moitié des dégâts LORSQU'ELLE attaque.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageTaken",
+              "who": "self",
+              "when": "attacking",
+              "multiplier": 0.5
             }
           ]
         },

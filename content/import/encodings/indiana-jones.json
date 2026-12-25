@@ -1,6 +1,11 @@
 {
   "notACard": ["épique", "héros", "Willy", "Willie"],
   "cards": {
+    "ij-le-repas-maudit": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "destroy", "target": "allEnemies", "filter": {"ids": ["ij-dr-jones", "ij-demi-lune"]}}, {"op": "schedule", "target": "allEnemies", "times": 99, "effects": [{"op": "damage", "target": "previous", "amount": 60, "floor": 50}]}]}
+      ]
+    },
     "ij-demi-lune": {
       "aliases": ["Demi Lune"],
       "abilities": [

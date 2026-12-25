@@ -133,8 +133,13 @@
           "text": "Vous clashez sévèrement les cartes de votre adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "allEnemies",
+              "filter": {
+                "minHp": 90
+              },
+              "hp": 80,
+              "turns": 1
             }
           ]
         },
@@ -148,8 +153,13 @@
           "text": "Même effet que ci-dessus mais pour l'ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "allEnemies",
+              "filter": {
+                "minAtk": 90
+              },
+              "atk": 80,
+              "turns": 1
             }
           ]
         }
@@ -205,12 +215,15 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaquent aux cartes adjacentes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "enemiesHitAdjacent",
+              "who": "all",
+              "filter": {
+                "maxAtk": 80
+              }
             }
           ]
         },
@@ -220,12 +233,14 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous ramenez 1 carte de votre cimetière pour la moitié de son prix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "to": "hand",
+              "order": "chosen",
+              "costPct": 50
             }
           ]
         }

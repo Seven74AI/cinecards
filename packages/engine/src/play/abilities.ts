@@ -105,6 +105,15 @@ export function choose(g: G, player: PlayerId, picks: string[]): ApplyResult {
   const min = pending.min ?? pending.count; // older states: exactly `count`
   if (unique.length < min || unique.length > pending.count || !unique.every((p) => pending.options.includes(p))) return err('INVALID_CHOICE', { count: pending.count });
   const hand = g.s.players[player].hand;
+  if (pending.to === 'top') {
+    // `reorder`: the cards go back on top of their pile, the first picked is drawn first
+    const pile = [g.s.sharedDeck, ...g.s.players.map((p) => p.deck)].find((d) => unique.every((iid) => d.includes(iid)));
+    if (pile) pile.splice(0, pile.length, ...unique, ...pile.filter((iid) => !unique.includes(iid)));
+    g.s.pending = null;
+    g.ev.push({ type: 'picked', player, count: unique.length });
+    settle(g, true);
+    return { ok: true, state: g.s, events: g.ev };
+  }
   for (const iid of unique) {
     if (pending.to === 'board') {
       summon(g, iid, player, 'graveyard');
@@ -114,8 +123,18 @@ export function choose(g: G, player: PlayerId, picks: string[]): ApplyResult {
     inst(g, iid).owner = player;
     if (hand.length >= 10) g.s.players[player].graveyard.push(iid);
     else hand.push(iid);
+    if (pending.costPct !== undefined) inst(g, iid).replay = { costPct: pending.costPct };
     // a card taken from the opponent (hand or graveyard) is announced; one's own pile or graveyard stays quiet as before
-    if (was && was.player !== player && (pending.from === 'enemyHand' || pending.from === 'anyGraveyard')) g.ev.push({ type: 'cardTaken', player, from: was.player, iid, zone: was.zone });
+    if (was && was.player !== player && (pending.from === 'enemyHand' || pending.from === 'enemyDeck' || pending.from === 'anyGraveyard')) g.ev.push({ type: 'cardTaken', player, from: was.player, iid, zone: was.zone });
+  }
+  // the cards looked at and not kept go to the graveyard of the player who looked (story 15.7)
+  if (pending.rest === 'graveyard') {
+    for (const iid of pending.options.filter((x) => !unique.includes(x))) {
+      if (!detach(g, iid)) continue;
+      inst(g, iid).owner = player;
+      g.s.players[player].graveyard.push(iid);
+      g.ev.push({ type: 'cardDiscarded', player, iid });
+    }
   }
   g.s.pending = null;
   g.ev.push({ type: 'picked', player, count: unique.length });

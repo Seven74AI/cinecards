@@ -1,6 +1,16 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-vladimir": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "miss", "oneIn": 2}], "also": [{"kind": "onPlay", "effects": [{"op": "destroy", "target": "allEnemies", "filter": {"ids": ["rr-les-fouines"]}}]}, {"kind": "onEnemyPlayed", "effects": [{"op": "destroy", "target": "event"}], "filter": {"ids": ["rr-les-fouines"]}}]}
+      ]
+    },
+    "dv-le-mechant-de-ong-bak": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "enemiesHitAdjacent", "who": "all", "side": "right", "filter": {"role": "commune"}}]}
+      ]
+    },
     "dv-lascars": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "stealFromHand" }] }] },
     "dv-mr-bean": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "raiseCap", "amount": 2, "who": "both" }] }, { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }] },
     "dv-u-s-s-alabama": {
@@ -66,16 +76,22 @@
       ]
     },
     "dv-milliardaire-russe": {
-      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "schedule", "times": 3, "effects": [{ "op": "stealCoins", "amount": 3 }] }] }, null, { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Donner toute mon ATQ", "Donner la moitié de mes PV"], "options": [
-        [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "atk": { "pct": 100, "stat": "atk", "of": "self" } }, { "op": "setStats", "target": "self", "atk": 0 }],
-        [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "hp": { "pct": 50, "stat": "hp", "of": "self" } }, { "op": "scale", "target": "self", "hpPct": -50 }]
-      ] }] }]
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "schedule", "times": 3, "effects": [{"op": "stealCoins", "amount": 3}]}]},
+        {"kind": "onPlay", "effects": [{"op": "watch", "on": "onAllyDeath", "turns": 3, "filter": {"category": "character"}, "effects": [{"op": "when", "canPayEvent": true}, {"op": "chooseOne", "labels": ["Racheter la carte à son prix", "La laisser au cimetière"], "options": [[{"op": "pay", "amount": {"eventCost": 1}, "effects": [{"op": "take", "target": "event", "to": "board"}]}], [{"op": "none"}]]}]}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Donner toute mon ATQ", "Donner la moitié de mes PV"], "options": [[{"op": "modify", "target": "chosen", "filter": {"notIds": ["dv-milliardaire-russe"]}, "atk": {"pct": 100, "stat": "atk", "of": "self"}}, {"op": "setStats", "target": "self", "atk": 0}], [{"op": "modify", "target": "chosen", "filter": {"notIds": ["dv-milliardaire-russe"]}, "hp": {"pct": 50, "stat": "hp", "of": "self"}}, {"op": "scale", "target": "self", "hpPct": -50}]]}]}
+      ]
     },
     "dv-mr-kouchnoukof": {
       "aliases": ["Mr.K"],
       "abilities": [{ "kind": "onPlay", "effects": [{ "op": "lockDraw", "turns": 1 }] }, { "kind": "onAttack", "effects": [{ "op": "swapStats", "target": "defender" }] }, null]
     },
-    "dv-mr-romano-choukalesku": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-mr-romano-choukalesku": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "onAttack", "allyTargetOn": [4, 6]}]},
+        {"kind": "flavor"}
+      ]
+    },
     "dv-ong-bak-yin": {
       "abilities": [
         { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "heal", "target": "allAllies", "amount": 60 }] },
@@ -104,8 +120,19 @@
       "checked": true,
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "modify", "target": "defender", "atk": -50 }] }, null]
     },
-    "dv-roi-heenok": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "setStats", "target": "allEnemies", "atk": 0, "turns": 1 }] }, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosen", "atkPct": 100 }] }, null] },
-    "dv-schneider": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "scale", "target": "allAllies", "filter": { "rarity": "rare" }, "atkPct": 100 }] }, null] },
+    "dv-roi-heenok": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "setStats", "target": "allEnemies", "atk": 0, "turns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "chosen", "atkPct": 100}]},
+        {"kind": "onPlay", "effects": [{"op": "lookAndPick", "who": "opponentPile", "look": 4, "pick": 1, "rest": "graveyard"}]}
+      ]
+    },
+    "dv-schneider": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "allAllies", "filter": {"rarity": "rare"}, "atkPct": 100}]},
+        {"kind": "active", "effects": [{"op": "returnToHand", "target": "self", "costPct": 50}]}
+      ]
+    },
     "dv-stew": {
       "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "role": "commune" }, "atkPct": 100, "hpPct": 100 }] }]
     },

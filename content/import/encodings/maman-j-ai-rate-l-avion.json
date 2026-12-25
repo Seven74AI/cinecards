@@ -143,21 +143,11 @@
       ]
     },
     "ma-marley": {
-      "aliases": [
-        "Le père Marley",
-        "Père Marley"
-      ],
+      "aliases": ["Le père Marley", "Père Marley"],
       "checked": true,
       "abilities": [
-        null,
-        {
-          "kind": "passive",
-          "effects": [
-            {
-              "op": "haste"
-            }
-          ]
-        }
+        {"kind": "passive", "effects": [{"op": "damageTaken", "who": "self", "when": "attacking", "multiplier": 0.5}]},
+        {"kind": "passive", "effects": [{"op": "haste"}]}
       ]
     },
     "ma-marvin": {

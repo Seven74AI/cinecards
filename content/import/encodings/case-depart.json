@@ -7,8 +7,8 @@
     },
     "cd-gedeon": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "rarity": "rare" }, "hp": 30, "atk": 30 }] }
+        {"kind": "onPlay", "effects": [{"op": "fight", "target": "weakest", "count": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "all", "filter": {"rarity": "rare"}, "hp": 30, "atk": 30}]}
       ]
     },
     "cd-mr-henry": {

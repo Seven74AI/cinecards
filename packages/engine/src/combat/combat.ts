@@ -52,6 +52,22 @@ function validateTarget(g: G, attacker: string, player: PlayerId, target: Target
   return null;
 }
 
+/** Does the attacked card avoid this attack? (`dodge` passive or status, story 15.7) */
+function dodges(g: G, attacker: string, defender: string): boolean {
+  const d = inst(g, defender);
+  d.attackedCount = (d.attackedCount ?? 0) + 1;
+  let label = passives(g, defender, 'dodge').find((e) => d.attackedCount! % (e.oneIn ?? 2) === 0)?._ability.name;
+  const st = label ? undefined : d.statuses.find((s) => s.kind === 'dodge' && (s.times ? s.times > 0 : d.attackedCount! % (s.oneIn ?? 1) === 0));
+  if (st) {
+    label = 'Esquive';
+    if (st.times) st.times -= 1;
+    if (st.times === 0) d.statuses = d.statuses.filter((s) => s !== st);
+  }
+  if (!label) return false;
+  g.ev.push({ type: 'attackCancelled', attacker, label });
+  return true;
+}
+
 /** Resolves one strike (used by normal attacks and counter-attacks). */
 export function strike(g: G, player: PlayerId, attacker: string, target: Target): void {
   const a = inst(g, attacker);
@@ -69,7 +85,22 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
         if (pool.length) finalTarget = { kind: 'card', iid: pool[randomInt(g.s, pool.length)]!.iid };
       }
     }
+    // story 15.7: on these results the hit goes to a random other card of its own side
+    if (e.allyTargetOn) {
+      const roll = randomInt(g.s, 6) + 1;
+      g.ev.push({ type: 'diceRolled', player, value: roll, label: e._ability.name });
+      const pool = characters(g, player).filter((b) => b.iid !== attacker);
+      if (roll >= e.allyTargetOn[0] && roll <= e.allyTargetOn[1] && pool.length) finalTarget = { kind: 'card', iid: pool[randomInt(g.s, pool.length)]!.iid };
+    }
   }
+
+  // "vos attaques ratent 1 fois sur 2" (story 15.7): the 2nd, the 4th…
+  const miss = passives(g, attacker, 'miss').find((e) => (a.attackCount ?? 1) % (e.oneIn ?? 2) === 0);
+  if (miss) {
+    g.ev.push({ type: 'attackCancelled', attacker, label: miss._ability.name });
+    return;
+  }
+  if (finalTarget.kind === 'card') a.lastTarget = finalTarget.iid;
 
   // onAttack abilities (story 11.4) resolve inside the strike
   fireNow(g, attacker, 'onAttack', { source: attacker, player, targets: [], fromSpell: false, label: '', attacker, ...(finalTarget.kind === 'card' ? { defender: finalTarget.iid } : {}) });
@@ -88,9 +119,11 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
 
   const defender = finalTarget.iid;
   const dloc = onBoard(g, defender)!;
+  const ignoreEffects = passives(g, attacker, 'ignoreEffects').length > 0;
+  if (!ignoreEffects && dodges(g, attacker, defender)) return;
   // onAttacked passives of the defender (dice that cancel the attack, send the defender home, destroy the attacker)
   const ctx: EffectCtx = { source: defender, player: dloc.player, targets: [], fromSpell: false, label: '', attacker, defender };
-  for (const e of passives(g, defender, 'onAttacked')) {
+  for (const e of ignoreEffects ? [] : passives(g, defender, 'onAttacked')) {
     ctx.label = e._ability.name;
     runEffects(g, e.effects ?? [], ctx);
     if (ctx.cancelAttack || !onBoard(g, attacker) || !onBoard(g, defender)) {
@@ -98,7 +131,7 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
       return;
     }
   }
-  fireNow(g, defender, 'onAttacked', ctx);
+  if (!ignoreEffects) fireNow(g, defender, 'onAttacked', ctx);
   if (ctx.cancelAttack || !onBoard(g, attacker) || !onBoard(g, defender)) {
     processDeaths(g);
     return;
@@ -120,8 +153,13 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     passives(g, attacker, 'noRetaliation').some((e) => (e.alternate ? (a.attackCount ?? 1) % 2 === 1 : true) && isLive(g, e, attacker));
   const retaliation = ranged ? 0 : stats(g, defender).atk;
 
-  damage(g, defender, atk, { source: attacker, fromAttack: true, sourcePlayer: player });
-  if (retaliation > 0 && onBoard(g, attacker)) damage(g, attacker, retaliation, { source: defender, fromAttack: true, sourcePlayer: dloc.player });
+  damage(g, defender, atk, { source: attacker, fromAttack: true, sourcePlayer: player, ignoreEffects, pierce: passives(g, attacker, 'pierce').length > 0 });
+  if (retaliation > 0 && onBoard(g, attacker)) damage(g, attacker, retaliation, { source: defender, fromAttack: true, sourcePlayer: dloc.player, retaliation: true });
+  // a share of the hit on the other cards of that side, or on the nearest one (story 15.7)
+  for (const e of passives(g, attacker, 'splash')) {
+    const others = characters(g, dloc.player).filter((b) => b.iid !== defender && b.iid !== attacker).sort((x, y) => Math.abs(x.slot - dloc.slot) - Math.abs(y.slot - dloc.slot));
+    for (const b of e.who === 'others' ? others : others.slice(0, 1)) damage(g, b.iid, (atk * (e.pct ?? 100)) / 100, { source: attacker, fromAttack: false, sourcePlayer: player });
+  }
 
   const haste = hasHaste(g, attacker);
   if (haste && haste.selfDamage > 0 && a.playedOnTurn >= g.s.players[player].turnNumber && onBoard(g, attacker)) {

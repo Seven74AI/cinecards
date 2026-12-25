@@ -1,7 +1,7 @@
 import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import type { PlayerId } from '../types.ts';
-import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, stats, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, rulesOf, stats, type G } from '../ctx.ts';
 import { emit } from './triggers.ts';
 
 /** Clears a card's in-play state when it leaves the table. */
@@ -9,6 +9,10 @@ export function resetInstance(g: G, iid: string): void {
   const i = inst(g, iid);
   Object.assign(i, { damage: 0, modifiers: [], statuses: [], usedAbilities: [], playedOnTurn: 0, attacksUsed: 0, attackCount: 0, survivals: 0, abilityTurns: {}, fired: {} });
   delete i.reactedOn;
+  delete i.deadBodies;
+  delete i.attackedCount;
+  delete i.lastTarget;
+  delete i.replay;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
 
@@ -16,6 +20,8 @@ export function removeFromBoard(g: G, iid: string): PlayerId | null {
   const where = onBoard(g, iid);
   if (!where) return null;
   g.s.players[where.player][where.kind][where.slot] = null;
+  // what it gave "tant qu'il reste sur le terrain" ends with it (story 15.7)
+  for (const i of Object.values(g.s.instances)) if (i.statuses.some((s) => s.bound && s.source === iid)) i.statuses = i.statuses.filter((s) => !s.bound || s.source !== iid);
   return where.player;
 }
 
@@ -80,6 +86,10 @@ export interface DamageOpts {
   source: string | null;
   fromAttack: boolean;
   sourcePlayer: PlayerId;
+  /** Story 15.7: dealt back to an attacker; the target's own effects are ignored; shields and reductions too. */
+  retaliation?: boolean;
+  ignoreEffects?: boolean;
+  pierce?: boolean;
 }
 
 /** Full damage pipeline (GDD order): insensible → lethal → reductions → rounding → shield → hp. */
@@ -88,7 +98,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
   const t = inst(g, target);
   const insensible =
     t.owner !== opts.sourcePlayer &&
-    (hasStatus(g, target, 'insensible') || passives(g, target, 'cycleInsensible').some((e) => cycleActive(g, target, e.every ?? 2)));
+    (hasStatus(g, target, 'insensible') || (!opts.ignoreEffects && passives(g, target, 'cycleInsensible').some((e) => cycleActive(g, target, e.every ?? 2))));
   if (insensible) {
     g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount: 0, absorbed: 0 });
     return 0;
@@ -104,6 +114,9 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
       for (const e of passives(g, src.iid, 'damageTaken')) {
         const who = e.who ?? 'allies';
         const sameSide = src.player === where.player;
+        if (who === 'self' && src.iid !== target) continue;
+        if (e.when === 'attacking' && !opts.retaliation) continue;
+        if ((opts.ignoreEffects && src.iid === target) || (opts.pierce && (e.multiplier ?? 1) < 1)) continue;
         if ((who === 'allies' && !sameSide) || (who === 'enemies' && sameSide)) continue;
         if (!cardMatches(cardOf(g, target), e.filter, cardOf(g, src.iid))) continue;
         if (!isLive(g, e, src.iid)) continue;
@@ -114,7 +127,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
   amount = roundDamage(amount);
   let absorbed = 0;
   for (const st of t.statuses) {
-    if (st.kind === 'shield' && (st.amount ?? 0) > 0 && amount > 0) {
+    if (st.kind === 'shield' && (st.amount ?? 0) > 0 && amount > 0 && !opts.pierce) {
       const used = Math.min(st.amount!, amount);
       st.amount! -= used;
       amount -= used;
@@ -124,7 +137,15 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
   t.statuses = t.statuses.filter((s) => s.kind !== 'shield' || (s.amount ?? 0) > 0);
   if (t.bodyDamage) {
     const idx = stats(g, target).bodies!.findIndex((b) => b.alive);
-    if (idx >= 0) t.bodyDamage[idx] = (t.bodyDamage[idx] ?? 0) + amount;
+    if (idx >= 0) {
+      t.bodyDamage[idx] = (t.bodyDamage[idx] ?? 0) + amount;
+      const after = stats(g, target).bodies!;
+      if (!after[idx]!.alive) {
+        // only on a card that reacts to it; elsewhere healing still brings a body back, as with Les Sentinelles
+        if (cardOf(g, target).abilities.some((ab) => rulesOf(ab).some((r) => r.kind === 'onBodyDeath'))) t.deadBodies = after.map((b, k) => k === idx || !!t.deadBodies?.[k]);
+        if (where && after.some((b) => b.alive)) emit(g, { type: 'bodyDied', iid: target, player: where.player });
+      }
+    }
   } else {
     t.damage += amount;
   }
@@ -135,7 +156,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
 
 export function heal(g: G, target: string, amount: number): void {
   const t = inst(g, target);
-  if (t.bodyDamage) t.bodyDamage = t.bodyDamage.map((d) => Math.max(0, d - amount));
+  if (t.bodyDamage) t.bodyDamage = t.bodyDamage.map((d, i) => (t.deadBodies?.[i] ? d : Math.max(0, d - amount)));
   else t.damage = Math.max(0, t.damage - amount);
   g.ev.push({ type: 'healed', target, amount });
 }
@@ -146,7 +167,8 @@ function setRemainingHp(g: G, iid: string, hp: number): void {
   const st = stats(g, iid);
   if (t.bodyDamage && st.bodies) {
     const idx = st.bodies.length - 1;
-    t.bodyDamage = t.bodyDamage.map((d, i) => (i === idx ? Math.max(0, st.bodies![i]!.hp + d - hp) : d));
+    t.bodyDamage = t.bodyDamage.map((d, i) => (i === idx ? Math.max(0, (st.bodies![i]!.maxHp ?? 0) - hp) : d));
+    if (t.deadBodies) t.deadBodies[idx] = false;
   } else {
     t.damage = Math.max(0, st.maxHp - hp);
   }
@@ -157,6 +179,12 @@ function preventDeath(g: G, iid: string): boolean {
   const i = inst(g, iid);
   for (const e of passives(g, iid, 'surviveDeath')) {
     if ((i.survivals ?? 0) < (e.times ?? 1)) {
+      if (e.sacrifice) {
+        // another of its player's characters dies instead: the one with the least ATK
+        const [victim] = characters(g, i.owner).filter((b) => b.iid !== iid && stats(g, b.iid).hp > 0).sort((a, b) => stats(g, a.iid).atk - stats(g, b.iid).atk);
+        if (!victim) continue;
+        destroy(g, victim.iid);
+      }
       i.survivals = (i.survivals ?? 0) + 1;
       setRemainingHp(g, iid, e.hp ?? 10);
       if (e.atkLoss) i.modifiers.push({ source: iid, label: e._ability.name, atk: -e.atkLoss, hp: 0 });
@@ -197,9 +225,10 @@ export function destroy(g: G, iid: string): void {
   if (!where) return;
   const owner = inst(g, iid).owner;
   const silenced = hasStatus(g, iid, 'silence');
+  const lastTarget = inst(g, iid).lastTarget;
   toGraveyard(g, iid);
   g.ev.push({ type: 'cardDestroyed', iid, owner });
-  emit(g, { type: 'died', iid, owner, silenced });
+  emit(g, { type: 'died', iid, owner, silenced, ...(lastTarget ? { lastTarget } : {}) });
 }
 
 /** Sends every character at 0 hp to the graveyard, unless something prevents it. Repeats until stable. */

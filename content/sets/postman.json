@@ -217,8 +217,8 @@
           "text": "Le courrier 18 peut attaquer pendant 3 tours SANS subir de dégâts en retour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "noRetaliation",
+              "firstTurns": 3
             }
           ]
         },
@@ -300,12 +300,51 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le jeune Ford veut maintenant distribuer le courrier, il devra échapper aux Olnistes. Choisissez 1 carte, vous pouvez copier son ATQ ou ses PV, ou les donner à 1 de vos cartes alliées.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Copier l’ATQ d’une carte",
+                "Copier les PV d’une carte"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "mark",
+                    "target": "chosen",
+                    "filter": {
+                      "notIds": [
+                        "pm-ford-lincoln-mercury"
+                      ]
+                    }
+                  },
+                  {
+                    "op": "copyStats",
+                    "target": "chosenAlly",
+                    "model": "marked",
+                    "only": "atk"
+                  }
+                ],
+                [
+                  {
+                    "op": "mark",
+                    "target": "chosen",
+                    "filter": {
+                      "notIds": [
+                        "pm-ford-lincoln-mercury"
+                      ]
+                    }
+                  },
+                  {
+                    "op": "copyStats",
+                    "target": "chosenAlly",
+                    "model": "marked",
+                    "only": "hp"
+                  }
+                ]
+              ]
             }
           ]
         },
@@ -347,8 +386,9 @@
           "text": "Le général inflige des dégâts à TOUS ses ennemis à chacune de ses attaques.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "splash",
+              "who": "others",
+              "pct": 100
             }
           ]
         },

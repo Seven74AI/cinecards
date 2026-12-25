@@ -2,7 +2,10 @@
   "notACard": ["Jumanji", "JUMANJI"],
   "cards": {
     "ju-alan-parrish": {
-      "aliases": ["Allan-Parrish", "Alan", "Allan"]
+      "aliases": ["Allan-Parrish", "Alan", "Allan"],
+      "abilities": [
+        {"kind": "onDeath", "effects": [{"op": "returnToHand", "target": "self", "statsPct": -50}]}
+      ]
     },
     "ju-plante-affamee-du-jumanji": {
       "abilities": [
@@ -14,8 +17,8 @@
     },
     "ju-van-pelt": {
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["ju-alan-parrish"] }, "multiplier": 2 }] }
+        {"kind": "onDeath", "effects": [{"op": "schedule", "target": "defender", "in": 1, "effects": [{"op": "damage", "target": "previous", "amount": {"pct": 100, "stat": "atk", "of": "self"}}]}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"ids": ["ju-alan-parrish"]}, "multiplier": 2}]}
       ]
     },
     "ju-peter-judy": {

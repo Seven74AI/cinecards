@@ -11,6 +11,7 @@ export const PowerIconSchema = z.enum(['bolt', 'star', 'fist', 'eye', 'leaf', 'f
  * - attack: used instead of the character's normal attack, once per turn (same eligibility, haste included)
  * - onPlay / onDeath / onAllyPlayed / onEnemyPlayed / startOfTurn / endOfTurn / onAttack / onAttacked / onKill: triggered effects
  * - onAllyDeath / onEnemyDeath / onDamaged / afterAttack / onAllyAttack / onEnemyAttack: triggered effects (story 15.6)
+ * - onDraw (its player draws) / onBodyDeath (one body of a multi-body card dies): triggered effects (story 15.7)
  * - active: legacy activated ability (spells: the spell's effect; characters: once per placement, or `cooldown` / `oncePerGame`)
  */
 export const AbilityKindSchema = z.enum([
@@ -32,6 +33,8 @@ export const AbilityKindSchema = z.enum([
   'afterAttack',
   'onAllyAttack',
   'onEnemyAttack',
+  'onDraw',
+  'onBodyDeath',
   'reaction',
   'choice',
   'flavor',

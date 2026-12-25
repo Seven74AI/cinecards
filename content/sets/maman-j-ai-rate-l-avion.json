@@ -735,8 +735,10 @@
           "text": "Les rumeurs vont vite, quand vous attaquez avec « Marley » les ennemis ne possèdent que la moitié de leur ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damageTaken",
+              "who": "self",
+              "when": "attacking",
+              "multiplier": 0.5
             }
           ]
         },

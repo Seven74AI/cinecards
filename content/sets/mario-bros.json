@@ -53,12 +53,18 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Iggy a repéré Daisy, son pouls s'accélère. Si les « Frères Mario » sont sur le terrain ils passent tous deux à 40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "mb-mario-luigi"
+                ]
+              },
+              "hp": 40
             }
           ]
         },
@@ -363,8 +369,7 @@
           "text": "Luigi & Mario ignorent les effets de leurs cibles quand ils attaquent.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "ignoreEffects"
             }
           ]
         },
@@ -434,8 +439,57 @@
           "text": "Au menu : _ +150 PV _ +100 ATQ _ Attaquez 2 fois _ Piochez 2 cartes _ +3 PO ce tour-ci _ Votre adversaire se défausse de 2 cartes (1 seul choix possible)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "+150 PV à une carte",
+                "+100 ATQ à une carte",
+                "Une carte attaque 2 fois",
+                "Piocher 2 cartes",
+                "+3 pièces ce tour-ci",
+                "L’adversaire se défausse de 2 cartes"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "hp": 150
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosenAlly",
+                    "atk": 100
+                  }
+                ],
+                [
+                  {
+                    "op": "extraAttack",
+                    "target": "chosenAlly"
+                  }
+                ],
+                [
+                  {
+                    "op": "draw",
+                    "count": 2
+                  }
+                ],
+                [
+                  {
+                    "op": "coinBonus",
+                    "amount": 3
+                  }
+                ],
+                [
+                  {
+                    "op": "discardRandom"
+                  },
+                  {
+                    "op": "discardRandom"
+                  }
+                ]
+              ]
             }
           ]
         }
@@ -651,12 +705,61 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Grâce à la mascotte royale vous pouvez vous défausser de votre main pour REPIOCHER le même nombre de cartes + 1 bonus. De plus, vous boostez « Daisy » et « Mario&Luigi » de +30 PV / +30 ATQ ; si « Roi-Koopa » est sur le terrain vous le mordez, lui infligeant saignement -30 PV/t jusqu'à ce qu'il meure.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "mb-princesse-daisy",
+                  "mb-mario-luigi"
+                ]
+              },
+              "hp": 30,
+              "atk": 30
+            },
+            {
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "mb-roi-koopa",
+                  "mb-roi-koopa-transforme"
+                ]
+              },
+              "status": "poison",
+              "amount": 30
+            },
+            {
+              "op": "chooseOne",
+              "labels": [
+                "Défausser ma main et repiocher autant de cartes + 1",
+                "Garder ma main"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "discardHand"
+                  },
+                  {
+                    "op": "draw",
+                    "count": {
+                      "previous": 1
+                    }
+                  },
+                  {
+                    "op": "draw",
+                    "count": 1
+                  }
+                ],
+                [
+                  {
+                    "op": "none"
+                  }
+                ]
+              ]
             }
           ]
         }
@@ -718,8 +821,24 @@
           "text": "Vous avez charge. Vous pouvez donner la « charge » à 1 de vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "chosenAlly",
+                  "filter": {
+                    "notIds": [
+                      "mb-la-grosse-berta"
+                    ]
+                  },
+                  "status": "haste"
+                }
+              ]
             }
           ]
         },

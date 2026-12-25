@@ -1,6 +1,11 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-yorgi": {
+      "abilities": [
+        {"kind": "startOfTurn", "effects": [{"op": "draw", "count": 1}], "also": [{"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"ids": ["xx-augustus-gibons"]}, "atk": 9999}, {"op": "costMod", "who": "allies", "filter": {"ids": ["xx-a-h-a-b"]}, "multiplier": 0}]}, {"kind": "onPlay", "effects": [{"op": "scale", "target": "all", "filter": {"ids": ["xx-kolia", "xx-lieutenant-de-yorgi", "xx-fumeur-a-yorgi"]}, "atkPct": 200, "hpPct": 200}, {"op": "modify", "target": "all", "filter": {"role": "héros"}, "hp": -100, "atk": -50}]}]}
+      ]
+    },
     "xx-granda-cascade": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "schedule", "in": 1, "effects": [{ "op": "costChange", "who": "me", "multiplier": 0.5, "turns": 1 }] }] }

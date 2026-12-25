@@ -392,8 +392,10 @@
           "text": "Ellis est une petite fouine qui est prête à tout pour arriver à ses fins et sauver sa peau. Il n'hésitera pas à laisser une de vos cartes sur le terrain mourir à sa place s'il doit subir des dégâts fatals.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "surviveDeath",
+              "sacrifice": true,
+              "times": 99,
+              "hp": 10
             }
           ]
         }
@@ -1157,12 +1159,35 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Simon calcule plusieurs coups à l'avance. Tous les 2 tours : Esquiver 1 attaque ou Attaquer 2 fois.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 2
+            },
+            {
+              "op": "chooseOne",
+              "labels": [
+                "Esquiver la prochaine attaque",
+                "Attaquer 2 fois ce tour"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "status",
+                    "target": "self",
+                    "status": "dodge",
+                    "times": 1
+                  }
+                ],
+                [
+                  {
+                    "op": "extraAttack",
+                    "target": "self"
+                  }
+                ]
+              ]
             }
           ]
         },

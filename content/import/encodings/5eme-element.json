@@ -1,9 +1,17 @@
 {
   "notACard": ["sort"],
   "cards": {
+    "ce-aziz-lumiere": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "watch", "target": "chosenAlly", "on": "onAllyAttack", "effects": [{"op": "heal", "target": "allAllies", "amount": 70}]}]}
+      ]
+    },
     "ce-aknot-squad": {
       "aliases": ["Aknot"],
-      "abilities": [{ "kind": "onDeath", "effects": [{ "op": "playTop" }] }, null]
+      "abilities": [
+        {"kind": "onDeath", "effects": [{"op": "playTop"}]},
+        {"kind": "onKill", "effects": [{"op": "coinBonus", "amount": {"eventCost": 1}, "keep": true}]}
+      ]
     },
     "ce-le-mal": {
       "abilities": [

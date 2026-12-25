@@ -78,12 +78,25 @@
             "icon": "leaf",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "MadJack possède tout un genre de bazar dans sa beusasse : _ Un bouquin : permet d'esquiver 1 attaque. _ Un lecteur de disque compact : réduit au silence 1 carte. _ Un pistolet à glue made in china : immobilise 1 carte au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "dodge",
+              "times": 1
+            },
+            {
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "silence"
+            },
+            {
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         }
@@ -412,12 +425,14 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Oblige 2 cartes adverses à attaquer votre carte avec l'ATQ la plus élevée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fight",
+              "target": "chosenEnemy",
+              "count": 2,
+              "against": "strongestAlly"
             }
           ]
         },

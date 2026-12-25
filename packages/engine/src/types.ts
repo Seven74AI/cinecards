@@ -15,8 +15,13 @@ export interface Modifier {
 }
 
 export interface Status {
-  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste';
+  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste' | 'dodge';
   amount?: number; // shield points / poison damage
+  /** `dodge` (story 15.7): attacks still avoided, or one attack avoided in N. */
+  times?: number;
+  oneIn?: number;
+  /** Ends when its source leaves the table (story 15.7). */
+  bound?: true;
   turnsLeft?: number; // undefined = permanent
   source: string;
 }
@@ -27,6 +32,14 @@ export interface CardInstance {
   owner: PlayerId;
   damage: number; // single-body damage taken
   bodyDamage?: number[]; // multi-body cards: damage per body
+  /** Story 15.7: bodies that died; healing or a PV bonus does not bring them back (`regrow` does). */
+  deadBodies?: boolean[];
+  /** Story 15.7: times it was attacked since it arrived ("esquive 1 attaque sur 2"). */
+  attackedCount?: number;
+  /** Story 15.7: the last card it attacked. */
+  lastTarget?: string;
+  /** Story 15.7: how it comes back from the hand: a share of its cost, a change of its printed stats (percent). */
+  replay?: { costPct?: number; statsPct?: number };
   modifiers: Modifier[];
   statuses: Status[];
   usedAbilities: number[]; // indexes of active abilities used since played
@@ -86,6 +99,8 @@ export type TriggerKind =
   | 'afterAttack'
   | 'onAllyAttack'
   | 'onEnemyAttack'
+  | 'onDraw'
+  | 'onBodyDeath'
   | 'attack'
   | 'active'
   | 'choice'
@@ -153,9 +168,9 @@ export interface OngoingEffect {
 
 export type Pending =
   | { kind: 'reaction'; player: PlayerId; options: { iid: string; ability: number }[]; key: string }
-  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' | 'anyGraveyard' | 'enemyHand'; to?: 'board' }
+  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck'; to?: 'board' | 'top'; rest?: 'graveyard'; costPct?: number }
   | { kind: 'targets'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; requests: TargetRequest[] }
-  | { kind: 'option'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; choices: number };
+  | { kind: 'option'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; choices: number; labels?: string[] };
 
 export interface GameState {
   seed: number;

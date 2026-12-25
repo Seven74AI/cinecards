@@ -10,8 +10,8 @@
     },
     "vi-jacquart": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "anyGraveyard", "order": "chosen", "filter": { "role": "snitch" } }] }
+        {"kind": "onEnemyPlayed", "effects": [{"op": "coinBonus", "amount": {"eventCost": 1}, "keep": true}]},
+        {"kind": "onPlay", "effects": [{"op": "revive", "count": 2, "from": "anyGraveyard", "order": "chosen", "filter": {"role": "snitch"}}]}
       ]
     },
     "vi-dame-ginette": {
@@ -37,7 +37,10 @@
       ]
     },
     "vi-jacqouille": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "mark", "target": "chosen"}, {"op": "modify", "target": "chosenAlly", "atk": {"pct": 50, "stat": "atk", "of": "marked"}, "hp": {"pct": 50, "stat": "hp", "of": "marked"}}]}
+      ]
     },
     "vi-jacqouille-la-fripouille": {
       "abilities": [

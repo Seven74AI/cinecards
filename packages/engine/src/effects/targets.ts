@@ -19,6 +19,8 @@ export interface EffectCtx {
   /** The card and the amount of the event that woke the ability (story 15.6). */
   event?: string;
   amount?: number;
+  /** The card set aside by `mark` (story 15.7): `of: "marked"`, `model: "marked"`. */
+  marked?: string;
   /** How many cards the previous effect selected (`{ previous: n }`). */
   previousCount?: number;
   /** The last die rolled in this ability (story 15.3), for amounts written `{ roll: n }`. */
@@ -96,6 +98,8 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
     const sorted = [...pool].sort((a, b) => stats(g, b.iid).atk - stats(g, a.iid).atk);
     return sorted[0] ? [sorted[0].iid] : [];
   }
+  // the last character of each side of the table (story 15.7: "les 2 cartes à l'extrémité droite")
+  if (spec === 'rightmost') return ([0, 1] as PlayerId[]).flatMap((p) => pool.filter((b) => b.player === p).sort((a, b) => b.slot - a.slot).slice(0, 1).map((b) => b.iid));
   const legal = new Set(pool.map((b) => b.iid));
   // chosen at trigger time: one list per request, kept if still legal
   const group = ctx.picks?.get(key)?.shift();

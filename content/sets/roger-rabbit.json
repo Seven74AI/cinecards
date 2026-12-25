@@ -557,12 +557,14 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onBodyDeath",
           "text": "Lorsqu'une fouine meurt, les autres gagnent : +10 PV / +10 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": 10,
+              "hp": 10
             }
           ]
         }
@@ -653,8 +655,8 @@
           "text": "Vous pouvez réorganiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les voie.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "reorder",
+              "look": 4
             }
           ]
         }

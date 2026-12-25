@@ -990,6 +990,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
           title={`${triggerPhrase(pending.trigger, nameOf(pending.source))} : « ${pending.label} »`}
           labels={(() => {
             const ab = catalog.get(state.instances[pending.source]?.cardId ?? '')?.abilities[pending.ability];
+            if (pending.labels && pending.labels.length >= pending.choices) return pending.labels.slice(0, pending.choices);
             return choiceLabels(ab?.text ?? '', ab?.effects).slice(0, pending.choices);
           })()}
           onChoose={(option) => send({ type: 'chooseOption', player: me, option })}
@@ -1155,8 +1156,8 @@ function PickModal({
   min: number;
   label: string;
   /** Story 15.2: where the cards come from and go, for the sentence above them. */
-  from?: 'graveyard' | 'anyGraveyard' | 'enemyHand';
-  to?: 'board';
+  from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck';
+  to?: 'board' | 'top';
   render: (iid: string) => Card | undefined;
   onDone: (picks: string[]) => void;
 }) {
@@ -1171,7 +1172,11 @@ function PickModal({
           {need === 0
             ? from === 'enemyHand'
               ? 'Voici la main de ton adversaire.'
-              : 'Regarde ces cartes.'
+              : from === 'enemyDeck'
+                ? 'Voici les prochaines cartes de la pioche adverse.'
+                : 'Regarde ces cartes.'
+            : to === 'top'
+              ? `Touche les cartes dans l’ordre où elles seront piochées (${picked.length} / ${need}).${picked.length ? ' ' + picked.map((iid, i) => `${i + 1}. ${render(iid)?.name ?? ''}`).join(', ') : ''}`
             : `${pickVerb(from, to)}${floor === need ? ` ${need}` : ` jusqu’à ${need}`} carte${need > 1 ? 's' : ''}${pickPlace(from, to)} (${picked.length} / ${need}).`}
         </p>
         <div className="pick-grid">

@@ -501,12 +501,65 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "À chaque tour Yorgi vous fait piocher 1 carte supplémentaire, tue « Xender-Cage » & « Augustus Gibons » en 1 attaque, BOOSTE « Kolia » « Lieutenant de Yorgi » « Fumeur à Yorgi » : TRIPLE STATS, vous pouvez jouer la carte « A.H.A.B » gratuitement, TOUTES les cartes de type « héros » perdent : -100 PV / -50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
+            }
+          ],
+          "also": [
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "attackBonusVs",
+                  "filter": {
+                    "ids": [
+                      "xx-augustus-gibons"
+                    ]
+                  },
+                  "atk": 9999
+                },
+                {
+                  "op": "costMod",
+                  "who": "allies",
+                  "filter": {
+                    "ids": [
+                      "xx-a-h-a-b"
+                    ]
+                  },
+                  "multiplier": 0
+                }
+              ]
+            },
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "all",
+                  "filter": {
+                    "ids": [
+                      "xx-kolia",
+                      "xx-lieutenant-de-yorgi",
+                      "xx-fumeur-a-yorgi"
+                    ]
+                  },
+                  "atkPct": 200,
+                  "hpPct": 200
+                },
+                {
+                  "op": "modify",
+                  "target": "all",
+                  "filter": {
+                    "role": "héros"
+                  },
+                  "hp": -100,
+                  "atk": -50
+                }
+              ]
             }
           ]
         }

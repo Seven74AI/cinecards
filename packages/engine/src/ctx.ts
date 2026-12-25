@@ -76,6 +76,8 @@ export function rulesOf(ab: Ability): { kind: string; filter?: Ability['filter']
 /** Is a conditional passive on now? `every: N` = one of its controller's turns in N; `if` = a condition (see `holds`). */
 export function isLive(g: G, e: Eff, iid: string): boolean {
   if (e.every !== undefined && !cycleActive(g, iid, e.every)) return false;
+  // the first N turns after the one it arrived on (story 15.7)
+  if (e.firstTurns !== undefined && g.s.players[inst(g, iid).owner].turnNumber - inst(g, iid).playedOnTurn > e.firstTurns) return false;
   return !e.if || holds(g, e.if, inst(g, iid).owner, iid);
 }
 // silence check without recursion through immuneTo -> passives
@@ -95,6 +97,8 @@ export function matches(g: G, srcOwner: PlayerId, srcIid: string, target: BoardE
   if (who === 'allies' && target.player !== srcOwner) return false;
   if (who === 'otherAllies' && (target.player !== srcOwner || target.iid === srcIid)) return false;
   if (who === 'enemies' && target.player === srcOwner) return false;
+  // `untouched`: this source has not changed its stats yet ("ne peut s'appliquer 2x sur la même carte")
+  if (filter?.untouched && inst(g, target.iid).modifiers.some((m) => m.source === srcIid)) return false;
   if (filter) {
     if (!cardMatches(cardOf(g, target.iid), filter, g.s.instances[srcIid] ? cardOf(g, srcIid) : undefined)) return false;
     // filters on the card's current state (stories 15.3 / 15.4); inside an aura they read the stats without auras
@@ -242,7 +246,7 @@ export function playCost(g: G, player: PlayerId, iid: string): number {
   const printed = card.cost ?? 0;
   if (p.freePlay) return 0;
   if (p.freeUnder && p.freeUnder.turn === p.turnNumber && printed <= p.freeUnder.maxCost) return 0;
-  let mult = 1;
+  let mult = (inst(g, iid).replay?.costPct ?? 100) / 100;
   let add = 0;
   for (const b of board(g)) {
     for (const e of passives(g, b.iid, 'costMod')) {

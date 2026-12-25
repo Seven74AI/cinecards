@@ -96,7 +96,7 @@ line). There is no "once per chain" guard per ability.
 
 ## 2. Ability kinds
 
-21 kinds: 19 triggers plus `passive` and `flavor`.
+23 kinds: 21 triggers plus `passive` and `flavor`.
 
 | Kind | French label | Fires | Who chooses targets, when |
 |---|---|---|---|
@@ -116,6 +116,8 @@ line). There is no "once per chain" guard per ability.
 | `onDamaged` | Quand il subit des dégâts | After each damage of 1 or more on this character (strike, riposte, effect, poison), if it survives. `{ "eventPct": 50 }` = half of that damage; target `event` = the card that dealt it | Controller |
 | `afterAttack` | Après chaque attaque | After the damage of each strike this character makes, if it is still there. Target `defender` = the card attacked | Controller |
 | `onAllyAttack` / `onEnemyAttack` | Quand une autre de vos cartes / une carte adverse attaque | After the strike of another ally / of an enemy. `filter` reads the attacker; targets `event` = the attacker, `defender` = the card attacked | Controller |
+| `onDraw` | Quand vous piochez | Its player draws a card (start of turn or `draw`); not a burned or stolen card. Target `event` = the card drawn. Comes after the `startOfTurn` abilities (story 15.7) | Controller |
+| `onBodyDeath` | Quand l'un d'eux meurt | One body of this multi-body card dies and another is alive (story 15.7). On a card with this kind, only `regrow` brings a body back | Controller |
 | `reaction` | Réaction | Three special ops only (§2.6) | Counter-attack target only |
 | `passive` | Passif | Continuous while on the table and not silenced | — |
 | `flavor` | Ambiance | Never. No `effects` needed | — |
@@ -389,7 +391,10 @@ card X dies" (except an `aura`, which lasts exactly while its source is on the t
 | `stunned` | — | Cannot attack nor use `attack` abilities. (Can still counter-attack by reaction.) |
 | `precision` | — | May attack the enemy player even if it has characters, and its strikes cause no riposte. Removed after the card's next normal attack, or when `turns` runs out. |
 | `spellImmune` | — | Enemy spell / equipment effects cannot target or select it. |
+| `dodge` | — | Avoids whole attacks (no damage, no riposte): the next `times` ones, or one in `oneIn` (the 2nd, the 4th…). |
 | `extraAttack` | number of extra attacks | Use the `extraAttack` op instead. |
+
+`while: "onBoard"` on the `status` op: the status ends when the card that gave it leaves the table (story 15.7).
 
 Statuses stack (no deduplication). Any other status name is stored and does nothing.
 "Negative" for `cleanse`: `silence`, `poison`, `stunned`.
@@ -850,6 +855,28 @@ No parameter. Destroys the striking card. Only in `onAttack` / `onAttacked` (els
 "effects": [ { "op": "dice", "branches": [ { "min": 1, "max": 2, "effects": [ { "op": "cancelAttack" }, { "op": "destroyAttacker" } ] } ] } ]
 ```
 
+### Story 15.7
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `lookAndPick` | `who: "opponentPile"`, `pick: 0`, `rest: "graveyard"` | Look at the next cards of the opponent. `pick: 0` only shows them; `rest` buries the others in **my** graveyard |
+| `reorder` | `look`, `who: "opponentPile"` | The top cards of a pile go back in the order chosen (the first one touched is drawn first) |
+| `returnToHand` | `costPct`, `statsPct` | The card can be played again at that share of its cost (`0` = free) / with its printed stats changed by that percent, once. Works on `self` in `onDeath` |
+| `revive` | `costPct` (with `to: "hand"`, `order: "chosen"`) | Same, for a card taken from a graveyard |
+| `take` | `to: "board"` | The character comes back on my table (my hand when it is full) |
+| `fight` | `target`, `count`, `against` | The two target cards strike each other; with `against`, each target fights that card |
+| `mark` | `target` | Sets a card aside: `copyStats.model: "marked"`, `{ "pct": 50, "stat": "atk", "of": "marked" }` |
+| `copyStats` | `model` | The targets take the stats of `model`: `"marked"` or a target spec such as `"weakest"` |
+| `pay` | `amount`, `effects` | `effects` run only if the controller pays. With `{ "op": "when", "canPayEvent": true }` a watched effect is not even offered when too poor |
+| `discardHand` | — | Then `{ "previous": 1 }` = the number of cards discarded |
+| `regrow` | — | A dead body of the source comes back with all its PV |
+| `damage` | `floor` | Never takes the card below that many PV |
+| `coinBonus` | `keep: true` | Ordinary coins: only the surplus over the cap is lost at the end of the turn |
+| `enemiesHitAdjacent` | `who: "all"`, `filter`, `side: "right"` | Both tables; only these cards strike; only their right neighbour |
+
+Also: amount `{ "eventCost": 1 }` (printed cost of the card of the event); target `rightmost` (the last character of each side);
+in `onDeath`, target `defender` = the last card it attacked; filter `untouched: true` (this source has not changed its stats yet).
+
 ---
 
 ## 6. Ops — passive and reaction only
@@ -1045,6 +1072,20 @@ There is **no generic "every N turns, do these effects"**: `startOfTurn` fires e
 have no condition. Such texts are expressible only when they fit one of the three `cycle*` ops, or when a
 player-used ability with `cooldown` is an acceptable reading.
 
+### 7.2b Passive ops of story 15.7
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `dodge` | `oneIn` | Avoids one attack in N |
+| `miss` | `oneIn` | Its own attacks fail one time in N |
+| `splash` | `who: "nearest"` or `"others"`, `pct` | A share of its hit on the nearest other card / on all the others |
+| `ignoreEffects` | — | The abilities of the card it attacks do nothing during the attack |
+| `pierce` | — | Ignores shields and damage reductions |
+| `damageTaken` | `who: "self"`, `when: "attacking"` | Only what is dealt back when it attacks |
+| `noRetaliation` | `firstTurns` | During its first N turns after its arrival |
+| `surviveDeath` | `sacrifice: true` | Another of its player's characters (least ATK) dies instead; nothing when it is alone |
+| `onAttack` | `allyTargetOn: [4, 6]` | On these results the hit goes to another card of its own side |
+
 ### 7.3 Multi-body cards
 
 ```json
@@ -1054,7 +1095,7 @@ player-used ability with `cooldown` is an acceptable reading.
 - `hp` and `atk` are arrays of the same length; `bodies` repeats that length.
 - Damage goes to the first living body; damage beyond that body's HP is lost. The card dies when every body is at 0.
 - Attacks per turn = number of living bodies; the ATK used is the first living body's. Displayed HP = sum of living bodies.
-- `modify` / auras apply to **each** body. `heal` heals each body and revives dead ones.
+- `modify` / auras apply to **each** body. `heal` heals each body and revives dead ones, except on a card with an `onBodyDeath` ability. `setStats` with `hp` lowers each living body to that value.
 - Death prevention sets the last body to the given HP.
 - `summonFrom.double` and `copyStats` are computed from totals and give odd results on multi-body cards: avoid combining them.
 
@@ -1242,7 +1283,7 @@ acceptable reading only if Root agrees (it changes the rule).
 | Equipment attached to one character (moves, dies or returns with it) | Missing: equipment sits in a spell slot | One-shot `modify` on `chosenAlly`; global `aura` from the equipment |
 | The opponent's coins (steal, destroy, tax), cost changes ("coûte 1 de moins"), permanent income changes | Missing | Own side only: `coinBonus` (this turn), `coinCap`, `playFree` |
 | Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
-| Searching the deck for a card **type**; shuffling; reordering or looking at the top of a pile without taking; putting cards on top / bottom; milling | Missing (a **named** card: `fetch`) | `lookAndPick` (top N), `fetch`, `playTop` |
+| Searching the deck for a card **type**; milling | Missing (a **named** card: `fetch`) | `lookAndPick`, `reorder`, `fetch`, `playTop` |
 | Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |
 | Reviving a spell so that it resolves again; reviving onto the opponent's table | Missing (characters: `revive`) | `revive` `to: "hand"` |
 | Effects lasting "until X dies / leaves" on other cards | Only as an `aura` (or `damageTaken`, `coinCap`) carried by X itself | Fixed `turns`, or permanent |
@@ -1253,9 +1294,8 @@ acceptable reading only if Root agrees (it changes the rule).
 | Target by status, "la plus faible", random ally, lowest ATK | Missing (stat, cost, rarity, category, wounded: filters of §3.2) | `highestAtkEnemy`, `randomEnemy` |
 | Restricting a target to terrains or to equipment only | Missing (no `category` in effect filters) | `chosenCard` (any card on the table), `destroyWhere` by ids |
 | The opponent chooses (sacrifice, target, option) | Missing | — |
-| Triggers: an ally dies, an enemy dies (other than by its own strike), a card is damaged by an effect, healed, drawn, discarded, returned to hand; start / end of the **opponent's** turn; a player loses HP | Missing | `onDeath` (itself), `onKill` (its own strike), `onAttacked`, `onEnemyPlayed`, reactions `cancelDeath` / `returnOnDeath` |
+| Triggers: a card is healed, discarded, returned to hand; start / end of the **opponent's** turn; a player loses HP | Missing | `onDraw`, `onDamaged`, `onAllyDeath`… |
 | "Every N turns" automatic effects other than ATK doubling, insensibility, lethal strikes | Missing | `cooldown` on a player-used ability; `startOfTurn` every turn |
-| "Once per turn" limits on triggered abilities | Missing | — |
 | Always-lethal attacks; ignoring shields; unpreventable or unreducible damage | Missing | `cycleLethal`; `destroy` (never prevented) |
 | Per-card damage reduction or vulnerability, flat reduction ("−20 dégâts reçus") | Missing: `damageTaken` is a multiplier by side and set | `shield`, `insensible` |
 | Extra turns, skipping a turn, changing hand size or slots, moving a card to another slot | Missing | `stunned` on all enemies (no attacks for a turn), `lockTerrain` |

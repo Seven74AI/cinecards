@@ -1180,12 +1180,16 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes de type « commune » attaquent la carte à leur droite.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "enemiesHitAdjacent",
+              "who": "all",
+              "side": "right",
+              "filter": {
+                "role": "commune"
+              }
             }
           ]
         }
@@ -1323,12 +1327,51 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Pendant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onAllyDeath",
+              "turns": 3,
+              "filter": {
+                "category": "character"
+              },
+              "effects": [
+                {
+                  "op": "when",
+                  "canPayEvent": true
+                },
+                {
+                  "op": "chooseOne",
+                  "labels": [
+                    "Racheter la carte à son prix",
+                    "La laisser au cimetière"
+                  ],
+                  "options": [
+                    [
+                      {
+                        "op": "pay",
+                        "amount": {
+                          "eventCost": 1
+                        },
+                        "effects": [
+                          {
+                            "op": "take",
+                            "target": "event",
+                            "to": "board"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      {
+                        "op": "none"
+                      }
+                    ]
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1630,8 +1673,11 @@
           "text": "Vous êtes fou, lancer de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliées.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "onAttack",
+              "allyTargetOn": [
+                4,
+                6
+              ]
             }
           ]
         },
@@ -2018,12 +2064,15 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous regardez les 4 prochaines cartes du deck adverse, en choisissez 1 puis jetez les 3 autres dans VOTRE cimetière.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAndPick",
+              "who": "opponentPile",
+              "look": 4,
+              "pick": 1,
+              "rest": "graveyard"
             }
           ]
         }
@@ -2100,12 +2149,13 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "Vous pouvez renvoyer Schneider dans votre main quand vous le souhaitez pour le rejouer à moitié prix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "self",
+              "costPct": 50
             }
           ]
         }
@@ -2600,8 +2650,38 @@
           "text": "Vous êtes tellement ridicule que vos attaques ratent 1 fois sur 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "miss",
+              "oneIn": 2
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "allEnemies",
+                  "filter": {
+                    "ids": [
+                      "rr-les-fouines"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "onEnemyPlayed",
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "event"
+                }
+              ],
+              "filter": {
+                "ids": [
+                  "rr-les-fouines"
+                ]
+              }
             }
           ]
         }

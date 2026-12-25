@@ -76,12 +76,17 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAllyAttack",
           "text": "Lorsque vous attaquez avec l'une de vos cartes, Pascal se mêle comme une schmet, infligeant lui aussi ses dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "defender",
+              "amount": {
+                "pct": 100,
+                "stat": "atk",
+                "of": "self"
+              }
             }
           ]
         }

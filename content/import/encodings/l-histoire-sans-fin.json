@@ -1,6 +1,11 @@
 {
   "notACard": ["L'Impératrice"],
   "cards": {
+    "hf-le-controle-de-maths": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "lookAtHand"}], "also": [{"kind": "active", "effects": [{"op": "lookAndPick", "who": "opponentPile", "look": 6, "pick": 1}]}]}
+      ]
+    },
     "hf-atreyu": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "copyStats", "target": "chosenEnemy", "filter": { "wounded": true }, "from": "target", "only": "atk" }] },
@@ -27,8 +32,8 @@
     },
     "hf-falkor": {
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "aura", "who": "allies", "filter": { "ids": ["hf-atreyu", "hf-falkor"] }, "hp": 50, "atk": 50, "if": { "allyOnBoard": "hf-atreyu" } }] }
+        {"kind": "onPlay", "effects": [{"op": "schedule", "target": "chosenAlly", "in": 2, "every": 2, "times": 99, "while": "onBoard", "effects": [{"op": "heal", "target": "previous", "amount": 50}]}, {"op": "status", "target": "previous", "status": "dodge", "oneIn": 3, "while": "onBoard"}]},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "allies", "filter": {"ids": ["hf-atreyu", "hf-falkor"]}, "hp": 50, "atk": 50, "if": {"allyOnBoard": "hf-atreyu"}}]}
       ]
     },
     "hf-le-prefet": {

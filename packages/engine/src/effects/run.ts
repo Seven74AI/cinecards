@@ -4,7 +4,7 @@ import { roundDamage } from '../state/compute-stats.ts';
 import { ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
 import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
-import { drawCard, pileOf } from '../turn/turn.ts';
+import { drawAndTell, pileOf } from '../turn/turn.ts';
 import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
@@ -67,8 +67,76 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'take':
       // the target cards go to my hand, wherever they are (with `target: "event"`: the card that just died)
-      for (const t of resolveTargets(g, e, ctx)) take(g, t, ctx.player);
+      // with `to: "board"` a character comes back on my table when there is room
+      for (const t of resolveTargets(g, e, ctx)) {
+        if (e.to === 'board' && cardOf(g, t).category === 'character' && summon(g, t, ctx.player, zoneOf(g, t)?.zone ?? 'graveyard')) continue;
+        take(g, t, ctx.player);
+      }
       return;
+
+    // --- story 15.7
+    case 'mark':
+      // sets a card aside for the next effects of the ability
+      ctx.marked = resolveTargets(g, e, ctx)[0];
+      return;
+
+    case 'pay': {
+      // `effects` run only if the controller can pay `amount` coins
+      const p = g.s.players[ctx.player];
+      const amount = num(g, e.amount, ctx);
+      if (p.coins < amount) return;
+      p.coins -= amount;
+      p.bonusCoins = Math.max(0, p.bonusCoins - amount);
+      if (amount) g.ev.push({ type: 'coinsLost', player: ctx.player, amount });
+      runEffects(g, e.effects ?? [], ctx);
+      return;
+    }
+
+    case 'discardHand': {
+      const p = g.s.players[ctx.player];
+      ctx.last = p.hand.splice(0);
+      for (const iid of ctx.last) {
+        p.graveyard.push(iid);
+        g.ev.push({ type: 'cardDiscarded', player: ctx.player, iid });
+      }
+      return;
+    }
+
+    case 'regrow': {
+      // a dead body of the source comes back with all its PV
+      const i = inst(g, ctx.source);
+      const at = i.deadBodies?.indexOf(true) ?? -1;
+      if (at < 0 || !onBoard(g, ctx.source)) return;
+      i.deadBodies![at] = false;
+      i.bodyDamage![at] = 0;
+      g.ev.push({ type: 'healed', target: ctx.source, amount: stats(g, ctx.source).bodies![at]!.hp });
+      return;
+    }
+
+    case 'reorder': {
+      // the top `look` cards of a pile (mine, or the opponent's with `who`) go back in the order I choose
+      const options = pileOf(g.s, e.who === 'opponentPile' ? other(ctx.player) : ctx.player).slice(0, e.look ?? 3);
+      if (!options.length) return;
+      g.s.pending = { kind: 'pick', player: ctx.player, options, count: options.length, min: options.length, source: ctx.source, label, from: e.who === 'opponentPile' ? 'enemyDeck' : 'deck', to: 'top' };
+      g.ev.push({ type: 'pickOffered', player: ctx.player, count: options.length });
+      return;
+    }
+
+    case 'fight': {
+      // the two target cards strike each other; with `against`, each target fights that card
+      const list = resolveTargets(g, e, ctx);
+      const foes = e.against ? resolveTargets(g, { op: 'fight', target: e.against }, { ...ctx }) : [];
+      const pairs = e.against ? (foes[0] ? list.map((t) => [t, foes[0]!]) : []) : list.length > 1 ? [[list[0]!, list[1]!]] : [];
+      for (const [a, b] of pairs as [string, string][]) {
+        const [la, lb] = [onBoard(g, a), onBoard(g, b)];
+        if (!la || !lb || a === b) continue;
+        const [atkA, atkB] = [stats(g, a).atk, stats(g, b).atk];
+        damage(g, b, atkA, { source: a, fromAttack: true, sourcePlayer: la.player });
+        damage(g, a, atkB, { source: b, fromAttack: true, sourcePlayer: lb.player });
+        processDeaths(g);
+      }
+      return;
+    }
 
     case 'chooseOne': {
       const opts = e.options as Eff[][];
@@ -103,7 +171,15 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       // the target's current ATK and/or remaining PV become the given values
       for (const t of resolveTargets(g, e, ctx)) {
         const cur = stats(g, t);
-        const m = { source: ctx.source, label, atk: e.atk === undefined ? 0 : num(g, e.atk, ctx, t) - cur.atk, hp: e.hp === undefined ? 0 : num(g, e.hp, ctx, t) - cur.hp, ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        const i = inst(g, t);
+        const wanted = e.hp === undefined ? 0 : num(g, e.hp, ctx, t);
+        if (e.hp !== undefined && cur.bodies && i.bodyDamage && cur.bodies.some((b) => b.alive && b.hp > wanted)) {
+          // several bodies: each living one falls to that many PV (story 15.7, "ils passent tous deux à 40 PV")
+          i.bodyDamage = i.bodyDamage.map((d, k) => (cur.bodies![k]!.alive ? d + Math.max(0, cur.bodies![k]!.hp - wanted) : d));
+          g.ev.push({ type: 'modified', target: t, atk: 0, hp: stats(g, t).hp - cur.hp, label });
+          if (e.atk === undefined) continue;
+        }
+        const m = { source: ctx.source, label, atk: e.atk === undefined ? 0 : num(g, e.atk, ctx, t) - cur.atk, hp: e.hp === undefined || cur.bodies ? 0 : wanted - cur.hp, ...(e.turns ? { turnsLeft: e.turns } : {}) };
         inst(g, t).modifiers.push(m);
         g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
       }
@@ -147,7 +223,10 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'damage': {
       for (const t of resolveTargets(g, e, ctx)) {
-        damage(g, t, num(g, e.amount, ctx, t), { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
+        // `floor`: this damage never takes the card below that many PV (story 15.7)
+        const amount = num(g, e.amount, ctx, t);
+        const room = e.floor === undefined || !onBoard(g, t) ? amount : Math.min(amount, stats(g, t).hp - e.floor);
+        if (room > 0 || e.floor === undefined) damage(g, t, room, { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
         if (e.adjacent) {
           const where = onBoard(g, t);
           if (where) for (const d of [-1, 1]) {
@@ -173,7 +252,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'status':
       for (const t of resolveTargets(g, e, ctx)) {
-        const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}) };
+        const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
         inst(g, t).statuses.push(st);
         g.ev.push({ type: 'statusApplied', target: t, status: st.kind, ...(e.turns !== undefined ? { turns: e.turns } : {}) });
       }
@@ -224,7 +303,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
         return;
       }
       // `fill`: draw until the hand is full
-      for (let k = 0, n = e.fill ? Math.max(0, RULES.MAX_HAND - p.hand.length) : e.count === undefined ? 1 : num(g, e.count, ctx); k < n; k++) drawCard(g.s, ctx.player, g.ev, e.overLimit === true);
+      for (let k = 0, n = e.fill ? Math.max(0, RULES.MAX_HAND - p.hand.length) : e.count === undefined ? 1 : num(g, e.count, ctx); k < n; k++) drawAndTell(g, ctx.player, e.overLimit === true);
       return;
     }
 
@@ -232,11 +311,13 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       // from the top of the pile (look N, keep up to `pick`), or any cards of the graveyard (story 11.6, Smith)
       const fromGraveyard = e.from === 'graveyard';
       const p = g.s.players[ctx.player];
-      const options = fromGraveyard ? [...p.graveyard] : pileOf(g.s, ctx.player).slice(0, e.look ?? 3);
+      // `who: "opponentPile"`: the next cards of the opponent (story 15.7); `pick: 0` only shows them
+      const foePile = !fromGraveyard && e.who === 'opponentPile';
+      const options = fromGraveyard ? [...p.graveyard] : pileOf(g.s, foePile ? other(ctx.player) : ctx.player).slice(0, e.look ?? 3);
       const room = fromGraveyard ? RULES.MAX_HAND - p.hand.length : Infinity;
       const count = Math.min(e.pick ?? 1, options.length, room);
-      if (count <= 0) return;
-      g.s.pending = { kind: 'pick', player: ctx.player, options, count, min: minOf(e, count), source: ctx.source, label, ...(fromGraveyard ? { from: 'graveyard' as const } : {}) };
+      if (count <= 0 && (e.pick !== 0 || !options.length)) return;
+      g.s.pending = { kind: 'pick', player: ctx.player, options, count, min: minOf(e, count), source: ctx.source, label, ...(fromGraveyard ? { from: 'graveyard' as const } : foePile ? { from: 'enemyDeck' as const } : {}), ...(e.rest === 'graveyard' ? { rest: 'graveyard' as const } : {}) };
       g.ev.push({ type: 'pickOffered', player: ctx.player, count });
       return;
     }
@@ -245,6 +326,8 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       for (const t of resolveTargets(g, e, ctx)) {
         if (inst(g, t).owner !== ctx.player && immuneTo(g, t, 'bounce')) continue;
         toHand(g, t);
+        // how it can be played again (story 15.7): a share of its cost, a change of its printed stats
+        if (e.costPct !== undefined || e.statsPct !== undefined) inst(g, t).replay = { ...(e.costPct !== undefined ? { costPct: e.costPct } : {}), ...(e.statsPct !== undefined ? { statsPct: e.statsPct } : {}) };
       }
       return;
 
@@ -281,6 +364,21 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'copyStats': {
+      if (e.model) {
+        // the targets take the stats of another card of the table: the marked one, or a target spec such as "weakest"
+        const model = e.model === 'marked' ? ctx.marked : resolveTargets(g, { op: 'copyStats', target: e.model }, { ...ctx })[0];
+        if (!model || !onBoard(g, model)) return;
+        const src = stats(g, model);
+        for (const t of resolveTargets(g, e, ctx)) {
+          if (t === model) continue;
+          const cur = stats(g, t);
+          const m = { source: ctx.source, label, atk: e.only === 'hp' ? 0 : src.atk - cur.atk, hp: e.only === 'atk' ? 0 : src.hp - cur.hp };
+          inst(g, t).modifiers.push(m);
+          g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
+        }
+        processDeaths(g);
+        return;
+      }
       // default: the targets take the source's stats; `from: "target"`: the source takes the (first) target's stats
       for (const t of resolveTargets(g, e, ctx)) {
         const [model, pupil] = e.from === 'target' ? [t, ctx.source] : [ctx.source, t];
@@ -333,8 +431,9 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const p = g.s.players[ctx.player];
       const amount = num(g, e.amount, ctx);
       p.coins += amount;
-      p.bonusCoins += amount;
-      g.ev.push({ type: 'coinBonus', player: ctx.player, amount });
+      // `keep`: ordinary coins, only the surplus over the cap is lost at the end of the turn (story 15.7)
+      p.bonusCoins += e.keep ? Math.max(0, p.coins - Math.max(coinCap(g, ctx.player), p.coins - amount)) : amount;
+      if (amount) g.ev.push({ type: 'coinBonus', player: ctx.player, amount });
       return;
     }
 
@@ -349,18 +448,17 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'enemiesHitAdjacent': {
-      const foe = other(ctx.player);
-      const slots = g.s.players[foe].characters;
-      const hits: [string, string, number][] = [];
-      slots.forEach((iid, i) => {
-        if (!iid) return;
-        const atk = stats(g, iid).atk;
-        for (const d of [-1, 1]) {
-          const n = slots[i + d];
-          if (n) hits.push([iid, n, atk]);
+      // `who: "all"`: both tables; `filter`: only these cards strike; `side: "right"`: their right neighbour only (story 15.7)
+      const hits: [string, string, number, PlayerId][] = [];
+      for (const b of characters(g, e.who === 'all' ? undefined : other(ctx.player))) {
+        if (!matches(g, ctx.player, ctx.source, b, 'all', e.filter)) continue;
+        const slots = g.s.players[b.player].characters;
+        for (const d of e.side === 'right' ? [1] : [-1, 1]) {
+          const n = slots[b.slot + d];
+          if (n) hits.push([b.iid, n, stats(g, b.iid).atk, e.who === 'all' ? b.player : ctx.player]);
         }
-      });
-      for (const [src, tgt, atk] of hits) if (onBoard(g, tgt)) damage(g, tgt, atk, { source: src, fromAttack: false, sourcePlayer: ctx.player });
+      }
+      for (const [src, tgt, atk, by] of hits) if (onBoard(g, tgt)) damage(g, tgt, atk, { source: src, fromAttack: false, sourcePlayer: by });
       processDeaths(g);
       return;
     }
@@ -532,7 +630,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const count = Math.min(e.count ?? 1, pool.length, room);
       if (count <= 0) return;
       if (e.order === 'chosen') {
-        g.s.pending = { kind: 'pick', player: ctx.player, options: pool, count, min: minOf(e, count), source: ctx.source, label, from: 'anyGraveyard', ...(toBoard ? { to: 'board' as const } : {}) };
+        g.s.pending = { kind: 'pick', player: ctx.player, options: pool, count, min: minOf(e, count), source: ctx.source, label, from: 'anyGraveyard', ...(toBoard ? { to: 'board' as const } : {}), ...(e.costPct !== undefined ? { costPct: e.costPct } : {}) };
         g.ev.push({ type: 'pickOffered', player: ctx.player, count });
         return;
       }
@@ -630,17 +728,19 @@ const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? 
  * `{ n, per: { zone } }` n for each card of a zone (hand, enemyHand, graveyard, enemyGraveyard, anyGraveyard);
  * `{ roll: n }` n times the die rolled earlier in the ability;
  * `{ eventPct }` a percentage of the damage that woke the ability; `{ previous: n }` n for each card of the previous effect;
+ * `{ eventCost: n }` n times the printed cost of the card of the event (story 15.7);
  * `{ pct, stat, of }` a percentage of the current `atk` or `hp` of `self` or of the `target` being affected.
  */
 export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (typeof v === 'number') return v;
   if (!v || typeof v !== 'object') return 0;
-  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' };
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number };
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
   if (x.eventPct !== undefined) return roundDamage(((ctx.amount ?? 0) * x.eventPct) / 100);
+  if (x.eventCost !== undefined) return ctx.event && g.s.instances[ctx.event] ? x.eventCost * (cardOf(g, ctx.event).cost ?? 0) : 0;
   if (x.previous !== undefined) return x.previous * (ctx.previousCount ?? 0);
   if (x.pct !== undefined) {
-    const iid = x.of === 'target' ? target : x.of === 'event' ? ctx.event : ctx.source;
+    const iid = x.of === 'target' ? target : x.of === 'event' ? ctx.event : x.of === 'marked' ? ctx.marked : ctx.source;
     // a source that has just died still counts, with its printed stats ("à sa mort, inflige le double de son ATQ")
     if (!iid || !g.s.instances[iid] || (x.of === 'target' && !onBoard(g, iid))) return 0;
     return roundDamage((stats(g, iid)[x.stat ?? 'atk'] * x.pct) / 100);

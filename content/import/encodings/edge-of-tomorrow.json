@@ -4,8 +4,8 @@
     "et-escouade-j": {
       "aliases": ["Escouade J"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "filter": { "minAtk": 100 }, "atk": -60 }] }
+        {"kind": "passive", "effects": [{"op": "damageTaken", "who": "self", "when": "attacking", "multiplier": 0.5}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "chosenEnemy", "filter": {"minAtk": 100}, "atk": -60}]}
       ]
     },
     "et-bleu-bite": {

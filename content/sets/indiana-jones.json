@@ -471,8 +471,27 @@
           "text": "Vous offrez un buffet avarié à votre adversaire, « Indiana Jones » « Willie » « Demi Lune » meurent instantanément ; de plus les cartes adverses subissent -60 PV/t jusqu'à ce qu'elles tombent à 50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "allEnemies",
+              "filter": {
+                "ids": [
+                  "ij-dr-jones",
+                  "ij-demi-lune"
+                ]
+              }
+            },
+            {
+              "op": "schedule",
+              "target": "allEnemies",
+              "times": 99,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "previous",
+                  "amount": 60,
+                  "floor": 50
+                }
+              ]
             }
           ]
         }

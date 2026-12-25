@@ -28,7 +28,7 @@ function refill(state: GameState, player: PlayerId, events: GameEvent[]): boolea
   return true;
 }
 
-export function drawCard(state: GameState, player: PlayerId, events: GameEvent[]): void {
+export function drawCard(state: GameState, player: PlayerId, events: GameEvent[], overLimit = false): void {
   let pile = pileOf(state, player);
   if (pile.length === 0 && !refill(state, player, events)) {
     events.push({ type: 'deckEmpty', player });
@@ -38,7 +38,7 @@ export function drawCard(state: GameState, player: PlayerId, events: GameEvent[]
   const iid = pile.shift()!;
   const p = state.players[player];
   state.instances[iid]!.owner = player;
-  if (p.hand.length >= RULES.MAX_HAND) {
+  if (p.hand.length >= RULES.MAX_HAND && !overLimit) {
     p.graveyard.push(iid);
     events.push({ type: 'cardBurned', player, iid });
     return;

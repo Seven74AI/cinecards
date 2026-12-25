@@ -534,14 +534,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "SOINS.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "SOINS."
         },
         {
           "name": "Veuillez signer ceci pour recevoir votre traitement",
@@ -659,14 +653,8 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
-          "text": "VOL DE VIE.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "VOL DE VIE."
         },
         {
           "name": "Ne bougez pas vous n'êtes pas citoyens d'Elysium !",
@@ -674,12 +662,18 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Un des modèle de la chaine de production d'Armadin , numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "defender",
+              "amount": 20
+            },
+            {
+              "op": "heal",
+              "target": "self",
+              "amount": 20
             }
           ]
         }

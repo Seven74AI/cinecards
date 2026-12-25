@@ -48,21 +48,36 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   p.coins -= cost;
   p.bonusCoins = Math.max(0, p.bonusCoins - cost);
   if (p.freePlay) p.freePlay = false;
-  const i = inst(g, iid);
-  i.owner = player;
-  if (zone === 'resolved') {
-    events.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, cost });
-  } else {
-    p[zone][chosen!] = iid;
-    i.playedOnTurn = p.turnNumber;
-    i.attacksUsed = 0;
-    events.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, slot: chosen!, cost });
-    for (const e of passives(g, iid, 'spellImmuneAfterPlay')) i.statuses.push({ kind: 'spellImmune', turnsLeft: e.turns ?? 2, source: iid });
-  }
-
-  if (zone === 'resolved') p.graveyard.push(iid);
-  // its own onPlay (or spell effect) and the onAllyPlayed / onEnemyPlayed of the table (story 11.4)
-  emit(g, { type: 'played', iid, player, ...(option !== undefined ? { option } : {}), targets });
+  enterPlay(g, player, iid, chosen, cost, targets, option);
   settle(g, true);
   return { ok: true, state, events };
+}
+
+/**
+ * A card that is in no zone enters play for `player`: a character, terrain or equipment takes `slot` (or the first
+ * free one), an instant spell resolves and goes to the graveyard. Its arrival effects and the table's reactions to a
+ * played card are queued. Returns false, without placing the card, when its zone is full.
+ */
+export function enterPlay(g: G, player: PlayerId, iid: string, slot: number | undefined, cost: number, targets: Target[] = [], option?: number): boolean {
+  const p = g.s.players[player];
+  const card = cardOf(g, iid);
+  const zone = slotKindFor(card.category);
+  const i = inst(g, iid);
+  if (zone === 'resolved') {
+    i.owner = player;
+    g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, cost });
+    p.graveyard.push(iid);
+  } else {
+    const at = slot ?? p[zone].indexOf(null);
+    if (at < 0) return false;
+    i.owner = player;
+    p[zone][at] = iid;
+    i.playedOnTurn = p.turnNumber;
+    i.attacksUsed = 0;
+    g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, slot: at, cost });
+    for (const e of passives(g, iid, 'spellImmuneAfterPlay')) i.statuses.push({ kind: 'spellImmune', turnsLeft: e.turns ?? 2, source: iid });
+  }
+  // its own onPlay (or spell effect) and the onAllyPlayed / onEnemyPlayed of the table (story 11.4)
+  emit(g, { type: 'played', iid, player, ...(option !== undefined ? { option } : {}), targets });
+  return true;
 }

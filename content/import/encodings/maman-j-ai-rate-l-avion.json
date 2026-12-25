@@ -160,6 +160,13 @@
     },
     "ma-oncle-franck": {
       "checked": true
+    },
+    "ma-jeff-mccallister": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "filter": { "ids": ["ma-kevin-mccallister"] }, "status": "silence" }] }
+      ]
     }
   }
 }

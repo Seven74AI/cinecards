@@ -1230,3 +1230,62 @@ As a joueur, I want sélectionner un deck sauvegardé, So that la partie l'utili
 construits » **Then** je choisis mon deck et ma pioche est ce deck ; contre le Grimoire, il joue un deck de 50
 cartes tirées au hasard.
 
+
+## Epic 15: Mécaniques des cartes de Root
+
+Ouvert le 2026-12-25 à la demande de Root (« start on the missing mechanics »). Après l'epic 9, 373 des 420 cartes
+importées restent hors des decks : 583 capacités n'ont pas d'équivalent dans le moteur. Chaque capacité a été classée
+par mécanique manquante (une capacité en demande souvent plusieurs) ; l'ordre des stories suit le nombre de cartes
+rendues jouables. Règle commune à toutes les stories : le moteur reçoit la mécanique (`packages/engine`, avec ses
+tests et sa ligne dans `docs/effect-dsl.md`), puis les cartes qui n'attendaient qu'elle sont encodées dans
+`content/import/encodings/` ; une capacité n'est encodée que si le moteur fait ce que dit la carte ; chaque lecture
+d'un texte ambigu va dans `a-valider-par-root.md`. Une mécanique qui change un écran (nouveau choix, carte cachée)
+passe d'abord par une maquette choisie par Root.
+
+### Story 15.1: Encoder ce que le moteur sait déjà faire
+As a joueur, I want jouer les cartes dont toutes les capacités sont déjà exprimables, So that le plus de cartes possible entrent dans les decks sans attendre le moteur.
+**Acceptance Criteria:** **Given** les 72 capacités repérées comme exprimables **When** elles sont relues contre `docs/effect-dsl.md` **Then** celles que le moteur joue fidèlement sont encodées, les autres restent en attente avec la raison, et les lectures retenues sont listées pour Root.
+
+### Story 15.2: Main, pioche et cimetière
+As a joueur, I want que les cartes agissent sur les mains, les pioches et les cimetières, So that les effets de vol, d'échange et de retour fonctionnent.
+**Acceptance Criteria:** **Given** une capacité qui prend une carte au hasard dans la main adverse, échange les mains ou les pioches, va chercher une carte nommée, ramène des cartes du cimetière sur la table ou donne une carte à l'adversaire **When** elle se résout **Then** le moteur déplace les cartes comme le dit le texte et le journal l'annonce. (85 capacités ; les effets qui montrent la main adverse attendent une maquette.)
+
+### Story 15.3: Montants variables et valeurs fixées
+As a joueur, I want des montants calculés (par carte en jeu, d'après une stat, d'après le dé, doublé, divisé), So that les capacités à montant variable fonctionnent.
+**Acceptance Criteria:** **Given** un montant qui dépend d'un compte, d'une stat ou d'un dé, ou une stat fixée ou échangée **When** l'effet se résout **Then** le montant est calculé à ce moment-là, arrondi comme les dégâts. (135 + 25 + 7 capacités.)
+
+### Story 15.4: Cibles par rareté, rôle, coût, catégorie ou état
+As a joueur, I want cibler d'après la rareté, la case « Famille », le coût, la catégorie, les stats ou l'état blessé, So that les capacités sélectives fonctionnent.
+**Acceptance Criteria:** **Given** une capacité qui vise « les cartes rares », « la plus faible », « une carte blessée », « un terrain » **When** elle se résout **Then** seules les cartes qui correspondent sont proposées ou touchées. (106 capacités ; le genre des personnages n'est pas sur les cartes : à demander à Root.)
+
+### Story 15.5: Pièces et coûts
+As a joueur, I want des effets sur les pièces des deux joueurs et sur le coût des cartes, So that les vols de pièces, remises et revenus fonctionnent.
+**Acceptance Criteria:** **Given** une capacité qui prend, détruit ou donne des pièces, change un coût ou un revenu **When** elle se résout **Then** les pièces et les coûts changent comme écrit, sans dépasser les plafonds des règles. (51 capacités.)
+
+### Story 15.6: Conditions, effets retardés et répétés
+As a joueur, I want des effets soumis à une condition, différés (« dans 2 tours »), répétés (« -30 PV/tour pendant 3 tours ») ou périodiques (« tous les 3 tours »), So that ces capacités fonctionnent.
+**Acceptance Criteria:** **Given** une telle capacité **When** la condition est vraie ou le moment arrive **Then** l'effet se produit, et la carte montre ce qui est en attente. (41 + 40 + 27 + 14 capacités.)
+
+### Story 15.7: Nouveaux déclencheurs et limites d'usage
+As a joueur, I want des capacités qui réagissent à la mort d'une autre carte, au tour adverse, à un soin, à une pioche, avec des limites « une fois par tour », So that ces capacités fonctionnent.
+**Acceptance Criteria:** **Given** l'événement décrit **When** il se produit **Then** la capacité se déclenche une fois, dans l'ordre des déclencheurs existants. (37 + 15 capacités.)
+
+### Story 15.8: Règles d'attaque et de dégâts, nouveaux états, PV du joueur
+As a joueur, I want la provocation, les interdictions d'attaquer, les réductions de dégâts par carte, le sommeil et les effets sur les PV du joueur, So that ces capacités fonctionnent.
+**Acceptance Criteria:** **Given** une telle capacité **When** une attaque est déclarée ou des dégâts sont infligés **Then** la règle s'applique et l'écran dit pourquoi une cible est interdite. (27 + 20 + 13 + 14 capacités.)
+
+### Story 15.9: Prise de contrôle, copie d'effets, choix de l'adversaire
+As a joueur, I want prendre le contrôle d'une carte, copier ou voler ses effets, et laisser l'adversaire choisir, So that ces capacités fonctionnent.
+**Acceptance Criteria:** **Given** une telle capacité **When** elle se résout **Then** la carte change de côté ou de texte pour la durée dite, et l'adversaire reçoit son choix. (22 + 9 + 6 capacités.)
+
+### Story 15.10: Transformations, fusions et équipement porté
+As a joueur, I want qu'une carte devienne une autre, que deux cartes fusionnent et qu'un équipement suive son porteur, So that les formes transformées et les équipements fonctionnent.
+**Acceptance Criteria:** **Given** une carte qui en fait arriver une autre ou un équipement posé sur un personnage **When** la condition est remplie **Then** la forme transformée arrive à sa place, et l'équipement part avec son porteur. (20 + 11 capacités ; maquette d'abord.)
+
+### Story 15.11: Cartes face cachée, pièges et contre-sorts
+As a joueur, I want poser des cartes face cachée et répondre à une carte adverse, So that les pièges et contre-sorts fonctionnent.
+**Acceptance Criteria:** **Given** un piège posé **When** sa condition se produit **Then** il se révèle et s'applique ; l'adversaire ne voit pas la carte avant. (29 capacités ; maquette d'abord.)
+
+### Story 15.12: Règles de tour, cas particuliers et textes à préciser
+As a Root, I want la liste des capacités restantes avec une question précise pour chacune, So that je décide de leur lecture.
+**Acceptance Criteria:** **Given** les capacités qui changent le tour (tour en plus, cases, interdiction de jouer), les cas uniques et les textes trop vagues **When** la story se termine **Then** chacune est soit encodée, soit posée en question à Root dans `a-valider-par-root.md`. (15 + 78 + 36 capacités.)

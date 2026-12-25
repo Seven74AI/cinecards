@@ -6,7 +6,7 @@ import { isKnownKind } from './effects/triggers.ts';
 export const KNOWN_OPS = new Set([
   'none', 'cooldown', 'oncePerGame', 'chooseOne', 'modify', 'damage', 'damageEnemies', 'heal', 'status', 'cleanse', 'reset', 'draw',
   'lookAndPick', 'returnToHand', 'summonFrom', 'destroyWhere', 'destroy', 'dice', 'copyStats', 'absorb', 'absorbAllyAtk', 'coinBonus',
-  'discardRandom', 'enemiesHitAdjacent', 'playFree', 'duel', 'lockTerrain', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
+  'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'playFree', 'duel', 'lockTerrain', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',

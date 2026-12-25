@@ -10,6 +10,13 @@
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenAlly", "hp": 20, "atk": 20 }] },
         null
       ]
+    },
+    "hk-face-de-cul": {
+      "note": { "kind": "onAttacked", "effects": [{ "op": "status", "target": "attacker", "status": "poison", "amount": 10 }] },
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }] },
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "role": "casse-couilles" }, "atk": 10, "hp": 10 }] }
+      ]
     }
   }
 }

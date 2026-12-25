@@ -385,6 +385,7 @@ Marker (§2.2). No parameter.
 | Param | Type | Meaning |
 |---|---|---|
 | `options` | Effect[][] | One effect list per option |
+| `labels` | string[2] | Optional button labels (French), for a text that does not read `… : A OU B` |
 
 The controller is asked which option when the ability triggers; only that list runs (its chosen targets
 are asked after the option). Must be at the **top level** of the ability (nested, it silently takes
@@ -496,6 +497,80 @@ The cards not kept stay on top of the pile in the same order. No filter on what 
 "text": "À l'arrivée : choisissez jusqu'à 15 cartes de votre cimetière et prenez-les en main.",
 "effects": [ { "op": "lookAndPick", "from": "graveyard", "pick": 15 } ]
 ```
+
+### Hands, piles and graveyards (story 15.2)
+
+Cards moved by these ops are reset (damage, bonuses, statuses) and belong to whoever receives them. A hand that is
+full sends the card to that player's graveyard. "My pile" is the shared pile when there is one.
+
+#### `stealFromHand`
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `count` | int | 1 | Cards taken **at random** from the opponent's hand into yours |
+
+For "prenez 1 carte dans la main adverse sans regarder" / "au hasard". Stops when the hand is empty.
+
+#### `lookAtHand`
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `pick` | int | 0 | After seeing the opponent's whole hand, take up to this many cards of it (0 = look only) |
+| `min` / `exactly` | | 0 / false | As §3.3 |
+
+**Must be the last effect of its ability** (like `lookAndPick`: it opens a prompt). Nothing happens on an empty hand.
+```json
+"text": "Vous regardez la main de votre adversaire et choisissez d'en voler 1.",
+"effects": [ { "op": "lookAtHand", "pick": 1 } ]
+```
+
+#### `swapHands` / `swapDecks`
+No parameter. The two players exchange their whole hands / their own piles. `swapDecks` does nothing when both
+players draw from the shared pile.
+
+#### `fetch`
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `ids` | string[] | required | Card ids to look for |
+| `zones` | string[] | `["deck","graveyard"]` | Where: `deck` (my pile or the shared one), `enemyDeck`, `anyDeck`, `graveyard`, `enemyGraveyard`, `anyGraveyard`, `enemyHand`, `board` (my table), `enemyBoard`, `anyBoard` |
+
+Every listed card found in a listed zone comes to **your hand**. No prompt, no cost. A card already in your hand
+stays there. An enemy card immune to being returned (`immuneTo: ["bounce"]`) stays on the table.
+To put a named card on the **table** instead, use `summonFrom`.
+```json
+"text": "Si « Linnie McCallister » se trouve quelque part elle passe dans votre main.",
+"effects": [ { "op": "fetch", "ids": ["ma-linnie-mccallister"], "zones": ["anyDeck", "anyGraveyard", "enemyHand", "anyBoard"] } ]
+```
+
+#### `revive`
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `count` | int | 1 | Maximum number of cards (also limited by free character slots, or by hand room) |
+| `from` | `"graveyard"` \| `"enemyGraveyard"` \| `"anyGraveyard"` | `"graveyard"` | Which graveyard(s) |
+| `to` | `"board"` \| `"hand"` | `"board"` | `board`: **characters only**, on your table, like `summonFrom` (no cost, **no arrival effect**, cannot attack this turn unless it has haste). `hand`: any card. |
+| `order` | `"last"` \| `"random"` \| `"chosen"` | `"last"` | Most recently buried first, random, or the player chooses (opens a prompt: **must then be the last effect**) |
+| `filter` | object | — | Card filter: `set`, `ids`, `role`, `category`, `minCost`, `maxCost`, `maxHp` (printed PV) |
+| `min` / `exactly` | | 0 / false | With `order: "chosen"`, as §3.3 |
+
+A spell that brought the card back is itself in the graveyard when it resolves: with `to: "hand"` and no filter it
+can come back. Add a filter (`category: "character"`) when the text means characters.
+```json
+"text": "Ramène 2 cartes de famille « snitch » des 2 cimetières sur votre terrain.",
+"effects": [ { "op": "revive", "count": 2, "from": "anyGraveyard", "order": "chosen", "filter": { "role": "snitch" } } ]
+```
+
+#### `giveTop`
+`count` (default 1): the top card(s) of your pile go to the **opponent's hand**, unseen by you.
+
+#### `playTop`
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `character` | bool | false | Skip to the first **character** of the pile instead of taking the top card |
+
+The card enters play for free as if played from the hand: a character, terrain or equipment takes a free slot and
+its arrival effects fire; an instant spell resolves. No free slot (or terrains locked): the card goes to your hand.
+
+#### `draw` — `overLimit`
+`"overLimit": true` on `draw` lets the hand go past 10 cards ("même si vous êtes à 10 cartes"). Later normal draws
+are still lost while the hand is full.
 
 ### `returnToHand` — T
 No parameter. Each target returns to **its owner's** hand, reset (graveyard if that hand has 10 cards).
@@ -1026,9 +1101,9 @@ acceptable reading only if Root agrees (it changes the rule).
 | Equipment attached to one character (moves, dies or returns with it) | Missing: equipment sits in a spell slot | One-shot `modify` on `chosenAlly`; global `aura` from the equipment |
 | The opponent's coins (steal, destroy, tax), cost changes ("coûte 1 de moins"), permanent income changes | Missing | Own side only: `coinBonus` (this turn), `coinCap`, `playFree` |
 | Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
-| Searching the deck for a specific card or a card type; shuffling; putting cards on top / bottom; milling | Missing | `lookAndPick` (top N), `summonFrom` (hand / graveyard / enemy table by id), `draw` |
-| Making the opponent draw; looking at the opponent's hand | Missing | — |
-| Putting a **chosen** graveyard card directly onto the table | Missing | To hand: `lookAndPick` `from: "graveyard"`; to table by id: `summonFrom` |
+| Searching the deck for a card **type**; shuffling; reordering or looking at the top of a pile without taking; putting cards on top / bottom; milling | Missing (a **named** card: `fetch`) | `lookAndPick` (top N), `fetch`, `playTop` |
+| Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |
+| Reviving a spell so that it resolves again; reviving onto the opponent's table | Missing (characters: `revive`) | `revive` `to: "hand"` |
 | Effects lasting "until X dies / leaves" on other cards | Only as an `aura` (or `damageTaken`, `coinCap`) carried by X itself | Fixed `turns`, or permanent |
 | "Until the start of your next turn" (opponent's turn only) | Missing | `turns: 2` on your card (also covers your next turn) |
 | Conditions on one-shot effects: "si X est en jeu", "si vous avez moins de PV", "si la cible est blessée", "si votre main est vide" | Missing: no `if` on executable ops | `aura.if` (`allyOnBoard`, `enemyOnBoard`, `selfHpBelow`), `haste.ifAlly`, `summonFrom` … `else`, `dice` |

@@ -15,6 +15,11 @@
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }] }
       ]
+    },
+    "pv-cotelette-pourrie": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "status", "target": "highestAtkEnemy", "status": "poison", "amount": 40, "turns": 5 }] }
+      ]
     }
   }
 }

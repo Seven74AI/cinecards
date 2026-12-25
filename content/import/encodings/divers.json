@@ -1,6 +1,12 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-anakin": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "role": "commune" }, "atk": 50, "hp": 100 }] },
+        null
+      ]
+    },
     "dv-barris": { "abilities": [null, { "kind": "flavor" }] },
     "dv-bilal-sparky": {
       "aliases": ["Bilal"],
@@ -14,18 +20,48 @@
     "dv-cousin-skeeter": {
       "abilities": [{ "kind": "onPlay", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 40 }] }]
     },
-    "dv-didier": { "abilities": [null, { "kind": "flavor" }, null] },
+    "dv-didier": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "poison", "amount": 20, "turns": 3 }, { "op": "status", "target": "allAllies", "status": "poison", "amount": 20, "turns": 4 }] },
+        { "kind": "flavor" },
+        null
+      ]
+    },
     "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"] },
-    "dv-francois-l-embrouille": { "aliases": ["François"] },
+    "dv-francois-l-embrouille": {
+      "aliases": ["François"],
+      "atk": 30,
+      "abilities": [{ "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }, { "op": "onKill", "effects": [{ "op": "extraAttack", "target": "self", "count": 2, "turns": 1 }] }] }]
+    },
+    "dv-gohou": {
+      "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1, "who": "opponentPile" }] }]
+    },
     "dv-la-chute-du-faucon-noir": {
       "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 30 }] }, null]
+    },
+    "dv-le-charclo-en-g-a-v": {
+      "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "poison", "amount": 30 }] }]
     },
     "dv-lascars-2": {
       "abilities": [{ "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "count": 2, "atk": 30, "hp": 30 }] }, null]
     },
-    "dv-mimissiku": { "aliases": ["Mimi"] },
+    "dv-mimissiku": {
+      "aliases": ["Mimi"],
+      "abilities": [
+        null,
+        null,
+        { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "status", "target": "chosenEnemy", "status": "poison", "amount": 30 }] }
+      ]
+    },
     "dv-mr-kouchnoukof": { "aliases": ["Mr.K"] },
     "dv-mr-romano-choukalesku": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-ong-bak-yin": {
+      "abilities": [
+        { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "heal", "target": "allAllies", "amount": 60 }] },
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }, { "op": "onKill", "effects": [{ "op": "extraAttack", "target": "self", "count": 2, "turns": 1 }] }] },
+        null
+      ]
+    },
     "dv-paysan": {
       "checked": true,
       "abilities": [{ "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosen", "atk": 10, "hp": 20 }] }]
@@ -46,8 +82,19 @@
     "dv-stew": {
       "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, null]
     },
+    "dv-super-c-13": {
+      "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "stunned", "turns": 1 }] }]
+    },
     "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [null, { "kind": "flavor" }] },
     "dv-warboys-squad": { "aliases": ["WarBoys"] },
+    "dv-who-killed-captain-alex": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["La table adverse", "Ma table"], "options": [
+          [{ "op": "damage", "target": "allEnemies", "amount": 100 }, { "op": "status", "target": "allEnemies", "status": "poison", "amount": 30, "turns": 3 }],
+          [{ "op": "damage", "target": "allAllies", "amount": 100 }, { "op": "status", "target": "allAllies", "status": "poison", "amount": 30, "turns": 4 }]
+        ] }] }
+      ]
+    },
     "dv-yojimbo": { "note": { "kind": "passive", "effects": [{ "op": "haste" }] } },
     "dv-ytp-006": {
       "abilities": [

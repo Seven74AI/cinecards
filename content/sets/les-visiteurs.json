@@ -38,12 +38,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous donnez l'immunité diplomatique à une de vos cartes pendant 2 tours, elle ignore les cartes adverses.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "insensible",
+              "turns": 2
             }
           ]
         }
@@ -305,12 +307,18 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Sacrifiez 1 de vos cartes présentes sur le terrain et ramenez en 1 de votre cimetière ( celle de votre choix ) avant de la placer dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenAlly",
+              "exactly": true
+            },
+            {
+              "op": "lookAndPick",
+              "from": "graveyard",
+              "pick": 1
             }
           ]
         }

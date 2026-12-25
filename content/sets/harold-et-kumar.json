@@ -133,12 +133,14 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttacked",
           "text": "Passif - POISON : vos attaquants subissent -10PV/t , méga pustule sordide.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "attacker",
+              "status": "poison",
+              "amount": 10
             }
           ]
         },
@@ -148,12 +150,12 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Chouette rencontre, vous piochez 1 carte. (usage unique)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
             }
           ]
         },
@@ -163,12 +165,17 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "+10 PV / +10 ATQ à TOUTES les cartes « casse-couilles ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "role": "casse-couilles"
+              },
+              "atk": 10,
+              "hp": 10
             }
           ]
         }

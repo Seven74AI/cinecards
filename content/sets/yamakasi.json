@@ -140,12 +140,14 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Asmine » est sur le terrain il en est éjecté.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroyWhere",
+              "ids": [
+                "ya-inspecteur-asmine"
+              ]
             }
           ]
         },
@@ -185,12 +187,14 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous envoyez Asmine à la niche, il sors du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroyWhere",
+              "ids": [
+                "ya-inspecteur-asmine"
+              ]
             }
           ]
         },

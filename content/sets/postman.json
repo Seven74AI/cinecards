@@ -179,12 +179,20 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le courrier 18 a le seum, si « Ford-Lincoln-Mercury » et « Postman » sont sur le terrain ils sont étourdis pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "pm-ford-lincoln-mercury",
+                  "pm-shakespear"
+                ]
+              },
+              "status": "stunned",
+              "turns": 2
             }
           ]
         }
@@ -457,12 +465,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos adversaires sont affaiblis par le packetage, au prochain tour : -30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allEnemies",
+              "atk": -30,
+              "turns": 1
             }
           ]
         },
@@ -561,12 +571,13 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous êtes IMMUNISÉ contre les effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "self",
+              "status": "immune"
             }
           ]
         },
@@ -613,8 +624,8 @@
           "text": "Le Sheriff est vénère et en à marre des scouateurs dans le village, armé de son pompe il peut cibler 2 cibles en même temps.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
             }
           ]
         },

@@ -1,6 +1,19 @@
 {
   "cards": {
-    "dm-denis-la-malice": { "aliases": ["Denis"] },
+    "dm-denis-la-malice": {
+      "aliases": ["Denis"],
+      "role": "héros/casse-couilles",
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] },
+        null
+      ]
+    },
+    "dm-le-cambrioleur": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] }
+      ]
+    },
     "dm-mr-willson": {
       "abilities": [
         { "kind": "flavor" }

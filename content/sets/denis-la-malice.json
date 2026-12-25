@@ -14,7 +14,7 @@
       ],
       "rarity": "rare",
       "category": "character",
-      "role": "héros/casse -couilles",
+      "role": "héros/casse-couilles",
       "cost": 6,
       "hp": 110,
       "atk": 60,
@@ -26,12 +26,14 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous paralysez la table adverse lors de votre arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         },
@@ -90,8 +92,9 @@
           "text": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chaud, elle pète partout et gaze le terrain : -30 PV à TOUS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "all",
+              "amount": 30
             }
           ]
         }

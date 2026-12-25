@@ -1,6 +1,13 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-augustus-gibons": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["-80 PV aux adversaires", "+40 ATQ à mes cartes"], "options": [[{ "op": "damage", "target": "allEnemies", "amount": 80 }], [{ "op": "modify", "target": "allAllies", "atk": 40 }]] }] }
+      ]
+    },
     "xx-lieutenant-de-yorgi": {
       "abilities": [
         null,

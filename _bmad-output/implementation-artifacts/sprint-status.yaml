@@ -142,6 +142,21 @@ development_status:
   14-5-main-triee-et-zones-de-securite: done  # retour de Root (iPhone), 2026-11-23
   14-6-finitions-de-la-table-telephone: done
   epic-14-retrospective: done
+  # epic-15 (mécaniques des cartes de Root) : ouvert le 2026-12-25 à la demande de Root, ordre = cartes rendues jouables
+  epic-15: in-progress
+  15-1-encoder-ce-que-le-moteur-sait-deja-faire: done
+  15-2-main-pioche-et-cimetiere: in-progress
+  15-3-montants-variables-et-valeurs-fixees: backlog
+  15-4-cibles-par-rarete-role-cout-categorie-ou-etat: backlog
+  15-5-pieces-et-couts: backlog
+  15-6-conditions-effets-retardes-et-repetes: backlog
+  15-7-nouveaux-declencheurs-et-limites-d-usage: backlog
+  15-8-regles-d-attaque-et-de-degats-nouveaux-etats-pv-du-joueur: backlog
+  15-9-prise-de-controle-copie-d-effets-choix-de-l-adversaire: backlog
+  15-10-transformations-fusions-et-equipement-porte: backlog
+  15-11-cartes-face-cachee-pieges-et-contre-sorts: backlog
+  15-12-regles-de-tour-cas-particuliers-et-textes-a-preciser: backlog
+  epic-15-retrospective: optional
 action_items:
   - id: "epic-8-retro-item-1-découper-styles-css-par-fonctionnalité-e"
     epic: 8
@@ -220,4 +235,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-13-2026 05:00
+last_updated: 12-25-2026 14:30

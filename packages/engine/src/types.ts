@@ -95,7 +95,7 @@ export interface QueuedAbility {
 
 export type Pending =
   | { kind: 'reaction'; player: PlayerId; options: { iid: string; ability: number }[]; key: string }
-  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' }
+  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' | 'anyGraveyard' | 'enemyHand'; to?: 'board' }
   | { kind: 'targets'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; requests: TargetRequest[] }
   | { kind: 'option'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; choices: number };
 
@@ -158,6 +158,10 @@ export type GameEvent =
   | { type: 'diceRolled'; player: PlayerId; value: number; label: string }
   | { type: 'coinBonus'; player: PlayerId; amount: number }
   | { type: 'cardDiscarded'; player: PlayerId; iid: string }
+  /** A card changes hands without being played (story 15.2): `player` receives it from `from`'s hand, pile, graveyard or table. */
+  | { type: 'cardTaken'; player: PlayerId; from: PlayerId; iid: string; zone: 'hand' | 'deck' | 'graveyard' | 'board' }
+  | { type: 'handsSwapped'; player: PlayerId }
+  | { type: 'decksSwapped'; player: PlayerId }
   | { type: 'deathPrevented'; iid: string; label: string }
   | { type: 'attackCancelled'; attacker: string; label: string }
   | { type: 'reactionOffered'; player: PlayerId }

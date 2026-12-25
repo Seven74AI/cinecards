@@ -14,6 +14,11 @@
     },
     "sk-marchal-natan-van-cleef": { "aliases": ["Van Cleef"] },
     "sk-roy-o-bannon": { "aliases": ["Roy O'Banon", "Roy"] },
-    "sk-shangai-kid": { "aliases": ["Shangai Kid", "Shangaï Kid"] }
+    "sk-shangai-kid": { "aliases": ["Shangai Kid", "Shangaï Kid"] },
+    "sk-princesse-peypey": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }
+      ]
+    }
   }
 }

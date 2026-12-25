@@ -364,8 +364,14 @@
           "text": "Luigi & Mario sont à la Rche de Koopa, s'il est sur le terrain ils le tuerons en 1 attaque.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "mb-roi-koopa",
+                  "mb-roi-koopa-transforme"
+                ]
+              },
+              "atk": 9999
             }
           ]
         },
@@ -507,12 +513,19 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Koopa à sa pizza il peut donner +100 ATQ à 2 de vos cartes et s'octroye une part à +50 ATQ. miam miam",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "count": 2,
+              "atk": 100
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": 50
             }
           ]
         },
@@ -522,12 +535,19 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Koopa n'a plus sa pizza il peut donner +100 PV à 2 de vos cartes et perds -50 PV J'ai faim..",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "count": 2,
+              "hp": 100
+            },
+            {
+              "op": "damage",
+              "target": "self",
+              "amount": 50
             }
           ]
         },
@@ -706,12 +726,13 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttacked",
           "text": "Lorsque vous subissez des dégâts vous infligez -30 PV en plus de vos dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "attacker",
+              "amount": 30
             }
           ]
         }
@@ -781,12 +802,14 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Vous saignez vos cibles leur infligeant émoragie : -50 PV/tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "defender",
+              "status": "poison",
+              "amount": 50
             }
           ]
         },

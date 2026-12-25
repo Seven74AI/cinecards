@@ -5,7 +5,7 @@
     "ce-korben-dallas": {
       "aliases": ["Korben", "Corben"],
       "abilities": [
-        null,
+        { "kind": "passive", "effects": [{ "op": "haste" }, { "op": "aura", "who": "allies", "atk": 70 }] },
         { "kind": "passive", "effects": [{ "op": "aura", "who": "enemies", "atk": -70 }] },
         null
       ]
@@ -29,6 +29,16 @@
       "abilities": [
         { "kind": "startOfTurn", "effects": [{ "op": "cleanse", "target": "chosen" }] },
         { "kind": "startOfTurn", "effects": [{ "op": "heal", "target": "chosen", "amount": 70 }] }
+      ]
+    },
+    "ce-zf1-equipement": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "extraAttack", "target": "chosenAlly", "count": 1, "turns": 1 }] },
+        { "kind": "active", "effects": [{ "op": "damage", "target": "chosen", "amount": 100, "adjacent": 50 }] },
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosen", "status": "poison", "amount": 30 }] },
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "stunned", "turns": 2 }] },
+        { "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 70 }] }
       ]
     }
   }

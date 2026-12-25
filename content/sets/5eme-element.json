@@ -185,8 +185,12 @@
           "text": "Vous avez la charge. Korben à un putin d'arsenal chez lui, il donne 1 arme a chacune de vos cartes : +70 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "atk": 70
             }
           ]
         },
@@ -575,8 +579,10 @@
           "text": "Permet à 1 de vos cartes d'attaquer 2 fois.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "extraAttack",
+              "target": "chosenAlly",
+              "count": 1,
+              "turns": 1
             }
           ]
         },
@@ -590,8 +596,10 @@
           "text": "inflige -100 PV à 1 carte et -50 PV aux cartes adjacentes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosen",
+              "amount": 100,
+              "adjacent": 50
             }
           ]
         },
@@ -605,8 +613,10 @@
           "text": "inflige -30 PV/t à 1 carte.(jusqu'à ce qu'elle meurt)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "poison",
+              "amount": 30
             }
           ]
         },
@@ -620,8 +630,10 @@
           "text": "entrave 1 adversaire pendant 2 tours. (il ne peut faire d'action)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "turns": 2
             }
           ]
         },
@@ -635,8 +647,9 @@
           "text": "-70 PV à TOUT les adversaires.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 70
             }
           ]
         },

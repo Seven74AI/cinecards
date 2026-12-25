@@ -2,7 +2,7 @@ import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
 import { cardOf, inst, isSilenced, onBoard, type Eff, type G } from '../ctx.ts';
 import { counterAttack, canAttack } from '../combat/combat.ts';
 import { enqueueUse, queueOf, settle } from '../effects/triggers.ts';
-import { pileOf } from '../turn/turn.ts';
+import { detach, summon } from '../effects/core.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
 
@@ -95,13 +95,18 @@ export function choose(g: G, player: PlayerId, picks: string[]): ApplyResult {
   const unique = [...new Set(picks)];
   const min = pending.min ?? pending.count; // older states: exactly `count`
   if (unique.length < min || unique.length > pending.count || !unique.every((p) => pending.options.includes(p))) return err('INVALID_CHOICE', { count: pending.count });
-  const pile = pending.from === 'graveyard' ? g.s.players[player].graveyard : pileOf(g.s, player);
   const hand = g.s.players[player].hand;
   for (const iid of unique) {
-    pile.splice(pile.indexOf(iid), 1);
+    if (pending.to === 'board') {
+      summon(g, iid, player, 'graveyard');
+      continue;
+    }
+    const was = detach(g, iid);
     inst(g, iid).owner = player;
     if (hand.length >= 10) g.s.players[player].graveyard.push(iid);
     else hand.push(iid);
+    // a card taken from the opponent (hand or graveyard) is announced; one's own pile or graveyard stays quiet as before
+    if (was && was.player !== player && (pending.from === 'enemyHand' || pending.from === 'anyGraveyard')) g.ev.push({ type: 'cardTaken', player, from: was.player, iid, zone: was.zone });
   }
   g.s.pending = null;
   g.ev.push({ type: 'picked', player, count: unique.length });

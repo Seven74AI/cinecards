@@ -26,12 +26,47 @@ export function toGraveyard(g: G, iid: string): void {
   g.s.players[owner].graveyard.push(iid);
 }
 
-export function toHand(g: G, iid: string, player = inst(g, iid).owner): void {
-  removeFromBoard(g, iid);
-  for (const p of g.s.players) {
-    p.hand = p.hand.filter((x) => x !== iid);
-    p.graveyard = p.graveyard.filter((x) => x !== iid);
+/** Takes a card out of wherever it is (table, hands, graveyards, piles) and says where it was. */
+export function detach(g: G, iid: string): { zone: 'board' | 'hand' | 'graveyard' | 'deck'; player: PlayerId } | null {
+  const where = onBoard(g, iid);
+  if (where) {
+    removeFromBoard(g, iid);
+    return { zone: 'board', player: where.player };
   }
+  for (const player of [0, 1] as PlayerId[]) {
+    const p = g.s.players[player];
+    for (const zone of ['hand', 'graveyard', 'deck'] as const) {
+      const at = p[zone].indexOf(iid);
+      if (at >= 0) {
+        p[zone].splice(at, 1);
+        return { zone, player };
+      }
+    }
+  }
+  const at = g.s.sharedDeck.indexOf(iid);
+  if (at >= 0) {
+    g.s.sharedDeck.splice(at, 1);
+    return { zone: 'deck', player: inst(g, iid).owner };
+  }
+  return null;
+}
+
+/** Puts a character on `player`'s table without playing it (no cost, no arrival effects). False when no slot is free. */
+export function summon(g: G, iid: string, player: PlayerId, from: string): boolean {
+  const slot = g.s.players[player].characters.indexOf(null);
+  if (slot < 0) return false;
+  detach(g, iid);
+  resetInstance(g, iid);
+  const i = inst(g, iid);
+  i.owner = player;
+  i.playedOnTurn = g.s.players[player].turnNumber;
+  g.s.players[player].characters[slot] = iid;
+  g.ev.push({ type: 'summoned', iid, player, from });
+  return true;
+}
+
+export function toHand(g: G, iid: string, player = inst(g, iid).owner): void {
+  detach(g, iid);
   resetInstance(g, iid);
   const i = inst(g, iid);
   i.owner = player;

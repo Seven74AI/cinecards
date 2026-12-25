@@ -553,12 +553,19 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si McClane est sur le terrain il perd -50 PV/tour jusqu'à ce qu'il meurt.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane"
+                ]
+              },
+              "status": "poison",
+              "amount": 50
             }
           ]
         }
@@ -771,8 +778,10 @@
           "text": "Choisissez 1 carte adverse, elle ne peut plus faire d'action pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "turns": 2
             }
           ]
         }

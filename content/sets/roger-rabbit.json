@@ -247,12 +247,17 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Boost TOUS les TOONS : +70 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "role": "toon"
+              },
+              "atk": 50,
+              "hp": 70
             }
           ]
         },

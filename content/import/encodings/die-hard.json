@@ -185,17 +185,8 @@
     },
     "dh-les-neveux-de-zeus": {
       "abilities": [
-        {
-          "kind": "active",
-          "effects": [
-            {
-              "op": "modify",
-              "target": "allAllies",
-              "atk": 20
-            }
-          ]
-        },
-        null
+        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "atk": 20 }] },
+        { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "stunned", "turns": 2 }] }
       ]
     },
     "dh-targo": {
@@ -220,6 +211,13 @@
           ]
         },
         null
+      ]
+    },
+    "dh-karl": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "status": "poison", "amount": 50 }] }
       ]
     }
   }

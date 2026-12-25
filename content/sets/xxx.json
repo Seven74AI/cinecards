@@ -143,12 +143,31 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous contrôlez le réseau,DROGUEZ vos adversaires ou DOPEZ vos cartes : - 80 PV / +40 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "-80 PV aux adversaires",
+                "+40 ATQ à mes cartes"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "damage",
+                    "target": "allEnemies",
+                    "amount": 80
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "allAllies",
+                    "atk": 40
+                  }
+                ]
+              ]
             }
           ]
         }

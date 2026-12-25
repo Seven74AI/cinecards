@@ -3,6 +3,18 @@
     "snitch"
   ],
   "cards": {
+    "vi-dame-ginette": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosenAlly", "status": "insensible", "turns": 2 }] }
+      ]
+    },
+    "vi-l-inquisiteur": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenAlly", "exactly": true }, { "op": "lookAndPick", "from": "graveyard", "pick": 1 }] }
+      ]
+    },
     "vi-euzebius-l-enchanteur": {
       "aliases": [
         "Euzebius"

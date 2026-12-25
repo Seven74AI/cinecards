@@ -118,6 +118,14 @@ export function describeEvent(e: GameEvent, catalog: Catalog, state: GameState, 
       return `${who(e.player)} gagne ${e.amount} pièce${e.amount > 1 ? 's' : ''} bonus pour ce tour.`;
     case 'cardDiscarded':
       return `${who(e.player)} défausse ${card(e.iid)}.`;
+    case 'cardTaken':
+      if (e.zone === 'board') return `${card(e.iid)} quitte la table pour la main de ${who(e.player)}.`;
+      if (e.player === e.from) return `${who(e.player)} récupère ${card(e.iid)} (${e.zone === 'deck' ? 'pioche' : 'cimetière'}).`;
+      return `${who(e.player)} prend ${card(e.iid)} ${e.zone === 'hand' ? 'dans la main' : e.zone === 'deck' ? 'dans la pioche' : 'dans le cimetière'} de ${who(e.from)}.`;
+    case 'handsSwapped':
+      return 'Les deux joueurs échangent leurs mains.';
+    case 'decksSwapped':
+      return 'Les deux joueurs échangent leurs pioches.';
     case 'deathPrevented':
       return `${card(e.iid)} échappe à la mort (${e.label}).`;
     case 'attackCancelled':

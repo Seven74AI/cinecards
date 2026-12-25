@@ -277,12 +277,14 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos adversaires se prosternent et ne peuvent faire d'actions pendant 1 tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 1
             }
           ]
         },

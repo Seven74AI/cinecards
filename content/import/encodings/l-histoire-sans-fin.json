@@ -30,11 +30,8 @@
     },
     "hf-morla-le-venerable": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [
-          { "op": "damage", "target": "allEnemies", "amount": 50 },
-          { "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 70, "atk": 50 }
-        ] }
+        { "kind": "attack", "effects": [{ "op": "cooldown", "every": 4 }, { "op": "heal", "target": "self", "amount": 400 }] },
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 50 }, { "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 70, "atk": 50 }] }
       ]
     },
     "hf-terrain-fantasia": {

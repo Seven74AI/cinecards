@@ -55,6 +55,15 @@
     },
     "el-terrain-elysium": {
       "aliases": ["Terrain- Elysium"]
+    },
+    "el-robot-d-armadin-doc": {
+      "note": { "kind": "flavor" }
+    },
+    "el-robot-d-armadin-rouge": {
+      "note": { "kind": "flavor" },
+      "abilities": [
+        { "kind": "onAttack", "effects": [{ "op": "damage", "target": "defender", "amount": 20 }, { "op": "heal", "target": "self", "amount": 20 }] }
+      ]
     }
   }
 }

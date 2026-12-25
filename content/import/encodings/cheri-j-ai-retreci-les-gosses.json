@@ -6,7 +6,7 @@
       "checked": true,
       "abilities": [
         { "kind": "flavor" },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["cg-rossel"] }] }
       ]
     },
     "cg-ferme-la": {

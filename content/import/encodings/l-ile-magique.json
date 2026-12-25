@@ -29,6 +29,11 @@
     "im-johly-bob-courtepaille": {
       "hp": [40, 40], "atk": [20, 30], "bodies": 2,
       "checked": true
+    },
+    "im-barbe-noire": {
+      "abilities": [
+        { "kind": "startOfTurn", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 30 }, { "op": "modify", "target": "allAllies", "hp": 20 }] }
+      ]
     }
   }
 }

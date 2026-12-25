@@ -71,12 +71,18 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "hf-bastien"
+                ]
+              },
+              "status": "silence"
             }
           ]
         },
@@ -86,12 +92,14 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte, elle ne peut plus faire d'action pendant 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "stunned",
+              "turns": 3
             }
           ]
         }
@@ -218,8 +226,8 @@
           "text": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pour 1 tour",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cycleInsensible",
+              "every": 2
             }
           ]
         }
@@ -336,8 +344,9 @@
           "text": "Toute l'école est invitée à passer une soirée au manoir Whipstaff à côté du cimetière. Vous piochez une carte dans votre cimetière.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAndPick",
+              "from": "graveyard",
+              "pick": 1
             }
           ]
         }

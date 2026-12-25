@@ -73,8 +73,11 @@
           "text": "La cantine de St-Quentin est tellement mauvaise que le plateau se colle sur la carte adverse la plus FORTE de la table : - 40 PV/t pendant 5 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "highestAtkEnemy",
+              "status": "poison",
+              "amount": 40,
+              "turns": 5
             }
           ]
         }

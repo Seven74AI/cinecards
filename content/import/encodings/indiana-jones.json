@@ -2,7 +2,17 @@
   "notACard": ["épique", "héros", "Willy", "Willie"],
   "cards": {
     "ij-demi-lune": {
-      "aliases": ["Demi Lune"]
+      "aliases": ["Demi Lune"],
+      "abilities": [
+        null,
+        { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "dice", "branches": [{ "min": 1, "max": 1, "effects": [{ "op": "modify", "target": "allAllies", "atk": 10 }] }, { "min": 2, "max": 2, "effects": [{ "op": "modify", "target": "allAllies", "atk": 20 }] }, { "min": 3, "max": 3, "effects": [{ "op": "modify", "target": "allAllies", "atk": 30 }] }, { "min": 4, "max": 4, "effects": [{ "op": "modify", "target": "allAllies", "atk": 40 }] }, { "min": 5, "max": 5, "effects": [{ "op": "modify", "target": "allAllies", "atk": 50 }] }, { "min": 6, "max": 6, "effects": [{ "op": "modify", "target": "allAllies", "atk": 60 }] }] }] },
+        null
+      ]
+    },
+    "ij-wang": {
+      "abilities": [
+        { "kind": "onDeath", "effects": [{ "op": "modify", "target": "all", "filter": { "ids": ["ij-demi-lune", "ij-dr-jones"] }, "atk": 150, "hp": 150 }] }
+      ]
     },
     "ij-sort-demi-lune": {
       "abilities": [

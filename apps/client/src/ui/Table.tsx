@@ -977,6 +977,8 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
           count={pending.count}
           min={pending.min ?? pending.count}
           label={pending.label}
+          from={pending.from}
+          to={pending.to}
           render={(iid) => catalog.get(state.instances[iid]?.cardId ?? '')}
           onDone={(picks) => send({ type: 'choose', player: me, picks })}
         />
@@ -984,7 +986,10 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       {pending && pending.player === me && pending.kind === 'option' && handoffFor === null ? (
         <OptionModal
           title={`${triggerPhrase(pending.trigger, nameOf(pending.source))} : « ${pending.label} »`}
-          labels={choiceLabels(catalog.get(state.instances[pending.source]?.cardId ?? '')?.abilities[pending.ability]?.text ?? '').slice(0, pending.choices)}
+          labels={(() => {
+            const ab = catalog.get(state.instances[pending.source]?.cardId ?? '')?.abilities[pending.ability];
+            return choiceLabels(ab?.text ?? '', ab?.effects).slice(0, pending.choices);
+          })()}
           onChoose={(option) => send({ type: 'chooseOption', player: me, option })}
         />
       ) : null}
@@ -1130,11 +1135,16 @@ function JournalList({
   );
 }
 
+const pickVerb = (from?: string, to?: string) => (to === 'board' ? 'Ramène' : from === 'enemyHand' ? 'Prends' : 'Garde');
+const pickPlace = (from?: string, to?: string) => (to === 'board' ? ' sur ta table' : from === 'enemyHand' ? ' dans la main adverse' : '');
+
 function PickModal({
   options,
   count,
   min,
   label,
+  from,
+  to,
   render,
   onDone,
 }: {
@@ -1142,6 +1152,9 @@ function PickModal({
   count: number;
   min: number;
   label: string;
+  /** Story 15.2: where the cards come from and go, for the sentence above them. */
+  from?: 'graveyard' | 'anyGraveyard' | 'enemyHand';
+  to?: 'board';
   render: (iid: string) => Card | undefined;
   onDone: (picks: string[]) => void;
 }) {
@@ -1153,7 +1166,11 @@ function PickModal({
       <div className="parchment card-panel wide">
         <h2>{label}</h2>
         <p>
-          {floor === need ? `Garde ${need}` : `Garde jusqu’à ${need}`} carte{need > 1 ? 's' : ''} ({picked.length} / {need}).
+          {need === 0
+            ? from === 'enemyHand'
+              ? 'Voici la main de ton adversaire.'
+              : 'Regarde ces cartes.'
+            : `${pickVerb(from, to)}${floor === need ? ` ${need}` : ` jusqu’à ${need}`} carte${need > 1 ? 's' : ''}${pickPlace(from, to)} (${picked.length} / ${need}).`}
         </p>
         <div className="pick-grid">
           {options.map((iid) => {

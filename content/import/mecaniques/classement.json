@@ -1,0 +1,4659 @@
+[
+ {
+  "card": "ce-aknot-squad",
+  "ability": "Dis a Aknot que le plan A à foiré on passe au Plan B *Okay !*",
+  "tags": [
+   "hand-deck",
+   "other"
+  ],
+  "other": "top deck card enters the table; a spell resolves at once"
+ },
+ {
+  "card": "ce-aknot-squad",
+  "ability": "Nous avons risquez nos vies pour vous on avons droit à une petite compensation il me semble ! Blyark !",
+  "tags": [
+   "var-amount",
+   "coins",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "ce-aziz-lumiere",
+  "ability": "LUMIÈRE D'AZIZ !",
+  "tags": [
+   "copy-ability"
+  ]
+ },
+ {
+  "card": "ce-barrage-de-keufs",
+  "ability": "Contrôle total, coupez le contact svp",
+  "tags": [
+   "hand-deck",
+   "target-filter",
+   "coins",
+   "other"
+  ],
+  "other": "'exclus': cards removed from the game (exile), if not plain destroy"
+ },
+ {
+  "card": "ce-chang-le-vieux-cuisto",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "ce-chang-le-vieux-cuisto",
+  "ability": "Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie je pari votre lunch ! Donnez moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo ..",
+  "tags": [
+   "hidden",
+   "other"
+  ],
+  "other": "opponent's played card goes to MY graveyard (ownership change)"
+ },
+ {
+  "card": "ce-korben-dallas",
+  "ability": "T'as un.. T'as un chapeau extra * Y vous plait ?!! Uu Uurgh*",
+  "tags": [
+   "expressible"
+  ],
+  "how": "CHARGE = haste (GDD). One passive ability: [{op:haste},{op:aura,who:allies,atk:70}]"
+ },
+ {
+  "card": "ce-korben-dallas",
+  "ability": "1m85 la peau douce.. doux *Et cette perfection à un nom?* Oui LiLou...",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ce-le-mal",
+  "ability": "Est c'que j'vous déranges ? Je n'suis plus très loin maintenant.. Je veux les pierres ! ...",
+  "tags": [
+   "delayed",
+   "condition"
+  ]
+ },
+ {
+  "card": "ce-le-taxi-a-corben",
+  "ability": "Salut bien dormis ? j'ai fais un cauchemar .. *Bienvenue Mr.Corben il vous reste 5 point sur votre permis, bonne journée Mr.Corben* Ouais on lui diras",
+  "tags": [
+   "attack-rule",
+   "condition",
+   "unclear",
+   "other"
+  ],
+  "other": "passengers: cards sheltered inside another card"
+ },
+ {
+  "card": "ce-lilou",
+  "ability": "Moi être suprême , moi protéger toi",
+  "tags": [
+   "dmg-rule",
+   "trigger-other",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ce-lilou",
+  "ability": "Lilou Dallas Multi Pass",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ce-major-frigo",
+  "ability": "Major Major !!! *quoi ?!* Il n'y a pas assez de place pour 3 là d'dans ! *Mais si vous allez voir!* AaaAahh !",
+  "tags": [
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "ce-pierres-du-5eme-element",
+  "ability": "Règle de la carte",
+  "tags": [
+   "other"
+  ],
+  "other": "card unplayable from hand; only another card's effect brings it"
+ },
+ {
+  "card": "ce-pierres-du-5eme-element",
+  "ability": "Elle a dit « le vent » .. le vent souffle.. Le feu pour le feu l'eau pour l'eau la terre pour la terre aller aller !",
+  "tags": [
+   "condition"
+  ]
+ },
+ {
+  "card": "ce-terrain-floston-paradise",
+  "ability": "Bienvenue à FLOSTON PARADISE ! Le grand concours Gémini Crockets vous attends",
+  "tags": [
+   "other"
+  ],
+  "other": "aura granting haste to other cards (by set)"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Bouton replay",
+  "tags": [
+   "expressible"
+  ],
+  "how": "choice: {op:extraAttack,target:chosenAlly,count:1,turns:1}"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Lance rockette",
+  "tags": [
+   "expressible"
+  ],
+  "how": "choice: {op:damage,target:chosen (or chosenEnemy),amount:100,adjacent:50}"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Arbalète à flèches empoisonnées",
+  "tags": [
+   "expressible"
+  ],
+  "how": "choice: {op:status,target:chosenEnemy,status:poison,amount:30} with no turns = permanent"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Célèbre lance filet",
+  "tags": [
+   "expressible"
+  ],
+  "how": "choice: {op:status,target:chosenEnemy,status:stunned,turns:2}; caveat: stunned blocks attacks and attack abilities only, not reactions/triggers"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Lance flamme",
+  "tags": [
+   "expressible"
+  ],
+  "how": "choice: {op:damageEnemies,amount:70}"
+ },
+ {
+  "card": "ce-zf1-equipement",
+  "ability": "Ice Cube Système",
+  "tags": [
+   "turn-rule",
+   "hand-deck",
+   "delayed"
+  ]
+ },
+ {
+  "card": "ce-zorg",
+  "ability": "Jean Baptiste.. Emanuel.. Zorg !",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "ce-zorg",
+  "ability": "Mes frais ont déjà triplés ! ... T_T",
+  "tags": [
+   "coins",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ce-zorg",
+  "ability": "VOUS SAVEZ COMPTER NAN ?! Regardez bien Aknot regardez.. *slap* 4 pierres, 0 pierres, 0 CONTENNAIRES",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "hk-agent-p-p-pa-palombo",
+  "ability": "OUAIS KUUUMAR !! Ca s'écrit avec 2 n comme mon cul !",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hk-bitcher",
+  "ability": "Quand est c'que vous allez .. M.M'montrer... Ces Ffoutus dossiers ?!",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "hk-c-est-votre-buisson",
+  "ability": "Ca m'semblais être un bon buisson pour pisser, pk vous pissez d'sus vous ?",
+  "tags": [
+   "control",
+   "target-filter",
+   "unclear"
+  ]
+ },
+ {
+  "card": "hk-c-est-votre-buisson",
+  "ability": "Ooh vous êtes le roi d'la fôret ? Espèce d'enculeur d'arbres ! Est c'que c'est votre BUISSON SPÉCIALE ?!",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hk-face-de-cul",
+  "ability": "Règle de la carte",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttacked: {op:status,target:attacker,status:poison,amount:10} (permanent poison on each attacker)"
+ },
+ {
+  "card": "hk-face-de-cul",
+  "ability": "Enchanté cuni j'mappelle Randy mais tout le monde m'appelle face de cul",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay {op:draw,count:1}; or attack ability [{op:oncePerGame},{op:draw,count:1}]"
+ },
+ {
+  "card": "hk-face-de-cul",
+  "ability": "Vous pouvez v'nir chez moi et baiser ma femme mais ne faites rien qui pourrait m'offenser",
+  "tags": [
+   "expressible"
+  ],
+  "how": "role 'casse-couilles' exists in card data: onPlay {op:modify,target:all,filter:{role:'casse-couilles'},atk:10,hp:10}"
+ },
+ {
+  "card": "hk-goldstein-rosenberg",
+  "ability": "Très bien Mr.RosenbErg... Mr... GoldSTEIN !",
+  "tags": [
+   "over-time"
+  ]
+ },
+ {
+  "card": "hk-goldstein-rosenberg",
+  "ability": "L'or de Juif de Kyle",
+  "tags": [
+   "coins",
+   "delayed"
+  ]
+ },
+ {
+  "card": "hk-la-extreme-squad",
+  "ability": "WOUAWWW !! EXTREMEEE ! WEE !!",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "hk-la-extreme-squad",
+  "ability": "Sur une échelle de 1 à 10, 10 étant le plus Extreme, ca valait au moins 8 !",
+  "tags": [
+   "dice-number",
+   "delayed",
+   "coins"
+  ]
+ },
+ {
+  "card": "hk-neil-patrick-harris",
+  "ability": "Aurevoir, je t'aime ! J'suis l'meilleur !",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "hk-petite-chialeuse",
+  "ability": "On as 2 planeurs au 3ème *j'veux juste discuter*",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "destroyed enemy cards go to MY graveyard (ownership change)"
+ },
+ {
+  "card": "hk-petite-chialeuse",
+  "ability": "*Et que j'ty reprennes plus !* Oui promis j'le f'rais plus Agent Palombo « féssée ! »",
+  "tags": [
+   "coins",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hk-chef-de-la-police-chipster",
+  "ability": "*J'peux avoir une chips ?* Srunch .. NooN !",
+  "tags": [
+   "new-status"
+  ]
+ },
+ {
+  "card": "ax-le-cuisto",
+  "ability": "*Il a tout mangé ?* TOUT TOUT !! Il ne me reste RIEN dans ma cuisine !",
+  "tags": [
+   "var-amount",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ax-mais-ecoutez-nous-sommes-des-fantomes",
+  "ability": "*Mais nous n'avons pas dormis ! * Mais écoutez nous sommes des fantômes .. * SILEEEEENCE ! * AaaHh * POF *",
+  "tags": [
+   "target-filter",
+   "unclear",
+   "other"
+  ],
+  "other": "'fantôme' is a card rule, not a role; removing passives permanently off-table"
+ },
+ {
+  "card": "ax-la-maison-qui-rend-fou",
+  "ability": "Qui vous a parmis d'entrer, dans mon bureau ?!",
+  "tags": [
+   "other"
+  ],
+  "other": "dodge every second attack (alternating counter on onAttacked)"
+ },
+ {
+  "card": "bl-blon",
+  "ability": "Règle de la carte",
+  "tags": [
+   "unclear",
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "bl-blon",
+  "ability": "BLON est le plus faible des lieutenant de Davine Lu Linvega cependant c'est un colosse imposant et résistant qui inflige de lourds dégâts, il peut aussi se transformer",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "bl-sauvegardes",
+  "ability": "Règle de la carte",
+  "tags": [
+   "other"
+  ],
+  "other": "card unplayable from hand; only another card's effect brings it"
+ },
+ {
+  "card": "bl-silicates",
+  "ability": "Règle de la carte",
+  "tags": [
+   "other"
+  ],
+  "other": "card unplayable from hand; only another card's effect brings it"
+ },
+ {
+  "card": "cd-gaspard",
+  "ability": "Mais mon père, si dieu a fait l'homme à son image pourquoi ne pas vivre sur un pied d'égalité ?",
+  "tags": [
+   "set-stat",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cd-gaspard",
+  "ability": "Mr.Jourdain m'a confié la réparation du pont, alors faites le sèrieusement ! Allez remet toi au travail, Gédéon ! ...",
+  "tags": [
+   "control",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cd-gedeon",
+  "ability": "Ahahaha.. on a fait un gros trip..:) Mais tais toi !! tu vois pas que c'est des mecs de la bac deguisé en clochard !!",
+  "tags": [
+   "target-filter",
+   "var-amount",
+   "other"
+  ],
+  "other": "two selected cards strike each other"
+ },
+ {
+  "card": "cd-gedeon",
+  "ability": "LIBERTEEEE !! EGALITEEEEEEE !! NIQUE TA MÈRE !! OOohh..... (bruit du fouet)",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cd-le-tresors-des-grosdesirs",
+  "ability": "Aaaaah ! ... Arlette ! Josiane.. Joséphine ! Gladys ! Murielle =).. Bernard.. Lucienne !",
+  "tags": [
+   "var-amount",
+   "target-filter",
+   "coins",
+   "unclear"
+  ]
+ },
+ {
+  "card": "cd-mr-henry",
+  "ability": "Quand un blanc te parle tu n'lui réponds pas sans qu'il te donne l'autorisation, tu baisse les yeux.. Avec ta grosse bite *pardon?* qu'est c'que j'viens d'te dire , baisse les yeux .. Qu'est c'que tu regarde là ? C'est mon sexe que tu regarde comme ça .. *Mais vous m'avez dis de..*",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cd-mr-jourdain",
+  "ability": "Conduisez le mulâtre aux cuisines et mettez l'autre au champ qu'il travaille le plus vite possible , et trouvez leur des tenues correctes pour remplacer leur acoutrement de sauvage",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "cp-brok-squad",
+  "ability": "Eh r'gardez les mecs ! C'est Chris Carson le déjanté. *Y parait qu'il élève les araignées* « Oh ouais ? J'pari qu'il les manges ! »",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay {op:status,target:all,filter:{ids:['hf-bastien']},status:silence} (no turns = permanent, per GDD assumption)"
+ },
+ {
+  "card": "cp-brok-squad",
+  "ability": "On va t'emmener à la demeure Applegate givré, ouais avec les araignées !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "{op:status,target:chosen,status:stunned,turns:3}; caveat: stunned blocks attacks and attack abilities only"
+ },
+ {
+  "card": "cp-carrigan",
+  "ability": "Est ce que vous avez de la glace HagënDas ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-casper-1995-r-i-p",
+  "ability": "mon tresor... ya aps de tresor calla boka casper.",
+  "tags": [
+   "delayed",
+   "other"
+  ],
+  "other": "ghost rule: dead card stays on table N more turns"
+ },
+ {
+  "card": "cp-casper-1995-r-i-p",
+  "ability": "et ca je connais ca .teuf teuf",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cp-chris-carson",
+  "ability": "Les banshee ! Elles font pleins d'bruits et personnes ne peut les entendres, elles sont seules vous savez ... Il lui avait craché de la bile !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "passive {op:cycleInsensible,every:2} (damage only); or attack ability [{op:cooldown,every:2},{op:status,target:self,status:insensible,turns:2}]"
+ },
+ {
+  "card": "cp-dibs",
+  "ability": "Boucanier et PUtin d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez Le ! Mais retirez Le !*",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-dr-james-harvey",
+  "ability": "Votre..térapeuthe. T'façon vous pouvez faire ce que vous voulez c'est votre séance.",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "modifies the ghost rule: ghosts return with full stats/effects"
+ },
+ {
+  "card": "cp-dr-james-harvey",
+  "ability": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridges !",
+  "tags": [
+   "dmg-rule",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-la-classe-de-kate",
+  "ability": "Et où habitez vous ? * Dans l'espace *",
+  "tags": [
+   "expressible"
+  ],
+  "how": "active {op:lookAndPick,from:graveyard,pick:1} (or {op:draw,from:graveyard,count:1} for the last buried card)"
+ },
+ {
+  "card": "cp-la-demeure-applegate",
+  "ability": "Patrimoine de la ville de Dipstown , avant c'était l'ancienne mairie",
+  "tags": [
+   "target-filter",
+   "condition",
+   "other"
+  ],
+  "other": "makes ghost haunting permanent; changes another card's cycle to every turn"
+ },
+ {
+  "card": "cp-la-gare-du-cortege",
+  "ability": "Où est c'que j'me trouve ? * C'est simple petit brouillard trop près d'moi ! * OuaaahwWw !!!",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-le-lazar",
+  "ability": "Le lazar ! Invention folle du père de Casper",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-le-proviseur",
+  "ability": "Ca sera noté sur ton BullEtiN ScolairE",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cp-les-cleons-de-casper",
+  "ability": "Eh ! Ce sol était tellement sal qu'on aurait pu manger dessus ! * mais on as d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-les-cleons-de-casper",
+  "ability": "Trio fantômatique",
+  "tags": [
+   "condition",
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-l-uniforme-du-jour",
+  "ability": "L'uniforme du jour est heu ... Le T-shirt X-FILES !!!",
+  "tags": [
+   "var-amount",
+   "dmg-rule",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-sheila-fistergraff",
+  "ability": "MILITANTS ?! Mais il sagit de notre patrimoine !! Quelle fripouille , quelle fouine ! Ecoute moi gaillard, tu n'as pas encore entendu parlé de Sheila Fistergraff !!!!!!!",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-sheila-fistergraff",
+  "ability": "Tu va laisser cette ville tranquille pauvre type !",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cp-tim-carson",
+  "ability": "On est une famille, tu as raison Casper ! On s'aiment tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
+  "tags": [
+   "unclear",
+   "condition"
+  ]
+ },
+ {
+  "card": "cp-carrigan-transformee",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform",
+   "other"
+  ],
+  "other": "card unplayable from hand; only another card's effect brings it"
+ },
+ {
+  "card": "cp-carrigan-transformee",
+  "ability": "Règle de la carte",
+  "tags": [
+   "var-amount",
+   "delayed",
+   "other"
+  ],
+  "other": "ghost rule: dead card stays on table N more turns"
+ },
+ {
+  "card": "cp-carrigan-transformee",
+  "ability": "Tu veux dire mon trésor !",
+  "tags": [
+   "coins",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "cp-carrigan-transformee",
+  "ability": "Je n'ai pas d'oeuvre innachevée",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "continuous bounce: matching cards cannot stay on the table"
+ },
+ {
+  "card": "cp-crapule",
+  "ability": "C'est moi qui commande ICI et PERSONNE n'échappe a l'entrainement !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cp-crapule",
+  "ability": "Leur coller une batterie d'cuisine à leur cul d'granite !",
+  "tags": [
+   "control",
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cg-donald-gloria",
+  "ability": "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay {op:destroyWhere,ids:['cg-rossel']} (or returnToHand target all filter ids if 'dégage' = back to hand)"
+ },
+ {
+  "card": "cg-le-lazer-equipement",
+  "ability": "C'est le Lazer ! Emmy .. Nick ! ..",
+  "tags": [
+   "equip",
+   "var-amount",
+   "over-time",
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "cg-les-banstein",
+  "ability": "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez vous de là !*",
+  "tags": [
+   "opp-choice",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cg-nicky-extreme-abeille",
+  "ability": "J'regrette mais non, d'abord le pognon après la balle",
+  "tags": [
+   "delayed",
+   "coins",
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "cg-nicky-extreme-abeille",
+  "ability": "J'ai revu tout le film de ma vie, c'était un tout p'tit film.. :)",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cg-ross-thomson",
+  "ability": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j'tespionnais pas tu sais ! ..",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "cg-rossel",
+  "ability": "Ce type est tombé sur la tête c'est pas possible ..",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "cg-rossel",
+  "ability": "Zalinski mettez les pouces on est SAMEDI ! Aïe",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "cg-zalinski",
+  "ability": "C'est le Lazer...",
+  "tags": [
+   "hand-deck",
+   "control"
+  ]
+ },
+ {
+  "card": "cg-zalinski",
+  "ability": "« Mr.Zalinski vous n'êtes pas Einstein »",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dm-denis-la-malice",
+  "ability": "Bonjour.. J'mappelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay {op:status,target:allEnemies,status:stunned,turns:1}; duration not printed, 1 turn assumed"
+ },
+ {
+  "card": "dm-denis-la-malice",
+  "ability": "Kit à malice x)",
+  "tags": [
+   "over-time",
+   "var-amount",
+   "other"
+  ],
+  "other": "four-option choice; healing turned into damage for 2 turns"
+ },
+ {
+  "card": "dm-le-cambrioleur",
+  "ability": "Qu'est c'que tu mange là mon pote .. Mmh ? *Une pomme*",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dm-le-cambrioleur",
+  "ability": "*Dépêchez vous de manger les bons haricots, Aller, Aller, Aller* GniiIIieeuuUuh !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "{op:damage,target:all,amount:30}; the 'forced enemy card' is flavour"
+ },
+ {
+  "card": "dm-mickey",
+  "ability": "Se lam.. Se l.. se lamen.. Se lam.. Se lamentai.. Se lamentais, Se lamentais Huffy !",
+  "tags": [
+   "var-amount",
+   "delayed",
+   "trigger-other",
+   "other"
+  ],
+  "other": "target = last card this character attacked"
+ },
+ {
+  "card": "et-bleu-bite",
+  "ability": "LÈVE TON CUL BLEU BITE !!! BOUGE AVANT QUE J'TÉCLATE LA GUEULE AVEC MES RANGERS BLEU BITE !!! J'ESSAIS D'ÊTRE GENTIL AVEC TOI ALORS BOUGE BLEU BITE !!!",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "et-escouade-j",
+  "ability": "Ce sont des soldats de votre envergures qui mèneront la charge demain, le haut du panier ! La crème de la crème :) .. la RAIE DE MON CUL !",
+  "tags": [
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "et-escouade-j",
+  "ability": "Eh mon pote ! J'crois qu'y a un truc bizzare avec ton armure , ouais , y'a un cadavre dedans Ahahaha :)",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "et-sergent-maitre-pharel",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "et-sergent-maitre-pharel",
+  "ability": "Sergent maitre Pharel.. *Vous êtes américain* Nan ! Je viens du Kentchuky Mais il y à de l'espoir pour vous, le creusé toride là où seul les vrais hommes sont forgés tous logés à la même enseigne *Pk ca s'appelle Silent Hill ?* Rien à cirer ! jamais d'mander ! Soldat est c'que vous venez de me couper la parole ?",
+  "tags": [
+   "hidden",
+   "limit"
+  ],
+  "other": "target the card just played; bounce it once (next card only)"
+ },
+ {
+  "card": "et-soldat-cage-humain-bleu-bite",
+  "ability": "C'est l'escouade J c'est ca ? Vous vous vous appelez Pibble. euh ! Kimel ! Vous combattez les couilles à l'air , littéralement. Griff ! Ford ! Euh ... Y euh .. Y parle pas beaucoup .. Mais je sais que y'a un jeu d'cartes planqué là dessous * T'es une putain d'balance ! * « C'est pas des boutons d'manchettes d'officier en tous cas »",
+  "tags": [
+   "var-amount",
+   "unclear"
+  ],
+  "other": "which card receives the pooled ATK is not said"
+ },
+ {
+  "card": "dh-argyle",
+  "ability": "*Argyle ?* Vous êtes là ? Allo ? Bon vous avez mon numéro alors rappelez moi",
+  "tags": [
+   "expressible"
+  ],
+  "how": "spell active: destroy (or returnToHand, if 'sort du terrain' means back to hand) with target chosenCard"
+ },
+ {
+  "card": "dh-argyle",
+  "ability": "Y faut m'excuser j'ai donné congé à la cuisinière et js'vais pas que vous monteriez d'vant. A moins qu'il soit marié ? *Il est marié* D'ACCORD",
+  "tags": [
+   "expressible"
+  ],
+  "how": "spell active: modify allAllies hp 30, then modify allAllies filter {set:'die-hard'} hp 50 (or target 'all' if both sides' Die Hard cards are meant)"
+ },
+ {
+  "card": "dh-cassez-vous-bande-de-ripoux",
+  "ability": "C'est bon lâche moi Putin d'ta Race ! *Sois poli tu veux* Eh y sont tous occupés ailleurs les keufs comment tu veux qu'y m'choppent ? Et pour braquer une banque aujourd'hui ce s'rai cool !",
+  "tags": [
+   "set-stat",
+   "trigger-other",
+   "delayed"
+  ],
+  "other": "watch a chosen card: if it dies this turn, draw next turn"
+ },
+ {
+  "card": "dh-charlie",
+  "ability": "Sans audace, pas de gloire .. Aller ma belle, entrons dans la danse",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "dh-charlie",
+  "ability": "C'est d'la super came, Attention ! BOOM *Charlie t'étais obligé d'le balancer comme ça ?*",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "dh-connie",
+  "ability": "Très flatée ! *Donne moi une aspirinne.. Donne m'en encore une..*",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dh-fort-knox",
+  "ability": "C'est ca l'or de votre Fort Know ?",
+  "tags": [
+   "coins",
+   "limit"
+  ],
+  "other": "spell stays in play, leaves after its counter reaches 20"
+ },
+ {
+  "card": "dh-hans-gruber",
+  "ability": "Tudu tuduuu.. Joli costume.. John Phillips, de Londres J'ai moi même 2 costumes de Phillips Il paraît qu'il habille également Harafat J'ai lû l'article dans le Phorbs",
+  "tags": [
+   "var-amount",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dh-hans-gruber",
+  "ability": "Joseph Yashinobu Takagi.. Née en 57 à Tokyo.. Diplômé Harvard ! Président du groupe Nakatomi..",
+  "tags": [
+   "hand-deck",
+   "over-time"
+  ]
+ },
+ {
+  "card": "dh-harry-ellis",
+  "ability": "Aller fais lui voir ! C'est une Rolex.. Salut mon vieux * Ellis ? *",
+  "tags": [
+   "dmg-rule",
+   "other"
+  ],
+  "other": "death replacement: a chosen ally dies instead of this card"
+ },
+ {
+  "card": "dh-inspecteur-walter-cobb",
+  "ability": "Il ne parlait pas en notre nom à tous, McClane est une mouche à merde",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dh-inspecteur-walter-cobb",
+  "ability": "Nan mais ca va pas v'zêtes malade ?!!",
+  "tags": [
+   "copy-ability"
+  ]
+ },
+ {
+  "card": "dh-jerry-le-camioneur",
+  "ability": "On en est à 10km de long sous roche, 10x plus que le mont Kentky ! Et tu sais pas c'est quoi le plus important ? *Nan Jerry* Les valves ! Les vaalves !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dh-john-au-nakatomi",
+  "ability": "Viens m'voir à LosAngeles on f'ra Noël en famille on f'ra la fête",
+  "tags": [
+   "turn-rule",
+   "coins",
+   "unclear"
+  ],
+  "other": "free plays or slot limit lifted? not said"
+ },
+ {
+  "card": "dh-john-au-nakatomi",
+  "ability": "Maintenant je sais, s'quéprouve un lapin dans son terrier",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dh-j-suis-dans-votre-camp",
+  "ability": "J'suis dans votre camp... BANDE DE CONS !!!",
+  "tags": [
+   "player-hp",
+   "var-amount",
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "dh-karl",
+  "ability": "C'est Einrich il est mort ! *Dites à Karl que son frère a été tué*",
+  "tags": [
+   "condition",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dh-karl",
+  "ability": "J'AURAI SA PEAU ! *Tu l'aura ! Mais dabord récupérons les détonateurs !*",
+  "tags": [
+   "periodic",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dh-karl",
+  "ability": "*Karl köm so faürt* Wiste scheisen *Quoi ?!* T'as entendu c'que jt'ai dis les VITRES !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind startOfTurn on Karl: damage target 'all' filter {ids:['dh-lieutenant-mc-clane']} amount 50 (ticks each of Karl's controller's turns while Karl is in play); or onPlay permanent poison amount 50 on the same target"
+ },
+ {
+  "card": "dh-la-cabine-telephonique",
+  "ability": "Tu essais de me dire qu'une grosse femme était au téléphone et qu'il t'as fallû 5 min pour la faire RACCROCHER Maintenant écoutes moi .. une grosse quantité d'explosif est placée sous la poubelle sur laquelle est assis le samaritain, si vous tentez de fuire elle explosera",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "dh-le-samaritain",
+  "ability": "S'il est si bien huilé ton plan tu sais où tu peux t'le carrer",
+  "tags": [
+   "var-amount",
+   "other"
+  ],
+  "other": "remove one ability from a card"
+ },
+ {
+  "card": "dh-le-samaritain",
+  "ability": "*Zeus ?* ZEUS ! le père d'Appolon, qui a dit que la foudre s'abatte sur toi si tu m'cherche des poux dans la tête !",
+  "tags": [
+   "periodic"
+  ],
+  "other": "automatic double attack one turn in two"
+ },
+ {
+  "card": "dh-les-neveux-de-zeus",
+  "ability": "Bon on fait un StripPoker, les 3 et les 9 sont libres",
+  "tags": [
+   "expressible"
+  ],
+  "how": "spell active: status chosenEnemy stunned turns 2, then status target 'previous' silence turns 2"
+ },
+ {
+  "card": "dh-lieutenant-mc-clane",
+  "ability": "Attention Attention Nils est mort, je répète Nils est mort enfoiré !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dh-lieutenant-mc-clane",
+  "ability": "Donne moi de l'aspirine plutôt .. R'mets encore 1 ..",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttack: modify target allEnemies atk -50 (or target 'defender' if only the attacked card is meant); permanent and stacking"
+ },
+ {
+  "card": "dh-mr-takagi-va-partir",
+  "ability": "Je vais compter jusqu'à 3 et pas jusqu'à 4, donnez moi le CODE ! *Mais je n'lai pas je vous l'ai dis ! Il faudra que vous alliez à Tokyo pour le savoir moi je n'sais rien vous allez devoir me tuer* D'accord",
+  "tags": [
+   "trigger-other",
+   "new-status"
+  ],
+  "other": "marked card: when it dies this turn, destroy another chosen card"
+ },
+ {
+  "card": "dh-nakatomi-plazza",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "dh-nakatomi-plazza",
+  "ability": "BIENVENU À LA FÊTE CAMARADE !",
+  "tags": [
+   "other"
+  ],
+  "other": "target the card just played; spell that stays in play"
+ },
+ {
+  "card": "dh-sergent-al-powell",
+  "ability": "Envoyez du renfort au Nakatomi-Plaza, y'mle faut tout d'suite pas demain !",
+  "tags": [
+   "hand-deck"
+  ],
+  "other": "first playable card of the deck goes straight to the table"
+ },
+ {
+  "card": "dh-simon-peter-gruber",
+  "ability": "Le jaune.. Le blanc.. Et la coquille",
+  "tags": [
+   "periodic",
+   "limit"
+  ],
+  "other": "dodge one attack OR attack twice, every 2 turns"
+ },
+ {
+  "card": "dh-simon-peter-gruber",
+  "ability": "Chaque femme ayant 5 châtons 5 sacs châtons châtons dans chaques sacs, combien se rendons à Notre-Dâme ?",
+  "tags": [
+   "target-filter",
+   "over-time",
+   "other"
+  ],
+  "other": "effect lasts until a chosen enemy card dies"
+ },
+ {
+  "card": "dh-targo",
+  "ability": "*Stop ! Targo ! Viens ! Viens voir ! On fais sauter le barrage !* Quoi ? *ON LE NOIE !!!*",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "after taking any damage (onAttacked covers strikes only)"
+ },
+ {
+  "card": "dh-theo",
+  "ability": "Ce n'est pas pour mon charme personnel que vous m'avez emmené",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dh-soldats-bilingues",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "dh-soldats-bilingues",
+  "ability": "Ce sont des soldats bilingues hyper entrainés *ouais ouais j'ai vu l'film* C'est un mercenaire freelance, il marche au contrat, le deuxième est un obscur colonel qui a servi dans l'allemagne de lEst, Peter Krieg Est ce que le nom de Gruber vous dit quelque chose ?",
+  "tags": [
+   "hidden",
+   "unclear"
+  ]
+ },
+ {
+  "card": "hh-aime-cesair-v1",
+  "ability": "Tu es en mon pouvoir.. Wow !! J'ai le Fluiiiide ... Han !",
+  "tags": [
+   "control",
+   "unclear"
+  ],
+  "other": "hypnotise: temporary control or cannot act?"
+ },
+ {
+  "card": "hh-aime-cesair-v1",
+  "ability": "Read my slips , i'm gonna living room your boys in the hood",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hh-jamel-1",
+  "ability": "Y'a écrit quoi là ? *Salle d'attente* ET BAH VOILA ! Y'A PAS ECRIT SALLE OU TU GUEULE TA RACE !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hh-jamel-1",
+  "ability": "Alors dégage maintenant monsieur l'malade !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hh-l-agent-strauss",
+  "ability": "On m'demande souvent combien font 6x7 , FACILE avec mon Agent Strauss ! 42 !",
+  "tags": [
+   "equip",
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "hh-l-agent-strauss",
+  "ability": "L'Agent Strauss , Huh ! Pour les grands... et les petits !",
+  "tags": [
+   "equip",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "hh-le-parrain",
+  "ability": "T'es pas comme ce p'tit prétencieux.. Il a fait du mal a ma fille.. Y voulait la quitter ! Alors moi j'ai PAS AIMÉ ! T'inquiètes pas fils, t'es pas pianniste C'est l'humour ca ! T'es un marrant toi C'est bien j'aime bien, il a arrêté l'piano depuis Mais... on jettes on jettes ;)",
+  "tags": [
+   "attack-rule",
+   "target-filter",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "hh-le-repondeur-de-jf",
+  "ability": "Bonzour.. Vous zêtes bien cé Zean-François.. Je suis abesent pou le moment cependant vous pouvez me zoindre au 06 44 44 42 ..",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "hh-professeur-strauss-1",
+  "ability": "2 hommes dans le plus simple appareil .. Alors comme ça Sabri vous êtes de la jaquette ? =)",
+  "tags": [
+   "control",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hh-sabri",
+  "ability": "1 louis d'or ou 2 ..",
+  "tags": [
+   "coins",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hh-professeur-strauss-2",
+  "ability": "Tous n'aurons pas votre regard .. de Braise Sabri ! ... Oh.. Oh le bel éphèbe !! :o",
+  "tags": [
+   "control",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "el-agent-kruger-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "el-agent-kruger-transforme",
+  "ability": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MNT PUTIN !!!",
+  "tags": [
+   "attack-rule",
+   "var-amount",
+   "transform",
+   "other"
+  ],
+  "other": "poison immunity; arrival effect when summoned, not played"
+ },
+ {
+  "card": "el-agent-kruger",
+  "ability": "Le père Krüger, le père Krüger est là !",
+  "tags": [
+   "set-stat",
+   "other"
+  ],
+  "other": "aura that caps enemy ATK at 90"
+ },
+ {
+  "card": "el-agent-kruger",
+  "ability": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "el-agent-de-probation",
+  "ability": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que, violence, vol de voiture, armes.. Êtes vous sarcastique et/ou injurieux ? *négatif* Accélération du pou détécté, voulez vous un comprimé ? *non merci..* Durée de probation ralongée de 6 mois ! *bien reçus..*",
+  "tags": [
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "el-contremaitre",
+  "ability": "Dacosta ! Vous êtes en retard , vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retir une demi journée et souvenez vous que vous avez de la chance de travailler ici !",
+  "tags": [
+   "control",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "el-jhon-carlyle",
+  "ability": "Robots je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerai bien voir morts",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay dice with 3 branches (1-2, 3-4, 5-6): damage chosenEnemy 30 / 70 / 120. Only if 'PV adverse' means an enemy card; if it means the enemy player's HP it needs player-hp"
+ },
+ {
+  "card": "el-madame-delacourt",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "el-madame-delacourt",
+  "ability": "*Madame voulez vous un rafraichissement ?* Commande invalidée !",
+  "tags": [
+   "hidden",
+   "var-amount",
+   "limit",
+   "other"
+  ],
+  "other": "target the card just played; split a stat total freely among cards"
+ },
+ {
+  "card": "el-max-dacosta-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "el-max-dacosta",
+  "ability": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéisence mineure* AaaAaargh ! *Arrêtez de parler!*",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "el-miporol",
+  "ability": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+  "tags": [
+   "var-amount",
+   "delayed",
+   "condition",
+   "unclear"
+  ],
+  "other": "when does it explode? Max returns for 2 turns only"
+ },
+ {
+  "card": "el-robot-d-armadin-doc",
+  "ability": "Règle de la carte",
+  "tags": [
+   "expressible"
+  ],
+  "how": "keyword label only: kind flavor; the actual healing is the card's next ability"
+ },
+ {
+  "card": "el-robot-d-armadin-doc",
+  "ability": "Veuillez signer ceci pour recevoir votre traitement",
+  "tags": [
+   "expressible"
+  ],
+  "how": "split in two abilities: onPlay heal allAllies 40; startOfTurn heal chosenAlly 20"
+ },
+ {
+  "card": "el-robot-d-armadin-noir",
+  "ability": "Règle de la carte",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "el-robot-d-armadin-rouge",
+  "ability": "Règle de la carte",
+  "tags": [
+   "expressible"
+  ],
+  "how": "keyword label only: kind flavor; the lifesteal itself is the card's next ability"
+ },
+ {
+  "card": "el-robot-d-armadin-rouge",
+  "ability": "Ne bougez pas vous n'êtes pas citoyens d'Elysium !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttack: damage target 'defender' amount 20, then heal target 'self' amount 20 (or modify defender hp -20 / self hp +20)"
+ },
+ {
+  "card": "el-sandro",
+  "ability": "* MAIS PUTIIIN TU VAS Oùù SAANDROOOOOO ??!!??!!! *",
+  "tags": [
+   "trigger-other",
+   "condition",
+   "limit"
+  ],
+  "other": "leaves when its HP drops under 30, returns healed, once"
+ },
+ {
+  "card": "el-sandro",
+  "ability": "*Relance le chargement !* NAN J'EN AI RIEN FOUTRE TU M'LACHE MNT !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "el-spider",
+  "ability": "Lazaro c'est quoi ca on est r'partis ?! *Sayez Spider on est connectés !*",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "el-spider",
+  "ability": "Ok Spider on as 3 codes transpondeurs *balance moi ca a l'écran ! Démarrez les navettes ! Attention au départ !*",
+  "tags": [
+   "attack-rule",
+   "unclear"
+  ],
+  "other": "ignore enemy table: attack the player directly for 3 turns?"
+ },
+ {
+  "card": "el-spider",
+  "ability": "Toi baisse ton flingue ! Toi fous l'camp",
+  "tags": [
+   "set-stat",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "el-terrain-elysium",
+  "ability": "Elysium citadelle des riches et privillégiés",
+  "tags": [
+   "coins",
+   "condition",
+   "transform"
+  ],
+  "other": "needs two copies of the same terrain in play"
+ },
+ {
+  "card": "el-p-tite-mousse",
+  "ability": "Agent Krüger vous avez été révoqué, veuillez remettre vos armes au point le plus proche",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "el-p-tite-mousse",
+  "ability": "POLITICARS DE MERDES ! JVOUS EMMERDES !",
+  "tags": [
+   "unclear",
+   "coins",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ho-agent-de-vigilance-biglestein",
+  "ability": "J'vous préviens les amis faut pas jouer aux cons avec moi parce-que ici c'est mon secteur !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ho-bufu",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "ho-bufu",
+  "ability": "COURBE-SORT",
+  "tags": [
+   "hidden",
+   "other"
+  ],
+  "other": "enemy spell resolves as if you had played it"
+ },
+ {
+  "card": "ho-chope-le",
+  "ability": "Cette taffiole de Gémini Cricket avec son costar vert et son balais dans l'cul *Chope le !*",
+  "tags": [
+   "set-stat",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "ho-chope-le",
+  "ability": "Avec sa coupe à la Colin Powell qui r'passe les troupes de l'armée en r'vu *Chope LE !*",
+  "tags": [
+   "set-stat",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "ho-oh-merde-ma-beuh",
+  "ability": "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé , j'mappel Jamal",
+  "tags": [
+   "var-amount",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ho-proviseur-adjoint-powell",
+  "ability": "Bagare ! Alcoolisme ! Outrage ! Obscenité ! Bravo messieurs, vous avez gagnez 2 avertissements d'un coup",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "enemiesHitAdjacent for both sides, filtered by ATK"
+ },
+ {
+  "card": "ho-proviseur-adjoint-powell",
+  "ability": "YAHAHAAAAAA !!! C'est un tapis du XVIIIeme siècle ! J'y tiens comme à la prunelle de mes yeux « quoi ce vieux tapis là ?! J'connais une meuf elle les faits à 5$ ! »",
+  "tags": [
+   "hand-deck",
+   "coins"
+  ]
+ },
+ {
+  "card": "ij-demi-lune",
+  "ability": "Ahah ! Très drôle ! Ca mouille :)",
+  "tags": [
+   "target-filter"
+  ],
+  "other": "blue drop icon is not one of the four elements"
+ },
+ {
+  "card": "ij-demi-lune",
+  "ability": "Ayawabi-na Aywabi-na ! Okay, tu l'auras voulu banane !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack ability: oncePerGame marker, then dice with six one-value branches (1→+10 … 6→+60): modify allAllies atk 10×roll. Assumes values 2-5 scale linearly"
+ },
+ {
+  "card": "ij-demi-lune",
+  "ability": "Jeune débrouillard",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ij-dr-jones",
+  "ability": "Règle de la carte",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "ij-dr-jones",
+  "ability": "Demi Lune prends nos affaires !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ij-dr-jones",
+  "ability": "WILLIE ! NOUS ALLONS MOURIR J'VOUS DITS !",
+  "tags": [
+   "condition"
+  ],
+  "other": "condition on own player HP"
+ },
+ {
+  "card": "ij-la-brute",
+  "ability": "Overdose de sang de Kalima",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "after own strike resolves (onAttack fires before damage)"
+ },
+ {
+  "card": "ij-la-brute",
+  "ability": "Fléau de la mine",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "each time it takes damage, effects included"
+ },
+ {
+  "card": "ij-la-brute",
+  "ability": "Coup de fouet",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ij-le-maradja",
+  "ability": "J'ai entendu parlez de la secte du culte des thugs .. Je sais que ce qu'ils ont faits est atroce.. Mais cela ne se reproduira plus tant que je regnerai !",
+  "tags": [
+   "var-amount",
+   "unclear",
+   "other"
+  ],
+  "other": "double another card's effects; which cards are 'Culte des Thugs'?"
+ },
+ {
+  "card": "ij-le-culte-des-thugs",
+  "ability": "Règle de la carte",
+  "tags": [
+   "over-time",
+   "other"
+  ],
+  "other": "spell stays in play for 5 turns"
+ },
+ {
+  "card": "ij-le-culte-des-thugs",
+  "ability": "KALIMA SHOKTÎDE §§!*/**! KALIMAAA .............................. :(",
+  "tags": [
+   "over-time",
+   "target-filter",
+   "transform",
+   "hand-deck",
+   "unclear",
+   "other"
+  ],
+  "other": "sacrifice own cards as a cost; source of the placed card not said"
+ },
+ {
+  "card": "ij-le-repas-maudit",
+  "ability": "Cervelle de singe en sorbet =) ... * Aaaah ! Mon préféré ! Vous n'mangez pas =) ?* J'ai avalé assez d'couleuvres =s ..",
+  "tags": [
+   "over-time",
+   "condition"
+  ],
+  "other": "damage each turn stops at an HP floor of 50"
+ },
+ {
+  "card": "ij-molaham",
+  "ability": "Molaham ! Prépares toi à comparaitre devant Kali.. EN ENFER !!! * NON ne fais pas ca ! *",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ij-pierres-de-sankara",
+  "ability": "Sankara , Sankara !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "three 'choice' abilities on the spell (card choice: exclusive): modify chosenAlly hp 150 / atk 100 / atk 50 hp 90. Assumes the bonus goes to one of your cards"
+ },
+ {
+  "card": "ij-le-sang-de-kalima",
+  "ability": "Sang impur pour Dr.Jones",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "ij-village-pauvre",
+  "ability": "Lamaye ? Les pierres de Sankara, ce sont des pierres qu'ils vénèrent et protègent le village",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "ij-wa-sa-leee",
+  "ability": "WA SA LEEEEEEEEEEE !!!!! AHAHAH !!!",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "ij-wang",
+  "ability": "INDI ! ... Je vous ai suivis dans toutes vos aventures.. mais aujourd'hui je prends la route du grand mystère.. et je la prends seul ... Hurgh.. X_X",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onDeath: modify target allAllies, filter ids [ij-demi-lune, ij-dr-jones], atk 150, hp 150 (reading: triggers when Wang dies)"
+ },
+ {
+  "card": "ij-chef-du-village-pauvre",
+  "ability": "Vous irez au Palais, de Pantcote C'est Shiva qui vous as fait TOMBER du ciel :) , c'est Shiva qui veut que vous alliez au Palais de Pantcote",
+  "tags": [
+   "over-time"
+  ]
+ },
+ {
+  "card": "ju-alan-parrish",
+  "ability": "La peur ?! Tu ne sais même ce que c'est qu'la peur",
+  "tags": [
+   "var-amount",
+   "other"
+  ],
+  "other": "card keeps a halved-stats malus after returning to hand"
+ },
+ {
+  "card": "ju-caleb-5-a-m",
+  "ability": "1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse dieu avoir pitié de lui !",
+  "tags": [
+   "player-hp",
+   "var-amount",
+   "other"
+  ],
+  "other": "graveyard count; imprison cards inside another card (Coffret Jumanji)"
+ },
+ {
+  "card": "ju-coffret-jumanji",
+  "ability": "Un jeu maudit ...",
+  "tags": [
+   "over-time",
+   "other"
+  ],
+  "other": "imprison enemy cards inside a card, until it is destroyed"
+ },
+ {
+  "card": "ju-coffret-jumanji",
+  "ability": "Un 5 ou un 6 te délivrera ...",
+  "tags": [
+   "opp-choice",
+   "trigger-other",
+   "other"
+  ],
+  "other": "opponent's optional die roll each turn frees an imprisoned card"
+ },
+ {
+  "card": "ju-le-keuf-de-jumanji",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "ju-le-keuf-de-jumanji",
+  "ability": "PRENDS LA ! J'te la laisse !",
+  "tags": [
+   "trigger-other",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ju-les-barjos-singes",
+  "ability": "Ouh Ouh Ouuuuh !!! Arrête toi ! :)",
+  "tags": [
+   "hand-deck",
+   "other"
+  ],
+  "other": "hands and table cards of both players shuffled and redistributed randomly"
+ },
+ {
+  "card": "ju-peter-judy",
+  "ability": "TANTE NORA !!",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ju-peter-judy",
+  "ability": "T'as entendu ?! *Tudum Tudum !*",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ju-peter-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "ju-peter-transforme",
+  "ability": "*POURQUOI T'AS LACHÉ LE JEU PETER ?!!!* Tricheur ! Sale tricheur ! Espèce de GROS TRICHEUR ! T_T ....",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "ju-van-pelt",
+  "ability": "Huuuuurgh ....",
+  "tags": [
+   "delayed",
+   "var-amount",
+   "other"
+  ],
+  "other": "remember the last card this character attacked"
+ },
+ {
+  "card": "ju-van-pelt",
+  "ability": "Il m'en faudrait 2 douzaines comme celles-ci *ils ont cessés de produire ce modèle depuis 1864* Fichtre !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ju-plante-affamee-du-jumanji",
+  "ability": "Allan !!!! Elle a attrapé Peter !!!!",
+  "tags": [
+   "dmg-rule",
+   "condition"
+  ]
+ },
+ {
+  "card": "hf-atreyu",
+  "ability": "Il n'y a personne dans la plaine à part moi, mais j'peux très bien retourner chasser le Buffle Pourpre",
+  "tags": [
+   "set-stat",
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hf-atreyu",
+  "ability": "Viens te battre Mork ! Je m'appelle Atreyu !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "hf-bastiens-patrol",
+  "ability": "Pas d'fric ? Le p'tit chéri à sa maman veux nous arnaquer ? *Nan arrêtez ! Non pas encore une fois !* Il est parti par où ? Par là! Par où ? Par là !",
+  "tags": [
+   "other"
+  ],
+  "other": "continuous silence of a named card while both are on table"
+ },
+ {
+  "card": "hf-bastiens-patrol",
+  "ability": "Bah alors ducon qui c'est qui t'as permis d'sortir d'ta poubelle ?! *R'monte dedans tout d'suite!*",
+  "tags": [
+   "trigger-other",
+   "hand-deck",
+   "control"
+  ]
+ },
+ {
+  "card": "hf-bastien-s-revenge",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "hf-bastien-s-revenge",
+  "ability": "Miroir sombre",
+  "tags": [
+   "hidden",
+   "player-hp",
+   "var-amount",
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "hf-bastien",
+  "ability": "*Bastien ! Dis mon nom !* J'vais l'faire ! J'vais tous vous sauver ! A RI NAAA !!",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "hf-engywok-urgl",
+  "ability": "Chut ! L'observatoire...à la manivelle !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "hf-engywok-urgl",
+  "ability": "C'est mon bouillon d'ailes de chauves-souris Mmmh Mmmh",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "hf-escargot-de-course",
+  "ability": "Ce n'est pas n'importe quel escargot, c'est un escargot de course !",
+  "tags": [
+   "turn-rule",
+   "coins"
+  ]
+ },
+ {
+  "card": "hf-falkor",
+  "ability": "Je suis un dragon porte bonheur, je m'appelle Falkor :)",
+  "tags": [
+   "equip",
+   "periodic",
+   "copy-ability"
+  ]
+ },
+ {
+  "card": "hf-l-oooorine",
+  "ability": "L'OORIINEE ..... Le collier sacré de la p'tite impératrice",
+  "tags": [
+   "equip",
+   "target-filter",
+   "hand-deck",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "hf-sort-le-libraire-chelou",
+  "ability": "Dehors ! J'aime pas les enfants On vends des livres ici, ce n'sont pas des appareils qui font des Bibi Di Bi Dips !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "hf-le-neant",
+  "ability": "Soomaaddaa ... Le vide absolu ...",
+  "tags": [
+   "hand-deck",
+   "other"
+  ],
+  "other": "mass destroy/discard that excludes one named card"
+ },
+ {
+  "card": "hf-les-sphynx",
+  "ability": "Seul celui qui a le coeur pur pourra passer",
+  "tags": [
+   "over-time",
+   "trigger-other",
+   "limit"
+  ]
+ },
+ {
+  "card": "hf-mangeur-de-pierre",
+  "ability": "Il y avait un magnifique lac.. et tout d'un coup.. tout d'un coup.. Il a disparu",
+  "tags": [
+   "periodic",
+   "player-hp",
+   "var-amount",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "hf-mangeur-de-pierre",
+  "ability": "Il y avait de délicieux rochers.. Ils ont disparus..",
+  "tags": [
+   "periodic",
+   "attack-rule",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "hf-mork",
+  "ability": "Serviteur du Néant",
+  "tags": [
+   "hand-deck",
+   "other"
+  ],
+  "other": "passive immunity to all enemy effects; exempt from Le Néant discard"
+ },
+ {
+  "card": "hf-mork",
+  "ability": "Il s'appelle.. Atreyu !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "hf-morla-le-venerable",
+  "ability": "Nous n'avons pas fait ca depuis des milliers des milliers des mill...",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack ability: cooldown every 4, heal target self amount 400 (using it spends the turn's attack = 'asleep')"
+ },
+ {
+  "card": "hf-le-controle-de-maths",
+  "ability": "Le contrôle de Maths.. Oh Noooon !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "hf-les-sphynx-bleus",
+  "ability": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+  "tags": [
+   "over-time",
+   "trigger-other",
+   "limit",
+   "player-hp"
+  ]
+ },
+ {
+  "card": "hf-terrain-fantasia",
+  "ability": "L'Orine",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "im-barbe-noire",
+  "ability": "Oh le vile encorNÉ ! BÊTE à cornes ! Cette chaleur te fait bouillir la cervelle courte paille !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "startOfTurn: damageEnemies amount 30, then heal target allAllies amount 20"
+ },
+ {
+  "card": "im-barbe-noire",
+  "ability": "Elle réveille ton rhumatisme mmh.. Buuurp ! Tas dbernicles à chaloupe ! Vous n'valez même pas votre pesant de snif !",
+  "tags": [
+   "target-filter",
+   "var-amount",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "im-beusasse-magique",
+  "ability": "* Ma beusasse magique ! * Par tous les démons d'lenfer ! Ca n'peut être que le royaume des revenants !",
+  "tags": [
+   "new-status",
+   "other"
+  ],
+  "other": "dodge-next-attack status; three-option choice (client labels two)"
+ },
+ {
+  "card": "im-dumas",
+  "ability": "Dans la terre ! Dans l'eau ! Et dans l'air que tu respire ! Elle se nourrie de nos frayeurs !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "split in two abilities: passive haste; attack with oncePerGame + status stunned on chosenEnemy, turns 2"
+ },
+ {
+  "card": "im-dumas",
+  "ability": "Le sorcier Karbasas ! Puis dans ma main, puis dans mon outre, putride elle est apparue !",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "global rule for 2 turns: heals deal damage instead"
+ },
+ {
+  "card": "im-l-equipage-de-madjack",
+  "ability": "Gwen Laegton la plus fine lâme d'Irlande",
+  "tags": [
+   "var-amount",
+   "other"
+  ],
+  "other": "chosen card's strikes reduce the target's ATK instead of HP"
+ },
+ {
+  "card": "im-geant-de-pierre",
+  "ability": "Yeux rouges * Chwiiiiing *",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "im-geant-de-pierre",
+  "ability": "Protecteur du trésor",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "im-lacritia",
+  "ability": "J'ai mis du temps à préparer ce Jambalaya et ça s'mange chaud",
+  "tags": [
+   "periodic"
+  ]
+ },
+ {
+  "card": "im-le-portefeuille-de-gribin",
+  "ability": "Et le PORTE FEUILLE DE GRIBIN ALORS ?! Je vais me faire une super paye j'ai mêmes des chances de gagner plus que ton père !",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "im-madjack",
+  "ability": "*De la musique ?* J'ai mon lecteur de disque compact",
+  "tags": [
+   "attack-rule",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "im-prince-morgan",
+  "ability": "Je suis un boucanier et un riche prince eheh :)",
+  "tags": [
+   "coins",
+   "other"
+  ],
+  "other": "activated ability paid with coins, available for 2 turns"
+ },
+ {
+  "card": "im-prince-morgan",
+  "ability": "Et bien MadJack que dis ton livre magique ? Nous t'attendons ..",
+  "tags": [
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "im-requin-des-sables-5-30-a-m",
+  "ability": "Ausecour à moi ! J'vais m'faire bequeter par un requin des sables !",
+  "tags": [
+   "attack-rule",
+   "new-status"
+  ]
+ },
+ {
+  "card": "im-requin-des-sables-5-30-a-m",
+  "ability": "Eh tête à pointes, tu veux t'faire les crocs là dessus",
+  "tags": [
+   "new-status"
+  ]
+ },
+ {
+  "card": "im-sapperstein",
+  "ability": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "im-sapperstein",
+  "ability": "C'est.. ma faute.. je l'reconnais.. Je n'le f'rais plus du tout !",
+  "tags": [
+   "condition",
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "im-johly-bob-courtepaille",
+  "ability": "Que ne donnerai-je pas pour un crouton d'pain .. avec une bonne et juteuse cuisse de dinde x_x ...",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "im-johly-bob-courtepaille",
+  "ability": "Un arbre a cuisse de dinde rien qu'ca un bouchon dans l'gosier voilà c'qui te faudrait ! * Mais... *",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "pv-argent-des-paris-de-la-onda",
+  "ability": "Cheffe j'ai un panier tout frais cueilli, le jardin donne biiiiien :) Aïe c'est comme noel ombre ! Un beau paquet",
+  "tags": [
+   "over-time",
+   "trigger-other",
+   "coins"
+  ]
+ },
+ {
+  "card": "pv-cotelette-pourrie",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden",
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "pv-cotelette-pourrie",
+  "ability": "Chari pas ya que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",
+  "tags": [
+   "expressible"
+  ],
+  "how": "active: status poison, target highestAtkEnemy, amount 40, turns 5"
+ },
+ {
+  "card": "pv-directeur-adjoint",
+  "ability": "Règle de la carte",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "pv-keuf-du-bario",
+  "ability": "Otez vos lunettes svp .. Vous avez des entécédants ? * Un peu qu'il a des antécédants 17 KO ! On l'appelle le coq noir El Gaillo Negro ! 10 ans chez les gants d'or junior *",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "pv-le-vendeur-de-clope",
+  "ability": "Tu veux acheter des cigarettes ? mblark",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "vi-dame-ginette",
+  "ability": "CASSER LA.. VOIXAHAAAH !!...",
+  "tags": [
+   "other",
+   "unclear"
+  ],
+  "other": "remove a single ability from each enemy card"
+ },
+ {
+  "card": "vi-dame-ginette",
+  "ability": "J'suis réfugiez politique enculer !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack or onPlay: status insensible (or immune) on chosenAlly, turns 2"
+ },
+ {
+  "card": "vi-euzebius-l-enchanteur",
+  "ability": "Ils sont partis ! Dans les couloirs du temps, AaaAaaah ! :D",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "vi-euzebius-l-enchanteur",
+  "ability": "Mais.. sur quoi as tu marchés ? *Des oeufs pourris!* J'ai omnis les oeufs d'cailles... C'est une catastrophe !",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "vi-jacqouille",
+  "ability": "Ah la belle batarde ! Cn'est point légitime y faut la mettre au couvant * Silence marau ! *",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "vi-jacquart",
+  "ability": "Non je n'ai pas de POLAA ! Qu'est c'que ca peut nous foutre ?! Vous leur avez demandez des accomptes ?",
+  "tags": [
+   "coins",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "vi-jacquart",
+  "ability": "Mais c'n'est pas mon frère chiasse ! Je n'suis pas le p'tit fillot de Mr !",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "vi-les-visiteurs",
+  "ability": "Les couloirs du temps",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "vi-l-inquisiteur",
+  "ability": "REGARDEZ frère inquisiteur une petite catapulte !",
+  "tags": [
+   "other"
+  ],
+  "other": "permanent silence covers effects; removing family bonuses received is missing"
+ },
+ {
+  "card": "vi-l-inquisiteur",
+  "ability": "Au BÛCHET ! Le feu le purifira !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "destroy target chosenAlly exactly true, then lookAndPick from graveyard pick 1 (last effect); the sacrificed card is itself pickable"
+ },
+ {
+  "card": "vi-postier-des-visiteurs",
+  "ability": "C'EST DES MALADES ! C'EST DES MALAAAADES !",
+  "tags": [
+   "over-time"
+  ]
+ },
+ {
+  "card": "ma-buzz-mccallister",
+  "ability": "*Buzz ?* T'as pas appris à frapper aux portes moucheron ?! Jamais je n'te laisserai dormir dans mon pieu, même si tu m'lêchais les pieds, c'est clair !",
+  "tags": [
+   "other"
+  ],
+  "other": "target 'the card just played' in onEnemyPlayed"
+ },
+ {
+  "card": "ma-buzz-mccallister",
+  "ability": "Ah ! C'est sûrement le père Marley...",
+  "tags": [
+   "condition",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-coffre-a-jouets-de-duncan",
+  "ability": "Prends les colombes, il y en 1 pour toi et tu va offrir l'autre à quelqu'un de très spécial pour toi",
+  "tags": [
+   "other",
+   "unclear"
+  ],
+  "other": "container card; protection lasting until the source card dies"
+ },
+ {
+  "card": "ma-fuller",
+  "ability": "*Fuller, arrête de boire autant de Pepsi !* Sinon tu va dormir dans la chambre avec Fuller « Oui avec moi :) »",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "ma-gus-polinski",
+  "ability": "Je suis le Roi de la Polka",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-harry",
+  "ability": "Regarde la lumière numéro 8.. Elle va s'éteindre .. Maintenant ! * Ohohoh ! * Et maintenant la 22 * AHaha ce soir on va nager dans l'pognon *",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-harry",
+  "ability": "Uniforme OPS",
+  "tags": [
+   "control",
+   "over-time",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "ma-hotel-ding-ding-dong",
+  "ability": "Ne racontes pas ça tu t'bécotte partout avec tous l'monde ! Sliphy,Al,Léo,Kanye Moy avec sa jambe de bois,le Grec, Boule de flamme,Cliff ! *Nan ! C'est un autre !*",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ma-jeff-mccallister",
+  "ability": "La ferme Linnie !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ma-jeff-mccallister",
+  "ability": "Larguezzz les BOMBES !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "damage chosenEnemy amount 60, then modify chosenEnemy atk -60 (engine cannot force the second target to differ)"
+ },
+ {
+  "card": "ma-jeff-mccallister",
+  "ability": "Kévin tu veux que j'te dise t'es vraiment très chiant",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay: status silence, target allEnemies, filter ids [ma-kevin-mccallister], permanent (one-shot at arrival)"
+ },
+ {
+  "card": "ma-johny-le-mafieu",
+  "ability": "En attendant j'vais quand même te filer quelque chose Snakes, tu vas avoir droit a dix p'tites secondes, pour déplacer ton Gros Cul dégueulasse ! Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ahhaahhaha !",
+  "tags": [
+   "hidden",
+   "control",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "ma-kevin-fait-les-courses",
+  "ability": "C'est pour les gosses !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ma-kevin-mccallister",
+  "ability": "Je viverai tout seul ! Je viverai TOUT SEUL !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-kevin-mccallister",
+  "ability": "A-t-on commandé ma pizza au fromage ?",
+  "tags": [
+   "var-amount",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "ma-le-livreur-de-pizza",
+  "ability": "Et pour mon argent ? *quel pognon?* Bah y faut bien que vous payez votre pizza *Tu peux garder la monnaie ça m'dérange pas* Sale rapiat!.. *Eh ! Tu vas avoir droit à 10 p'tites sec pour déplacer ton gros cul dégueulasse Hors de chez moi ! Ou j'te plombe les boyaux avec du calibre 12 1..2..10 ! Ah AahAhah Aaah !",
+  "tags": [
+   "var-amount",
+   "condition",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ma-linnie-mccallister",
+  "ability": "Eh j'espère que t'as pas emmené tes boites de jouets *La ferme Linnie!*",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-linnie-mccallister",
+  "ability": "Tu fais parti de c'quon appelle, les incompétents *La quoi ?!*",
+  "tags": [
+   "trigger-other",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ma-marley",
+  "ability": "Ah! C'est sûrement le Père Marley *Marley qui c'est ?* Tu n'as jamais entendu parlé du tueur à la pelle sanglante ?",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-marvin",
+  "ability": "Harry.. Surtout.. Ne bouuuuge pas ! *Marvin ? ..*",
+  "tags": [
+   "trigger-other",
+   "dmg-rule",
+   "condition",
+   "limit",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-marvin",
+  "ability": "C'était le bruit d'une caisse à outils.. qui descendait l'escalier..",
+  "tags": [
+   "dmg-rule",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ma-mitch-murphy",
+  "ability": "Salut j'mappelle Mitch Murphy j'habite juste en face",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify allEnemies atk -9999 turns 2 (current ATK is floored at 0)"
+ },
+ {
+  "card": "ma-oncle-franck",
+  "ability": "Bravo tu peux petre fier de toi SALE VAURIEN ! Eh les pizzas sont là ! Ah c'est mon frère qui paye c'est ca maison icî",
+  "tags": [
+   "set-stat",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ma-oncle-franck",
+  "ability": "Sors tout d'suite de là sale petit pervers avant que j'te flanque la barde du siècle ! Oh oOogguUu Gros culs !",
+  "tags": [
+   "var-amount",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "ma-snakes",
+  "ability": "C'est moi Snakes j'tammène la cam Johny *dépose le sur le pas d'la porte et fou l'camp!* D'accord Johny mais commeent on fait pour mon pognon ? *quel pognon ?!* Joe a parlé de 20% cash !",
+  "tags": [
+   "delayed",
+   "condition",
+   "coins"
+  ]
+ },
+ {
+  "card": "ps-pascal-selem-pizza",
+  "ability": "Tiens tu m'la cuit ! *J'te la cuit ?!* *Tu crois où ici ?!* A la pizz ! *Comment la pizz ?! Ca va pas OH les gars aidez moi !* Aller vite j'ai faim ! *Quoi ?!* dépèche toi.. *Dépèches toi ?! Fou toi la au cul ta pizza !* J'peux pas y'a du chorizo ca pique *J'te la fais fraiche !* Ok, j'paye pas j'ai pas d'argent",
+  "tags": [
+   "coins",
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ps-pascal-sellem",
+  "ability": "Viens pas m'gâcher ma nourriture ! *Tu sais faire la pizza toi ?! Pour QUI tu cause ?! J'ai dis casse toi d'ici !*",
+  "tags": [
+   "trigger-other",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ps-sainte-catherine",
+  "ability": "Tu.. Tu marches.. Jusqu'à ..... SAINTE CaTherIIInE ! * pour.. pour fourer ?* Danseurws ou danseuwses ?",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "mb-dino-dog",
+  "ability": "Chauds les Dinos-Dog , tout chauds mes Dinos-Dog 22 coupons ! Aller un bon Dino-Dog bien chaud bien cuit",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "mb-iggy",
+  "ability": "Regarde ! C'est elle , j'la sent ! J'suis positivement sûr que c'est elle !",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "mb-la-vieille",
+  "ability": "Les mains en l'air et envoyez les coupons ! Ou j'vous arroses ! Oh mais c'est très joli ca très joli.. *Touchez pas à ca ! C'est pas à Nous !*",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "after-strike trigger (onAttack fires before damage); haste part exists"
+ },
+ {
+  "card": "mb-le-collier-de-daisy",
+  "ability": "Enlever cette pierre ?! Mais vous êtes complètement louffe !",
+  "tags": [
+   "equip",
+   "over-time",
+   "coins",
+   "condition",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "mb-le-musicien-humain",
+  "ability": "Aller les jeunes un p'tit sourire, le meilleur est passé",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "mb-le-musicien-humain",
+  "ability": "Y'a plus d'eau fraîche, Mmh plus d'air, J'suis dans la dèche ! C'est la galère ! Ca s'ra la kata ! C'est pour les Goumba à cause d'une ordure à cause du Roi Koopa",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "mb-le-musicien-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "mb-le-musicien-transforme",
+  "ability": "Même ce sympathique musicien.. Peut devenir.. Un membre dévoué de la famille royale.. GOUMBA =) !",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "mb-le-musicien-transforme",
+  "ability": "Goumba ! Soit fière Tu es le plus grand ! VA GOUMBA ! Rejoins tes frères Goumba",
+  "tags": [
+   "expressible"
+  ],
+  "how": "heal allAllies amount 150 with filter role/set of this card's own type (heal only affects wounded cards anyway)"
+ },
+ {
+  "card": "mb-les-miracles-de-l-unnivers",
+  "ability": "Mario Mario r'garde ça ! Les miracles de l'unnivers le type dis qu'il s'est retrouvé dans une autre dimension *Euh oui je crois ...* Le seul miracle ici c'est qu'on arrivent encore à bouffer alors qu'on a de - en - d'blé *On a plus un radis oui..*",
+  "tags": [
+   "hand-deck"
+  ],
+  "other": "random graveyard picks; a spell from graveyard resolves for free"
+ },
+ {
+  "card": "mb-mario-luigi",
+  "ability": "Y font des tortues téléguidées maintenant",
+  "tags": [
+   "other"
+  ],
+  "other": "strikes ignore the defender's abilities (onAttacked, passives)"
+ },
+ {
+  "card": "mb-mario-luigi",
+  "ability": "Dites vous connaissez le Roi-Koopa ? Pck faudrait qu'on lui parles à cette TÂCHE !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "passive attackBonusVs filter ids [roi-koopa ids] atk 9999"
+ },
+ {
+  "card": "mb-pizza-boa",
+  "ability": "Pizza Boa j'peux prendre votre commande ? *Ici le Roi Koopa* Ah bonjour *Je voudrais une Koopa spéciale* Avec tout les ingrédients ?",
+  "tags": [
+   "opp-choice",
+   "hand-deck",
+   "other"
+  ],
+  "other": "chooseOne with 6 labelled options (client labels only two)"
+ },
+ {
+  "card": "mb-princesse-daisy",
+  "ability": "Enlever cette pierre ?! Vous êtes complètement loufe !",
+  "tags": [
+   "equip",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "mb-princesse-daisy",
+  "ability": "Oh on m'a abandonnée *Oh.. Ow ! ...*",
+  "tags": [
+   "opp-choice",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "mb-princesse-daisy",
+  "ability": "Vous faites quoi ce soir vous deux ? ;p",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "mb-roi-koopa",
+  "ability": "*Sir votre pizza* Gardez la au chaud !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify chosenAlly count 2 atk 100, then modify self atk 50"
+ },
+ {
+  "card": "mb-roi-koopa",
+  "ability": "Mais.. Où est ma pizza ?",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify chosenAlly count 2 hp 100, then modify self hp -50"
+ },
+ {
+  "card": "mb-roi-koopa",
+  "ability": "Ca vaa la prison.. Maitre lédiLezard du cabinet lédiLezard.. Contodactilo et.. Cohen.. IGNOBLE GGLAIRE !",
+  "tags": [
+   "delayed",
+   "coins"
+  ]
+ },
+ {
+  "card": "mb-yoshi",
+  "ability": "Bweuaaah !!",
+  "tags": [
+   "hand-deck",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "mb-il-a-une-b-bo-bombe",
+  "ability": "Bombe ?!",
+  "tags": [
+   "other"
+  ],
+  "other": "remove one chosen ability from a card"
+ },
+ {
+  "card": "mb-la-grosse-berta",
+  "ability": "Les Turbos pompes ! Prenez les cartouches et claquez les talons !",
+  "tags": [
+   "copy-ability"
+  ]
+ },
+ {
+  "card": "mb-la-grosse-berta",
+  "ability": "Viens la chercher mon joli",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "mb-la-grosse-berta",
+  "ability": "Viens là mon canari",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttacked: damage target attacker amount 30 (adds to the riposte); strikes only"
+ },
+ {
+  "card": "mb-les-deux-gars-du-fond",
+  "ability": "Entre Juicy-P et la GaypRide et le Pack de C-4 ... Je n'sais plus quoi penser .. mdr",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "mb-roi-koopa-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "mb-roi-koopa-transforme",
+  "ability": "Atoutalors Aligator",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttack: status target defender poison amount 50, no turns (permanent)"
+ },
+ {
+  "card": "mb-roi-koopa-transforme",
+  "ability": "Sang froid de réptile",
+  "tags": [
+   "periodic"
+  ]
+ },
+ {
+  "card": "mb-roi-koopa-transforme",
+  "ability": "On dit toujours.. que les femmes n'oublies jamais leur premier rdv avec un lézard",
+  "tags": [
+   "hand-deck",
+   "control"
+  ]
+ },
+ {
+  "card": "mb-un-p-tit-singe",
+  "ability": "Patron .. Est c'que ca va ? *Skapeli ?*",
+  "tags": [
+   "set-stat",
+   "transform",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pi-feline-renard",
+  "ability": "Il faut enterrer ton or sous l'arbre",
+  "tags": [
+   "coins",
+   "delayed"
+  ]
+ },
+ {
+  "card": "pi-gepetto",
+  "ability": "Fabricant de pantins",
+  "tags": [
+   "delayed",
+   "control",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "pi-lorenzini-humain",
+  "ability": "Maître des pantins",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "pi-lorenzini-humain",
+  "ability": "Vendez moi votre atelier Jépeto Pressons !",
+  "tags": [
+   "unclear",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "pi-lorenzini-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "pi-lorenzini-transforme",
+  "ability": "Féline, Renard",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "pi-lorenzini-transforme",
+  "ability": "Lorenzi est un monstre",
+  "tags": [
+   "unclear",
+   "dice-number"
+  ]
+ },
+ {
+  "card": "pi-pinocchio",
+  "ability": "Gros mytho",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "pi-pinocchio",
+  "ability": "Fiche lui la paix tête de bois",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttack: status defender stunned turns 1; damage target all filter ids [both Lorenzini ids] amount 60"
+ },
+ {
+  "card": "pm-aby",
+  "ability": "*Aby ! La maison brûle ! * Oui c'est moi qu'est mis le feu",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "pm-aby",
+  "ability": "Femme forte",
+  "tags": [
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "pm-bill",
+  "ability": "Il n'y aura ni fuite ni cachette ! Nous nous battrons comme si notre dernier repas en dépendait Bill",
+  "tags": [
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "pm-bill",
+  "ability": "Non ! Putin d'merde Bill ! C'est affreux, t'as des dents affreuses",
+  "tags": [
+   "var-amount"
+  ],
+  "other": "close: attackBonusVs role filter with atk = printed ATK"
+ },
+ {
+  "card": "pm-colonel-guetti",
+  "ability": "*Tu vois l'Colonel Guetti qui suit le général comme son ombre ? Il est le dernier homme à avoir défié notre chef Mais il ne l'a pas tué, d'abord il lui a coupé la langue, ensuite il lui a coupé les couilles ! Et depuis le vieux Guetti passe son temps à le suivre comme un chien ROMPÉ !*",
+  "tags": [
+   "condition"
+  ]
+ },
+ {
+  "card": "pm-courrier-18",
+  "ability": "*Bon ca suffit! Nous on veut pas d'emmerdes* Moi non plus Monsieur",
+  "tags": [
+   "other"
+  ],
+  "other": "timed no-riposte (precision ends after one attack)"
+ },
+ {
+  "card": "pm-courrier-18",
+  "ability": "C'que Ford a fait été mal ! Vous voulez danser =D ? *veeeeent*",
+  "tags": [
+   "expressible"
+  ],
+  "how": "status target all filter ids [ford, postman] stunned turns 2 (stuns whichever is present, not strictly 'both')"
+ },
+ {
+  "card": "pm-cuisto-du-8",
+  "ability": "Pourquoi tu dis pas a Shakespear quelle viande c'est ? * Du mmulet * Le rejeton stérile d'un ch'val et d'un âne , Nan mais t'imagine Ca ?! Y'a pas d'palce dans ce nouveau monde pour un batard comme ca !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-ford-lincoln-mercury",
+  "ability": "Mon nom de bptême c'est Jhon-Stevens, mais j'lai changé car j'aimerai conduire des voitures",
+  "tags": [
+   "set-stat",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-general-bethleem",
+  "ability": "Anibal at Portas .. Anibal est à nos portes ! Acceptable ! *général ?* j'ai dis acceptable capitaine ! Je veux des races pures ..",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-general-bethleem",
+  "ability": "Et tu sais c'qui nous rendaient grands ? Les « je peux » Et vous aviez le temps pour une pièce ? Je recrute !",
+  "tags": [
+   "condition"
+  ]
+ },
+ {
+  "card": "pm-le-gars-sur",
+  "ability": "*Le général l'a pas vu, mais j'suis sûr que t'as un peu d'sang nêgre*",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "close: onAttacked heal allAllies 20 (strikes only)"
+ },
+ {
+  "card": "pm-le-traitre",
+  "ability": "Mon armée ? .. Mon armée .. J'adore comme ça sonne ! J'lai attrapé ! ... X_X",
+  "tags": [
+   "control",
+   "other"
+  ],
+  "other": "target 'the card that killed this one' is missing"
+ },
+ {
+  "card": "pm-le-vieux-postier",
+  "ability": "*Vous savez monter à cheval ?* Non et j'marche pas très bien non plus *Pk vous êtes là alors ?* Je sais des choses",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-lieutnant-du-8",
+  "ability": "Vous pouvez r'garder un film ou dormir; Mais demain vous courerez en uniforme avec le packetage, 20 miles !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify allEnemies atk -30 turns 1"
+ },
+ {
+  "card": "pm-sort-mardi-mardi-soir",
+  "ability": "Le jour du seigneur à Jéopardy, on va r'garder ça !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "status target all stunned turns 2 (cards played afterwards are not covered)"
+ },
+ {
+  "card": "pm-sort-mardi-mardi-soir",
+  "ability": "Les grains à travers le sablier sécoulent les jours de notre vie",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "pm-shakespear",
+  "ability": "Vous n'êtes même pas général, vous n'êtes même pas un bon peintre",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-shakespear",
+  "ability": "J'invoque la loi 7 des lois du 8 ! Tout hommes peut provoquer le chef en duel Je prends la tête du clan !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay: status self immune (permanent)"
+ },
+ {
+  "card": "pm-shakespear",
+  "ability": "Mr Postman, Mr Postman Look and See ! Give the fairy letter a letter for me Mr ... Ouiii ?",
+  "tags": [
+   "unclear",
+   "dice-number"
+  ]
+ },
+ {
+  "card": "pm-sheriff-brisco",
+  "ability": "Vous allez nous coûter quelque bol de soupe et quelque coeur brisé mais je vaillerai à ce que ca n'aille pas plus loin",
+  "tags": [
+   "expressible"
+  ],
+  "how": "passive multiAttack count 2"
+ },
+ {
+  "card": "pm-sheriff-brisco",
+  "ability": "J'ai dis 1 ! *Une..* Jamais entendu parler de lui 2 ! 3... *Iren Marsh !*",
+  "tags": [
+   "dice-number",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "pm-terebenthine",
+  "ability": "C'est c'qui m'plait chez mon bidet C'est l'meilleur !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "rr-angelo",
+  "ability": "Écoutes moi gros plein d'viande! Je n'travaille pas pour les Toons ! Pigé",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "rr-sort-baby-erman",
+  "ability": "J'te paierai",
+  "tags": [
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "rr-sort-baby-erman",
+  "ability": "Mon cigare .... OuUiiIiiInnNNnnNn !!!",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "rr-benny",
+  "ability": "*Benny c'est toi ?* Sors moi d'là roger !",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "rr-benny",
+  "ability": "Drive By !",
+  "tags": [
+   "equip",
+   "other"
+  ],
+  "other": "passenger card linked to another: shared HP, dies with it"
+ },
+ {
+  "card": "rr-bois-se-verre",
+  "ability": "Je ne veux pas d'se verre *Il ne veut pas de se verre* Tu veux ! Je veux pas ! Tu veux ! JE veux pas ! Tu veux pas ! JE veux ! Tu veux pas ! Je veux ! Donne écoutes ! Quand je dis je veux , ca veut dire je veux !",
+  "tags": [
+   "player-hp",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "rr-eddie-vaillant",
+  "ability": "Vous avez cherché à Walla Walla ? Couca Mounga ? Il parait que Cocomo est très chouette à cette pèriode de l'année",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "rr-eddie-vaillant",
+  "ability": "Eh mon vieux est c'que j'ai l'air d'un sténographe ?!",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify target all (or allAllies) filter role 'toon' atk 50 hp 70, if toon cards carry that role word"
+ },
+ {
+  "card": "rr-eddie-vaillant",
+  "ability": "50$.. Et où est le reste ?! *Quand jaurai finis mon boulot d'filature",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "rr-ercka-maroon",
+  "ability": "Le plus marrant c'est que.. Il travaille pour des cacahuètes",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "after-strike trigger (onAttack fires before damage)"
+ },
+ {
+  "card": "rr-la-machine-infernale-du-juge",
+  "ability": "Toon Ville va être raillée de la carte en quelques minutes !",
+  "tags": [
+   "hand-deck",
+   "target-filter",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "rr-le-juge-de-mort-humain",
+  "ability": "On..rase..gratis..",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "rr-le-juge-de-mort-humain",
+  "ability": "La paRade de Bugs-Bunny, voilà un choix tout à fait loufoque pour une bande d'ivrognes Il est ici !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "split in two abilities: onAttacked status attacker poison 20; onPlay destroyWhere ids [roger-rabbit]"
+ },
+ {
+  "card": "rr-le-juge-de-mort-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "rr-le-juge-de-mort-transforme",
+  "ability": "Tu te souviens de moi EDDY ?! Lorsque j'ai tué ton frère je parlais plutôt Comme CAAAAA !!!!",
+  "tags": [
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "rr-les-fouines",
+  "ability": "Fouillez la baraque les mecs",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "rr-les-fouines",
+  "ability": "Fais très attention Vaillant, ou on te mets toi et ta lessive à sécher Ah-Ah *Aller venez les mecs on fou l'camp*",
+  "tags": [
+   "trigger-other"
+  ],
+  "other": "trigger when one body of a multi-body card dies"
+ },
+ {
+  "card": "rr-les-gosses-du-tram",
+  "ability": "Attendez moi Attendez moi !",
+  "tags": [
+   "coins",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "rr-les-gosses-du-tram",
+  "ability": "Eh m'sieur vous avez pas une voiture ? * une voiture à LosAngeles pourquoi faire ? *",
+  "tags": [
+   "hand-deck",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "rr-les-gosses-du-tram",
+  "ability": "Vous avez pas 1 clope m'sieur ?",
+  "tags": [
+   "player-hp"
+  ]
+ },
+ {
+  "card": "rr-t-es-pas-mal-en-pinguoin",
+  "ability": "T'as l'mot d'passe ? *Walt Disney m'envois* Petit Malin ! GgnEuh !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "rk-un-type-fier",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "rk-un-type-fier",
+  "ability": "Eh les jamaïcains vous êtes à votre place ici j'vous conseil fisa de retourner d'où vous venez",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "rk-un-type-fier",
+  "ability": "Vient par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. »",
+  "tags": [
+   "hidden",
+   "unclear"
+  ]
+ },
+ {
+  "card": "rp-charly",
+  "ability": "Aller regarde où tu marches, aller avance ma puce ! Fais attention jambes de cotons !",
+  "tags": [
+   "trigger-other",
+   "unclear"
+  ]
+ },
+ {
+  "card": "rp-charly",
+  "ability": "D'où tu es l'ami ? *de Londres* Moi aussi mylord ! *c'est vrai ? Aller montez je vous emmènes en Wroute! Ow c'est super!*",
+  "tags": [
+   "var-amount"
+  ],
+  "other": "close: aura if allyOnBoard with printed stats as constants"
+ },
+ {
+  "card": "rp-le-depaneur-fou",
+  "ability": "En-cUléééééééés !",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "rp-nick-beam",
+  "ability": "Y t'en faut toujours plus.. Tu m'as pris pour un con seulement Nick Beam il aime pas qu'on le prenne pour un con",
+  "tags": [
+   "var-amount",
+   "limit"
+  ]
+ },
+ {
+  "card": "rp-nick-beam",
+  "ability": "Un pauvre con illétré qui s'est réveillé un beau jour et qui a réalisé qu'il n'était rien d'autre qu'une sinistre sombre et lamentable merde",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack ability: cooldown every 2, status self precision turns 1, extraAttack self count 1 turns 1, then the player attacks the enemy player"
+ },
+ {
+  "card": "rp-rig",
+  "ability": "Eh c'est par ici qu'ça s'passe !",
+  "tags": [
+   "attack-rule",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "rp-rig",
+  "ability": "Il est où ce porte feuille bien rempli ? Donne le moi, y m'faut s'putin d'porte feuille Caroline Donne le moi ma salope",
+  "tags": [
+   "new-status",
+   "var-amount"
+  ],
+  "how": "If 'immobilisé' = cannot attack, the status part is stunned on allEnemies turns 1; the per-enemy gain is still missing."
+ },
+ {
+  "card": "rp-terrens",
+  "ability": "On est venus s'mettre dans la MEEEEEEEEEEEEEERDE ! Ta tire tes clés ton fric et qu'sa saute ! T'as entendu c'que j'ai dis ?!",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "rp-zippy",
+  "ability": "*On dirait des crottes, on dirait des p'tits tas d'merdes, on dirait que ton Zippy se promène en coulant un bronze partout où y passe*",
+  "tags": [
+   "other"
+  ],
+  "other": "one ability needs a passive op plus an onAttack trigger",
+  "how": "Split in two abilities: passive multiAttack count 2 + onAttack heal otherAllies 30 (reads 'action' as attack)."
+ },
+ {
+  "card": "sk-a-la-tienne-john",
+  "ability": "Uno mas ! *Uno ma.. quoi ?* Uno mas ! Yayéti-Chabachu-Yaouétichapaju Nan John je veux plus boire, j'arrête.. *Uno mas ?* No mas John, no mas..",
+  "tags": [
+   "var-amount",
+   "delayed",
+   "over-time"
+  ]
+ },
+ {
+  "card": "sk-a-la-tienne-john",
+  "ability": "*Roy ? ROY ! .. Alors tu viens ?* Fifi ? « Uno mas ? .. Coucou cheval ! »",
+  "tags": [
+   "condition"
+  ]
+ },
+ {
+  "card": "sk-attaque-de-diligeance",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "sk-attaque-de-diligeance",
+  "ability": "*C'est ca l'train ?* ..... Bon d'accord.. On improvises comme d'habitude, on saute dans l'train , on prends l'pognon et on fout l'camp ca vous va ? Aller ! Remuez vous les gars ! WALLACE ! Qu'est c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
+  "tags": [
+   "hidden",
+   "target-filter",
+   "other"
+  ],
+  "other": "replace the opponent's played card with a chosen hand card"
+ },
+ {
+  "card": "sk-lao-fang",
+  "ability": "Pardonnez moi si je n'me prosternne pas *Calvin ! Cet homme est un.. Un traitre*",
+  "tags": [
+   "other"
+  ],
+  "other": "no riposte one strike in three (noRetaliation only alternates 1/2)"
+ },
+ {
+  "card": "sk-lao-fang",
+  "ability": "Nous autres les Chinois Mr.Anderws.. On ne négocies qu'UNE seule FOIS !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "passive cycleInsensible every 3 (reads INTOUCHABLE as insensible one turn in three; damage only, can still be attacked/targeted)."
+ },
+ {
+  "card": "sk-lao-fang",
+  "ability": "Maintenant tu ne retourneras PLUS en Chine !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sk-marchal-natan-van-cleef",
+  "ability": "Et je conseil à l'ordUUre qu'est avec toi d'en faire autant !",
+  "tags": [
+   "var-amount",
+   "other"
+  ],
+  "other": "strike splash on the card next to the defender"
+ },
+ {
+  "card": "sk-marchal-natan-van-cleef",
+  "ability": "Mais c'est la Shangai KID !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sk-marchal-natan-van-cleef",
+  "ability": "*Oui nous avons l'or* VOTRE or ?",
+  "tags": [
+   "delayed",
+   "coins"
+  ]
+ },
+ {
+  "card": "sk-princesse-peypey",
+  "ability": "Je vous en prie relevez vous ! Ne vous prosternez pas ! Debout !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "status stunned on allEnemies, turns 1 (cannot attack nor use attack abilities)."
+ },
+ {
+  "card": "sk-princesse-peypey",
+  "ability": "Et que fait-il au juste ? *d'ison que c'est un genre de filentrope, il aide les immigrants chinois à se remettres sur pieds",
+  "tags": [
+   "hand-deck"
+  ],
+  "how": "If 'ramène' means to hand: modify allAllies filter ids [sk-shangai-kid, sk-roy-o-bannon] +50 ATK/+70 HP, then lookAndPick from graveyard pick 1 (last). To the table: missing."
+ },
+ {
+  "card": "sk-roy-o-bannon",
+  "ability": "Eh ! Eeeh ! Eeeeeeeeh !",
+  "tags": [
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "sk-roy-o-bannon",
+  "ability": "Mais regarde ces arbres ! Jhon je n'connais pas le nom dc'es arbres il faut qu'japrenne le nom d'ces arbres",
+  "tags": [
+   "set-stat",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "sk-roy-o-bannon",
+  "ability": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ca l'train ?*",
+  "tags": [
+   "player-hp",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sk-shangai-kid",
+  "ability": "*Regarde cette affiche qu'est c'qu'elle dit ?!* Elle dit qu'sa excite les filles :)",
+  "tags": [
+   "unclear"
+  ]
+ },
+ {
+  "card": "sk-shangai-kid",
+  "ability": "Qui a tué mon oncle ?! Qu.. QUI a fait ça ?!",
+  "tags": [
+   "periodic",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sm-cendare",
+  "ability": "C'est pas la taille du bateau qui compte, c'est comment y bouge dans l'océan !",
+  "tags": [
+   "target-filter",
+   "condition"
+  ]
+ },
+ {
+  "card": "sm-cendare",
+  "ability": "Même si on quittais le ghetto on serait toujours des esclaves quelque part dans nos coeurs... *MESSAGE !*",
+  "tags": [
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "sm-co-detenu-fou",
+  "ability": "Du porc mon frère ?",
+  "tags": [
+   "other"
+  ],
+  "other": "timed global rule: healing becomes damage for 6 turns"
+ },
+ {
+  "card": "sm-le-keuf-de-spoof-movie",
+  "ability": "Espèce de N* ! J'vous hais ! Vous PUEZ ! Je hais votre peau noir ! Je hais la couleur noir ! Je hais les touches noires sur le piano ! Je hais les lèvres de Woopy Goldberg ! Je hais la nuque de Forest Witeker AH ! Et par dessus tout, je hais ce N* de Wesley Snipes ! DÉGAGE !!!!",
+  "tags": [
+   "target-filter",
+   "unclear"
+  ]
+ },
+ {
+  "card": "sm-le-nettoyeur",
+  "ability": "*Le nettoyeur !* Ah j'oubliais ! Et bonne journée *Il est fort !*",
+  "tags": [
+   "copy-ability",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sm-moniteur-auto-ecole",
+  "ability": "Bonjour je suis votre instructeur, mettez votre ceinture, réglez votre rétroviseur et allons y.. Tournez à droite là .. Puis tournez à gauche.. Arrêtez vous là.. Attendez ici DÉMARRE CONNARD ALLER DÉPÊCHE TOI ROULE !!!!",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "sm-pate-folle",
+  "ability": "Ouais c'est ca les gars ! Faites le transpirer ! Belle éxécution ca vaut bien un 8 !",
+  "tags": [
+   "delayed",
+   "condition",
+   "coins",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sm-pate-folle",
+  "ability": "Le docteur a dit que j'marcherai plus jamais T_T !!! *NoooOoon !! .. Lâche MOI BOUFON ! T'as jamais marché !* Ah ouais c'est vrai :D !",
+  "tags": [
+   "player-hp",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "sm-guns-liquor",
+  "ability": "*Eh eh ! Madame la bridé.. OH J'te Parle !* Vous aimez pas vous achetez pas !",
+  "tags": [
+   "unclear",
+   "delayed"
+  ]
+ },
+ {
+  "card": "sm-guns-liquor",
+  "ability": "*Soda 5$ ! Donne moi argent donne moi argent tout de suite ! Chemise !*",
+  "tags": [
+   "coins",
+   "delayed"
+  ]
+ },
+ {
+  "card": "sm-le-pasteur",
+  "ability": "Ce que le seigneur.. veut qu'vous fassiez.. que vous vous montrez générEuuUux envers son église OoH",
+  "tags": [
+   "coins",
+   "other"
+  ],
+  "other": "coin cap raised for N turns only (coinCap lasts while on table)"
+ },
+ {
+  "card": "sm-le-pasteur",
+  "ability": "Fais passer la quête dans l'allée droite Dans l'allée droite je t'ai dis Négro !",
+  "tags": [
+   "target-filter",
+   "other"
+  ],
+  "other": "two cards picked by slot position strike each other"
+ },
+ {
+  "card": "tm-charlie",
+  "ability": "J'nous ai réservé des places aux premières loges du CocoBongo Club !",
+  "tags": [
+   "delayed",
+   "condition",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "tm-dorian-humain",
+  "ability": "Y dort déjà le Patron..",
+  "tags": [
+   "new-status"
+  ],
+  "how": "If sleep = cannot attack: status stunned on highestAtkEnemy, turns 2."
+ },
+ {
+  "card": "tm-dorian-humain",
+  "ability": "*Les flics sont venus ce matin.. Ils avaient vrmt envie de fermer le club*",
+  "tags": [
+   "turn-rule",
+   "other"
+  ],
+  "other": "opponent skips their next draw"
+ },
+ {
+  "card": "tm-dorian-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "tm-dorian-transforme",
+  "ability": "*vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
+  "tags": [
+   "delayed",
+   "var-amount",
+   "trigger-other"
+  ],
+  "how": "Arrival effect of a card that is never played from hand (onPlay does not fire on summon); target of the 120 damage not stated."
+ },
+ {
+  "card": "tm-dorian-transforme",
+  "ability": "Explosez moi ça !!!",
+  "tags": [
+   "condition",
+   "target-filter",
+   "dmg-rule"
+  ]
+ },
+ {
+  "card": "tm-larbin-de-dorian",
+  "ability": "T'inquiète pas le Docteur s'apprète à opérer",
+  "tags": [
+   "dmg-rule",
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "tm-masque-de-loki",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "tm-masque-de-loki",
+  "ability": "Il sagit en fait du masque de Loki ... Ou alors le Masque du Masque",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "tm-milo",
+  "ability": "Aller cherche le masque Milo !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "tm-milo",
+  "ability": "Grrrrrrr",
+  "tags": [
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "tm-the-mask-transforme",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "tm-the-mask-transforme",
+  "ability": "Mr.Stanley Ipkiss",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "wi-airk",
+  "ability": "Ne me l'repproche pas ca t'a sauvé la vie! Une vraie boucherie on s'est fait tailler en pièce",
+  "tags": [
+   "over-time",
+   "unclear"
+  ]
+ },
+ {
+  "card": "wi-airk",
+  "ability": "Tu ne sert la cause de personne ! Reste dans ton cercueil POURRIS !",
+  "tags": [
+   "condition"
+  ],
+  "how": "Close: two self auras (+30 ATK/+70 HP) with if enemyOnBoard wi-madmartigan / wi-general-kael; they stack if both are present (no OR condition)."
+ },
+ {
+  "card": "wi-baguette-de-sherlyne-drea",
+  "ability": "Mais je sais faire des tours de passe passe ! *Des tours ?! Et Sherlyne Drea t'envoie ?! Tu dois apprendre la vraie magie !* COmment je fais ?",
+  "tags": [
+   "equip",
+   "target-filter",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "wi-burglekutt",
+  "ability": "Willow-Ufgood ?! Candidat ?! Qui l'a séléctionné ? Mais c'est une blague ! MOUHAHAHA",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "wi-des-brownies",
+  "ability": "On s'connais nous deux ?! C'est à toi que j'ai volé le bébé quand t'étais en train de faire PIPI ! *C'est infesté de Brownies*",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "wi-fees-des-bois",
+  "ability": "* Et les fées des bois qui peuvent t'endormir pendant 100 ans ?! *",
+  "tags": [
+   "new-status",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "wi-fin-razel",
+  "ability": "Je vais me battre !",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "wi-fin-razel",
+  "ability": "Nous devons briser le sortillège de Bavmorda la maléfique !",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "wi-general-kael",
+  "ability": "Madmartigan Kael et son armée ! *Ils arrivent !* *Les soldats de Nokmaar*",
+  "tags": [
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "wi-general-kael",
+  "ability": "Ma reine, j'ai détruis le château de Galathorn",
+  "tags": [
+   "condition",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "wi-grand-aldwin",
+  "ability": "OYEZ ! Le Grand-Aldwin va mnt choisir son apprenti,que les candidats s'avancent.",
+  "tags": [
+   "periodic",
+   "limit"
+  ]
+ },
+ {
+  "card": "wi-hydre-vorace",
+  "ability": "Une hydre dégueulasse ...",
+  "tags": [
+   "delayed",
+   "trigger-other"
+  ],
+  "how": "The eating part is expressible (onKill heal self 70); the regrowing head (a body dies, comes back after 4 turns) is not."
+ },
+ {
+  "card": "wi-le-lac",
+  "ability": "Et son outre de lait *Y'a du lait d'dans ?* C'est pour ELLE !",
+  "tags": [
+   "other"
+  ],
+  "other": "distribute a removed amount among own cards"
+ },
+ {
+  "card": "wi-madmartigan",
+  "ability": "Je sers la cause du Nellwins",
+  "tags": [
+   "var-amount",
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "wi-madmartigan",
+  "ability": "Tu m'as laissé crever Airk !",
+  "tags": [
+   "periodic"
+  ]
+ },
+ {
+  "card": "wi-madmartigan",
+  "ability": "Willow ! Grimpe sur ce bouclier !",
+  "tags": [
+   "periodic"
+  ]
+ },
+ {
+  "card": "wi-malediction-de-tirasline",
+  "ability": "Il y a une malédiction ici pek ! Tu vois ces gens ?! Ouvre les yeux tout tombe en ruine et ca ne... Des Trolls ... *J'ai horreur des Trolls !*",
+  "tags": [
+   "delayed"
+  ],
+  "how": "Troll part is expressible: summonFrom ids [wi-troll] zones [anyHand, anyGraveyard]. The destruction in 7 turns is not."
+ },
+ {
+  "card": "wi-mims-ranon",
+  "ability": "Et les brownies ? Et les dragons Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'jai horreur des trolls*",
+  "tags": [
+   "var-amount",
+   "dice-number",
+   "target-filter",
+   "other"
+  ],
+  "other": "changes another card's dice result"
+ },
+ {
+  "card": "wi-nellwins-rock-band",
+  "ability": "Tin nin ninnin Tin nin ninnin",
+  "tags": [
+   "expressible"
+  ],
+  "how": "dice with six branches (min=max=k), each heal or modify hp 10*k; target not stated on the card (assume allAllies). Not doubled by Mims & Ranon (n 455)."
+ },
+ {
+  "card": "wi-peck",
+  "ability": "Donne moi à boire Peck ! Ou j'trétrangle , t'as compris ?! De l'eau ! * Ou.. Ouilli !* Dépêche toi ! Donnez moi d'leau misérable Peck ! C'est un daikini on à d'la chances QUOI tu veux lui donner l'bébé ?! Ufgood ! On as les soldats à nos trousses. Mais nous on s'en vas !",
+  "tags": [
+   "target-filter",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "wi-reine-bavmorda-normale",
+  "ability": "Aidez ma fille à retrouver un minuscule petit enfant qui on ne sait comment arrive à lui filer entre les doigts *Je n'ai pas besoin de lui mère!* Tu f'ra ce que je t'ordonnes !",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "wi-reine-bavmorda-normale",
+  "ability": "Vous êtes tous des Porcs ! Des porcs, des PORCS ! Goldorak !",
+  "tags": [
+   "var-amount",
+   "delayed"
+  ]
+ },
+ {
+  "card": "wi-reine-bavmorda-transformee",
+  "ability": "Règle de la carte",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "wi-reine-bavmorda-transformee",
+  "ability": "C'est ça l'étendue de tes pouvoirs avorton ? Nul n'est à l'abri du mal !",
+  "tags": [
+   "var-amount",
+   "other"
+  ],
+  "other": "strike splash on the two cards next to the defender"
+ },
+ {
+  "card": "wi-reine-bavmorda-transformee",
+  "ability": "Arrière ! Av-Gadou ! STOOOAP !",
+  "tags": [
+   "trigger-other"
+  ],
+  "how": "Effect itself is destroy (or returnToHand) chosenCard/chosenEnemy; missing is an arrival trigger for a card that is never played from hand."
+ },
+ {
+  "card": "wi-sorsha",
+  "ability": "*Sorsha il nous faut un bélier !* Coupez cette arbre, vite !",
+  "tags": [
+   "dmg-rule",
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "wi-sorsha",
+  "ability": "Toi ! Es tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?!",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "wi-sorsha",
+  "ability": "Fille de la Reine Bavmorda",
+  "tags": [
+   "hand-deck",
+   "other"
+  ],
+  "other": "optional sacrifice as a cost, then return itself from graveyard"
+ },
+ {
+  "card": "wi-troll",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "wi-troll",
+  "ability": "GEeeuuuhHhhWrggg !!",
+  "tags": [
+   "hidden",
+   "condition",
+   "target-filter",
+   "over-time",
+   "var-amount",
+   "dmg-rule",
+   "trigger-other",
+   "other"
+  ],
+  "other": "card attached to an enemy host card"
+ },
+ {
+  "card": "wi-uffgood",
+  "ability": "Écoutes demi portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI tu y iras travailler dans les mines !",
+  "tags": [
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "wi-vohnkar",
+  "ability": "Donne m'en une bien mûre,PARFAIT !",
+  "tags": [
+   "periodic"
+  ]
+ },
+ {
+  "card": "wi-willow-uffgood",
+  "ability": "Dou avgati Veron VERON ! Tou atta ... LOCTUHO ! Wouhou !",
+  "tags": [
+   "target-filter"
+  ],
+  "how": "No card has a 'Nelwin' role; expressible with filter.ids once the author lists who the Nelwins are."
+ },
+ {
+  "card": "wi-les-ossements",
+  "ability": "Je vais consulter les ossements sacrés !",
+  "tags": [
+   "opp-choice",
+   "hand-deck",
+   "other"
+  ],
+  "other": "chooseOne with three labelled options"
+ },
+ {
+  "card": "xx-agent-du-kgb",
+  "ability": "Tu es ici parce que ton gouvernement fait pression sur mon gouvernement , tu fout pas la merde , tu fais ta mission.. ET DÉGAGE !!! J'ai rien fais du tout... Qu'est c'que vous faites ?! Arrêtez ! Lâchez moi !",
+  "tags": [
+   "hand-deck",
+   "opp-choice"
+  ]
+ },
+ {
+  "card": "xx-agent-sheperd",
+  "ability": "Ce p'tit bijoux là il tire des fléchettes empoisonnées.. Haa on s'y connait en braquage de superette a c'que j'vois Le rêve de tout les collégiens, régalez vous .. *La ferme noobie !*",
+  "tags": [
+   "equip",
+   "hand-deck",
+   "condition"
+  ]
+ },
+ {
+  "card": "xx-a-h-a-b",
+  "ability": "Maintenant je comprends pourquoi ils l'ont appelés paisible nuit",
+  "tags": [
+   "new-status"
+  ],
+  "how": "Poison part is expressible (status poison amount 50, no turns); sleep 3 turns is expressible only if read as stunned."
+ },
+ {
+  "card": "xx-augustus-gibons",
+  "ability": "Tout doux X ... *Vous frappez vite pour un vieillard*",
+  "tags": [
+   "other"
+  ],
+  "other": "one ability needs a passive op plus an onPlay trigger",
+  "how": "Split in two abilities: passive haste + onPlay extraAttack self count 1 turns 1."
+ },
+ {
+  "card": "xx-augustus-gibons",
+  "ability": "Ou est c'que va t'faire mettre scarface est votre dernier mot ?",
+  "tags": [
+   "other"
+  ],
+  "other": "aura granting an extra attack to a named ally",
+  "how": "Close: startOfTurn extraAttack allAllies filter ids [Xander Cage] count 1 turns 1 (misses Gibons' arrival turn)."
+ },
+ {
+  "card": "xx-augustus-gibons",
+  "ability": "Chef de la D.E.A",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay chooseOne: [modify allEnemies hp -80] OU [modify allAllies atk 40] (or chosenEnemy / chosenAlly if one card is meant)."
+ },
+ {
+  "card": "xx-fumeur-a-yorgi",
+  "ability": "Donnes moi ton manteau !",
+  "tags": [
+   "var-amount",
+   "target-filter",
+   "attack-rule",
+   "condition"
+  ]
+ },
+ {
+  "card": "xx-fumeur-a-yorgi",
+  "ability": "Si je pouvais je fumerai en dormant et quand elle aura eu ma peau je fumerai encore",
+  "tags": [
+   "other"
+  ],
+  "other": "target = the last card it attacked (memory), on its death"
+ },
+ {
+  "card": "xx-granda-cascade",
+  "ability": "Il dit que les jeux vidéos diminuent l'intélligence de nos jeunes, bons sang Dyck ! C'est la seule école qui nous reste !",
+  "tags": [
+   "coins",
+   "delayed",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "xx-illiana",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "xx-illiana",
+  "ability": "Illiana MAKAZYMÜCCH !",
+  "tags": [
+   "hidden",
+   "control",
+   "condition",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "xx-illiana",
+  "ability": "Bon matin .. Tu veux un peu de glace ? faudrait pas que ca chauffe trop la haut",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "xx-kolia",
+  "ability": "*Est c'que j'rêve ou est c'que c'mec viens d'se soulager sur ma jambe ?*",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "xx-kolia",
+  "ability": "Place aux Pétasses !",
+  "tags": [
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "xx-le-flingue-de-xxx",
+  "ability": "Bébé de l'Agent Sheperd Magnum 3.5.7 chrome et carbonne",
+  "tags": [
+   "equip",
+   "new-status",
+   "limit",
+   "condition",
+   "var-amount",
+   "other"
+  ],
+  "other": "charges used in a fixed order, one per turn"
+ },
+ {
+  "card": "xx-lieutenant-de-yorgi",
+  "ability": "C'est un voyou au coeur d'artichaud... MmMmheuHaar !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay damage chosenEnemy amount 50 (target not stated; assume one chosen enemy)."
+ },
+ {
+  "card": "xx-lieutenant-de-yorgi",
+  "ability": "Б ЛДЙДЯ",
+  "tags": [
+   "other"
+  ],
+  "other": "ATK bonus lasting for one strike only",
+  "how": "Close: onAttack dice with six branches, modify self atk 10*k turns 1 (the bonus then lasts to the end of the turn)."
+ },
+ {
+  "card": "xx-yorgi",
+  "ability": "La politique ? Quelle politique ?! PAS la Notre ! Et c'est pk Anarchi 99 Qu'est c'qui se passe mon amis ?!",
+  "tags": [
+   "dmg-rule",
+   "var-amount",
+   "coins",
+   "other"
+  ],
+  "other": "one ability mixing startOfTurn, passive and one-shot effects",
+  "how": "Expressible parts: startOfTurn draw 1; modify all filter role 'héros' -100 PV/-50 ATK."
+ },
+ {
+  "card": "ya-aller-casse-toi-j-men-occupe",
+  "ability": "On a ptêtr trouvez une solution pour sauver le p'tit Jamel, mais ca va prendre un peu d'temps alors j'pourrais pas pointer aujourd'hui... « Aller casse toi j'men occupe ! »",
+  "tags": [
+   "expressible"
+  ],
+  "how": "active: returnToHand chosenAlly, then playFree (free play applies to whatever card is played next, not only that one)"
+ },
+ {
+  "card": "ya-inspecteur-asmine",
+  "ability": "* ASMINE ! (rappel à l'ordre) * J'ai qu'un pouvoir de décision mais tout PeTit PeTiT... T_T",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ya-inspecteur-asmine",
+  "ability": "P'tit châlet p'tite grimpette et crêpes au sucre toute la journée",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ya-l-arbre-de-yamakasi",
+  "ability": "Yamakasi ! Viens viens vas y viens !",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "ya-le-chef-du-gign",
+  "ability": "Asmine ! Jvous ai déjà dis de dégager le périmèttre *Ca va vous avez déjà bloqué la moitier du pays*",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay: destroyWhere ids [ya-inspecteur-asmine] (or returnToHand chosenCard with filter ids)"
+ },
+ {
+  "card": "ya-le-chef-du-gign",
+  "ability": "On sera pas de trop pour faire contrepoid, le rapport du ministre risque d'être salé , Allez les gars !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ya-le-comissaire",
+  "ability": "SUFFIT ASMINE !!!!!!!!!!!",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay/attack: destroyWhere ids [ya-inspecteur-asmine]"
+ },
+ {
+  "card": "ya-le-comissaire",
+  "ability": "YA-MA-KA-SI 7 mômes de banlieu qui nous prennent pour des cons !! Va leur montrer qu'ils ont torts",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "ya-le-comissaire",
+  "ability": "On s'fou pas d'la gueule des représentant d'lordre ! C'est clair pour tout le monde !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "ya-medecin-yamakasi",
+  "ability": "BON CA SUFFIT MAINTENAN ! Vous dégagez d'ici ou j'appel la police ! *La police ? Elle est d'jà là*",
+  "tags": [
+   "target-filter",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "ya-medecin-yamakasi",
+  "ability": "Ils ont faits une nouvelle offre à 500.000 francs.. je les ai retenus jusqu'à 12h.. Il est 12h10..",
+  "tags": [
+   "delayed",
+   "target-filter",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "ya-sac-de-cambriolage-de-yamakasi",
+  "ability": "La cagnotte du p'tit Jamel ... $_$ TOUS LES ESPOIRS ! * 416.227 francs ! * (mdr)",
+  "tags": [
+   "coins",
+   "over-time",
+   "delayed",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-anakin",
+  "ability": "Je suis une personne et mon nom est Anakin !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "onPlay: modify allAllies filter {role:'commune'} atk 50 hp 100 ('commune' is a role value in the sets); or passive aura if meant while in play"
+ },
+ {
+  "card": "dv-anakin",
+  "ability": "Regarde Maman j'ai vendu mon module de course, avec tout cet argent on va être ienb",
+  "tags": [
+   "dice-number",
+   "var-amount",
+   "coins"
+  ]
+ },
+ {
+  "card": "dv-barris",
+  "ability": "T'es le leader de nos chiottes !",
+  "tags": [
+   "var-amount",
+   "target-filter",
+   "delayed"
+  ],
+  "other": "chosen enemy gets attacked by a card of its own side"
+ },
+ {
+  "card": "dv-borat",
+  "ability": "Tu fais ceci tu fais cela Roi dans le château, j'ai un fauteuil j'ai un fauteuil Roi dans le château",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "dv-c-14",
+  "ability": "Je suis là Sangoku",
+  "tags": [
+   "hand-deck"
+  ],
+  "other": "force a random card from opponent's hand onto the table"
+ },
+ {
+  "card": "dv-carte-fusion-niv-1",
+  "ability": "—",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "dv-c-est-payne",
+  "ability": "Qu'est c'que c'est ? * C'est PAYNE ! * Tuez le !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-des-narcotik",
+  "ability": "TinTin à fait de sacré mélange ce soir et il a perdu Milou, il devra le retrouver à la SPA de gennevilliers Il à croisé le p'tit Jamel dans les transports",
+  "tags": [
+   "new-status",
+   "over-time"
+  ]
+ },
+ {
+  "card": "dv-didier",
+  "ability": "Nan oublis ! Oublis le Pain !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "status poison target all, amount 20, turns 3 (own cards get one tick fewer because of how turns count)"
+ },
+ {
+  "card": "dv-didier",
+  "ability": "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*",
+  "tags": [
+   "var-amount",
+   "condition"
+  ]
+ },
+ {
+  "card": "dv-eclope-de-cul-de-jatte",
+  "ability": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance batard ?!",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-eclope-de-cul-de-jatte",
+  "ability": "À l'aiiiiiiiiiiide putin !",
+  "tags": [
+   "turn-rule"
+  ],
+  "other": "digital rules have no per-turn play limit, effect is moot"
+ },
+ {
+  "card": "dv-eddy-malou",
+  "ability": "Mais OUI c'est CLAIIIIIIIR !",
+  "tags": [
+   "copy-ability",
+   "limit"
+  ]
+ },
+ {
+  "card": "dv-eddy-malou",
+  "ability": "La congolexicomatisation des lois du marché",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dv-eddy-malou",
+  "ability": "Imposer la force verrrs l'Ovanium !",
+  "tags": [
+   "attack-rule",
+   "limit"
+  ]
+ },
+ {
+  "card": "dv-etienne-le-bolideur",
+  "ability": "Ca n'y parait pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici , ca pousse ! Ici vous avez .. les hauts vents , les béqués..",
+  "tags": [
+   "other"
+  ],
+  "other": "heal and damage effects are inverted for 3 turns"
+ },
+ {
+  "card": "dv-fire-in-the-booth",
+  "ability": "That's Fire in the Booth My God ! THAT'S FIIIRE IN THE BOOTH !!!! C'MOOON !! *Brrrr* WOW !! *Brrrr*",
+  "tags": [
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "dv-francois-l-embrouille",
+  "ability": "Le gars j'lai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "one passive: multiAttack count 2 + passive op onKill with effects [extraAttack target self count 2 turns 1]"
+ },
+ {
+  "card": "dv-gohou",
+  "ability": "L'oiseau rare ! *Monsieur svp* Laissez moi travailler !",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-gohou",
+  "ability": "Ce cyber je vais le fermer !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "draw count 1 who opponentPile (takes the top card of the opponent's pile; with a shared pile it is a plain draw)"
+ },
+ {
+  "card": "dv-i-m-a-banana",
+  "ability": "LOOK AT MY MOVES !!! BANANA POWER !!!",
+  "tags": [
+   "copy-ability",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dv-jarod",
+  "ability": "Je sors du centre d'expérimentation Sidney expliquez lui",
+  "tags": [
+   "copy-ability",
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dv-je-veux-de-l-ordre",
+  "ability": "JE VEUX DE L'ORDRE ICI ! J'AI DIS JE VEUX DE L'ORDRE",
+  "tags": [
+   "var-amount",
+   "dice-number",
+   "unclear"
+  ]
+ },
+ {
+  "card": "dv-l-oeil-de-sauron",
+  "ability": "L'Oeil maléfique du puissant Sauron s'abbât sur la table",
+  "tags": [
+   "hand-deck",
+   "target-filter",
+   "over-time",
+   "other"
+  ],
+  "other": "neutralise enemy terrains and enemy family effects while present"
+ },
+ {
+  "card": "dv-la-chair-des-anges-dechus",
+  "ability": "J'ai goûté la chair des anges déchus.. LOKI ! .. CCTHULU ! .. ERIS ! .. BAPHOMET !",
+  "tags": [
+   "transform"
+  ]
+ },
+ {
+  "card": "dv-la-chute-du-faucon-noir",
+  "ability": "Tu néttoieras les chiottes jusqu'à c'que tu confonde la merde avec les pommes frites !",
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "card": "dv-lascars",
+  "ability": "Y'a un tabac làààà !",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dv-lascars-2",
+  "ability": "Hey eh vas-y fait tourner la Beuheur là Papi !",
+  "tags": [
+   "over-time"
+  ]
+ },
+ {
+  "card": "dv-le-b-a-l-l-o-n",
+  "ability": "Que voulez vous le plus dans ce jeu ? Et ce nest pas jumanji attention ...",
+  "tags": [
+   "hand-deck",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-le-charclo-en-g-a-v",
+  "ability": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fais moi !* « FERME TA GUEULE ! FTG ! »",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack: status poison chosenEnemy amount 30, no turns (permanent until the card leaves the table)"
+ },
+ {
+  "card": "dv-le-keuf-de-the-mask",
+  "ability": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ca fumier ?!*",
+  "tags": [
+   "attack-rule",
+   "var-amount",
+   "new-status"
+  ]
+ },
+ {
+  "card": "dv-le-mechant-de-ong-bak",
+  "ability": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouda",
+  "tags": [
+   "other"
+  ],
+  "other": "each 'commune' card attacks the card on its right"
+ },
+ {
+  "card": "dv-le-mechant",
+  "ability": "J'AI DIS TOUS L'MOOONNDE !!!!",
+  "tags": [
+   "turn-rule",
+   "condition"
+  ],
+  "other": "digital rules have no play limit; maybe free plays"
+ },
+ {
+  "card": "dv-le-roi-et-l-oiseau",
+  "ability": "Dormez dormez petits oiseaux ... Petits oiseaux chériiis ! Petits oiseaux chériiis !",
+  "tags": [
+   "periodic",
+   "new-status"
+  ]
+ },
+ {
+  "card": "dv-les-barjos-punk",
+  "ability": "Calmos la picouse ! Barjo-Ville est à nous ! Tire lui dans la gueule pour jamais !",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-milliardaire-russe",
+  "ability": "Ca c'est bien !",
+  "tags": [
+   "coins",
+   "over-time"
+  ]
+ },
+ {
+  "card": "dv-milliardaire-russe",
+  "ability": "Ca c'est pas .. bien !",
+  "tags": [
+   "trigger-other",
+   "coins",
+   "over-time"
+  ]
+ },
+ {
+  "card": "dv-milliardaire-russe",
+  "ability": "Sacrifice paternel",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-mimissiku",
+  "ability": "Beau foufouillon toi !",
+  "tags": [
+   "target-filter",
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-mimissiku",
+  "ability": "Pépite pépite ! Baboun Baboun ! Veux aller voir Tour-Eiffel !",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "dv-mimissiku",
+  "ability": "Maïtika & Sarbaccane",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack: oncePerGame marker + status poison chosenEnemy amount 30, permanent"
+ },
+ {
+  "card": "dv-mr-bean",
+  "ability": "BEAAN !",
+  "tags": [
+   "attack-rule"
+  ]
+ },
+ {
+  "card": "dv-mr-bean",
+  "ability": "La mère de WISLER !",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "dv-mr-bean",
+  "ability": "Wuuhghh.. OooWhh ! o_o",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dv-mr-kouchnoukof",
+  "ability": "Petrouchka !! Tzizakadii Tzizakadii !!",
+  "tags": [
+   "turn-rule",
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dv-mr-kouchnoukof",
+  "ability": "Moi Français MAAAL ! Petrouchka dé traduction !",
+  "tags": [
+   "set-stat"
+  ]
+ },
+ {
+  "card": "dv-mr-kouchnoukof",
+  "ability": "Wodka pure Blyat !",
+  "tags": [
+   "copy-ability"
+  ]
+ },
+ {
+  "card": "dv-mr-romano-choukalesku",
+  "ability": "*Mais qui êtes vous Mr.Romano Choukalesku ?* Mon grand mère, monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
+  "tags": [
+   "attack-rule",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-oeuf-de-sanka",
+  "ability": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commence à nous gonfler avec ta tambouille ces bananes sentes le rats crevé ! *",
+  "tags": [
+   "over-time"
+  ]
+ },
+ {
+  "card": "dv-ong-bak-yin",
+  "ability": "Prière à Boudha",
+  "tags": [
+   "expressible"
+  ],
+  "how": "attack: oncePerGame marker + heal allAllies amount 60"
+ },
+ {
+  "card": "dv-ong-bak-yin",
+  "ability": "Combat à mort",
+  "tags": [
+   "expressible"
+  ],
+  "how": "one passive: multiAttack count 2 + passive op onKill with effects [extraAttack target self count 2 turns 1]"
+ },
+ {
+  "card": "dv-ong-bak-yin",
+  "ability": "Frère Amlet ! Amlet !",
+  "tags": [
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "dv-pirates-somaliens",
+  "ability": "WARIYA !! WALLAH MILLION SAHAB !! Bâteau.. Amériquain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en somalie tu mangera.. la chèvre tu vas aimer..",
+  "tags": [
+   "coins",
+   "over-time",
+   "hand-deck",
+   "turn-rule"
+  ]
+ },
+ {
+  "card": "dv-quinn-mallory",
+  "ability": "Slideeeeeeers",
+  "tags": [
+   "var-amount",
+   "dmg-rule",
+   "trigger-other"
+  ]
+ },
+ {
+  "card": "dv-raoul-jack-bouillon",
+  "ability": "Règle de la carte",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "dv-raoul-jack-bouillon",
+  "ability": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
+  "tags": [
+   "hidden",
+   "set-stat",
+   "delayed"
+  ]
+ },
+ {
+  "card": "dv-roi-heenok",
+  "ability": "Péter leurs chevilles !!!",
+  "tags": [
+   "expressible"
+  ],
+  "how": "modify allEnemies atk -9999 turns 1 (ATK floors at 0, abilities untouched)"
+ },
+ {
+  "card": "dv-roi-heenok",
+  "ability": "Le rüger de Hitler !",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-roi-heenok",
+  "ability": "La cassette de l'heure ! Que Washington recherche",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dv-schneider",
+  "ability": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passez m'voir !!!!!",
+  "tags": [
+   "var-amount",
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-schneider",
+  "ability": "Ca m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !",
+  "tags": [
+   "coins"
+  ]
+ },
+ {
+  "card": "dv-squalala",
+  "ability": "SQUALALA ! Nous sommes partis ! Tous à Whippstaff",
+  "tags": [
+   "turn-rule"
+  ],
+  "other": "digital rules have no per-turn play limit, effect is moot"
+ },
+ {
+  "card": "dv-steve-urkl",
+  "ability": "CONTRE-SORT",
+  "tags": [
+   "hidden"
+  ]
+ },
+ {
+  "card": "dv-stew",
+  "ability": "J'fais passer des auditions bidons à une jeune comedienne juste pour m'la taper dans un p'tit hotel miteux",
+  "tags": [
+   "var-amount"
+  ]
+ },
+ {
+  "card": "dv-super-c-13",
+  "ability": "AAArrière !",
+  "tags": [
+   "expressible"
+  ],
+  "how": "kind onAttack: status target defender stunned turns 1 (or an attack ability on chosenEnemy)"
+ },
+ {
+  "card": "dv-sylvain-durriffe",
+  "ability": "Je suis le grand monarque.",
+  "tags": [
+   "limit"
+  ]
+ },
+ {
+  "card": "dv-tabasco",
+  "ability": "Une balle qui lui brûlait le ventre comme du tabasco",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-taken",
+  "ability": "Bon chance...",
+  "tags": [
+   "var-amount"
+  ],
+  "how": "approximation with constants: aura self atk +printed ATK if selfHpBelow half printed HP"
+ },
+ {
+  "card": "dv-taken",
+  "ability": "écoutez moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai",
+  "tags": [
+   "delayed",
+   "condition"
+  ]
+ },
+ {
+  "card": "dv-tilk",
+  "ability": "Colonel Onyl j'ai accompagné le professeur Jackson sur de nombreuses planètes vous savez.. *Ok Tilk*",
+  "tags": [
+   "limit"
+  ]
+ },
+ {
+  "card": "dv-tilk",
+  "ability": "Alliance Tokra",
+  "tags": [
+   "delayed"
+  ]
+ },
+ {
+  "card": "dv-u-s-s-alabama",
+  "ability": "C'est MOI qui commande ce bâtiment",
+  "tags": [
+   "hand-deck"
+  ]
+ },
+ {
+  "card": "dv-vladimir",
+  "ability": "A sé géminyaaa ! Dai mis virghise",
+  "tags": [
+   "attack-rule"
+  ],
+  "other": "own attacks miss on a die roll"
+ },
+ {
+  "card": "dv-warboys-squad",
+  "ability": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTENDS... AU VALHALA !!!!",
+  "tags": [
+   "target-filter"
+  ]
+ },
+ {
+  "card": "dv-warboys-squad",
+  "ability": "SOYEZ TÉMOINS ..... x_x",
+  "tags": [
+   "var-amount"
+  ],
+  "how": "approximation with a constant: onDeath damage chosenEnemy amount 2x printed ATK"
+ },
+ {
+  "card": "dv-who-killed-captain-alex",
+  "ability": "DROP THE BOMB MAN !!! The man is killing us",
+  "tags": [
+   "expressible"
+  ],
+  "how": "chooseOne (enemy side / own side): damage allEnemies|allAllies 100 + status poison amount 30 turns 3"
+ },
+ {
+  "card": "dv-yojimbo",
+  "ability": "DAIGORO",
+  "tags": [
+   "coins"
+  ],
+  "other": "ability activation costs coins"
+ },
+ {
+  "card": "dv-yojimbo",
+  "ability": "KOZUKA",
+  "tags": [
+   "coins"
+  ],
+  "other": "ability activation costs coins"
+ },
+ {
+  "card": "dv-yojimbo",
+  "ability": "WAKIZASHI",
+  "tags": [
+   "coins"
+  ],
+  "other": "ability activation costs coins"
+ },
+ {
+  "card": "dv-yojimbo",
+  "ability": "ZANMATO",
+  "tags": [
+   "coins"
+  ],
+  "other": "ability activation costs coins"
+ },
+ {
+  "card": "dv-ytp-bite-parker",
+  "ability": "Remanier la formule !",
+  "tags": [
+   "hand-deck"
+  ]
+ }
+]

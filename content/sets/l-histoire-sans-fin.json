@@ -638,12 +638,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Morla peut s'endormir tous les 4 tours pour récupérer jusqu'a 400 PV max.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 4
+            },
+            {
+              "op": "heal",
+              "target": "self",
+              "amount": 400
             }
           ]
         },

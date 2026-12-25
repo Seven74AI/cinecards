@@ -29,5 +29,10 @@ export function redactState(state: GameState, viewer: PlayerId): GameState {
 
 /** Removes the identity of cards the viewer cannot see from an event batch. */
 export function redactEvents(events: GameEvent[], viewer: PlayerId): GameEvent[] {
-  return events.map((e) => (e.type === 'cardDrawn' && e.player !== viewer ? { ...e, iid: HIDDEN } : e));
+  return events.map((e) => {
+    if (e.type === 'cardDrawn' && e.player !== viewer) return { ...e, iid: HIDDEN };
+    // story 15.2: a card that leaves a pile for a hand is known to the player who receives it only
+    if (e.type === 'cardTaken' && e.zone === 'deck' && e.player !== viewer) return { ...e, iid: HIDDEN };
+    return e;
+  });
 }

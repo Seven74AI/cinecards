@@ -23,12 +23,18 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Il fait chaud sur la table et vous seul avez la clim : -30 PV/t adverse ; +20 PV/t alliés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 30
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "hp": 20
             }
           ]
         },

@@ -10,6 +10,19 @@
         { "kind": "flavor" }
       ]
     },
+    "ya-le-chef-du-gign": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["ya-inspecteur-asmine"] }] },
+        null
+      ]
+    },
+    "ya-le-comissaire": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["ya-inspecteur-asmine"] }] },
+        null,
+        null
+      ]
+    },
     "ya-michelin": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 2, "who": "opponentPile" }] }

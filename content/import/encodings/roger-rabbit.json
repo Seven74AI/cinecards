@@ -13,7 +13,14 @@
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 2 }] }
       ]
     },
-    "rr-eddie-vaillant": { "aliases": ["Vaillant", "Eddie"] },
+    "rr-eddie-vaillant": {
+      "aliases": ["Vaillant", "Eddie"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "role": "toon" }, "atk": 50, "hp": 70 }] },
+        null
+      ]
+    },
     "rr-la-trempette": {
       "abilities": [
         {

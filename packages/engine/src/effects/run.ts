@@ -5,7 +5,8 @@ import { ownPiles } from '../state/helpers.ts';
 import type { PlayerId, Status } from '../types.ts';
 import { board, cardOf, characters, coinCap, immuneTo, inst, onBoard, stats, type Eff, type G } from '../ctx.ts';
 import { drawCard, pileOf } from '../turn/turn.ts';
-import { damage, destroy, heal, processDeaths, removeFromBoard, toHand } from './core.ts';
+import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
+import { enterPlay } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
 
 const NEGATIVE: Status['kind'][] = ['silence', 'poison', 'stunned'];
@@ -126,7 +127,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
         }
         return;
       }
-      for (let k = 0; k < (e.count ?? 1); k++) drawCard(g.s, ctx.player, g.ev);
+      for (let k = 0; k < (e.count ?? 1); k++) drawCard(g.s, ctx.player, g.ev, e.overLimit === true);
       return;
     }
 
@@ -153,26 +154,15 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'summonFrom': {
       const me = ctx.player;
       const found = findSummon(g, e, me);
-      const slot = g.s.players[me].characters.indexOf(null);
-      if (!found || slot < 0) {
+      const from = found ? (onBoard(g, found.iid) ? 'enemyBoard' : g.s.players[0].hand.includes(found.iid) || g.s.players[1].hand.includes(found.iid) ? 'hand' : 'graveyard') : '';
+      if (!found || !summon(g, found.iid, me, from)) {
         if (Array.isArray(e.else)) runEffects(g, e.else, ctx);
         return;
       }
-      const from = onBoard(g, found.iid) ? 'enemyBoard' : g.s.players[0].hand.includes(found.iid) || g.s.players[1].hand.includes(found.iid) ? 'hand' : 'graveyard';
-      removeFromBoard(g, found.iid);
-      for (const p of g.s.players) {
-        p.hand = p.hand.filter((x) => x !== found.iid);
-        p.graveyard = p.graveyard.filter((x) => x !== found.iid);
-      }
-      const i = inst(g, found.iid);
-      Object.assign(i, { owner: me, damage: 0, statuses: [], usedAbilities: [], attacksUsed: 0, playedOnTurn: g.s.players[me].turnNumber, modifiers: [] });
-      if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
-      g.s.players[me].characters[slot] = found.iid;
       if (e.double) {
         const base = stats(g, found.iid);
-        i.modifiers.push({ source: ctx.source, label, atk: base.baseAtk, hp: base.baseHp });
+        inst(g, found.iid).modifiers.push({ source: ctx.source, label, atk: base.baseAtk, hp: base.baseHp });
       }
-      g.ev.push({ type: 'summoned', iid: found.iid, player: me, from });
       return;
     }
 
@@ -300,6 +290,111 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       }
       return;
 
+    // --- hands, piles and graveyards (story 15.2)
+    case 'stealFromHand': {
+      const foe = other(ctx.player);
+      for (let k = 0; k < (e.count ?? 1); k++) {
+        const hand = g.s.players[foe].hand;
+        if (hand.length === 0) return;
+        take(g, hand[randomInt(g.s, hand.length)]!, ctx.player);
+      }
+      return;
+    }
+
+    case 'lookAtHand': {
+      // the opponent's hand is shown; up to `pick` cards of it are taken (0 = only look)
+      const options = [...g.s.players[other(ctx.player)].hand];
+      if (options.length === 0) return;
+      const count = Math.min(e.pick ?? 0, options.length);
+      g.s.pending = { kind: 'pick', player: ctx.player, options, count, min: minOf(e, count), source: ctx.source, label, from: 'enemyHand' };
+      g.ev.push({ type: 'pickOffered', player: ctx.player, count });
+      return;
+    }
+
+    case 'swapHands': {
+      const [a, b] = g.s.players;
+      [a.hand, b.hand] = [b.hand, a.hand];
+      for (const p of [0, 1] as PlayerId[]) for (const iid of g.s.players[p].hand) inst(g, iid).owner = p;
+      g.ev.push({ type: 'handsSwapped', player: ctx.player });
+      return;
+    }
+
+    case 'swapDecks': {
+      // one shared pile: there is nothing to swap
+      if (!ownPiles(g.s.mode)) return;
+      const [a, b] = g.s.players;
+      [a.deck, b.deck] = [b.deck, a.deck];
+      for (const p of [0, 1] as PlayerId[]) for (const iid of g.s.players[p].deck) inst(g, iid).owner = p;
+      g.ev.push({ type: 'decksSwapped', player: ctx.player });
+      return;
+    }
+
+    case 'fetch': {
+      // named cards come to my hand from the listed zones, wherever they are
+      const zones: string[] = e.zones ?? ['deck', 'graveyard'];
+      const foe = other(ctx.player);
+      for (const i of Object.values(g.s.instances)) {
+        if (!(e.ids as string[]).includes(i.cardId)) continue;
+        const z = zoneOf(g, i.iid);
+        if (!z || (z.zone === 'hand' && z.player === ctx.player)) continue;
+        const mine = z.player === ctx.player;
+        const key = z.zone === 'board' ? (mine ? 'board' : 'enemyBoard') : z.zone === 'hand' ? 'enemyHand' : z.zone === 'deck' ? (mine || !ownPiles(g.s.mode) ? 'deck' : 'enemyDeck') : mine ? 'graveyard' : 'enemyGraveyard';
+        const any = z.zone === 'graveyard' ? 'anyGraveyard' : z.zone === 'deck' ? 'anyDeck' : z.zone === 'board' ? 'anyBoard' : key;
+        if (!zones.includes(key) && !zones.includes(any)) continue;
+        if (z.zone === 'board' && z.player === foe && immuneTo(g, i.iid, 'bounce')) continue;
+        take(g, i.iid, ctx.player);
+      }
+      return;
+    }
+
+    case 'revive': {
+      // cards of the graveyard(s) come back: characters onto my table (`to: "board"`, the default) or any card to my hand
+      const toBoard = e.to !== 'hand';
+      const pool = reviveOptions(g, e, ctx.player, toBoard);
+      const room = toBoard ? g.s.players[ctx.player].characters.filter((x) => x === null).length : RULES.MAX_HAND - g.s.players[ctx.player].hand.length;
+      const count = Math.min(e.count ?? 1, pool.length, room);
+      if (count <= 0) return;
+      if (e.order === 'chosen') {
+        g.s.pending = { kind: 'pick', player: ctx.player, options: pool, count, min: minOf(e, count), source: ctx.source, label, from: 'anyGraveyard', ...(toBoard ? { to: 'board' as const } : {}) };
+        g.ev.push({ type: 'pickOffered', player: ctx.player, count });
+        return;
+      }
+      const picked: string[] = [];
+      const left = [...pool];
+      while (picked.length < count && left.length) picked.push(...left.splice(e.order === 'random' ? randomInt(g.s, left.length) : left.length - 1, 1));
+      for (const iid of picked) {
+        if (toBoard) summon(g, iid, ctx.player, 'graveyard');
+        else take(g, iid, ctx.player);
+      }
+      return;
+    }
+
+    case 'giveTop': {
+      const foe = other(ctx.player);
+      for (let k = 0; k < (e.count ?? 1); k++) {
+        const iid = pileOf(g.s, ctx.player)[0];
+        if (!iid) return;
+        take(g, iid, foe, ctx.player);
+      }
+      return;
+    }
+
+    case 'playTop': {
+      // the top card of my pile (or its first character) enters play for free; with no room it goes to my hand
+      const pile = pileOf(g.s, ctx.player);
+      const iid = e.character ? pile.find((x) => cardOf(g, x).category === 'character') : pile[0];
+      if (!iid) return;
+      detach(g, iid);
+      resetInstance(g, iid);
+      const terrainLocked = cardOf(g, iid).category === 'terrain' && g.s.players[ctx.player].noTerrainUntil >= g.s.players[ctx.player].turnNumber;
+      if (terrainLocked || !enterPlay(g, ctx.player, iid, undefined, 0)) {
+        g.s.players[ctx.player].hand.push(iid);
+        inst(g, iid).owner = ctx.player;
+        g.ev.push({ type: 'cardDrawn', player: ctx.player, iid });
+      }
+      return;
+    }
+
     // attack-time ops used inside onAttacked / onAttack passives
     case 'cancelAttack':
       ctx.cancelAttack = true;
@@ -318,3 +413,49 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 }
 
 export const capOf = coinCap;
+
+/** Where a card is right now, without moving it. */
+function zoneOf(g: G, iid: string): { zone: 'board' | 'hand' | 'graveyard' | 'deck'; player: PlayerId } | null {
+  const where = onBoard(g, iid);
+  if (where) return { zone: 'board', player: where.player };
+  for (const player of [0, 1] as PlayerId[]) {
+    for (const zone of ['hand', 'graveyard', 'deck'] as const) if (g.s.players[player][zone].includes(iid)) return { zone, player };
+  }
+  return g.s.sharedDeck.includes(iid) ? { zone: 'deck', player: inst(g, iid).owner } : null;
+}
+
+/** Moves a card from wherever it is to `to`'s hand (their graveyard when the hand is full) and says so. */
+function take(g: G, iid: string, to: PlayerId, giver?: PlayerId): void {
+  const was = detach(g, iid);
+  if (!was) return;
+  resetInstance(g, iid);
+  inst(g, iid).owner = to;
+  const p = g.s.players[to];
+  if (p.hand.length >= RULES.MAX_HAND) p.graveyard.push(iid);
+  else p.hand.push(iid);
+  g.ev.push({ type: 'cardTaken', player: to, from: giver ?? was.player, iid, zone: was.zone });
+}
+
+/** Does a card (wherever it is) match a card filter? Used for cards that are not on the table. */
+export function cardMatches(card: { id: string; set: string; role: string; category: string; cost?: number | null; hp?: unknown }, f: Eff['filter']): boolean {
+  if (!f) return true;
+  if (f.set && card.set !== f.set) return false;
+  if (f.ids && !(f.ids as string[]).includes(card.id)) return false;
+  if (f.role && !card.role.includes(f.role)) return false;
+  if (f.category && card.category !== f.category) return false;
+  if (f.minCost !== undefined && (card.cost ?? 0) < f.minCost) return false;
+  if (f.maxCost !== undefined && (card.cost ?? 0) > f.maxCost) return false;
+  if (f.maxHp !== undefined) {
+    const hp = Array.isArray(card.hp) ? (card.hp as number[]).reduce((a, b) => a + b, 0) : typeof card.hp === 'number' ? card.hp : 0;
+    if (hp > f.maxHp) return false;
+  }
+  return true;
+}
+
+/** Graveyard cards a `revive` may bring back, oldest first (my graveyard, then the opponent's with `from: "anyGraveyard"`). */
+function reviveOptions(g: G, e: Eff, me: PlayerId, toBoard: boolean): string[] {
+  const players: PlayerId[] = e.from === 'anyGraveyard' ? [other(me), me] : e.from === 'enemyGraveyard' ? [other(me)] : [me];
+  return players
+    .flatMap((p) => g.s.players[p].graveyard)
+    .filter((iid) => cardMatches(cardOf(g, iid), e.filter) && (!toBoard || cardOf(g, iid).category === 'character'));
+}

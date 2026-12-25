@@ -13,7 +13,7 @@
       "aliases": ["Chris-Carson", "Chris"],
       "abilities": [
         { "kind": "onAttack", "effects": [{ "op": "modify", "target": "self", "atk": 30 }] },
-        null
+        { "kind": "passive", "effects": [{ "op": "cycleInsensible", "every": 2 }] }
       ]
     },
     "cp-dr-james-harvey": { "aliases": ["Dr.James-H"] },
@@ -40,6 +40,17 @@
         { "kind": "onPlay", "effects": [{ "op": "playFree" }] },
         null,
         null
+      ]
+    },
+    "cp-brok-squad": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["hf-bastien"] }, "status": "silence" }] },
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosen", "status": "stunned", "turns": 3 }] }
+      ]
+    },
+    "cp-la-classe-de-kate": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "lookAndPick", "from": "graveyard", "pick": 1 }] }
       ]
     }
   }

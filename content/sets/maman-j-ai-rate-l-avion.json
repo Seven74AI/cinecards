@@ -291,12 +291,18 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si votre adversaire possède la carte « Kévin-McCallister » celle-ci perd ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "filter": {
+                "ids": [
+                  "ma-kevin-mccallister"
+                ]
+              },
+              "status": "silence"
             }
           ]
         }

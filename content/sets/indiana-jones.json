@@ -41,12 +41,82 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Lancez de dés : 1 : +10 ATQ / 6 : +60 ATQ , à TOUTES vos cartes. ( usage unqiue )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "oncePerGame"
+            },
+            {
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 10
+                    }
+                  ]
+                },
+                {
+                  "min": 2,
+                  "max": 2,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 20
+                    }
+                  ]
+                },
+                {
+                  "min": 3,
+                  "max": 3,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 30
+                    }
+                  ]
+                },
+                {
+                  "min": 4,
+                  "max": 4,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 40
+                    }
+                  ]
+                },
+                {
+                  "min": 5,
+                  "max": 5,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 50
+                    }
+                  ]
+                },
+                {
+                  "min": 6,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "allAllies",
+                      "atk": 60
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -555,12 +625,20 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Indy vois son soit disant collègue mourir devant lui, « Demi-Lune » et « Indiana-Jones » gagnent : +150 PV / +150 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ij-demi-lune",
+                  "ij-dr-jones"
+                ]
+              },
+              "atk": 150,
+              "hp": 150
             }
           ]
         }

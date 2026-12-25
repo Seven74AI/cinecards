@@ -38,12 +38,14 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Rossel » est sur le terrain il dégage fissa !",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroyWhere",
+              "ids": [
+                "cg-rossel"
+              ]
             }
           ]
         }

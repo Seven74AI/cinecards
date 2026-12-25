@@ -143,7 +143,7 @@ export function onlineSession(catalog: Catalog, start: OnlineStart, onFatal: (me
       }
     }
     // `pickDeck`: this client can choose its deck in a constructed room's waiting room (story 10.3)
-    return client.joinById(code, session ? { nickname, session, pickDeck: true } : { nickname, pickDeck: true });
+    return client.joinById(code, session ? { nickname, session, pickDeck: true, faceDown: true } : { nickname, pickDeck: true, faceDown: true });
   };
 
   const p: Promise<Room> =
@@ -153,6 +153,7 @@ export function onlineSession(catalog: Catalog, start: OnlineStart, onFatal: (me
         ? client.create(ROOM_NAME, {
             mode: start.mode,
             nickname: start.nickname,
+            faceDown: true,
             ...(start.session ? { session: start.session } : {}),
             ...(start.mode === 'constructed' && start.deckId !== undefined ? { deckId: start.deckId } : {}),
           })

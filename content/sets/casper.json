@@ -821,7 +821,7 @@
               "target": "all",
               "filter": {
                 "rarity": [
-                  "commune",
+                  "common",
                   "rare"
                 ]
               }
@@ -837,7 +837,7 @@
                   "filter": {
                     "category": "character",
                     "rarity": [
-                      "commune",
+                      "common",
                       "rare"
                     ]
                   }
@@ -853,7 +853,7 @@
                   "filter": {
                     "category": "character",
                     "rarity": [
-                      "commune",
+                      "common",
                       "rare"
                     ]
                   }

@@ -125,8 +125,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -136,12 +135,15 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "La prochaine carte que votre adversaire jouera retournera dans sa main sans récupérer ses PO.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "counterPlay",
+              "to": "hand"
             }
           ]
         }

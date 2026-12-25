@@ -1,8 +1,8 @@
 import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import type { PlayerId } from '../types.ts';
-import { board, isToken, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, rulesOf, stats, type G } from '../ctx.ts';
-import { emit } from './triggers.ts';
+import { board, isToken, turnKey, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, rulesOf, stats, type G } from '../ctx.ts';
+import { emit, reveal } from './triggers.ts';
 
 /** Clears a card's in-play state when it leaves the table. */
 export function resetInstance(g: G, iid: string): void {
@@ -19,6 +19,7 @@ export function resetInstance(g: G, iid: string): void {
   delete i.control;
   delete i.lastHitBy;
   delete i.wornBy;
+  delete i.faceDown;
   delete i.linked;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
@@ -143,6 +144,7 @@ export interface DamageOpts {
 /** Full damage pipeline (GDD order): insensible → lethal → reductions → rounding → shield → hp. */
 export function damage(g: G, target: string, raw: number, opts: DamageOpts): number {
   if (!onBoard(g, target)) return 0; // the played or attacking card of an event may have left meanwhile
+  reveal(g, target);
   const t = inst(g, target);
   const insensible =
     t.owner !== opts.sourcePlayer &&
@@ -174,6 +176,12 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
     }
   }
   amount = roundDamage(amount);
+  // "vous AJOUTEZ des PV à votre adversaire" (story 15.11)
+  if (amount > 0 && where && where.player !== opts.sourcePlayer && inverted(g, opts.sourcePlayer)) {
+    t.modifiers.push({ source: opts.source ?? 'rule', label: 'Dégâts inversés', atk: 0, hp: amount });
+    g.ev.push({ type: 'modified', target, atk: 0, hp: amount, label: 'Dégâts inversés' });
+    return 0;
+  }
   // "les dégâts que vous subissez sont convertis en points de vie joueur" (story 15.8)
   if (amount > 0 && where && passives(g, target, 'convertDamage').some((e) => isLive(g, e, target))) {
     g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount: 0, absorbed: amount });
@@ -210,6 +218,9 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
   if (amount > 0 && where) emit(g, { type: 'damaged', iid: target, player: where.player, amount, ...(opts.source ? { by: opts.source } : {}) });
   return amount;
 }
+
+/** Does what this player deals add PV this turn? (story 15.11) */
+export const inverted = (g: G, side: PlayerId): boolean => g.s.invertDamage?.side === side && g.s.invertDamage.turn === turnKey(g);
 
 export function heal(g: G, target: string, amount: number): void {
   const t = inst(g, target);

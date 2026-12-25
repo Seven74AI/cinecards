@@ -1,5 +1,5 @@
 import type { Card } from '@cinecards/cards';
-import { canUseAbility, computeStats, cycleCountdown, liveCard, type Catalog, type GameState, type PlayerId } from '@cinecards/engine';
+import { canUseAbility, computeStats, cycleCountdown, isHiddenCard, liveCard, type Catalog, type GameState, type PlayerId } from '@cinecards/engine';
 import { cardArt, SET_TITLES } from '../game/catalog.ts';
 import { modifierLines, signed, type ModifierLine } from '../game/modifiers.ts';
 import { atkDoublingEvery, CardView, CATEGORY_FR, CategoryTag, cycleTitle, RARITY_FR } from './CardView.tsx';
@@ -58,7 +58,9 @@ export function CardSheet({
   const card = liveCard(catalog, inst)!;
   const P = state.players[inst.owner];
   const onBoard = P.characters.includes(iid) || P.terrains.includes(iid) || P.spells.includes(iid);
-  const stats = card.category === 'character' && onBoard ? computeStats(catalog, state, iid) : null;
+  // story 15.11: nothing is known of the other player's face-down card
+  const unknown = isHiddenCard(card.id);
+  const stats = card.category === 'character' && onBoard && !unknown ? computeStats(catalog, state, iid) : null;
   const cycle = onBoard ? cycleCountdown(catalog, state, iid) : null;
   const mine = inst.owner === viewer;
   const myTurn = state.active === viewer && !state.pending && state.phase !== 'finished';
@@ -75,7 +77,8 @@ export function CardSheet({
           <div className="sheet-meta">
             <h2>{card.name}</h2>
             <p className="muted">
-              {CATEGORY_FR[card.category] ?? card.category} · {RARITY_FR[card.rarity] ?? card.rarity} · {card.role} · {SET_TITLES[card.set] ?? card.set}
+              {unknown ? 'Identité inconnue' : `${CATEGORY_FR[card.category] ?? card.category} · ${RARITY_FR[card.rarity] ?? card.rarity} · ${card.role} · ${SET_TITLES[card.set] ?? card.set}`}
+              {inst.faceDown && mine ? ' · Face cachée pour ton adversaire' : ''}
             </p>
             {stats ? (
               <p className="sheet-stats">

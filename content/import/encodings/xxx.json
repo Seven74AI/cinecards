@@ -1,6 +1,13 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-illiana": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "character", "maxCost": 5}, "effects": [{"op": "trap"}, {"op": "control", "target": "event", "turns": 2}]},
+        {"kind": "passive", "effects": [{"op": "aura", "who": "otherAllies", "filter": {"tag": "feminin"}, "atk": 50, "hp": 50}]}
+      ]
+    },
     "xx-agent-sheperd": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "if", "cond": {"allyOnBoard": "xx-le-flingue-de-xxx"}, "effects": [{"op": "status", "target": "chosenEnemy", "status": "asleep", "turns": 2}, {"op": "schedule", "in": 1, "effects": [{"op": "status", "target": "chosenEnemy", "status": "poison", "amount": 40, "turns": 4}]}, {"op": "schedule", "in": 2, "effects": [{"op": "modify", "target": "bearer", "ids": ["xx-le-flingue-de-xxx"], "atk": 80, "turns": 1}]}, {"op": "schedule", "in": 3, "effects": [{"op": "damage", "target": "allEnemies", "amount": 50}]}], "else": [{"op": "fetch", "ids": ["xx-le-flingue-de-xxx"], "zones": ["deck"]}]}]}

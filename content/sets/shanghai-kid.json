@@ -100,8 +100,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -111,12 +110,23 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main (celle de votre choix OR terrain et sorts).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "counterPlay",
+              "to": "hand"
+            },
+            {
+              "op": "pickCards",
+              "count": 1
+            },
+            {
+              "op": "putPlay",
+              "target": "previous"
             }
           ]
         }

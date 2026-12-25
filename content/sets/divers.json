@@ -2191,8 +2191,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -2202,14 +2201,21 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "Vous copiez les STATS de la prochaine carte que votre adversaire jouera.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "copyStats",
+              "target": "chosenAlly",
+              "model": "event"
             }
-          ]
+          ],
+          "filter": {
+            "category": "character"
+          }
         }
       ],
       "flavor": "Remettez-le dans sa cage !! Nan, épicure !",
@@ -2463,12 +2469,28 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "active",
+          "kind": "passive",
           "text": "Annule le prochain sort que votre adversaire jouera.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onEnemyPlayed",
+              "filter": {
+                "category": "spell"
+              },
+              "effects": [
+                {
+                  "op": "trap"
+                },
+                {
+                  "op": "counterPlay",
+                  "to": "graveyard"
+                }
+              ]
             }
           ]
         }

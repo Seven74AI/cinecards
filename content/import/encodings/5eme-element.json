@@ -1,6 +1,12 @@
 {
   "notACard": ["sort"],
   "cards": {
+    "ce-chang-le-vieux-cuisto": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "effects": [{"op": "trap"}, {"op": "counterPlay", "to": "enemyGraveyard"}]}
+      ]
+    },
     "ce-le-taxi-a-corben": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "untouchable", "filter": {"ids": ["ce-korben-dallas"]}, "while": "onBoard"}, {"op": "status", "target": "chosenAlly", "status": "untouchable", "count": 2, "filter": {"notIds": ["ce-korben-dallas", "ce-le-taxi-a-corben"]}, "while": "onBoard"}], "also": [{"kind": "onAllyPlayed", "effects": [{"op": "status", "target": "event", "status": "untouchable", "filter": {"ids": ["ce-korben-dallas"]}, "while": "onBoard"}]}]}

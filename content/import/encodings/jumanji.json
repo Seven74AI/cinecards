@@ -1,6 +1,12 @@
 {
   "notACard": ["Jumanji", "JUMANJI"],
   "cards": {
+    "ju-le-keuf-de-jumanji": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyDeath", "effects": [{"op": "trap"}, {"op": "take", "target": "event"}]}
+      ]
+    },
     "ju-coffret-jumanji": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "status", "target": "chosenEnemy", "status": "stunned", "count": 4, "while": "onBoard"}, {"op": "status", "target": "previous", "status": "poison", "amount": 50, "while": "onBoard"}], "also": [{"kind": "startOfTurn", "effects": [{"op": "status", "target": "chosenEnemy", "status": "stunned", "count": 4, "while": "onBoard"}, {"op": "status", "target": "previous", "status": "poison", "amount": 50, "while": "onBoard"}]}]},

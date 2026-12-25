@@ -175,8 +175,7 @@
           "text": "Carte PIÈGE, se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -186,12 +185,14 @@
             "icon": "flame",
             "count": 4
           },
-          "kind": "active",
+          "kind": "beforeEnemyAttack",
           "text": "Eheh... Vous pensiez infliger un maximum de dégâts MAIS c'est le contraire, vous AJOUTEZ des PV à votre adversaire selon le montant de VOS dégâts. De plus, TOUTES vos cartes doivent attaquer pendant ce tour obligatoirement.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "invertDamage"
             }
           ]
         }

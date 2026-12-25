@@ -67,6 +67,8 @@ export class DuelRoom extends Room {
   private playing: number[] = [];
   /** Story 10.3, constructed rooms: the saved deck chosen by each seat; read again and frozen when the duel starts. */
   private deckIds: [number | null, number | null] = [null, null];
+  /** Story 15.11: which seats' clients can draw a face-down card of the other player. */
+  private hides: [boolean, boolean] = [false, false];
   /** Someone has held a seat here: the first join is the creator's. */
   private everSeated = false;
 
@@ -95,6 +97,7 @@ export class DuelRoom extends Room {
     const deckId = this.mode === 'constructed' ? this.joinDeck(account?.id ?? null, options) : null;
     this.everSeated = true;
     this.seats[seat] = client;
+    this.hides[seat] = options?.faceDown === true;
     this.names[seat] = account ? account.nickname : cleanName(options?.nickname, seat === 0 ? 'Joueur 1' : 'Joueur 2');
     this.accounts[seat] = account ? account.id : null;
     this.deckIds[seat] = deckId;
@@ -302,7 +305,7 @@ export class DuelRoom extends Room {
     const seed = Math.floor(Math.random() * 2 ** 31);
     this.duel = new Duel(
       roomConfig.catalog,
-      { seed, mode: this.mode, ...(decks ? { decks } : {}) },
+      { seed, mode: this.mode, hides: this.hides, ...(decks ? { decks } : {}) },
       this.names,
       {
         view: (p, msg) => {

@@ -1,7 +1,7 @@
 import type { Ability, Card } from '@cinecards/cards';
 import type { OngoingEffect, PlayerId, QueuedAbility, Target, TriggerKind } from '../types.ts';
-import { board, cardMatches, cardOf, cycleActive, holds, inst, isSilenced, onBoard, rulesOf, type Eff, type G } from '../ctx.ts';
-import { checkWinner, processDeaths } from './core.ts';
+import { board, cardMatches, cardOf, cycleActive, holds, inst, isSilenced, onBoard, rulesOf, turnKey, type Eff, type G } from '../ctx.ts';
+import { checkWinner, processDeaths, toGraveyard } from './core.ts';
 import { activeAbilities, runEffects } from './run.ts';
 import { resolveTargets, targetRequests, type EffectCtx } from './targets.ts';
 import { finishEndTurn } from '../turn/turn.ts';
@@ -34,6 +34,7 @@ export const TRIGGERS: Record<TriggerKind, { label: string; fires: 'player' | 'e
   onDraw: { label: 'Quand vous piochez', fires: 'event' },
   onBodyDeath: { label: 'Quand l’un d’eux meurt', fires: 'event' },
   onRevived: { label: 'Quand une carte est ressuscitée', fires: 'event' },
+  beforeEnemyAttack: { label: 'Quand l’adversaire va attaquer', fires: 'event' },
   reaction: { label: 'Réaction', fires: 'player' },
 };
 
@@ -71,6 +72,38 @@ export function entryEffects(abilities: Ability[], category: string, option: num
   return out;
 }
 
+const isTrap = (effects: Eff[]): boolean => effects.some((e) => e.op === 'trap');
+
+/** A face-down card turns over (story 15.11): its arrival effects, held back until now, are queued. */
+export function reveal(g: G, iid: string): void {
+  const i = inst(g, iid);
+  if (!i.faceDown) return;
+  delete i.faceDown;
+  g.ev.push({ type: 'cardRevealed', player: i.owner, iid, cardId: i.cardId });
+  const card = cardOf(g, iid);
+  for (const { index, kind, effects, extra } of entryEffects(card.abilities, card.category, undefined)) queueOf(g).push({ source: iid, ability: index, player: i.owner, trigger: kind as TriggerKind, ...(card.category === 'character' ? {} : { fromSpell: true }), ...(extra ? { effects } : {}) });
+}
+
+/** A trap has done its work: a spell leaves its slot for the graveyard, unless it stays (`keep`). */
+function spent(g: G, iid: string, effects: Eff[]): void {
+  const t = effects.find((e) => e.op === 'trap');
+  if (t && !t.keep && onBoard(g, iid)?.kind === 'spells') toGraveyard(g, iid);
+}
+
+/** The defender's traps that wait for an attack resolve before the strike (story 15.11). */
+export function springTraps(g: G, player: PlayerId, attacker: string): void {
+  for (const b of board(g)) {
+    if (b.player === player || !onBoard(g, b.iid)) continue;
+    for (const { index, effects } of subscribed(g, b.iid, 'beforeEnemyAttack', attacker)) {
+      reveal(g, b.iid);
+      const ab = cardOf(g, b.iid).abilities[index]!;
+      g.ev.push({ type: 'abilityUsed', iid: b.iid, ability: index, name: ab.name, player: b.player, trigger: 'beforeEnemyAttack' });
+      runEffects(g, effects, { source: b.iid, player: b.player, targets: [], fromSpell: true, label: ab.name, attacker });
+      spent(g, b.iid, effects);
+    }
+  }
+}
+
 interface Rule {
   index: number;
   effects: Eff[];
@@ -84,14 +117,16 @@ function subscribed(g: G, iid: string, kind: TriggerKind, event?: string): Rule[
   cardOf(g, iid).abilities.forEach((ab, index) => {
     for (const r of rulesOf(ab)) {
       if (r.kind !== kind) continue;
+      // a trap works while face down, or as its marker says; anything else once the card is face up (story 15.11)
+      const t = r.effects.find((e) => e.op === 'trap');
+      const down = !!inst(g, iid).faceDown;
+      if (t ? t.when !== 'any' && down === (t.when === 'open') : down) continue;
       if (event && r.filter && !cardMatches(cardOf(g, event), r.filter as Eff['filter'], cardOf(g, iid))) continue;
       out.push({ index, effects: r.effects, extra: r.extra });
     }
   });
   return out;
 }
-
-const turnKey = (g: G): string => `${g.s.active}:${g.s.players[g.s.active].turnNumber}`;
 
 /** Limits of a triggered ability (story 15.6): `every` (one turn in N), `limit` (N times, in all or per turn), `when`. */
 function allowed(g: G, iid: string, index: number, player: PlayerId, effects: Eff[]): boolean {
@@ -122,13 +157,15 @@ type EventInfo = Pick<QueuedAbility, 'event' | 'defender' | 'amount'>;
 export function emit(g: G, ev: TriggerEvent): void {
   const q = queueOf(g);
   const push = (iid: string, player: PlayerId, kind: TriggerKind, info: EventInfo = {}) => {
-    for (const r of subscribed(g, iid, kind, info.event)) q.push({ source: iid, ability: r.index, player, trigger: kind, ...info, ...(r.extra ? { effects: r.effects } : {}) });
+    for (const r of subscribed(g, iid, kind, info.event)) if (kind !== 'onEnemyPlayed' || !isTrap(r.effects)) q.push({ source: iid, ability: r.index, player, trigger: kind, ...info, ...(r.extra ? { effects: r.effects } : {}) });
   };
   switch (ev.type) {
     case 'played': {
       const card = cardOf(g, ev.iid);
       const fromSpell = card.category === 'spell' || card.category === 'equipment';
-      for (const { index, kind, effects, extra } of entryEffects(card.abilities, card.category, ev.option)) {
+      // the traps of the other player answer before the card does anything (story 15.11)
+      for (const b of board(g)) if (b.player !== ev.player) for (const r of subscribed(g, b.iid, 'onEnemyPlayed', ev.iid)) if (isTrap(r.effects)) q.push({ source: b.iid, ability: r.index, player: b.player, trigger: 'onEnemyPlayed', event: ev.iid, ...(r.extra ? { effects: r.effects } : {}) });
+      for (const { index, kind, effects, extra } of inst(g, ev.iid).faceDown ? [] : entryEffects(card.abilities, card.category, ev.option)) {
         q.push({
           source: ev.iid,
           ability: index,
@@ -322,6 +359,12 @@ function step(g: G): void {
     q.shift();
     return;
   }
+  // a trap already sprung by an earlier card has nothing left to do (story 15.11)
+  const trap = effects.find((e) => e.op === 'trap');
+  if (trap && !item.detached && trap.when !== 'any' && !!inst(g, item.source).faceDown === (trap.when === 'open')) {
+    q.shift();
+    return;
+  }
   const declared = !!item.targets?.length;
   const names = effectChoice(g, item, effects);
   const choices = names.length > 1 ? names.length : needsOption(effects);
@@ -341,6 +384,7 @@ function step(g: G): void {
     }
   }
   q.shift();
+  if (!item.detached) reveal(g, item.source);
   g.ev.push({ type: 'abilityUsed', iid: item.source, ability: item.ability, name: ab.name, player: item.player, trigger: item.trigger });
   if (limited) countFired(g, item.source, item.ability, effects);
   const ctx: EffectCtx = {
@@ -362,6 +406,7 @@ function step(g: G): void {
     ctx.picks = picks;
   }
   runEffects(g, effects, ctx);
+  if (trap) spent(g, item.source, effects);
 }
 
 /**

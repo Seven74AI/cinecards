@@ -58,6 +58,29 @@ describe('6.3 redacted views', () => {
   });
 });
 
+describe('15.11 face-down cards', () => {
+  const laid = () => {
+    const { state } = createGame(catalog, { seed: 5 });
+    const iid = state.players[1].hand[0] ?? state.sharedDeck[0]!;
+    state.players[1].hand = state.players[1].hand.filter((x) => x !== iid);
+    state.instances[iid] = { ...state.instances[iid]!, owner: 1, faceDown: true };
+    state.players[1].spells[0] = iid;
+    return { state, iid, cardId: state.instances[iid]!.cardId };
+  };
+  it('the other seat never receives the card, its owner does', () => {
+    const { state, iid, cardId } = laid();
+    expect(redactState(state, 0).instances[iid]!.cardId).toBe('hidden-spell');
+    expect(redactState(state, 1).instances[iid]!.cardId).toBe(cardId);
+    const ev = [{ type: 'cardPlayed', player: 1, iid, cardId, zone: 'spells', slot: 0, cost: 1, faceDown: true }] as never;
+    expect(JSON.stringify(redactEvents(ev, 0))).not.toContain(cardId);
+    expect(JSON.stringify(redactEvents(ev, 1))).toContain(cardId);
+  });
+  it('an older client, which cannot draw it, still gets the real card', () => {
+    const { state, iid, cardId } = laid();
+    expect(redactState(state, 0, false).instances[iid]!.cardId).toBe(cardId);
+  });
+});
+
 describe('6.4 / 6.5 timers', () => {
   it('ends the turn when the 75 s timer runs out and auto-passes a reaction after 5 s', () => {
     const clock = new FakeClock();

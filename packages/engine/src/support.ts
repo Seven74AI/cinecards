@@ -16,6 +16,8 @@ export const KNOWN_OPS = new Set([
   'control', 'sendOver', 'goHome', 'swapSides', 'loseEffects', 'copyEffects', 'giveEffect', 'pickCards', 'give', 'discardCards', 'handToBoard', 'returnToDeck',
   // story 15.10
   'transformOf', 'tokenOnly', 'transform', 'token', 'equip', 'link', 'fuse', 'release', 'freeForm', 'attackTax', 'atkCap', 'lockOn',
+  // story 15.11
+  'faceDown', 'trap', 'counterPlay', 'hijack', 'putPlay', 'nextFaceDown', 'invertDamage',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',

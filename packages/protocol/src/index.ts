@@ -112,6 +112,8 @@ export interface RoomOptions {
    * (and without `deckId`), which is how an older client gets a clean refusal instead of a seat it cannot use.
    */
   pickDeck?: boolean;
+  /** Story 15.11: this client can draw a card it may not know. An older one gets the real card (kept one release). */
+  faceDown?: boolean;
 }
 
 export const ROOM_NAME = 'duel';

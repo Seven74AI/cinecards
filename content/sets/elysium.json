@@ -404,8 +404,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -415,14 +414,22 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "Vole les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "drain",
+              "target": "event",
+              "atkPct": 100,
+              "hpPct": 100
             }
-          ]
+          ],
+          "filter": {
+            "category": "character"
+          }
         },
         {
           "name": "*Un coup d'état ?.. C'est un coup d'état que vous proposez ?* Est-ce possible ?",

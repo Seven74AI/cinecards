@@ -1,3 +1,4 @@
+import { isHiddenCard } from '@cinecards/engine';
 import type { Card } from '@cinecards/cards';
 
 /**
@@ -72,7 +73,7 @@ const stripArticle = (s: string) => s.replace(/^(?:les|le|la|l')\s*/, '');
 export function resolveReference(quote: string, catalog: ReadonlyMap<string, Card>): Segment | null {
   const q = norm(quote);
   if (!q) return null;
-  const cards = [...catalog.values()];
+  const cards = [...catalog.values()].filter((c) => !isHiddenCard(c.id));
   const exact =
     cards.find((c) => {
       const n = norm(c.name);
@@ -120,7 +121,7 @@ function mentions(catalog: ReadonlyMap<string, Card>) {
   let m = mentionCache.get(catalog);
   if (m) return m;
   const owners = new Map<string, Set<string>>();
-  for (const c of catalog.values()) for (const f of mentionForms(c)) owners.set(f, (owners.get(f) ?? new Set()).add(c.id));
+  for (const c of catalog.values()) if (!isHiddenCard(c.id)) for (const f of mentionForms(c)) owners.set(f, (owners.get(f) ?? new Set()).add(c.id));
   const ids = new Map([...owners].filter(([, s]) => s.size === 1).map(([f, s]) => [f, [...s][0]!]));
   const forms = [...ids.keys()].sort((a, b) => b.length - a.length);
   const re = forms.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${forms.map(escapeRe).join('|')})(?![\\p{L}\\p{N}])`, 'gu') : null;

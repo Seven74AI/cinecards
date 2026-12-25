@@ -12,3 +12,4 @@ export { botRandom, botStep, candidateActions } from './bot.ts';
 export { timeoutAction } from './timeout.ts';
 export { randomDeck } from './random-deck.ts';
 export { TRIGGERS } from './effects/triggers.ts';
+export { HIDDEN_CARDS, hideFaceDown, hideFaceDownEvents, isHiddenCard } from './hidden.ts';

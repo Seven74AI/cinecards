@@ -23,8 +23,9 @@
       ]
     },
     "pv-cotelette-pourrie": {
+      "note": {"kind": "flavor"},
       "abilities": [
-        { "kind": "active", "effects": [{ "op": "status", "target": "highestAtkEnemy", "status": "poison", "amount": 40, "turns": 5 }] }
+        {"kind": "active", "effects": [{"op": "status", "target": "highestAtkEnemy", "status": "poison", "amount": 40, "turns": 5}]}
       ]
     },
     "pv-keuf-du-bario": {

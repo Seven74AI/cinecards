@@ -3,11 +3,11 @@ import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { newInstance, ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
-import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, rulesOf, stats, type Eff, type G } from '../ctx.ts';
+import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, rulesOf, stats, turnKey, type Eff, type G } from '../ctx.ts';
 import { drawAndTell, pileOf } from '../turn/turn.ts';
 import { emit, queueOf } from './triggers.ts';
 import { changeSide, checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, homeOf, processDeaths, resetInstance, summon, toGraveyard, toHand } from './core.ts';
-import { enterPlay } from '../play/play.ts';
+import { enterPlay, playBlocked } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
 
 const NEGATIVE: Status['kind'][] = ['silence', 'poison', 'stunned', 'asleep'];
@@ -43,6 +43,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'every':
     case 'limit':
     case 'when':
+    case 'trap':
       return; // markers read by the ability rules
 
     case 'if':
@@ -895,7 +896,11 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'link':
-      // the targets die with the source
+      // the targets die with the source; `reverse`: the source dies with them
+      if (e.reverse) {
+        for (const t of resolveTargets(g, e, ctx)) inst(g, t).linked = [...(inst(g, t).linked ?? []), ctx.source];
+        return;
+      }
       inst(g, ctx.source).linked = [...(inst(g, ctx.source).linked ?? []), ...resolveTargets(g, e, ctx)];
       return;
 
@@ -924,6 +929,51 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'freeForm':
       g.s.players[ctx.player].freeForm = true;
+      return;
+
+    // --- story 15.11: face-down cards and traps
+    case 'counterPlay': {
+      // the card just played does nothing and goes to its player's graveyard or hand, or to my graveyard (`enemyGraveyard`: seen from its player)
+      const iid = ctx.event;
+      if (!iid || !g.s.instances[iid]) return;
+      const player = inst(g, iid).owner;
+      g.s.queue = queueOf(g).filter((x) => x.source !== iid);
+      const to = e.to ?? 'graveyard';
+      if (!detach(g, iid)) return;
+      if (to === 'hand') toHand(g, iid, player);
+      else {
+        resetInstance(g, iid);
+        inst(g, iid).owner = to === 'enemyGraveyard' ? ctx.player : player;
+        g.s.players[inst(g, iid).owner].graveyard.push(iid);
+      }
+      g.ev.push({ type: 'cardCountered', player, iid, to });
+      return;
+    }
+
+    case 'hijack':
+      // the spell just played works for me: I choose, "my" cards are mine
+      for (const x of queueOf(g)) {
+        if (x.source !== ctx.event) continue;
+        x.player = ctx.player;
+        delete x.targets;
+      }
+      return;
+
+    case 'putPlay':
+      // the target cards of a hand enter play on my table for free
+      for (const t of resolveTargets(g, e, ctx)) {
+        if (!g.s.players[ctx.player].hand.includes(t) || playBlocked(g, ctx.player, t)) continue;
+        g.s.players[ctx.player].hand = g.s.players[ctx.player].hand.filter((x) => x !== t);
+        if (!enterPlay(g, ctx.player, t, undefined, 0)) g.s.players[ctx.player].hand.push(t);
+      }
+      return;
+
+    case 'nextFaceDown':
+      g.s.players[ctx.player].nextFaceDown = true;
+      return;
+
+    case 'invertDamage':
+      g.s.invertDamage = { side: other(ctx.player), turn: turnKey(g) };
       return;
 
     // attack-time ops used inside onAttacked / onAttack passives

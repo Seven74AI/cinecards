@@ -1116,8 +1116,7 @@
           "text": "Cette carte peut se jouer face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -1127,12 +1126,43 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "active",
+          "kind": "onAllyPlayed",
           "text": "Lorsqu'une carte ALLIÉE rentre sur le terrain : +100 PV / +50 ATQ. Lorsqu'une carte adverse rentre sur le terrain : -100 PV / -50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap",
+              "keep": true,
+              "when": "any"
+            },
+            {
+              "op": "modify",
+              "target": "event",
+              "atk": 50,
+              "hp": 100
+            }
+          ],
+          "filter": {
+            "category": "character"
+          },
+          "also": [
+            {
+              "kind": "onEnemyPlayed",
+              "filter": {
+                "category": "character"
+              },
+              "effects": [
+                {
+                  "op": "trap",
+                  "keep": true,
+                  "when": "any"
+                },
+                {
+                  "op": "modify",
+                  "target": "event",
+                  "atk": -50,
+                  "hp": -100
+                }
+              ]
             }
           ]
         }
@@ -1420,8 +1450,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -1431,14 +1460,19 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "Courbe-Sort.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "hijack"
             }
-          ]
+          ],
+          "filter": {
+            "category": "spell"
+          }
         }
       ],
       "image": null

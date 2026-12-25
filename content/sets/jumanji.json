@@ -197,8 +197,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -208,12 +207,15 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onEnemyDeath",
           "text": "La dernière carte adverse qui meurt va dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "take",
+              "target": "event"
             }
           ]
         }

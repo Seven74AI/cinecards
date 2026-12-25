@@ -434,3 +434,15 @@ Détail carte par carte : `content/import/rapport-import.md` (produit par `pnpm 
 - [ ] Story 15.10 — **Carrigan transformée** : à sa mort elle reste 5 tours avec la moitié de ses stats ; les personnages communs et rares, des deux côtés, retournent en main, y compris ceux posés ensuite. `[ASSUMPTION]`
 - [ ] Story 15.10 — **Agent Krüger** : aucune carte adverse au-dessus de 90 ATQ tant qu'il est là. **Lorenzini transformé** : deux dés au début de ton tour, 1-3 = 100 dégâts à tes autres cartes, 4-6 = aux cartes adverses. **Le musicien transformé** : un dé à chaque attaque, 1-3 = il frappe un allié. `[ASSUMPTION]`
 - [ ] Story 15.10 — **Un p'tit singe** : la carte devient 10/10 et perd ses effets. **Max-Payne** n'existe pas : La chair des anges déchus permet seulement une transformation sans forme humaine. `[ASSUMPTION]`
+
+### Story 15.11 — cartes face cachée, pièges et contre-sorts (2026-12-25)
+
+16 cartes de plus jouables (336 au total). Lectures à confirmer ou corriger.
+
+- [ ] Story 15.11 — **Face cachée** : l'adversaire voit le dos de la carte ; toi, tu vois ta carte avec un œil. Elle ne fait rien d'autre que son piège, ses effets d'arrivée attendent, et elle se dévoile quand elle attaque, est attaquée, prend des dégâts ou quand son piège part. Un sort piège va ensuite au cimetière. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Ordre** : un piège qui réagit à une carte posée agit avant les effets de cette carte. Le piège part tout seul, sans te demander. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Carte annulée** : les pièces dépensées ne sont pas rendues. Chang l'envoie dans ton cimetière, Pharel et Attaque de diligence dans la main adverse, Steve Urkel et Un type fier dans le cimetière adverse. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Sort détourné** (Soldats bilingues, Bufu, 2e effet d'Un type fier) : le sort agit comme si tu l'avais joué, et c'est toi qui choisis les cibles. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Bastien's Revenge** : part à la première attaque adverse ; jusqu'à la fin de ce tour, tous les dégâts de l'adversaire contre toi ajoutent des PV. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Nakatomi Plaza** reste sur la table et agit à chaque personnage posé, sans limite de durée. **Illiana** : contrôle 2 tours. **Troll** : 150 PV imprimés ou plus ; il frappe sa cible à chaque tour et meurt avec elle. **Pinocchio** : seulement ta prochaine carte personnage. **Côtelette pourrie** : « à n'importe quel moment » n'est pas joué hors de ton tour. `[ASSUMPTION]`
+- [ ] Story 15.11 — **Apparence à choisir** : le dos de carte sur la table reprend celui de la main adverse, en attendant une maquette.

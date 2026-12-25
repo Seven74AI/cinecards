@@ -299,12 +299,23 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Grâce à Gépéto vous pouvez mentir sans retenue et choisir de placer (ou non) votre prochaine carte sur le terrain face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Poser ta prochaine carte personnage face cachée",
+                "La poser normalement"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "nextFaceDown"
+                  }
+                ],
+                []
+              ]
             }
           ]
         },
@@ -314,12 +325,25 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour ; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "defender",
+              "status": "stunned",
+              "turns": 1
+            },
+            {
+              "op": "damage",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "pi-lorenzini-humain",
+                  "pi-lorenzini-transforme"
+                ]
+              },
+              "amount": 60
             }
           ]
         }

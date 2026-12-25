@@ -1,6 +1,12 @@
 {
   "notACard": ["Shangai-Kid"],
   "cards": {
+    "sk-attaque-de-diligeance": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "effects": [{"op": "trap"}, {"op": "counterPlay", "to": "hand"}, {"op": "pickCards", "count": 1}, {"op": "putPlay", "target": "previous"}]}
+      ]
+    },
     "sk-le-chef-de-tribu": {
       "abilities": [
         {

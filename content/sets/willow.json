@@ -1168,8 +1168,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -1179,14 +1178,55 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaque tour et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "damage",
+              "target": "event",
+              "amount": {
+                "pct": 100,
+                "stat": "atk",
+                "of": "self"
+              }
+            },
+            {
+              "op": "link",
+              "target": "event",
+              "reverse": true
+            },
+            {
+              "op": "status",
+              "target": "self",
+              "status": "untouchable",
+              "attackOnly": true
+            },
+            {
+              "op": "schedule",
+              "target": "event",
+              "times": 99,
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "previous",
+                  "amount": {
+                    "pct": 100,
+                    "stat": "atk",
+                    "of": "self"
+                  }
+                }
+              ]
             }
-          ]
+          ],
+          "filter": {
+            "category": "character",
+            "printedHp": 150
+          }
         }
       ],
       "flavor": "Une sale merde qui colle au cul ! « J'ai horreur des Trolls »",

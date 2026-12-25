@@ -1,5 +1,11 @@
 {
   "cards": {
+    "ho-bufu": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap"}, {"op": "hijack"}]}
+      ]
+    },
     "ho-chope-le": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "setStats", "target": "allEnemies", "filter": {"minHp": 90}, "hp": 80, "turns": 1}]},

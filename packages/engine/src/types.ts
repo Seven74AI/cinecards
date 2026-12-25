@@ -49,6 +49,8 @@ export interface CardInstance {
   gained?: { cardId: string; ability: number; source: string; bound?: true }[];
   /** Story 15.9: it is on the table of a player who is not its own: `home` is; `until`: it goes back after that turn of its controller. */
   control?: { home: PlayerId; until?: number };
+  /** Story 15.11: laid face down; it does nothing but wait for its trap, and shows itself when it acts or is hurt. */
+  faceDown?: true;
   /** Story 15.10: the character that wears this equipment; cards that die with this one. */
   wornBy?: string;
   linked?: string[];
@@ -99,6 +101,8 @@ export interface PlayerState {
   boardLimit?: { max: number; until: number };
   noActionUntil?: number;
   extraTurns?: number;
+  /** Story 15.11: its next character is laid face down. */
+  nextFaceDown?: true;
   /** Story 15.10: its next transformed card may be played without its first form. */
   freeForm?: true;
   usedOncePerGame: string[]; // "iid:ability" keys
@@ -124,6 +128,7 @@ export type TriggerKind =
   | 'onDraw'
   | 'onBodyDeath'
   | 'onRevived'
+  | 'beforeEnemyAttack'
   | 'attack'
   | 'active'
   | 'choice'
@@ -214,6 +219,8 @@ export interface GameState {
   ongoing?: OngoingEffect[];
   /** Story 15.8: cards are not healed any more, or healing hurts them, while `owner`'s turnNumber < until (`side`: that player's cards only). */
   healRules?: { mode: 'none' | 'invert'; side?: PlayerId; owner: PlayerId; until: number }[];
+  /** Story 15.11: during this turn (`turnKey`), what `side` deals adds PV instead of taking them. */
+  invertDamage?: { side: PlayerId; turn: string };
   /** The active player ended the turn; it passes once the end-of-turn triggers are resolved. */
   endingTurn?: boolean;
 }
@@ -242,7 +249,10 @@ export type GameEvent =
   | { type: 'cardBurned'; player: PlayerId; iid: string }
   | { type: 'deckReshuffled'; player: PlayerId | 'shared'; size: number }
   | { type: 'deckEmpty'; player: PlayerId }
-  | { type: 'cardPlayed'; player: PlayerId; iid: string; cardId: string; zone: SlotKind | 'resolved'; slot?: number; cost: number }
+  | { type: 'cardPlayed'; player: PlayerId; iid: string; cardId: string; zone: SlotKind | 'resolved'; slot?: number; cost: number; faceDown?: true }
+  /** Story 15.11: a face-down card turns over; a card is cancelled by a trap, and goes to `to`. */
+  | { type: 'cardRevealed'; player: PlayerId; iid: string; cardId: string }
+  | { type: 'cardCountered'; player: PlayerId; iid: string; to: 'graveyard' | 'hand' | 'enemyGraveyard' }
   | { type: 'attackDeclared'; player: PlayerId; attacker: string; target: Target }
   | { type: 'damageDealt'; source: string; target: string; amount: number; absorbed: number }
   | { type: 'cardDestroyed'; iid: string; owner: PlayerId }

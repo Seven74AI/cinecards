@@ -1,1 +1,8 @@
-{ "cards": {} }
+{ "cards": {
+    "rk-un-type-fier": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap", "keep": true}, {"op": "counterPlay", "to": "graveyard"}]},
+        {"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap", "when": "open"}, {"op": "hijack"}]}
+      ]
+    }} }

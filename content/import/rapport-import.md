@@ -2,11 +2,11 @@
 
 Fichier produit par `pnpm import:cards` (story 9.1). Ne pas le modifier à la main.
 
-**420 cartes** dans 35 sets ; **320 jouables** ; 131 capacités à traduire ; 19 valeurs à préciser ; 352 lectures à vérifier sur les cartes.
+**420 cartes** dans 35 sets ; **336 jouables** ; 99 capacités à traduire ; 19 valeurs à préciser ; 352 lectures à vérifier sur les cartes.
 
 | Set | Cartes | Jouables | Capacités à traduire | À préciser | À vérifier |
 |---|---|---|---|---|---|
-| Le Cinquième Élément (`5eme-element`) | 15 | 10 | 7 | 3 | 18 |
+| Le Cinquième Élément (`5eme-element`) | 15 | 11 | 5 | 3 | 18 |
 | Harold et Kumar chassent le burger (`harold-et-kumar`) | 9 | 6 | 3 | 0 | 7 |
 | Astérix (`asterix`) | 4 | 3 | 1 | 0 | 2 |
 | Blame! (`blame`) | 3 | 3 | 0 | 2 | 7 |
@@ -14,33 +14,33 @@ Fichier produit par `pnpm import:cards` (story 9.1). Ne pas le modifier à la ma
 | Casper (`casper`) | 18 | 10 | 9 | 4 | 14 |
 | Chérie, j'ai rétréci les gosses (`cheri-j-ai-retreci-les-gosses`) | 11 | 11 | 0 | 0 | 8 |
 | Denis la Malice (`denis-la-malice`) | 4 | 3 | 1 | 0 | 8 |
-| Edge of Tomorrow (`edge-of-tomorrow`) | 4 | 2 | 3 | 0 | 3 |
-| Die Hard (`die-hard`) | 26 | 20 | 9 | 2 | 8 |
+| Edge of Tomorrow (`edge-of-tomorrow`) | 4 | 3 | 1 | 0 | 3 |
+| Die Hard (`die-hard`) | 26 | 22 | 5 | 2 | 8 |
 | H (`h`) | 10 | 9 | 1 | 0 | 5 |
-| Elysium (`elysium`) | 18 | 13 | 6 | 1 | 23 |
-| How High (`how-high`) | 5 | 3 | 3 | 0 | 5 |
+| Elysium (`elysium`) | 18 | 14 | 4 | 1 | 23 |
+| How High (`how-high`) | 5 | 4 | 1 | 0 | 5 |
 | Indiana Jones (`indiana-jones`) | 14 | 11 | 4 | 0 | 29 |
-| Jumanji (`jumanji`) | 9 | 4 | 7 | 1 | 9 |
-| L'Histoire sans fin (`l-histoire-sans-fin`) | 19 | 16 | 4 | 0 | 9 |
+| Jumanji (`jumanji`) | 9 | 5 | 5 | 1 | 9 |
+| L'Histoire sans fin (`l-histoire-sans-fin`) | 19 | 17 | 2 | 0 | 9 |
 | L'Île magique (`l-ile-magique`) | 12 | 10 | 3 | 0 | 13 |
-| Les Princes de la ville (`les-princes-de-la-ville`) | 7 | 6 | 1 | 0 | 6 |
+| Les Princes de la ville (`les-princes-de-la-ville`) | 7 | 7 | 0 | 0 | 6 |
 | Les Visiteurs (`les-visiteurs`) | 8 | 7 | 1 | 0 | 0 |
 | Maman, j'ai raté l'avion (`maman-j-ai-rate-l-avion`) | 19 | 16 | 3 | 1 | 3 |
 | Pascal Selem (`pascal-selem`) | 3 | 3 | 0 | 0 | 2 |
 | Super Mario Bros. (`mario-bros`) | 19 | 18 | 1 | 0 | 0 |
-| Pinocchio (`pinocchio`) | 5 | 4 | 2 | 0 | 4 |
+| Pinocchio (`pinocchio`) | 5 | 5 | 0 | 0 | 4 |
 | Postman (`postman`) | 15 | 11 | 4 | 0 | 11 |
 | Qui veut la peau de Roger Rabbit (`roger-rabbit`) | 14 | 12 | 4 | 2 | 14 |
-| Rasta Rockett (`rasta-rocket`) | 1 | 0 | 3 | 0 | 1 |
+| Rasta Rockett (`rasta-rocket`) | 1 | 1 | 0 | 0 | 1 |
 | Rien à perdre (`rien-a-perdre`) | 7 | 5 | 2 | 0 | 7 |
-| Shanghai Kid (`shanghai-kid`) | 8 | 6 | 5 | 0 | 9 |
+| Shanghai Kid (`shanghai-kid`) | 8 | 7 | 3 | 0 | 9 |
 | Spoof Movie (`spoof-movie`) | 11 | 9 | 2 | 0 | 14 |
 | Terrains (`terrains`) | 5 | 5 | 0 | 0 | 0 |
 | The Mask (`the-mask`) | 9 | 9 | 0 | 0 | 7 |
-| Willow (`willow`) | 23 | 15 | 11 | 0 | 26 |
-| xXx (`xxx`) | 11 | 6 | 9 | 0 | 11 |
+| Willow (`willow`) | 23 | 16 | 9 | 0 | 26 |
+| xXx (`xxx`) | 11 | 7 | 6 | 0 | 11 |
 | Yamakasi (`yamakasi`) | 8 | 4 | 5 | 0 | 7 |
-| Divers (`divers`) | 61 | 46 | 16 | 3 | 60 |
+| Divers (`divers`) | 61 | 48 | 13 | 3 | 60 |
 
 ## Valeurs à préciser
 
@@ -551,8 +551,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 ### Le Cinquième Élément
 
 - **Barrage de keufs** (`ce-barrage-de-keufs`) — « Contrôle total, coupez le contact svp » : Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du vôtre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclues, vous prenez un pot-de-vin dans la banque adverse de 1 PO DÉFINITIF augmentant votre plafond de +1 PO. (le joueur adverse, lui, retrouve son PO au tour suivant mais reste à un plafond de 11 PO)
-- **Chang le vieux cuisto** (`ce-chang-le-vieux-cuisto`) — « Règle de la carte » : Carte piège - se joue face cachée.
-- **Chang le vieux cuisto** (`ce-chang-le-vieux-cuisto`) — « Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie, je parie votre lunch ! Donnez-moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo .. » : La prochaine carte que votre adversaire jouera ira directement dans VOTRE cimetière.
 - **Lilou a.k.a le 5ème élément** (`ce-lilou`) — « Moi être suprême, moi protéger toi » : Miroir, renvoie les dégâts que votre prochaine carte doit subir.
 - **Lilou a.k.a le 5ème élément** (`ce-lilou`) — « Lilou Dallas Multi Pass » : Vous allez chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main.
 - **Pierres du 5ème élément** (`ce-pierres-du-5eme-element`) — « Règle de la carte » : Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.
@@ -590,8 +588,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 
 ### Edge of Tomorrow
 
-- **Sergent Maitre Pharel** (`et-sergent-maitre-pharel`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Sergent Maitre Pharel** (`et-sergent-maitre-pharel`) — « Sergent maître Pharel.. *Vous êtes américain* Nan ! Je viens du Kentucky, mais il y a de l'espoir pour vous, le creuset torride, là où seuls les vrais hommes sont forgés tous logés à la même enseigne *Pourquoi ça s'appelle Silent Hill ?* Rien à cirer ! jamais d'mander ! Soldat, est-c'que vous venez de me couper la parole ? » : La prochaine carte que votre adversaire jouera retournera dans sa main sans récupérer ses PO.
 - **Soldat Cage - humain bleu bite** (`et-soldat-cage-humain-bleu-bite`) — « C'est l'escouade J c'est ça ? Vous vous vous appelez Pibble. euh ! Kimel ! Vous combattez les couilles à l'air, littéralement. Griff ! Ford ! Euh ... Y euh .. Y parle pas beaucoup .. Mais je sais que y'a un jeu d'cartes planqué là dessous * T'es une putain d'balance ! * « C'est pas des boutons d'manchettes d'officier en tout cas » » : L'ATQ des cartes des 2 JOUEURS est réunie au milieu du terrain, lancer de dés : 1-3 l'ATQ est pour vous, 4-6 pour votre adversaire. (Les cartes présentes conservent leur ATQ)
 
 ### Die Hard
@@ -601,10 +597,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Hans-Grüber** (`dh-hans-gruber`) — « Joseph Yashinobu Takagi.. Né en 57 à Tokyo.. Diplômé Harvard ! Président du groupe Nakatomi.. » : Votre adversaire vous montre les cartes qu'il pioche pour les 3 prochains tours.
 - **John au Nakatomi** (`dh-john-au-nakatomi`) — « Viens m'voir à Los Angeles on f'ra Noël en famille on f'ra la fête » : Vous pouvez placer autant de cartes sur le terrain que vous le souhaitez.
 - **Lieutenant Mc-Clane** (`dh-lieutenant-mc-clane`) — « Donne-moi de l'aspirine plutôt .. R'mets encore 1 .. » : McClane prend des stéroïdes, quand vous attaquez, vos adversaires perdent -50 ATQ.
-- **Nakatomi Plazza** (`dh-nakatomi-plazza`) — « Règle de la carte » : Cette carte peut se jouer face cachée.
-- **Nakatomi Plazza** (`dh-nakatomi-plazza`) — « BIENVENUE À LA FÊTE CAMARADE ! » : Lorsqu'une carte ALLIÉE rentre sur le terrain : +100 PV / +50 ATQ. Lorsqu'une carte adverse rentre sur le terrain : -100 PV / -50 ATQ.
-- **Soldats bilingues** (`dh-soldats-bilingues`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Soldats bilingues** (`dh-soldats-bilingues`) — « Ce sont des soldats bilingues hyper entraînés *ouais ouais j'ai vu l'film* C'est un mercenaire freelance, il marche au contrat, le deuxième est un obscur colonel qui a servi dans l'Allemagne de l'Est, Peter Krieg. Est-ce que le nom de Gruber vous dit quelque chose ? » : Courbe-Sort.
 
 ### H
 
@@ -613,16 +605,12 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 ### Elysium
 
 - **Jhon Carlyle a.k.a PDG d'Armadin** (`el-jhon-carlyle`) — « Robots, je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerais bien voir morts » : Lancer de dés : 1-2 : -30 PV adverse / 3-4 : -70 PV / 5-6 : -120 PV.
-- **Madame Delacourt** (`el-madame-delacourt`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Madame Delacourt** (`el-madame-delacourt`) — « *Madame voulez-vous un rafraîchissement ?* Commande invalidée ! » : Vole les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.
 - **Miporol** (`el-miporol`) — « Miporol, extrêmement puissant, vous permettra de fonctionner normalement jusqu'à votre décès » : Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DÉTRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.
 - **Sandro** (`el-sandro`) — « * MAIS PUTAIIIN TU VAS OÙÙ SAANDROOOOOO ??!!??!!! * » : Vous détalez du terrain lorsqu'il vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)
 - **Terrain - Elysium** (`el-terrain-elysium`) — « Elysium citadelle des riches et privilégiés » : « Terrain - Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV / +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.
 
 ### How High
 
-- **BUFU** (`ho-bufu`) — « Règle de la carte » : Cette carte se joue face CACHÉE.
-- **BUFU** (`ho-bufu`) — « COURBE-SORT » : Le premier sort que votre adversaire jouera sera à votre avantage.
 - **Oh merde ma beuh !** (`ho-oh-merde-ma-beuh`) — « Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé, j'm'appelle Jamal » : Vous remplissez votre main (11 cartes max) moitié de votre deck, moitié du deck adverse.
 
 ### Indiana Jones
@@ -635,8 +623,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 ### Jumanji
 
 - **CALEB ! 5 a.m** (`ju-caleb-5-a-m`) — « 1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse Dieu avoir pitié de lui ! » : Votre adversaire perd 10 PVJ par carte présente dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le « Coffret Jumanji ».
-- **Le keuf de Jumanji** (`ju-le-keuf-de-jumanji`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Le keuf de Jumanji** (`ju-le-keuf-de-jumanji`) — « PRENDS-LA ! J'te la laisse ! » : La dernière carte adverse qui meurt va dans votre main.
 - **Les barjos singes** (`ju-les-barjos-singes`) — « Ouh Ouh Ouuuuh !!! Arrête-toi ! :) » : Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribuent de manière aléatoire, chaque joueur doit retrouver son nombre de cartes initial sur le terrain avant l'utilisation de cette carte.
 - **Peter & Judy** (`ju-peter-judy`) — « TANTE NORA !! » : Booste TOUS les personnages féminins : +50 PV / +50 ATQ.
 - **Peter (transformé)** (`ju-peter-transforme`) — « Règle de la carte » : Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.
@@ -644,8 +630,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 
 ### L'Histoire sans fin
 
-- **Bastien's Revenge** (`hf-bastien-s-revenge`) — « Règle de la carte » : Carte PIÈGE, se joue face cachée.
-- **Bastien's Revenge** (`hf-bastien-s-revenge`) — « Miroir sombre » : Eheh... Vous pensiez infliger un maximum de dégâts MAIS c'est le contraire, vous AJOUTEZ des PV à votre adversaire selon le montant de VOS dégâts. De plus, TOUTES vos cartes doivent attaquer pendant ce tour obligatoirement.
 - **Sort - Le libraire chelou** (`hf-sort-le-libraire-chelou`) — « Dehors ! J'aime pas les enfants. On vend des livres ici, ce n'sont pas des appareils qui font des Bibi Di Bi Dips ! » : Votre adversaire vient de se faire jeter de la librairie méchamment, choisissez deux de ses cartes (sur le terrain OU dans sa main) avant de les sortir.
 - **Terrain - Fantasia** (`hf-terrain-fantasia`) — « L'Orine » : « Terrain-Fantasia » confère à TOUTES vos cartes du monde de : HISTOIRE SANS FIN : +50 ATQ et vous octroie +10 PV de soin par tour.
 
@@ -654,10 +638,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Géant de pierre** (`im-geant-de-pierre`) — « Protecteur du trésor » : Le géant protège le trésor, lorsqu'il meurt, placez le « Géant de pierre » à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie.
 - **Requin des sables 5:30 a.m** (`im-requin-des-sables-5-30-a-m`) — « Au secours à moi ! J'vais m'faire becqueter par un requin des sables ! » : Le requin des sables reste sous terre jusqu'à ce que vous attaquiez. Après avoir attaqué, il doit attendre 1 tour avant de pouvoir retourner sous terre.
 - **Requin des sables 5:30 a.m** (`im-requin-des-sables-5-30-a-m`) — « Eh tête à pointes, tu veux t'faire les crocs là dessus » : Pizza au chewing-gum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain.
-
-### Les Princes de la ville
-
-- **Cotelette pourrie** (`pv-cotelette-pourrie`) — « Règle de la carte » : Cette carte se joue face cachée et est jouable à n'importe quel moment de la partie (usage unique).
 
 ### Les Visiteurs
 
@@ -673,11 +653,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 
 - **Les miracles de l'unnivers** (`mb-les-miracles-de-l-unnivers`) — « Mario Mario r'garde ça ! Les miracles de l'univers le type dit qu'il s'est retrouvé dans une autre dimension *Euh oui je crois ...* Le seul miracle ici c'est qu'on arrive encore à bouffer alors qu'on a de - en - d'blé *On a plus un radis oui..* » : Au hasard vous ramenez 3 cartes de votre cimetière sur le terrain, s'il s'agit d'un sort, il s'activera directement.
 
-### Pinocchio
-
-- **Pinocchio** (`pi-pinocchio`) — « Gros mytho » : Grâce à Gépéto vous pouvez mentir sans retenue et choisir de placer (ou non) votre prochaine carte sur le terrain face cachée.
-- **Pinocchio** (`pi-pinocchio`) — « Fiche-lui la paix, tête de bois » : D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour ; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent
-
 ### Postman
 
 - **Aby** (`pm-aby`) — « Femme forte » : À l'aide de son M4, Aby vise habilement 2 adversaires, s'ils sont du « 8 » les dégâts sont doublés.
@@ -692,12 +667,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Les gosses du tram** (`rr-les-gosses-du-tram`) — « Eh m'sieur vous avez pas une voiture ? * une voiture à Los Angeles pourquoi faire ? * » : Ramène des cimetières toutes les cartes de type « véhicule » dans votre main.
 - **Les gosses du tram** (`rr-les-gosses-du-tram`) — « Vous avez pas 1 clope m'sieur ? » : Vous grattez 70 PVJ.
 
-### Rasta Rockett
-
-- **Un type fier** (`rk-un-type-fier`) — « Règle de la carte » : Se joue face cachée, retournez-la lors de la 1ère utilisation et conservez-la jusqu'à utiliser le 2ème effet.
-- **Un type fier** (`rk-un-type-fier`) — « Eh les Jamaïcains, vous êtes à votre place ici j'vous conseille fissa de retourner d'où vous venez » : CONTRE-SORT
-- **Un type fier** (`rk-un-type-fier`) — « Viens par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. » » : COURBE-SORT
-
 ### Rien à perdre
 
 - **Charly** (`rp-charly`) — « Allez regarde où tu marches, allez avance ma puce ! Fais attention jambes de coton ! » : Tant que Charly est sur le terrain vos adversaires subissent -20 PV/action.
@@ -705,8 +674,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 
 ### Shanghai Kid
 
-- **Attaque de diligeance** (`sk-attaque-de-diligeance`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Attaque de diligeance** (`sk-attaque-de-diligeance`) — « *C'est ça l'train ?* ..... Bon d'accord.. On improvise comme d'habitude, on saute dans l'train, on prend l'pognon et on fout l'camp ça vous va ? Allez ! Remuez-vous les gars ! WALLACE ! Qu'est-c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise ! » : Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main (celle de votre choix OR terrain et sorts).
 - **Roy O'bannon** (`sk-roy-o-bannon`) — « Eh ! Eeeh ! Eeeeeeeeh ! » : Vous appelez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.
 - **Roy O'bannon** (`sk-roy-o-bannon`) — « Mais regarde ces arbres ! John, je n'connais pas le nom d'ces arbres, il faut qu'j'apprenne le nom d'ces arbres » : Roy veut se cultiver, il invoque la puissance de ses ancêtres en copiant les STATS d'une carte de VOTRE cimetière.
 - **Roy O'bannon** (`sk-roy-o-bannon`) — « J'ai calculé la vitesse du train et celle de nos chevaux *c'est ça l'train ?* » : Lancer de dés : 1-3 = attaque 2 FOIS / 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS.
@@ -726,8 +693,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Madmartigan** (`wi-madmartigan`) — « Je sers la cause des Nellwins » : TRIPLE les stats de TOUS les Nellwins et fait revenir ceux morts.
 - **Mims & Ranon** (`wi-mims-ranon`) — « Et les brownies ? Et les dragons ? Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'j'ai horreur des trolls* » : Vous doublez le lancer de dés de « Nellwins RockBand » en plus d'augmenter vos stats de +50 PAR « Nellwins » présents sur le terrain.
 - **Nellwins-Rock-Band** (`wi-nellwins-rock-band`) — « Tin nin ninnin Tin nin ninnin » : Ce soir c'est soirée spéciale Nellwins, même Ranon est sur le dance floor : + de joie de vivre / jet de dés (1= +10 PV / 6= +60 PV).
-- **Troll** (`wi-troll`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Troll** (`wi-troll`) — « GEeeuuuhHhhWrggg !! » : La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaque tour et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également.
 - **WIllow-Uffgood** (`wi-willow-uffgood`) — « Dou avgati Veron VERON ! Tou atta ... LOCTUHO ! Wouhou ! » : Vous utilisez la magie de Fin-Razel qui booste TOUS les « Nellwins » : +70 ATQ / +70 PV.
 
 ### xXx
@@ -735,9 +700,6 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Augustus Gibons a.k.a beauté fatal** (`xx-augustus-gibons`) — « Ou est-c'que va t'faire mettre Scarface est votre dernier mot ? » : Si « Xender Cage » est sur le terrain vous lui mettez la pression au cul, lui permettant d'attaquer 2 fois/tour.
 - **Fumeur à Yorgi** (`xx-fumeur-a-yorgi`) — « Donne-moi ton manteau ! » : Vous êtes amoureux et gagnez +30 PV/ATQ pour CHAQUE personnage féminin présent sur le terrain ; cependant vous ne pouvez pas les attaquer et l'effet est doublé si « Illiana » est présente.
 - **Fumeur à Yorgi** (`xx-fumeur-a-yorgi`) — « Si je pouvais je fumerais en dormant et quand elle aura eu ma peau je fumerai encore » : Tabagisme passif, vous emportez avec vous votre dernière cible.
-- **Illiana** (`xx-illiana`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Illiana** (`xx-illiana`) — « Illiana MAKAZYMÜCCH ! » : Si la prochaine carte que votre adversaire joue coûte 5 PO ou MOINS, elle passe sur votre terrain pendant 2 tours.
-- **Illiana** (`xx-illiana`) — « Bon matin .. Tu veux un peu de glace ? Faudrait pas que ça chauffe trop là-haut » : Illiana BOOSTE les autres femmes du terrain : +50 PV / +50 ATQ.
 - **Kolia** (`xx-kolia`) — « *Est-c'que j'rêve ou est-c'que c'mec vient d'se soulager sur ma jambe ?* » : Kolia est un grand fan de Xender Cage : s'il est sur le terrain, Kolia gagne le TRIPLE de ses stats.
 - **Kolia** (`xx-kolia`) — « Place aux Pétasses ! » : Les personnages féminins des 2 cimetières reviennent sur leurs terrains.
 - **Lieutenant de Yorgi** (`xx-lieutenant-de-yorgi`) — « C'est un voyou au coeur d'artichaut... MmMmheuHaar ! » : Après 1 bouteille de Wodka vous infligez -50 PV lors de votre arrivée.
@@ -764,10 +726,7 @@ Capacités dont l'effet n'est pas encore décrit pour le moteur : la carte reste
 - **Le méchant** (`dv-le-mechant`) — « J'AI DIT TOUT L'MOOONNDE !!!! » : Placez autant de cartes sur le terrain que vous le désirez. (vous ne pouvez pas vous retrouver avec 0 carte en main)
 - **Les barjos Punk** (`dv-les-barjos-punk`) — « Calmos la picouse ! Barjo-Ville est à nous ! Tire-lui dans la gueule pour jamais ! » : Tant que vous êtes sur le terrain les cartes de type « flics » subissent le DOUBLE de dégâts.
 - **Mimissiku** (`dv-mimissiku`) — « Beau foufouillon toi ! » : Mimi a la dalle et intimide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leurs STATS.
-- **Raoul & Jack Bouillon** (`dv-raoul-jack-bouillon`) — « Règle de la carte » : Cette carte se joue face cachée.
-- **Raoul & Jack Bouillon** (`dv-raoul-jack-bouillon`) — « Je crois queee... c'qui m'a frappé chez Raoul c'est ... son intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pourquoi ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopoulos ! » : Vous copiez les STATS de la prochaine carte que votre adversaire jouera.
 - **Squalala** (`dv-squalala`) — « SQUALALA ! Nous sommes partis ! Tous à Whippstaff » : Vous pouvez placer jusqu'à 3 cartes sur votre terrain pendant ce tour.
-- **Steve Urkl** (`dv-steve-urkl`) — « CONTRE-SORT » : Annule le prochain sort que votre adversaire jouera.
 
 ## Noms cités entre guillemets
 
@@ -936,6 +895,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Aknot Squad** (`ce-aknot-squad`) — « Dis à Aknot que le plan A a foiré on passe au Plan B *Okay !* » : Lorsque Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. (s'il s'agit d'un « sort », il s'exécute aussitôt !) → onDeath [{"op":"playTop"}]
 - **Aknot Squad** (`ce-aknot-squad`) — « Nous avons risqué nos vies pour vous on a droit à une petite compensation il me semble ! Blyark ! » : Vous encaissez la VALEUR des cartes que VOUS tuez. → onKill [{"op":"coinBonus","amount":{"eventCost":1},"keep":true}]
 - **Aziz Lumière** (`ce-aziz-lumiere`) — « LUMIÈRE D'AZIZ ! » : Choisissez 1 carte, elle soignera TOUTES vos cartes de 70 PV à chaque fois qu'elle attaquera, jusqu'à ce qu'elle meurt. → active [{"op":"watch","target":"chosenAlly","on":"onAllyAttack","effects":[{"op":"heal","target":"allAllies","amount":70}]}]
+- **Chang le vieux cuisto** (`ce-chang-le-vieux-cuisto`) — « Règle de la carte » : Carte piège - se joue face cachée. → passive [{"op":"faceDown"}]
+- **Chang le vieux cuisto** (`ce-chang-le-vieux-cuisto`) — « Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie, je parie votre lunch ! Donnez-moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo .. » : La prochaine carte que votre adversaire jouera ira directement dans VOTRE cimetière. → onEnemyPlayed [{"op":"trap"},{"op":"counterPlay","to":"enemyGraveyard"}]
 - **Korben Dallas** (`ce-korben-dallas`) — « T'as un.. T'as un chapeau extra * Y vous plaît ?!! Uu Uurgh* » : Vous avez la charge. Korben a un putain d'arsenal chez lui, il donne 1 arme à chacune de vos cartes : +70 ATQ. → passive [{"op":"haste"},{"op":"aura","who":"allies","atk":70}]
 - **Korben Dallas** (`ce-korben-dallas`) — « J'ai reçu une lettre de ma femme pour me dire qu'elle me quittait, et une de mon avocat pour me dire que lui aussi me quittait, avec ma femme » : Tant que Korben reste sur le terrain les adversaires perdent -70 ATQ. → passive [{"op":"aura","who":"enemies","atk":-70}]
 - **Korben Dallas** (`ce-korben-dallas`) — « 1m85 la peau douce.. doux *Et cette perfection a un nom?* Oui LiLou... » : STATS doublés pour Korben & Lilou. → passive [{"op":"aura","who":"self","hp":350,"atk":140},{"op":"aura","who":"allies","filter":{"ids":["ce-lilou"]},"hp":190,"atk":100}]
@@ -1016,7 +977,7 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Règle de la carte » : Carte sans coût : elle se pose gratuitement depuis la main sur « Carrigan » déjà sur ta table, et prend sa place. → passive [{"op":"transformOf","ids":["cp-carrigan"]}]
 - **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Règle de la carte » : Fantôme : vous hantez le terrain et restez 5 tours de plus après votre mort avec la moitié de vos STATS. → passive [{"op":"surviveDeath","times":1,"statsPct":-50,"turns":5}]
 - **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Tu veux dire mon trésor ! » : Oblige votre adversaire à payer 1 pièce par attaque. → passive [{"op":"attackTax","amount":1}]
-- **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Je n'ai pas d'oeuvre inachevée » : Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuient dans les mains de leur propriétaire. → onPlay [{"op":"returnToHand","target":"all","filter":{"rarity":["commune","rare"]}}]
+- **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Je n'ai pas d'oeuvre inachevée » : Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuient dans les mains de leur propriétaire. → onPlay [{"op":"returnToHand","target":"all","filter":{"rarity":["common","rare"]}}]
 - **Carrigan (transformée)** (`cp-carrigan-transformee`) — « Je suis absolument parfaite ! » : Vous pouvez attaquer pendant le tour adverse. → reaction [{"op":"counterAttack"}]
 - **Crapule** (`cp-crapule`) — « Quoi ?! Tu as dit qu'il en manquait 1 ?! DÉGAGE ! » : Lorsque vous jouez « Crapule » vous pouvez jouer 1 carte gratuitement. → onPlay [{"op":"playFree"}]
 - **Crapule** (`cp-crapule`) — « C'est moi qui commande ICI et PERSONNE n'échappe à l'entraînement ! » : Vous choisissez 1 carte au hasard dans la main de votre adversaire. → onPlay [{"op":"stealFromHand","count":1}]
@@ -1051,6 +1012,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Bleu bite** (`et-bleu-bite`) — « LÈVE TON CUL BLEU BITE !!! BOUGE AVANT QUE J'T'ÉCLATE LA GUEULE AVEC MES RANGERS BLEU BITE !!! J'ESSAIE D'ÊTRE GENTIL AVEC TOI ALORS BOUGE BLEU BITE !!! » : Ça y est, l'instructeur est là, fini l'entraînement, les cartes de type « commune » DOUBLENT leurs STATS. → onPlay [{"op":"scale","target":"all","filter":{"role":"commune"},"atkPct":100,"hpPct":100}]
 - **Escouade-J** (`et-escouade-j`) — « Ce sont des soldats de votre envergure qui mèneront la charge demain, le haut du panier ! La crème de la crème :) .. la RAIE DE MON CUL ! » : L'escouade J ne subit que la moitié des dégâts LORSQU'ELLE attaque. → passive [{"op":"damageTaken","who":"self","when":"attacking","multiplier":0.5}]
 - **Escouade-J** (`et-escouade-j`) — « Eh mon pote ! J'crois qu'y a un truc bizarre avec ton armure, ouais, y'a un cadavre dedans Ahahaha :) » : Baisse de 60 l'ATQ d'une carte adverse ayant 100 d'ATQ ou plus. → onPlay [{"op":"modify","target":"chosenEnemy","filter":{"minAtk":100},"atk":-60}]
+- **Sergent Maitre Pharel** (`et-sergent-maitre-pharel`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Sergent Maitre Pharel** (`et-sergent-maitre-pharel`) — « Sergent maître Pharel.. *Vous êtes américain* Nan ! Je viens du Kentucky, mais il y a de l'espoir pour vous, le creuset torride, là où seuls les vrais hommes sont forgés tous logés à la même enseigne *Pourquoi ça s'appelle Silent Hill ?* Rien à cirer ! jamais d'mander ! Soldat, est-c'que vous venez de me couper la parole ? » : La prochaine carte que votre adversaire jouera retournera dans sa main sans récupérer ses PO. → onEnemyPlayed [{"op":"trap"},{"op":"counterPlay","to":"hand"}]
 
 ### Die Hard
 
@@ -1082,6 +1045,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Lieutenant Mc-Clane** (`dh-lieutenant-mc-clane`) — « Attention Attention Nils est mort, je répète Nils est mort enfoiré ! » : Vous SUPPRIMEZ 1 carte lors de votre arrivée. (hors carte LÉGENDAIRE) → onPlay [{"op":"destroy","target":"chosenCard","filter":{"notRarity":"legendary"}}]
 - **Lieutenant Mc-Clane** (`dh-lieutenant-mc-clane`) — « YiiPiiKaYyAaYy !! » : McClane pousse un cri de guerre : +50 ATQ / +70 PV à TOUTES vos cartes. → onPlay [{"op":"modify","target":"allAllies","atk":50,"hp":70}]
 - **Mr.Takagi va partir** (`dh-mr-takagi-va-partir`) — « Je vais compter jusqu'à 3 et pas jusqu'à 4, donnez-moi le CODE ! *Mais je n'l'ai pas, je vous l'ai dit ! Il faudra que vous alliez à Tokyo pour le savoir moi je n'sais rien vous allez devoir me tuer* D'accord » : Choisissez 1 carte adverse, si elle meurt pendant ce tour elle emportera avec elle 1 autre carte de votre choix sur le terrain. → active [{"op":"watch","on":"onEnemyDeath","target":"chosenEnemy","who":"opponent","turns":1,"times":1,"effects":[{"op":"destroy","target":"chosenCard"}]}]
+- **Nakatomi Plazza** (`dh-nakatomi-plazza`) — « Règle de la carte » : Cette carte peut se jouer face cachée. → passive [{"op":"faceDown"}]
+- **Nakatomi Plazza** (`dh-nakatomi-plazza`) — « BIENVENUE À LA FÊTE CAMARADE ! » : Lorsqu'une carte ALLIÉE rentre sur le terrain : +100 PV / +50 ATQ. Lorsqu'une carte adverse rentre sur le terrain : -100 PV / -50 ATQ. → onAllyPlayed [{"op":"trap","keep":true,"when":"any"},{"op":"modify","target":"event","atk":50,"hp":100}]
 - **Sergent Al Powell** (`dh-sergent-al-powell`) — « *Vous allez vous coller une indigestion avec ça* Nan c'est pour ma femme *Haa* Elle est enceinte * Haaan* Vous m'emballez ça :) » : Powell a faim, il gagne +30 PV/tour. → startOfTurn [{"op":"modify","target":"self","hp":30}]
 - **Sergent Al Powell** (`dh-sergent-al-powell`) — « Envoyez du renfort au Nakatomi-Plaza, y m'le faut tout d'suite pas demain ! » : Vous faites entrer la 1ère carte jouable de la pioche directement sur votre terrain ; de plus il booste « John-McClane » +50 ATQ / +50 PV. → onPlay [{"op":"playTop"},{"op":"modify","target":"allAllies","filter":{"ids":["dh-lieutenant-mc-clane"]},"atk":50,"hp":50}]
 - **Simon-Peter-Gruber** (`dh-simon-peter-gruber`) — « Le jaune.. Le blanc.. Et la coquille » : Simon calcule plusieurs coups à l'avance. Tous les 2 tours : Esquiver 1 attaque ou Attaquer 2 fois. → startOfTurn [{"op":"every","turns":2},{"op":"chooseOne","labels":["Esquiver la prochaine attaque","Attaquer 2 fois ce tour"],"options":[[{"op":"status","target":"self","status":"dodge","times":1}],[{"op":"extraAttack","target":"self"}]]}]
@@ -1089,6 +1054,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Targo** (`dh-targo`) — « *Stop ! Targo ! Viens ! Viens voir ! On fait sauter le barrage !* Quoi ? *ON LE NOIE !!!* » : Targo est une machine à tuer, il peut attaquer 2x et se voit octroyer +30 ATQ après avoir subi des dégâts. → passive [{"op":"multiAttack","count":2}]
 - **Théo** (`dh-theo`) — « Qui passe à AC, AC à Magic qui repasse à AC tu m'suis là ? Et BOUM 2 points » : Choisissez 1 carte adverse, elle est étourdie pendant 2 tours. → onPlay [{"op":"status","target":"chosenEnemy","status":"stunned","turns":2}]
 - **Théo** (`dh-theo`) — « Ce n'est pas pour mon charme personnel que vous m'avez emmené » : Théo est un hacker, TOUS les 2 tours il peut choisir d'inverser l'ATQ/PV d'une carte de son choix. → attack [{"op":"cooldown","every":2},{"op":"swapStats","target":"chosen"}]
+- **Soldats bilingues** (`dh-soldats-bilingues`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Soldats bilingues** (`dh-soldats-bilingues`) — « Ce sont des soldats bilingues hyper entraînés *ouais ouais j'ai vu l'film* C'est un mercenaire freelance, il marche au contrat, le deuxième est un obscur colonel qui a servi dans l'Allemagne de l'Est, Peter Krieg. Est-ce que le nom de Gruber vous dit quelque chose ? » : Courbe-Sort. → onEnemyPlayed [{"op":"trap"},{"op":"hijack"}]
 
 ### H
 
@@ -1118,6 +1085,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Jhon Carlyle a.k.a PDG d'Armadin** (`el-jhon-carlyle`) — « Couvrez-vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est-ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matériel médical » : Vous donnez un bouclier pouvant encaisser 80 de dégâts à TOUTES vos cartes. → onPlay [{"op":"status","target":"allAllies","status":"shield","amount":80}]
 - **Krüger Squad** (`el-kruger-squad`) — « Allez viens j'te présente les gars ! *Alors gros dur ça roule ?* La ferme Dréky ! » : Vous faites la connaissance de la team, réduisez TOUTES les cartes adverses au SILENCE au prochain tour. → onPlay [{"op":"status","target":"allEnemies","status":"silence","turns":1}]
 - **Krüger Squad** (`el-kruger-squad`) — « On va lâcher les fifilles C'est quoi ça ? *Des cochons patron..* PUTAIN TROUVE LE CONNARD !!! » : Vous ramenez 1 carte de votre cimetière dans votre main. → onPlay [{"op":"lookAndPick","from":"graveyard","pick":1}]
+- **Madame Delacourt** (`el-madame-delacourt`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Madame Delacourt** (`el-madame-delacourt`) — « *Madame voulez-vous un rafraîchissement ?* Commande invalidée ! » : Vole les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez. → onEnemyPlayed [{"op":"trap"},{"op":"drain","target":"event","atkPct":100,"hpPct":100}]
 - **Madame Delacourt** (`el-madame-delacourt`) — « *Un coup d'état ?.. C'est un coup d'état que vous proposez ?* Est-ce possible ? » : Vous piochez 3 cartes dans le deck adverse. → onPlay [{"op":"draw","count":3,"who":"opponentPile"}]
 - **Max DaCosta ( transformé )** (`el-max-dacosta-transforme`) — « Règle de la carte » : Carte sans coût : elle se pose gratuitement depuis la main sur « Max DaCosta » déjà sur ta table, et prend sa place. → passive [{"op":"transformOf","ids":["el-max-dacosta"]}]
 - **Max DaCosta ( transformé )** (`el-max-dacosta-transforme`) — « CHEMRAIL 1.3 » : À chaque fois que vous attaquez 1 cible, TOUTES les cartes adverses subissent -80 PV. → onAttack [{"op":"damageEnemies","amount":80}]
@@ -1139,6 +1108,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 ### How High
 
 - **Agent de vigilance Biglestein** (`ho-agent-de-vigilance-biglestein`) — « J'vous préviens les amis faut pas jouer aux cons avec moi parce que ici c'est mon secteur ! » : Biglestein est à la recherche de tout ce qui se fume ! Pour chaque carte ALLIÉE présente sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaque carte ADVERSE vous perdez : -30 PV / -30 ATQ. → onPlay [{"op":"modify","target":"self","hp":{"n":30,"per":{"who":"otherAllies"}},"atk":{"n":30,"per":{"who":"otherAllies"}}},{"op":"modify","target":"self","hp":{"n":-30,"per":{"who":"enemies"}},"atk":{"n":-30,"per":{"who":"enemies"}}}]
+- **BUFU** (`ho-bufu`) — « Règle de la carte » : Cette carte se joue face CACHÉE. → passive [{"op":"faceDown"}]
+- **BUFU** (`ho-bufu`) — « COURBE-SORT » : Le premier sort que votre adversaire jouera sera à votre avantage. → onEnemyPlayed [{"op":"trap"},{"op":"hijack"}]
 - **Chope LE !** (`ho-chope-le`) — « Cette tafiole de Gémini Cricket avec son costar vert et son balai dans l'cul *Chope le !* » : Vous clashez sévèrement les cartes de votre adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV. → active [{"op":"setStats","target":"allEnemies","filter":{"minHp":90},"hp":80,"turns":1}]
 - **Chope LE !** (`ho-chope-le`) — « Avec sa coupe à la Colin Powell qui r'passe les troupes de l'armée en r'vu *Chope LE !* » : Même effet que ci-dessus mais pour l'ATQ. → active [{"op":"setStats","target":"allEnemies","filter":{"minAtk":90},"atk":80,"turns":1}]
 - **Proviseur adjoint Powell** (`ho-proviseur-adjoint-powell`) — « Bagarre ! Alcoolisme ! Outrage ! Obscénité ! Bravo messieurs, vous avez gagné 2 avertissements d'un coup » : TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaquent aux cartes adjacentes. → onPlay [{"op":"enemiesHitAdjacent","who":"all","filter":{"maxAtk":80}}]
@@ -1172,6 +1143,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Alan Parrish** (`ju-alan-parrish`) — « La peur ?! Tu ne sais même pas ce que c'est qu'la peur » : Alan vient du « Jumanji », il est brave ; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats. → onDeath [{"op":"returnToHand","target":"self","statsPct":-50}]
 - **Coffret Jumanji** (`ju-coffret-jumanji`) — « Un jeu maudit ... » : Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tour jusqu'à ce que le Jeu soit détruit OU qu'elles meurent. → onPlay [{"op":"status","target":"chosenEnemy","status":"stunned","count":4,"while":"onBoard"},{"op":"status","target":"previous","status":"poison","amount":50,"while":"onBoard"}]
 - **Coffret Jumanji** (`ju-coffret-jumanji`) — « Un 5 ou un 6 te délivrera ... » : À chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6. → onPlay [{"op":"schedule","who":"opponent","times":99,"in":1,"while":"onBoard","effects":[{"op":"dice","branches":[{"min":5,"max":6,"effects":[{"op":"release"}]}]}]}]
+- **Le keuf de Jumanji** (`ju-le-keuf-de-jumanji`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Le keuf de Jumanji** (`ju-le-keuf-de-jumanji`) — « PRENDS-LA ! J'te la laisse ! » : La dernière carte adverse qui meurt va dans votre main. → onEnemyDeath [{"op":"trap"},{"op":"take","target":"event"}]
 - **Peter & Judy** (`ju-peter-judy`) — « Laisse-le, c'est un trouillard, il a peur » : Pas d'trouillards ici, TOUTES les cartes du monde de « JUMANJI » gagnent : +50 PV / +40 ATQ. → onPlay [{"op":"modify","target":"all","filter":{"set":"jumanji"},"hp":50,"atk":40}]
 - **Peter & Judy** (`ju-peter-judy`) — « T'as entendu ?! *Tudum Tudum !* » : Lorsque vous jouez « Peter&Judy » la carte « coffret Jumanji » passe dans votre main. → onPlay [{"op":"fetch","ids":["ju-coffret-jumanji"],"zones":["deck","graveyard"]}]
 - **Van Pelt** (`ju-van-pelt`) — « Huuuuurgh .... » : Van Pelt est un chasseur peu commun car il séjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu. Quand il meurt, sa dernière cible subit ses dégâts au prochain tour. → onDeath [{"op":"schedule","target":"defender","in":1,"effects":[{"op":"damage","target":"previous","amount":{"pct":100,"stat":"atk","of":"self"}}]}]
@@ -1184,6 +1157,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Atreyu** (`hf-atreyu`) — « Viens te battre Mork ! Je m'appelle Atreyu ! » : Si « Mork » est sur le terrain, il perd la moitié de ses PV. Atreyu n'en a pas fini, il puise sa force du monde de « Fantasia » : +20 ATQ / carte de ce monde. → onPlay [{"op":"scale","target":"all","filter":{"ids":["hf-mork"]},"hpPct":-50},{"op":"modify","target":"self","atk":{"n":20,"per":{"who":"all","filter":{"set":"l-histoire-sans-fin"}}}}]
 - **Bastiens Patrol** (`hf-bastiens-patrol`) — « Pas d'fric ? Le p'tit chéri à sa maman veut nous arnaquer ? *Nan arrêtez ! Non pas encore une fois !* Il est parti par où ? Par là! Par où ? Par là ! » : La squad en a après Bastien, s'il est sur le terrain il perd ses effets. → onPlay [{"op":"status","target":"all","filter":{"ids":["hf-bastien"]},"status":"silence"}]
 - **Bastiens Patrol** (`hf-bastiens-patrol`) — « Bah alors ducon, qui c'est qui t'as permis d'sortir d'ta poubelle ?! *R'monte dedans tout d'suite!* » : Beau travail, on s'tire ! Si Bastien ressuscite une carte, vous la placez dans votre main ou sur votre terrain. → onRevived [{"op":"chooseOne","labels":["Sur ta table","Dans ta main"],"options":[[{"op":"control","target":"event"}],[{"op":"take","target":"event"}]]}]
+- **Bastien's Revenge** (`hf-bastien-s-revenge`) — « Règle de la carte » : Carte PIÈGE, se joue face cachée. → passive [{"op":"faceDown"}]
+- **Bastien's Revenge** (`hf-bastien-s-revenge`) — « Miroir sombre » : Eheh... Vous pensiez infliger un maximum de dégâts MAIS c'est le contraire, vous AJOUTEZ des PV à votre adversaire selon le montant de VOS dégâts. De plus, TOUTES vos cartes doivent attaquer pendant ce tour obligatoirement. → beforeEnemyAttack [{"op":"trap"},{"op":"invertDamage"}]
 - **Bastien** (`hf-bastien`) — « Tant que tu feras des voeux, Fantasia renaîtra *Non, il ne faut pas te manger.. Nous avons encore une très longue route à faire* » : Si « Bastien » vient à mourir, TOUTES les cartes du monde de FANTASIA gagnent : +200 PV / +200 ATQ. → onDeath [{"op":"modify","target":"all","filter":{"set":"l-histoire-sans-fin"},"hp":200,"atk":200}]
 - **Bastien** (`hf-bastien`) — « *Bastien ! Dis mon nom !* J'vais l'faire ! J'vais tous vous sauver ! A RI NAAA !! » : Bastien peut ressusciter 1 carte tous les 3 tours. → attack [{"op":"cooldown","every":3},{"op":"revive","count":1,"from":"graveyard","to":"board","order":"chosen"}]
 - **Engywok & Urgl** (`hf-engywok-urgl`) — « Chut ! L'observatoire... à la manivelle ! » : Grâce aux sciences d'Engywok vous pouvez regarder la main de votre adversaire et choisir d'en voler 1. → onPlay [{"op":"lookAtHand","pick":1}]
@@ -1336,6 +1311,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Lorenzini (humain)** (`pi-lorenzini-humain`) — « Vendez-moi votre atelier Jépeto Pressons ! » : Lorenzini soudoie vos alliés qui ont moins de charisme que lui : +20 ATQ à chacun. → onPlay [{"op":"modify","target":"otherAllies","filter":{"maxAtk":59},"atk":20}]
 - **Lorenzini (transformé)** (`pi-lorenzini-transforme`) — « Règle de la carte » : Carte sans coût : elle se pose gratuitement depuis la main sur « Lorenzini (humain) » déjà sur ta table, et prend sa place. → passive [{"op":"transformOf","ids":["pi-lorenzini-humain"]}]
 - **Lorenzini (transformé)** (`pi-lorenzini-transforme`) — « Lorenzini est un monstre » : Une saloperie de cachalot, avec son corps de 52,78 tonnes, il inflige 100 de dégâts à TOUTES les cartes 2/t. (le tirage se fait aux dés) → startOfTurn [{"op":"dice","branches":[{"min":1,"max":3,"effects":[{"op":"damage","target":"otherAllies","amount":100}]},{"min":4,"max":6,"effects":[{"op":"damage","target":"allEnemies","amount":100}]}]},{"op":"dice","branches":[{"min":1,"max":3,"effects":[{"op":"damage","target":"otherAllies","amount":100}]},{"min":4,"max":6,"effects":[{"op":"damage","target":"allEnemies","amount":100}]}]}]
+- **Pinocchio** (`pi-pinocchio`) — « Gros mytho » : Grâce à Gépéto vous pouvez mentir sans retenue et choisir de placer (ou non) votre prochaine carte sur le terrain face cachée. → onPlay [{"op":"chooseOne","labels":["Poser ta prochaine carte personnage face cachée","La poser normalement"],"options":[[{"op":"nextFaceDown"}],[]]}]
+- **Pinocchio** (`pi-pinocchio`) — « Fiche-lui la paix, tête de bois » : D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour ; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent → onAttack [{"op":"status","target":"defender","status":"stunned","turns":1},{"op":"damage","target":"all","filter":{"ids":["pi-lorenzini-humain","pi-lorenzini-transforme"]},"amount":60}]
 
 ### Postman
 
@@ -1385,6 +1362,12 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Les Fouines** (`rr-les-fouines`) — « Fais très attention Vaillant, ou on te met toi et ta lessive à sécher Ah-Ah *Allez venez les mecs, on fout l'camp* » : Lorsqu'une fouine meurt, les autres gagnent : +10 PV / +10 ATQ. → onBodyDeath [{"op":"modify","target":"self","atk":10,"hp":10}]
 - **T'es pas mal en pinguoin** (`rr-t-es-pas-mal-en-pinguoin`) — « T'as l'mot d'passe ? *Walt Disney m'envoie* Petit Malin ! GgnEuh ! » : Vous pouvez réorganiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les voie. → active [{"op":"reorder","look":4}]
 
+### Rasta Rockett
+
+- **Un type fier** (`rk-un-type-fier`) — « Règle de la carte » : Se joue face cachée, retournez-la lors de la 1ère utilisation et conservez-la jusqu'à utiliser le 2ème effet. → passive [{"op":"faceDown"}]
+- **Un type fier** (`rk-un-type-fier`) — « Eh les Jamaïcains, vous êtes à votre place ici j'vous conseille fissa de retourner d'où vous venez » : CONTRE-SORT → onEnemyPlayed [{"op":"trap","keep":true},{"op":"counterPlay","to":"graveyard"}]
+- **Un type fier** (`rk-un-type-fier`) — « Viens par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. » » : COURBE-SORT → onEnemyPlayed [{"op":"trap","when":"open"},{"op":"hijack"}]
+
 ### Rien à perdre
 
 - **Charly** (`rp-charly`) — « D'où tu es l'ami ? *de Londres* Moi aussi mylord ! *c'est vrai ? Allez montez, je vous emmène en Wroute ! Ow c'est super!* » : « Rig » et « Charly » forment un duo compétent, s'ils sont réunis leurs STATS sont doublées. → passive [{"op":"aura","who":"self","hp":220,"atk":80,"if":{"allyOnBoard":"rp-rig"}},{"op":"aura","who":"allies","filter":{"ids":["rp-rig"]},"hp":200,"atk":80}]
@@ -1403,6 +1386,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 
 - **À la tienne John !** (`sk-a-la-tienne-john`) — « Uno mas ! *Uno ma.. quoi ?* Uno mas ! Yayéti-Chabachu-Yaouétichapaju Nan John je veux plus boire, j'arrête.. *Uno mas ?* No mas John, no mas.. » : Pendant 3 tours les cartes adverses sont ivres et perdent la moitié de leurs PV au 2nd tour après leur entrée. → active [{"op":"watch","on":"onEnemyPlayed","filter":{"category":"character"},"who":"opponent","turns":4,"effects":[{"op":"schedule","target":"event","who":"opponent","in":2,"effects":[{"op":"scale","target":"previous","hpPct":-50}]}]}]
 - **À la tienne John !** (`sk-a-la-tienne-john`) — « *Roy ? ROY ! .. Alors tu viens ?* Fifi ? « Uno mas ? .. Coucou cheval ! » » : Si « Roy O'Bannon » et « Shangaï-Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ. → active [{"op":"modify","target":"all","filter":{"ids":["sk-roy-o-bannon","sk-shangai-kid"]},"atk":100,"hp":100}]
+- **Attaque de diligeance** (`sk-attaque-de-diligeance`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Attaque de diligeance** (`sk-attaque-de-diligeance`) — « *C'est ça l'train ?* ..... Bon d'accord.. On improvise comme d'habitude, on saute dans l'train, on prend l'pognon et on fout l'camp ça vous va ? Allez ! Remuez-vous les gars ! WALLACE ! Qu'est-c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise ! » : Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main (celle de votre choix OR terrain et sorts). → onEnemyPlayed [{"op":"trap"},{"op":"counterPlay","to":"hand"},{"op":"pickCards","count":1},{"op":"putPlay","target":"previous"}]
 - **Lao Fang** (`sk-lao-fang`) — « Pardonnez-moi si je n'me prosterne pas *Calvin ! Cet homme est un.. Un traître* » : 1/3 vos attaques IGNORENT les points d'ATQ de votre cible. → passive [{"op":"noRetaliation","every":3}]
 - **Lao Fang** (`sk-lao-fang`) — « Nous autres les Chinois Mr.Anderws.. On ne négocie qu'UNE seule FOIS ! » : 1/3 « Lao Fang » devient INTOUCHABLE. → passive [{"op":"untouchable","every":3}]
 - **Lao Fang** (`sk-lao-fang`) — « Maintenant tu ne retourneras PLUS en Chine ! » : « Shangaï-Kid » et « Princesse PeyPey » voient leurs stats diminuées de 50%. → onPlay [{"op":"scale","target":"all","filter":{"ids":["sk-shangai-kid","sk-princesse-peypey"]},"atkPct":-50,"hpPct":-50}]
@@ -1483,6 +1468,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Sorsha** (`wi-sorsha`) — « *Sorsha il nous faut un bélier !* Coupez cet arbre, vite ! » : Sorsha perce TOUS les blindages et peut détruire le « Coffre à jouet de Duncan » et le « Fort Knox » en 1 attaque ; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV. → passive [{"op":"pierce"},{"op":"attackBonusVs","filter":{"ids":["ma-coffre-a-jouets-de-duncan"]},"atk":9999},{"op":"attackBonusVs","filter":{"minHp":360},"multiplier":2}]
 - **Sorsha** (`wi-sorsha`) — « Toi ! Es-tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?! » : Si « Madmartigan » est sur le terrain il perd ses EFFETS et la moitié de ses STATS. → onPlay [{"op":"status","target":"all","filter":{"ids":["wi-madmartigan"]},"status":"silence"},{"op":"scale","target":"all","filter":{"ids":["wi-madmartigan"]},"atkPct":-50,"hpPct":-50}]
 - **Sorsha** (`wi-sorsha`) — « Fille de la Reine Bavmorda » : Si Sorsha meurt, vous pouvez sacrifier 1 carte de votre terrain pour la récupérer dans votre main. → onDeath [{"op":"when","cond":{"count":{"who":"allies","min":1}}},{"op":"chooseOne","labels":["Sacrifier 1 de mes cartes et reprendre Sorsha en main","Ne rien faire"],"options":[[{"op":"destroy","target":"chosenAlly","exactly":true},{"op":"revive","to":"hand","filter":{"ids":["wi-sorsha"]}}],[{"op":"none"}]]}]
+- **Troll** (`wi-troll`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Troll** (`wi-troll`) — « GEeeuuuhHhhWrggg !! » : La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaque tour et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également. → onEnemyPlayed [{"op":"trap"},{"op":"damage","target":"event","amount":{"pct":100,"stat":"atk","of":"self"}},{"op":"link","target":"event","reverse":true},{"op":"status","target":"self","status":"untouchable","attackOnly":true},{"op":"schedule","target":"event","times":99,"in":1,"while":"onBoard","effects":[{"op":"damage","target":"previous","amount":{"pct":100,"stat":"atk","of":"self"}}]}]
 - **Uffgood !** (`wi-uffgood`) — « Écoute demi-portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI t'y iras travailler dans les mines ! » : Votre adversaire doit s'occuper de ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours. → active [{"op":"lockPlay","turns":2},{"op":"lockActions","turns":2}]
 - **Vohnkar** (`wi-vohnkar`) — « Donne-m'en une bien mûre, PARFAIT ! » : Vohnkar fait le plein de vitamines, il veut faire un tête avec Kael. 1/3 tours, il se soigne de 30 PV. → startOfTurn [{"op":"every","turns":3},{"op":"heal","target":"self","amount":30}]
 - **WIllow-Uffgood** (`wi-willow-uffgood`) — « Je n't'avertirai pas 2 fois ! Tu vois ce gland ? Je te le lance et tu te changes en pierre ! *Ooh j'ai peur arrête !* » : Vous réduisez au SILENCE vos adversaires pendant 2 tours. → onPlay [{"op":"status","target":"allEnemies","status":"silence","turns":2}]
@@ -1496,6 +1483,9 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Augustus Gibons a.k.a beauté fatal** (`xx-augustus-gibons`) — « Tout doux X ... *Vous frappez vite pour un vieillard* » : Vous avez charge et 1 attaque supplémentaire lors de votre arrivée. → passive [{"op":"haste"}]
 - **Augustus Gibons a.k.a beauté fatal** (`xx-augustus-gibons`) — « Chef de la D.E.A » : Vous contrôlez le réseau, DROGUEZ vos adversaires ou DOPEZ vos cartes : -80 PV / +40 ATQ. → onPlay [{"op":"chooseOne","labels":["-80 PV aux adversaires","+40 ATQ à mes cartes"],"options":[[{"op":"damage","target":"allEnemies","amount":80}],[{"op":"modify","target":"allAllies","atk":40}]]}]
 - **Granda cascade** (`xx-granda-cascade`) — « Il dit que les jeux vidéos diminuent l'intelligence de nos jeunes, bon sang Dyck ! C'est la seule école qui nous reste ! » : Au prochain tour, vos cartes coûtent moitié PRIX. Cadeau Papa ! → active [{"op":"schedule","in":1,"effects":[{"op":"costChange","who":"me","multiplier":0.5,"turns":1}]}]
+- **Illiana** (`xx-illiana`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Illiana** (`xx-illiana`) — « Illiana MAKAZYMÜCCH ! » : Si la prochaine carte que votre adversaire joue coûte 5 PO ou MOINS, elle passe sur votre terrain pendant 2 tours. → onEnemyPlayed [{"op":"trap"},{"op":"control","target":"event","turns":2}]
+- **Illiana** (`xx-illiana`) — « Bon matin .. Tu veux un peu de glace ? Faudrait pas que ça chauffe trop là-haut » : Illiana BOOSTE les autres femmes du terrain : +50 PV / +50 ATQ. → passive [{"op":"aura","who":"otherAllies","filter":{"tag":"feminin"},"atk":50,"hp":50}]
 - **Le flingue de XXX** (`xx-le-flingue-de-xxx`) — « Bébé de l'Agent Sheperd Magnum 3.5.7 chrome et carbone » : Fléchette 1 : endort 1 carte pendant 2 tours. Fléchette 2 : empoisonne 1 carte pendant 4 tours -40 PV/t. Fléchette 3 : +80 ATQ à votre prochaine attaque. Fléchette 4 : TOUTE la table adverse subit : -50 PV. 1 fléchette est utilisable par tour dans l'ordre indiqué, de plus les effets sont doublés si « Xender Cage » est le porteur. → onPlay [{"op":"equip","target":"chosenAlly","exactly":true},{"op":"if","cond":{"worn":true},"effects":[{"op":"status","target":"chosenEnemy","status":"asleep","turns":2}]},{"op":"schedule","in":1,"while":"onBoard","effects":[{"op":"status","target":"chosenEnemy","status":"poison","amount":40,"turns":4}]},{"op":"schedule","in":2,"while":"onBoard","effects":[{"op":"modify","target":"bearer","atk":80,"turns":1}]},{"op":"schedule","in":3,"while":"onBoard","effects":[{"op":"damage","target":"allEnemies","amount":50}]}]
 - **Lieutenant de Yorgi** (`xx-lieutenant-de-yorgi`) — « IPPBBLLIIIIIYSSSS DISIKYAT ! DAVAI BLYAT ! » : Votre carte charge, vous pouvez attaquer dès votre arrivée. → passive [{"op":"haste"}]
 - **Lieutenant de Yorgi** (`xx-lieutenant-de-yorgi`) — « Б ЛДЙДЯ » : Lancer de dés : 1=+10 ATQ / 6=+60 ATQ. (à chaque attaque) → onAttack [{"op":"dice","branches":[{"min":1,"max":6,"effects":[{"op":"modify","target":"self","atk":{"roll":10},"turns":1}]}]}]
@@ -1563,6 +1553,8 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Pirates Somaliens** (`dv-pirates-somaliens`) — « Règle de la carte » : Charge → passive [{"op":"haste"}]
 - **Pirates Somaliens** (`dv-pirates-somaliens`) — « WARIYA !! WALLAH MILLION SAHAB !! Bateau.. Américain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en Somalie tu mangeras.. la chèvre, tu vas aimer.. » : La squad de Muse est déterminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire puisse piocher. → startOfTurn [{"op":"stealCoins","amount":3},{"op":"draw","count":1,"who":"opponentPile"}]
 - **Quinn-Mallory** (`dv-quinn-mallory`) — « Slideeeeeeers » : Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux-ci est convertie en +PV. → onDamaged [{"op":"modify","target":"self","hp":{"eventPct":50}}]
+- **Raoul & Jack Bouillon** (`dv-raoul-jack-bouillon`) — « Règle de la carte » : Cette carte se joue face cachée. → passive [{"op":"faceDown"}]
+- **Raoul & Jack Bouillon** (`dv-raoul-jack-bouillon`) — « Je crois queee... c'qui m'a frappé chez Raoul c'est ... son intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pourquoi ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopoulos ! » : Vous copiez les STATS de la prochaine carte que votre adversaire jouera. → onEnemyPlayed [{"op":"trap"},{"op":"copyStats","target":"chosenAlly","model":"event"}]
 - **Roi Heenok** (`dv-roi-heenok`) — « Pétez-leur les chevilles !!! » : Prive les cartes adverses d'ATQ mais pas de leurs effets au prochain tour. → onPlay [{"op":"setStats","target":"allEnemies","atk":0,"turns":1}]
 - **Roi Heenok** (`dv-roi-heenok`) — « Le Ruger de Hitler ! » : Double l'ATQ d'une carte de votre choix. → onPlay [{"op":"scale","target":"chosen","atkPct":100}]
 - **Roi Heenok** (`dv-roi-heenok`) — « La cassette de l'heure ! Que Washington recherche » : Vous regardez les 4 prochaines cartes du deck adverse, en choisissez 1 puis jetez les 3 autres dans VOTRE cimetière. → onPlay [{"op":"lookAndPick","who":"opponentPile","look":4,"pick":1,"rest":"graveyard"}]
@@ -1570,6 +1562,7 @@ Capacités dont l'effet est décrit pour le moteur : texte de Root → déclench
 - **Schneider** (`dv-schneider`) — « Le FBI ?! WhooOooo ! C'est gentil à vous d'être passés m'voir !!!!! » : Vous doublez l'attaque de vos cartes de type « rare ». (bleus) → onPlay [{"op":"scale","target":"allAllies","filter":{"rarity":"rare"},"atkPct":100}]
 - **Schneider** (`dv-schneider`) — « Ça m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah ! » : Vous pouvez renvoyer Schneider dans votre main quand vous le souhaitez pour le rejouer à moitié prix. → active [{"op":"returnToHand","target":"self","costPct":50}]
 - **Sheitan** (`dv-sheitan`) — « On a des belles plantes partout ici comme ça ! Allez viens à la grotte chaude, tout l'monde se baigne à poil là bas.. Même MOI ! Allez viens copain x) » : Vous faites tellement flipper quand vous attaquez que la carte adverse voit son ATQ réduite de -50. → onAttack [{"op":"modify","target":"defender","atk":-50}]
+- **Steve Urkl** (`dv-steve-urkl`) — « CONTRE-SORT » : Annule le prochain sort que votre adversaire jouera. → passive [{"op":"faceDown"}]
 - **Stew** (`dv-stew`) — « J'suis coincé dans cette saloperie de cabine de pute ! » : Stew est patient, il peut attendre longtemps, à chaque tour il voit ses PV/ATQ augmenter de +20. → startOfTurn [{"op":"modify","target":"self","atk":20,"hp":20}]
 - **Stew** (`dv-stew`) — « J'fais passer des auditions bidons à une jeune comédienne juste pour m'la taper dans un p'tit hôtel miteux » : Stew double les stats de TOUTES les cartes de type « COMMUNE » arrogantes comme lui. → onPlay [{"op":"scale","target":"all","filter":{"role":"commune"},"atkPct":100,"hpPct":100}]
 - **Super C-13** (`dv-super-c-13`) — « AAArrière ! » : Super C-13 frappe tellement fort son adversaire qu'il l'étourdit jusqu'au prochain tour. (ne peut se cumuler 2x sur la même carte) → onAttack [{"op":"status","target":"defender","status":"stunned","turns":1}]

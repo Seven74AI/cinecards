@@ -57,9 +57,10 @@
       ]
     },
     "el-madame-delacourt": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 3, "who": "opponentPile" }] }
+        {"kind": "onEnemyPlayed", "filter": {"category": "character"}, "effects": [{"op": "trap"}, {"op": "drain", "target": "event", "atkPct": 100, "hpPct": 100}]},
+        {"kind": "onPlay", "effects": [{"op": "draw", "count": 3, "who": "opponentPile"}]}
       ]
     },
     "el-max-dacosta-transforme": {

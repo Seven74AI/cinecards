@@ -66,7 +66,7 @@
       "note": {"kind": "passive", "effects": [{"op": "surviveDeath", "times": 1, "statsPct": -50, "turns": 5}]},
       "abilities": [
         {"kind": "passive", "effects": [{"op": "attackTax", "amount": 1}]},
-        {"kind": "onPlay", "effects": [{"op": "returnToHand", "target": "all", "filter": {"rarity": ["commune", "rare"]}}], "also": [{"kind": "onEnemyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["commune", "rare"]}}]}, {"kind": "onAllyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["commune", "rare"]}}]}]},
+        {"kind": "onPlay", "effects": [{"op": "returnToHand", "target": "all", "filter": {"rarity": ["common", "rare"]}}], "also": [{"kind": "onEnemyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["common", "rare"]}}]}, {"kind": "onAllyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["common", "rare"]}}]}]},
         {"kind": "reaction", "effects": [{"op": "counterAttack"}]}
       ]
     },

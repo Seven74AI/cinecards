@@ -36,18 +36,21 @@ export class Duel {
   readonly startedAt: number;
   /** The seat whose `conceded` event ended the game, if any (story 8.4). */
   concededBy: PlayerId | null = null;
+  /** Story 15.11: false for a seat whose older client cannot draw an unknown card on the table. */
+  private readonly hides: [boolean, boolean];
   private turnTimer: unknown = null;
   private reactionTimer: unknown = null;
 
   constructor(
     private readonly catalog: Catalog,
-    opts: { seed: number; mode: DeckMode; firstPlayer?: PlayerId; decks?: [string[], string[]] },
+    opts: { seed: number; mode: DeckMode; firstPlayer?: PlayerId; decks?: [string[], string[]]; hides?: [boolean, boolean] },
     public names: [string, string],
     private readonly out: DuelOutput,
     private readonly clock: Clock = realClock,
     private readonly turnMs = RULES.TURN_SECONDS * 1000,
     private readonly reactionMs = RULES.REACTION_SECONDS * 1000,
   ) {
+    this.hides = opts.hides ?? [true, true];
     this.startedAt = clock.now();
     const { state, events } = createGame(catalog, { seed: opts.seed, mode: opts.mode, ...(opts.decks ? { decks: opts.decks } : {}) });
     this.state = state;
@@ -103,8 +106,8 @@ export class Duel {
   private message(seat: PlayerId, events: GameEvent[]): ViewMessage {
     const paused = this.turnPausedMs !== null;
     return {
-      view: { you: seat, state: redactState(this.state, seat), names: this.names },
-      events: redactEvents(events, seat),
+      view: { you: seat, state: redactState(this.state, seat, this.hides[seat]), names: this.names },
+      events: redactEvents(events, seat, this.hides[seat]),
       seq: this.seq,
       // older clients only read the absolute time: give them a deadline as if the timer were running
       turnEndsAt: paused ? this.clock.now() + this.turnPausedMs! : this.turnEndsAt,

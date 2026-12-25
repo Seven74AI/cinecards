@@ -1,13 +1,14 @@
+import type { Card } from '@cinecards/cards';
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { board, formsOf, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
+import { board, laidFaceDown, formsOf, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { toGraveyard } from '../effects/core.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
 
-function slotKindFor(category: string): SlotKind | 'resolved' {
-  switch (category) {
+function slotKindFor(card: Card): SlotKind | 'resolved' {
+  switch (card.category) {
     case 'character':
       return 'characters';
     case 'terrain':
@@ -15,6 +16,7 @@ function slotKindFor(category: string): SlotKind | 'resolved' {
     case 'equipment':
       return 'spells';
     default:
+      if (laidFaceDown(card)) return 'spells'; // a trap waits in a spell slot (story 15.11)
       return 'resolved'; // instant spell: resolved then sent to the graveyard
   }
 }
@@ -49,7 +51,7 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   if (cost > p.coins) return err('NOT_ENOUGH_COINS', { cost, coins: p.coins });
   if (card.category === 'terrain' && p.noTerrainUntil >= p.turnNumber) return err('TERRAIN_LOCKED');
 
-  const zone = slotKindFor(card.category);
+  const zone = slotKindFor(card);
   const form = formHere(g, player, formsOf(card) ?? []);
   let chosen: number | undefined = form?.slot;
   if (zone !== 'resolved' && !form) {
@@ -85,7 +87,7 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
 export function enterPlay(g: G, player: PlayerId, iid: string, slot: number | undefined, cost: number, targets: Target[] = [], option?: number): boolean {
   const p = g.s.players[player];
   const card = cardOf(g, iid);
-  const zone = slotKindFor(card.category);
+  const zone = slotKindFor(card);
   const i = inst(g, iid);
   const back = i.replay?.statsPct;
   if (zone === 'resolved') {
@@ -107,7 +109,9 @@ export function enterPlay(g: G, player: PlayerId, iid: string, slot: number | un
       const share = (v: number) => Math.sign(back) * roundDamage((v * Math.abs(back)) / 100);
       i.modifiers.push({ source: iid, label: card.abilities[0]?.name ?? card.name, atk: share(st.baseAtk), hp: share(Array.isArray(card.hp) ? Math.min(...card.hp) : st.baseHp) });
     }
-    g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, slot: at, cost });
+    if (laidFaceDown(card) || (p.nextFaceDown && zone === 'characters')) i.faceDown = true;
+    if (zone === 'characters') delete p.nextFaceDown;
+    g.ev.push({ type: 'cardPlayed', player, iid, cardId: card.id, zone, slot: at, cost, ...(i.faceDown ? { faceDown: true as const } : {}) });
     for (const e of passives(g, iid, 'spellImmuneAfterPlay')) i.statuses.push({ kind: 'spellImmune', turnsLeft: e.turns ?? 2, source: iid });
   }
   // its own onPlay (or spell effect) and the onAllyPlayed / onEnemyPlayed of the table (story 11.4)

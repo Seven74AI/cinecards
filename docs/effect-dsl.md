@@ -937,6 +937,25 @@ reads the card that revives). Filters `tag` / `notTag` read `content/tags.json` 
 Also: targets `bearer` (with `ids`: the wearer of that equipment) and `marked`; condition `worn`; `surviveDeath` with
 `statsPct` and `turns` (haunts the table); amount `{ double: { card, first, turns } }`.
 
+### Story 15.11
+
+Face-down cards and traps. Tests: `traps.test.ts`; hiding: `hidden.ts`.
+
+- `{ "op": "faceDown" }` (passive): the card is laid face down. A spell then takes a spell slot instead of resolving.
+  While face down nothing of it works except its traps, and its arrival effects wait. It turns over (`cardRevealed`)
+  when it attacks, is attacked, takes damage or when one of its abilities resolves.
+- `{ "op": "trap", "when"?: "open" | "any", "keep"?: true }`: marker, first effect of a triggered ability. The ability
+  works only face down (default), only once face up (`open`) or both (`any`). A spell then goes to the graveyard,
+  except with `keep`. A trap on `onEnemyPlayed` resolves **before** the effects of the card just played.
+- Trigger `beforeEnemyAttack`: an enemy attack is declared, before the strike.
+- `{ "op": "counterPlay", "to"?: "graveyard" | "hand" | "enemyGraveyard" }`: the card just played does nothing and goes
+  to its player's graveyard, back to their hand (no refund), or to the graveyard of the trap's player.
+- `{ "op": "hijack" }`: the spell just played works for the trap's player, who makes its choices.
+- `{ "op": "putPlay", "target" }`: target cards of your hand enter play for free.
+- `{ "op": "nextFaceDown" }`: your next character is laid face down.
+- `{ "op": "invertDamage" }`: until the end of the turn, what the opponent deals to you adds PV.
+- `link` with `reverse`: the source dies with its targets. Filter `printedHp`: at least that many printed PV.
+
 ## 6. Ops — passive and reaction only
 
 Valid **only at the top level of a `kind: "passive"` ability** (the last three: `kind: "reaction"`).
@@ -1346,8 +1365,6 @@ acceptable reading only if Root agrees (it changes the rule).
 | Mechanic | Status | Close |
 |---|---|---|
 | Attack restrictions by target ("cannot attack X") | Missing | `cannotAttack` (any target) |
-| Face-down cards, hidden information, traps | Missing | — |
-| Counter-spells, cancelling a card or an effect, responding to a play | Missing: `reaction` only does `counterAttack`, `cancelDeath`, `returnOnDeath` | `immuneTo: ["spells"]`, `spellImmuneAfterPlay`, statuses `spellImmune` / `immune`; `onEnemyPlayed` reacts after the fact |
 | Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
 | Searching the deck for a card **type**; milling | Missing (a **named** card: `fetch`) | `lookAndPick`, `reorder`, `fetch`, `playTop` |
 | Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |

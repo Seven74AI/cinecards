@@ -40,6 +40,8 @@ const SCENES: Record<string, [string[], string[], string[]?]> = {
   tri: [['hs-topper'], ['hg-ni'], ['mx-smith', 'hg-patsy', 'mx-neo', 'hg-camelot']],
   // story 14.6: 9 cards in my hand, so the open hand scrolls and the card I draw next turn lands past its right edge
   pioche: [['hs-topper'], []],
+  // story 15.11: a character and a spell face down on each side; mine show an eye, Le Grimoire's only their back
+  cachee: [['hs-topper', 'hg-lancelot'], ['hg-ni', 'hg-black-knight']],
   pleine: [
     ['hg-patsy', 'mx-cypher', 'hs-topper', 'wc-gomez'],
     ['hg-galahad', 'hg-bridgekeeper', 'hs-kent', 'hg-black-knight', 'hg-robin', 'hg-tim', 'mx-keymaker'],
@@ -59,6 +61,16 @@ function fillHand(state: GameState, n: number) {
 }
 /** Extra setup after the characters are placed: terrains, graveyards, modifiers. */
 const EXTRA: Record<string, (state: GameState, take: Take, iidOf: (cardId: string) => string) => void> = {
+  cachee: (state, take, iidOf) => {
+    for (const [cardId, player] of [['mx-recharge', 0], ['hg-run-away', 1]] as const) {
+      const iid = take(cardId, player);
+      if (!iid) continue;
+      state.instances[iid]!.playedOnTurn = 1;
+      state.instances[iid]!.faceDown = true;
+      state.players[player].spells[0] = iid;
+    }
+    for (const id of ['hg-lancelot', 'hg-black-knight']) state.instances[iidOf(id)]!.faceDown = true;
+  },
   tri: (state) => {
     state.players[0].coins = 5;
   },

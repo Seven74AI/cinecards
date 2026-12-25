@@ -1,6 +1,7 @@
 import type { CSSProperties, ReactNode } from 'react';
 import type { Card } from '@cinecards/cards';
 import type { ComputedStats, Status } from '@cinecards/engine';
+import { isHiddenCard } from '@cinecards/engine';
 import { cardArt } from '../game/catalog.ts';
 import { Icon, STATUS_ICON } from './Icon.tsx';
 import { Counter } from './Counter.tsx';
@@ -130,6 +131,8 @@ export interface CardViewProps {
   stats?: ComputedStats | null;
   statuses?: Status[];
   sick?: boolean;
+  /** Story 15.11: laid face down (mine: the card with an eye; the other player's: its back). */
+  faceDown?: boolean;
   cycle?: number | null;
   size?: 'board' | 'hand' | 'big';
   state?: 'selected' | 'target' | 'ready' | 'disabled' | 'attacker' | null;
@@ -166,16 +169,17 @@ export function cycleTitle(card: Card, cycle: number): string {
   return cycle === 0 ? 'Cycle actif ce tour' : `Cycle dans ${cycle} tour(s)`;
 }
 
-export function CardView({ card, stats, statuses = [], sick, cycle, size = 'board', state, onClick, iid, count = 0, cost, dying, leaving, style, label, text }: CardViewProps) {
-  const art = cardArt(card);
-  const isChar = card.category === 'character';
+export function CardView({ card, stats, statuses = [], sick, faceDown, cycle, size = 'board', state, onClick, iid, count = 0, cost, dying, leaving, style, label, text }: CardViewProps) {
+  const unknown = isHiddenCard(card.id);
+  const art = unknown ? undefined : cardArt(card);
+  const isChar = card.category === 'character' && !unknown;
   const multi = stats?.bodies;
   // story 13.3: on the table, a modified badge shows how many sources change it
   const srcN = size === 'board' ? sourceCounts(stats?.sources) : { atk: 0, hp: 0 };
   // a stable tag (not a component made here), so React keeps the card's DOM between renders
   const Root = onClick ? 'button' : 'span';
   const rootProps = onClick ? { type: 'button' as const, onClick } : { role: 'img' };
-  const cls = ['card', `card-${size}`, text ? 'card-full' : '', CATEGORY_TOKEN[card.category]?.cls ?? '', RARITY_CLASS[card.rarity] ?? '', state ? `is-${state}` : '', dying ? 'is-dying' : '', leaving ? 'is-leaving' : '', statuses.some((s) => s.kind === 'silence') ? 'is-silenced' : ''].join(' ');
+  const cls = ['card', `card-${size}`, text ? 'card-full' : '', CATEGORY_TOKEN[card.category]?.cls ?? '', RARITY_CLASS[card.rarity] ?? '', state ? `is-${state}` : '', unknown ? 'is-unknown' : '', dying ? 'is-dying' : '', leaving ? 'is-leaving' : '', statuses.some((s) => s.kind === 'silence') ? 'is-silenced' : ''].join(' ');
   return (
     // a card without an action is not a button: on the table it sits inside the slot's own button, and a button may not
     // contain another one (invalid HTML, taps could land on the wrong element)
@@ -189,7 +193,7 @@ export function CardView({ card, stats, statuses = [], sick, cycle, size = 'boar
         </span>
         <Ornaments level={RARITY_LEVEL[card.rarity] ?? 0} />
       </span>
-      <CostToken card={card} cost={cost ?? card.cost ?? 0} />
+      {unknown ? null : <CostToken card={card} cost={cost ?? card.cost ?? 0} />}
       {isChar && stats ? (
         <span className="card-stats">
           <span className={'badge atk' + statClass(stats.atk, stats.baseAtk) + (srcN.atk ? ' has-src' : '')} data-stat={srcN.atk ? 'atk' : undefined}>
@@ -220,6 +224,11 @@ export function CardView({ card, stats, statuses = [], sick, cycle, size = 'boar
         {sick ? (
           <span className="st" title="Attend un tour">
             <Icon name="hourglass" size={10} color="#F2D27A" />
+          </span>
+        ) : null}
+        {faceDown && !unknown ? (
+          <span className="st" title="Face cachée pour ton adversaire">
+            <Icon name="eye" size={10} color="#F2D27A" />
           </span>
         ) : null}
         {statuses.map((s, i) => {

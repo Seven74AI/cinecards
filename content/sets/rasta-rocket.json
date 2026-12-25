@@ -27,8 +27,7 @@
           "text": "Se joue face cachée, retournez-la lors de la 1ère utilisation et conservez-la jusqu'à utiliser le 2ème effet.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -38,14 +37,21 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "CONTRE-SORT",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap",
+              "keep": true
+            },
+            {
+              "op": "counterPlay",
+              "to": "graveyard"
             }
-          ]
+          ],
+          "filter": {
+            "category": "spell"
+          }
         },
         {
           "name": "Viens par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. »",
@@ -53,14 +59,20 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "COURBE-SORT",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap",
+              "when": "open"
+            },
+            {
+              "op": "hijack"
             }
-          ]
+          ],
+          "filter": {
+            "category": "spell"
+          }
         }
       ],
       "flavor": "Vive le bobsleigh",

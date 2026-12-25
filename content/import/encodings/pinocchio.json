@@ -1,5 +1,11 @@
 {
   "cards": {
+    "pi-pinocchio": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Poser ta prochaine carte personnage face cachée", "La poser normalement"], "options": [[{"op": "nextFaceDown"}], []]}]},
+        {"kind": "onAttack", "effects": [{"op": "status", "target": "defender", "status": "stunned", "turns": 1}, {"op": "damage", "target": "all", "filter": {"ids": ["pi-lorenzini-humain", "pi-lorenzini-transforme"]}, "amount": 60}]}
+      ]
+    },
     "pi-lorenzini-transforme": {
       "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["pi-lorenzini-humain"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Lorenzini (humain) » déjà sur ta table, et prend sa place."},
       "abilities": [

@@ -149,8 +149,7 @@
           "text": "Carte piège - se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -160,12 +159,15 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onEnemyPlayed",
           "text": "La prochaine carte que votre adversaire jouera ira directement dans VOTRE cimetière.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "counterPlay",
+              "to": "enemyGraveyard"
             }
           ]
         }

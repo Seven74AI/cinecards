@@ -1,5 +1,5 @@
 import { buildCatalog, parseSet, type Card } from '@cinecards/cards';
-import { playableCardIds, type Catalog } from '@cinecards/engine';
+import { HIDDEN_CARDS, playableCardIds, type Catalog } from '@cinecards/engine';
 
 /** Card data and art are bundled by Vite from the repository `content/` folder. */
 const rawSets = import.meta.glob('../../../../content/sets/*.json', { eager: true, import: 'default' });
@@ -9,7 +9,8 @@ const sets = Object.entries(rawSets).map(([file, json]) => ({ set: parseSet(json
 export const SET_TITLES: Record<string, string> = Object.fromEntries(sets.map(({ set }) => [set.id, set.title]));
 /** Short film names ("Sacré Graal", "White Chicks"), for tight places such as the deck builder (story 10.2). */
 export const SET_FAMILIES: Record<string, string> = Object.fromEntries(sets.map(({ set }) => [set.id, set.family]));
-export const CATALOG: Catalog = buildCatalog(sets);
+/** Every card, plus the stand-ins for cards the player sees face down (story 15.11). */
+export const CATALOG: Catalog = new Map([...buildCatalog(sets), ...HIDDEN_CARDS.map((c) => [c.id, c] as const)]);
 export const PLAYABLE = playableCardIds(CATALOG);
 
 const artByName = new Map(Object.entries(art).map(([path, url]) => [path.split('/content/art/')[1]!, url]));

@@ -1,6 +1,12 @@
 {
   "notACard": ["WILLOW", "Nelwins", "Nellwins"],
   "cards": {
+    "wi-troll": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "character", "printedHp": 150}, "effects": [{"op": "trap"}, {"op": "damage", "target": "event", "amount": {"pct": 100, "stat": "atk", "of": "self"}}, {"op": "link", "target": "event", "reverse": true}, {"op": "status", "target": "self", "status": "untouchable", "attackOnly": true}, {"op": "schedule", "target": "event", "times": 99, "in": 1, "while": "onBoard", "effects": [{"op": "damage", "target": "previous", "amount": {"pct": 100, "stat": "atk", "of": "self"}}]}]}
+      ]
+    },
     "wi-baguette-de-sherlyne-drea": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true, "abilities": [0], "filter": {"ids": ["wi-willow-uffgood", "wi-fin-razel", "wi-reine-bavmorda-normale", "wi-reine-bavmorda-transformee"]}}], "also": [{"kind": "onAttack", "effects": [{"op": "heal", "target": "self", "amount": 80}]}, {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"element": ["eye", "star"]}, "multiplier": 2}]}]}

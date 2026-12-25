@@ -393,8 +393,7 @@
           "text": "Cette carte se joue face cachée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "faceDown"
             }
           ]
         },
@@ -404,14 +403,22 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "Si la prochaine carte que votre adversaire joue coûte 5 PO ou MOINS, elle passe sur votre terrain pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "trap"
+            },
+            {
+              "op": "control",
+              "target": "event",
+              "turns": 2
             }
-          ]
+          ],
+          "filter": {
+            "category": "character",
+            "maxCost": 5
+          }
         },
         {
           "name": "Bon matin .. Tu veux un peu de glace ? Faudrait pas que ça chauffe trop là-haut",
@@ -423,8 +430,13 @@
           "text": "Illiana BOOSTE les autres femmes du terrain : +50 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "otherAllies",
+              "filter": {
+                "tag": "feminin"
+              },
+              "atk": 50,
+              "hp": 50
             }
           ]
         }

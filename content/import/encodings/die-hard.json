@@ -4,6 +4,18 @@
     "Y a énormément de gens ici on a pas l'intention de fuir"
   ],
   "cards": {
+    "dh-soldats-bilingues": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap"}, {"op": "hijack"}]}
+      ]
+    },
+    "dh-nakatomi-plazza": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onAllyPlayed", "filter": {"category": "character"}, "effects": [{"op": "trap", "keep": true, "when": "any"}, {"op": "modify", "target": "event", "atk": 50, "hp": 100}], "also": [{"kind": "onEnemyPlayed", "filter": {"category": "character"}, "effects": [{"op": "trap", "keep": true, "when": "any"}, {"op": "modify", "target": "event", "atk": -50, "hp": -100}]}]}
+      ]
+    },
     "dh-j-suis-dans-votre-camp": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "hitOwnPlayer", "target": "allEnemies"}]}

@@ -1,6 +1,12 @@
 {
   "notACard": ["commune"],
   "cards": {
+    "et-sergent-maitre-pharel": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "effects": [{"op": "trap"}, {"op": "counterPlay", "to": "hand"}]}
+      ]
+    },
     "et-escouade-j": {
       "aliases": ["Escouade J"],
       "abilities": [

@@ -65,7 +65,7 @@ export const isSilenced = (g: G, iid: string): boolean => hasStatus(g, iid, 'sil
 
 /** Effects of a card's passive abilities with a given op (empty when silenced). */
 export function passives(g: G, iid: string, op: string): (Eff & { _ability: Ability; _index: number })[] {
-  if (isSilencedRaw(g, iid)) return [];
+  if (isSilencedRaw(g, iid) || inst(g, iid).faceDown) return [];
   const card = cardOf(g, iid);
   const out: (Eff & { _ability: Ability; _index: number })[] = [];
   card.abilities.forEach((ab, index) => {
@@ -90,6 +90,10 @@ export function formsOf(card: Card): string[] | null {
 }
 /** A card that only another card can bring (`token`): in no pile, and gone when it leaves the table (story 15.10). */
 export const isToken = (card: Card): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === 'tokenOnly'));
+
+/** Is this card laid face down when it is played? (`faceDown` passive, story 15.11) */
+export const laidFaceDown = (card: Card): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === 'faceDown'));
+export const turnKey = (g: G): string => `${g.s.active}:${g.s.players[g.s.active].turnNumber}`;
 
 /** Is a conditional passive on now? `every: N` = one of its controller's turns in N; `if` = a condition (see `holds`). */
 export function isLive(g: G, e: Eff, iid: string): boolean {
@@ -207,6 +211,7 @@ export function cardMatches(card: Card, f: Eff['filter'], source?: Card): boolea
   if (f.notRarity && listOf(f.notRarity).includes(card.rarity)) return false;
   if (f.category && !listOf(f.category).includes(card.category)) return false;
   if (f.element && !listOf(f.element === 'same' ? source?.element ?? '' : f.element).includes(card.element ?? '')) return false;
+  if (f.printedHp !== undefined && (Array.isArray(card.hp) ? card.hp.reduce((a, b) => a + b, 0) : card.hp ?? 0) < f.printedHp) return false;
   if (f.minCost !== undefined && (card.cost ?? 0) < f.minCost) return false;
   if (f.maxCost !== undefined && (card.cost ?? 0) > f.maxCost) return false;
   return true;

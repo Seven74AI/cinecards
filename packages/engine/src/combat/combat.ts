@@ -3,10 +3,10 @@ import { roundDamage } from '../state/compute-stats.ts';
 import { randomInt } from '../rng.ts';
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
 import { actionsLocked, attackable, board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, untouchable, type G } from '../ctx.ts';
-import { checkWinner, damage, damagePlayer, heal, processDeaths } from '../effects/core.ts';
+import { checkWinner, damage, damagePlayer, heal, healPlayer, inverted, processDeaths } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import type { EffectCtx } from '../effects/targets.ts';
-import { emit, fireNow, settle } from '../effects/triggers.ts';
+import { emit, fireNow, reveal, settle, springTraps } from '../effects/triggers.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
 const other = (p: PlayerId): PlayerId => (p === 0 ? 1 : 0);
@@ -106,7 +106,11 @@ function guardOf(g: G, iid: string): { iid: string; reflectAbove?: number } {
 export function strike(g: G, player: PlayerId, attacker: string, target: Target): void {
   const a = inst(g, attacker);
   a.attackCount = (a.attackCount ?? 0) + 1;
+  reveal(g, attacker);
   g.ev.push({ type: 'attackDeclared', player, attacker, target });
+  springTraps(g, player, attacker);
+  if (!onBoard(g, attacker) || (target.kind === 'card' && !onBoard(g, target.iid))) return;
+  if (target.kind === 'card') reveal(g, target.iid);
 
   // onAttack passives of the attacker (e.g. Wash Out: a die may send the hit to a random card)
   let finalTarget = target;
@@ -151,7 +155,8 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
   let atk = atkStats.atk;
 
   if (finalTarget.kind === 'player') {
-    damagePlayer(g, finalTarget.player, atk);
+    if (inverted(g, player)) healPlayer(g, finalTarget.player, atk);
+    else damagePlayer(g, finalTarget.player, atk);
     emit(g, { type: 'attacked', attacker, player });
     checkWinner(g);
     return;

@@ -64,6 +64,8 @@ export function triggerPhrase(trigger: TriggerKind | undefined, name: string): s
       return `Une carte est ressuscitée`;
     case 'onBodyDeath':
       return `${name} perd un des siens`;
+    case 'beforeEnemyAttack':
+      return `Piège ${deName(name)}`;
     case 'attack':
       return `Attaque ${deName(name)}`;
     case 'reaction':
@@ -100,7 +102,12 @@ export function describeEvent(e: GameEvent, catalog: Catalog, state: GameState, 
       return `Le cimetière est remélangé dans la pioche (${e.size} cartes).`;
     case 'deckEmpty':
       return `${who(e.player)} ne peut plus piocher.`;
+    case 'cardRevealed':
+      return `${catalog.get(e.cardId)?.name ?? 'Une carte'} se dévoile.`;
+    case 'cardCountered':
+      return `${card(e.iid)} est annulé${e.to === 'hand' ? ' et retourne en main' : ''}.`;
     case 'cardPlayed':
+      if (e.faceDown) return `${who(e.player)} pose une carte face cachée (${e.cost} pièce${e.cost > 1 ? 's' : ''}).`;
       return `${who(e.player)} joue ${card(e.iid)} (${e.cost} pièce${e.cost > 1 ? 's' : ''}).`;
     case 'attackDeclared':
       return `${card(e.attacker)} attaque ${target(e.target)}.`;

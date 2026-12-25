@@ -1,6 +1,17 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-steve-urkl": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "faceDown"}], "also": [{"kind": "onEnemyPlayed", "filter": {"category": "spell"}, "effects": [{"op": "trap"}, {"op": "counterPlay", "to": "graveyard"}]}]}
+      ]
+    },
+    "dv-raoul-jack-bouillon": {
+      "note": {"kind": "passive", "effects": [{"op": "faceDown"}]},
+      "abilities": [
+        {"kind": "onEnemyPlayed", "filter": {"category": "character"}, "effects": [{"op": "trap"}, {"op": "copyStats", "target": "chosenAlly", "model": "event"}]}
+      ]
+    },
     "dv-la-chair-des-anges-dechus": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "freeForm"}]}

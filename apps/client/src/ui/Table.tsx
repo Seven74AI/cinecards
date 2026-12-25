@@ -12,6 +12,8 @@ import {
   type GameState,
   type PlayerId,
   type Target,
+  hideFaceDown,
+  hideFaceDownEvents,
   liveCard,
 } from '@cinecards/engine';
 import type { Session } from '../game/session.ts';
@@ -181,7 +183,9 @@ const reducedMotion = () => typeof matchMedia !== 'undefined' && matchMedia('(pr
 
 export function Table({ session, onLeave }: { session: Session; onLeave: () => void }) {
   const snap = useSyncExternalStore(session.subscribe, session.get);
-  const { state, viewer, names } = snap;
+  const { viewer, names } = snap;
+  // story 15.11: the other player's face-down cards stay unknown on a shared device and against the bot too
+  const state = useMemo(() => hideFaceDown(snap.state, viewer), [snap.state, viewer]);
   const catalog = session.catalog;
   const wide = useWide();
   const compact = useMedia(COMPACT_QUERY) && !wide;
@@ -262,7 +266,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
     const before = prevState.current;
     prevState.current = state;
     if (before === state || snap.seq <= 1) return;
-    toPush.current.push([before, state, snap.events]);
+    toPush.current.push([before, state, hideFaceDownEvents(snap.events, viewer)]);
     if (pushFrame.current) return;
     const drain = () => {
       pushFrame.current = 0;
@@ -495,6 +499,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
         card={card}
         stats={card.category === 'character' ? shownStats(iid) : null}
         statuses={view.statuses[iid] ?? inst.statuses}
+        faceDown={!!inst.faceDown}
         sick={!!sick}
         cycle={dying ? null : cycleCountdown(catalog, shown, iid)}
         dying={dying}
@@ -820,7 +825,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
           </button>
         ) : null}
       </div>
-      <JournalList snapLog={snap.log} alertFor={alertFor} describe={(e, s) => describeEvent(e, catalog, s, { players: names })} />
+      <JournalList snapLog={snap.log} alertFor={alertFor} describe={(e, s) => describeEvent(e, catalog, hideFaceDown(s, viewer), { players: names })} />
     </div>
   );
 

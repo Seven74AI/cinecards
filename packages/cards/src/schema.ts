@@ -37,6 +37,7 @@ export const AbilityKindSchema = z.enum([
   'onDraw',
   'onBodyDeath',
   'onRevived',
+  'beforeEnemyAttack',
   'reaction',
   'choice',
   'flavor',

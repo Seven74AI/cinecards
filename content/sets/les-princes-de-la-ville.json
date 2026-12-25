@@ -62,14 +62,8 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Cette carte se joue face cachée et est jouable à n'importe quel moment de la partie (usage unique).",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Cette carte se joue face cachée et est jouable à n'importe quel moment de la partie (usage unique)."
         },
         {
           "name": "Chari pas y'a que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",

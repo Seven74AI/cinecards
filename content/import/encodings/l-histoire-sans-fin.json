@@ -47,6 +47,18 @@
         { "kind": "onPlay", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 50 }, { "op": "modify", "target": "allAllies", "filter": { "ids": ["hf-atreyu"] }, "hp": 70, "atk": 50 }] }
       ]
     },
+    "hf-bastiens-patrol": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["hf-bastien"] }, "status": "silence" }] },
+        null
+      ]
+    },
+    "hf-mork": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "set": "l-histoire-sans-fin" }, "hpPct": -50 }] }
+      ]
+    },
     "hf-terrain-fantasia": {
       "aliases": ["Terrain-Fantasia"]
     }

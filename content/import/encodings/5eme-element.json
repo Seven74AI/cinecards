@@ -44,6 +44,13 @@
         { "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 70 }] },
         { "kind": "active", "effects": [{ "op": "lockDraw", "turns": 1 }] }
       ]
+    },
+    "ce-zorg": {
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "costMod", "who": "enemies", "multiplier": 3 }] },
+        null
+      ]
     }
   }
 }

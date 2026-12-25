@@ -23,12 +23,15 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous brulez 1 terrain adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenEnemyCard",
+              "filter": {
+                "category": "terrain"
+              }
             }
           ]
         },
@@ -84,12 +87,42 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Postman » est sur le terrain ou dans un cimetière, Bill vois ses STATS triplés *SUPERMULET-2*",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "onBoard": [
+                  "pm-shakespear"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "self",
+                  "atkPct": 200,
+                  "hpPct": 200
+                }
+              ],
+              "else": [
+                {
+                  "op": "if",
+                  "cond": {
+                    "inGraveyard": [
+                      "pm-shakespear"
+                    ]
+                  },
+                  "effects": [
+                    {
+                      "op": "scale",
+                      "target": "self",
+                      "atkPct": 200,
+                      "hpPct": 200
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -423,8 +456,9 @@
           "text": "Le vieux à du vécu et connait les points faibles de ses ennemies ce qui lui permet 1/2 d'infliger le DOUBLE de ses dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "multiplier": 2,
+              "alternate": true
             }
           ]
         },

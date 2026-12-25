@@ -3,6 +3,7 @@ import type { Card } from '@cinecards/cards';
 import {
   attackTargets,
   canAttack,
+  costToPlay,
   computeStats,
   cycleCountdown,
   RULES,
@@ -749,7 +750,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
     const card = catalog.get(inst.cardId)!;
     if (inst.owner === me && state.players[me].hand.includes(inspect) && myTurn) {
       const choices = card.abilities.map((a, i) => ({ a, i })).filter(({ a }) => a.kind === 'choice');
-      const afford = (card.cost ?? 0) <= state.players[me].coins || state.players[me].freePlay;
+      const afford = costToPlay(catalog, state, me, inspect) <= state.players[me].coins;
       if ((card.category === 'spell' || card.category === 'equipment') && choices.length > 1)
         choices.forEach(({ a }, o) => sheetActions.push({ label: `Jouer : ${a.name}`, primary: true, disabled: !afford, onClick: () => playFromHand(inspect, undefined, o) }));
       else sheetActions.push({ label: afford ? `Jouer (${card.cost ?? 0} pièces)` : `Il manque ${(card.cost ?? 0) - state.players[me].coins} pièces`, primary: true, disabled: !afford, onClick: () => playFromHand(inspect) });
@@ -821,7 +822,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
   const affordable = (iid: string) => {
     const inst = state.instances[iid];
     const card = inst ? catalog.get(inst.cardId) : undefined;
-    return !!card && ((card.cost ?? 0) <= state.players[me].coins || state.players[me].freePlay);
+    return !!card && costToPlay(catalog, state, me, iid) <= state.players[me].coins;
   };
   const hand = sortHand(state.players[me].hand, affordable);
   const foeHand = state.players[foe].hand.length;
@@ -835,7 +836,8 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
         const props = {
           iid,
           card,
-          cost: state.players[me].freePlay ? 0 : undefined,
+          // shown only when it differs from the printed cost (free play, cost change, discount: story 15.5)
+          cost: costToPlay(catalog, state, me, iid) !== (card.cost ?? 0) ? costToPlay(catalog, state, me, iid) : undefined,
           state: mode.k === 'hand' && mode.iid === iid ? 'selected' : myTurn && afford ? 'ready' : myTurn ? 'disabled' : null,
           onClick: () => tapCard(iid),
           style: { '--k': i - (hand.length - 1) / 2, ...(view.incoming.has(iid) ? { opacity: 0 } : {}) } as CSSProperties,

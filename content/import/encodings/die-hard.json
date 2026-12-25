@@ -53,7 +53,7 @@
         "Walter"
       ],
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "drain", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "hpPct": 50 }] },
         null,
         {
           "kind": "onPlay",
@@ -229,6 +229,12 @@
         null,
         null,
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "status": "poison", "amount": 50 }] }
+      ]
+    },
+    "dh-argyle": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "destroy", "target": "chosenCard" }] },
+        { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "hp": 30 }, { "op": "modify", "target": "allAllies", "filter": { "set": "die-hard" }, "hp": 20 }] }
       ]
     }
   }

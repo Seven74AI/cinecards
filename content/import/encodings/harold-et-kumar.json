@@ -23,6 +23,12 @@
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }] },
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "role": "casse-couilles" }, "atk": 10, "hp": 10 }] }
       ]
+    },
+    "hk-petite-chialeuse": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "playFree", "maxCost": 3 }] }
+      ]
     }
   }
 }

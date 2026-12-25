@@ -557,12 +557,13 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les avocats arrivent.. Au prochain tour vous prenez les 10 PIÈCES de votre adreversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "nextIncome",
+              "who": "opponent",
+              "give": 10
             }
           ]
         }

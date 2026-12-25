@@ -123,12 +123,12 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire paye la caution de Benny, il vous donne 1 PO pour ce tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealCoins",
+              "amount": 1
             }
           ]
         },

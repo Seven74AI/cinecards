@@ -1,7 +1,16 @@
 {
   "cards": {
     "sm-cendare": {
-      "aliases": ["Cendar"]
+      "aliases": ["Cendar"],
+      "abilities": [
+        { "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "filter": { "maxHp": 119 }, "status": "stunned", "turns": 1 }] },
+        null
+      ]
+    },
+    "sm-moniteur-auto-ecole": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "costChange", "who": "opponent", "add": 2, "turns": 1 }] }
+      ]
     },
     "sm-cure-dent": {
       "abilities": [
@@ -25,11 +34,15 @@
       "hp": [50, 60],
       "atk": [20, 20],
       "bodies": 2,
-      "checked": true
+      "checked": true,
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "nextIncome", "who": "opponent", "give": 2 }] }
+      ]
     },
     "sm-le-pasteur": {
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "raiseCap", "amount": 2, "who": "me", "turns": 2 }] },
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosen", "status": "silence", "turns": 1 }] },
         null
       ]

@@ -205,8 +205,9 @@
           "text": "Corruption ... Votre plafond Max passe à 12 PO , votre adversaire reste lui à 11 PO.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "raiseCap",
+              "amount": 2,
+              "who": "me"
             }
           ]
         }
@@ -232,12 +233,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Cigarettes d'espagne pas chere bonen qualité, aller 8euros : votre prochaine carte coûtera 2PO en MOINS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "discountNext",
+              "amount": 2
             }
           ]
         }

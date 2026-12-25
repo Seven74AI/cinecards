@@ -1,5 +1,5 @@
 import { apply } from './apply.ts';
-import { attackTargets, canAttack, canUseAbility } from './query.ts';
+import { attackTargets, canAttack, canUseAbility, costToPlay } from './query.ts';
 import type { Action, Catalog, GameState, PlayerId } from './types.ts';
 
 /** Tiny seeded RNG for the bot, independent from the game RNG. */
@@ -44,7 +44,7 @@ export function candidateActions(catalog: Catalog, state: GameState, player: Pla
   const out: Action[] = [];
   for (const iid of p.hand) {
     const card = catalog.get(state.instances[iid]!.cardId)!;
-    if ((card.cost ?? 0) > p.coins) continue;
+    if (costToPlay(catalog, state, player, iid) > p.coins) continue;
     // spells with two "choice" abilities pick one up front; other choices and targets are asked when the card arrives
     const option = card.abilities.filter((a) => a.kind === 'choice').length > 1 ? Math.floor(rnd() * 2) : undefined;
     out.push({ type: 'playCard', player, iid, ...(option !== undefined ? { option } : {}) });

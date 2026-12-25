@@ -51,6 +51,16 @@ export interface PlayerState {
   spells: (string | null)[];
   bonusCoins: number; // coins granted for this turn only (may exceed the cap)
   freePlay: boolean; // next card costs nothing
+  /** Story 15.5 (all optional: absent in older states). Cards of `maxCost` or less are free during turn `turn`. */
+  freeUnder?: { maxCost: number; turn: number };
+  /** Coins taken off the cost of the next card played. */
+  discountNext?: number;
+  /** Timed cost changes for the cards this player plays, while turnNumber <= until. */
+  costMods?: { multiplier?: number; add?: number; until: number }[];
+  /** Cap raises: permanent, or while turnNumber <= until. */
+  capBonus?: { amount: number; until?: number }[];
+  /** Applied at the start of this player's next turn: extra coins, a ceiling on the stock, coins handed to the opponent. */
+  nextIncome?: { add?: number; max?: number; give?: number; lose?: number };
   noTerrainUntil: number; // cannot play terrains while turnNumber <= this
   /** Story 15.2: no card is drawn at the start of the turn while turnNumber <= this. Absent in older states. */
   noDrawUntil?: number;
@@ -138,6 +148,8 @@ export type GameEvent =
   | { type: 'gameStarted'; firstPlayer: PlayerId; mode: DeckMode }
   | { type: 'turnStarted'; player: PlayerId; turnNumber: number }
   | { type: 'coinsGained'; player: PlayerId; amount: number; total: number }
+  /** Story 15.5: `player` loses `amount` coins; `to` receives them when set (a theft or a payment). */
+  | { type: 'coinsLost'; player: PlayerId; amount: number; to?: PlayerId }
   | { type: 'cardDrawn'; player: PlayerId; iid: string }
   | { type: 'cardBurned'; player: PlayerId; iid: string }
   | { type: 'deckReshuffled'; player: PlayerId | 'shared'; size: number }

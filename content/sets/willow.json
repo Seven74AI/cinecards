@@ -38,12 +38,25 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si Airk fait face à « Madmartigan » ou « Général-Khaël », il gagne : +70 PV / +30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "enemyOnBoard": [
+                  "wi-madmartigan",
+                  "wi-general-kael"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "hp": 70,
+                  "atk": 30
+                }
+              ]
             }
           ]
         }
@@ -758,12 +771,12 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous sortez 1 carte du terrain adverse lors de votre arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenEnemyCard"
             }
           ]
         }

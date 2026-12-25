@@ -2,7 +2,7 @@
  * Read-only helpers for UIs and bots. They never change state.
  */
 import type { Catalog, GameState, PlayerId, RuleError, Target } from './types.ts';
-import { auraModifiers, cardOf, characters, cycleActive, newG, stats, turnsUntilCycle, type Eff } from './ctx.ts';
+import { auraModifiers, playCost, cardOf, characters, cycleActive, newG, stats, turnsUntilCycle, type Eff } from './ctx.ts';
 import { computeStats as baseStats, type ComputedStats } from './state/compute-stats.ts';
 import { attacksAllowed as allowed, canAttack as can } from './combat/combat.ts';
 import { abilityBlocked } from './play/abilities.ts';
@@ -14,6 +14,8 @@ export function computeStats(catalog: Catalog, state: GameState, iid: string): C
   const g = newG(catalog, state);
   return state.instances[iid] && characters(g).some((b) => b.iid === iid) ? baseStats(catalog, state, iid, auraModifiers(g, iid)) : baseStats(catalog, state, iid);
 }
+/** What playing this card from the hand costs now (cost changes, discounts and free plays included). */
+export const costToPlay = (catalog: Catalog, state: GameState, player: PlayerId, iid: string): number => playCost(newG(catalog, state), player, iid);
 export const canAttack = (catalog: Catalog, state: GameState, iid: string): RuleError | null => can(newG(catalog, state), iid);
 export const attacksAllowed = (catalog: Catalog, state: GameState, iid: string): number => allowed(newG(catalog, state), iid);
 export const canUseAbility = (catalog: Catalog, state: GameState, player: PlayerId, iid: string, index: number): RuleError | null =>

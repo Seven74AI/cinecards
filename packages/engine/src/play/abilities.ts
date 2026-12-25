@@ -28,6 +28,8 @@ export function abilityBlocked(g: G, player: PlayerId, iid: string, index: numbe
     const cannot = canAttack(g, iid);
     if (cannot) return cannot;
   }
+  const price = effects.find((e) => e.op === 'cost')?.coins ?? 0;
+  if (price > g.s.players[player].coins) return { code: 'NOT_ENOUGH_COINS', params: { cost: price, coins: g.s.players[player].coins } };
   const cooldown = effects.find((e) => e.op === 'cooldown');
   if (cooldown) {
     const last = i.abilityTurns?.[index];
@@ -48,6 +50,13 @@ export function useAbility(g: G, player: PlayerId, iid: string, index: number, t
   const ab = cardOf(g, iid).abilities[index]!;
   const effects = (ab.effects ?? []) as Eff[];
   const i = inst(g, iid);
+  const price = effects.find((e) => e.op === 'cost')?.coins ?? 0;
+  if (price) {
+    const p = g.s.players[player];
+    p.coins -= price;
+    p.bonusCoins = Math.max(0, p.bonusCoins - price);
+    g.ev.push({ type: 'coinsLost', player, amount: price });
+  }
   i.usedAbilities.push(index);
   i.abilityTurns = { ...(i.abilityTurns ?? {}), [index]: g.s.players[player].turnNumber };
   if (ab.kind === 'attack') i.attacksUsed += 1; // replaces the normal attack

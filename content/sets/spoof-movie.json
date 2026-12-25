@@ -26,12 +26,17 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Cendare veut se faire respecter dans le ghetto, pour cela il va tabasser ses ennemis les plus faibles. Vous étourdissez vos cibles avec moins de 120 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "defender",
+              "filter": {
+                "maxHp": 119
+              },
+              "status": "stunned",
+              "turns": 1
             }
           ]
         },
@@ -277,12 +282,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Au prochain tour toutes les cartes adverses couterons 2 PO de plus.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "costChange",
+              "who": "opponent",
+              "add": 2,
+              "turns": 1
             }
           ]
         }
@@ -373,12 +380,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Au prochain tour votre adversaire vous donnera 2 de ses PIÈCES.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "nextIncome",
+              "who": "opponent",
+              "give": 2
             }
           ]
         }
@@ -405,12 +413,14 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre plafond passe à 12 pièces pdt 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "raiseCap",
+              "amount": 2,
+              "who": "me",
+              "turns": 2
             }
           ]
         },

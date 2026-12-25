@@ -12,7 +12,7 @@
       "abilities": [
         null,
         { "kind": "passive", "effects": [{ "op": "haste" }] },
-        null
+        { "kind": "onAttack", "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 6, "effects": [{ "op": "modify", "target": "self", "atk": { "roll": 10 }, "turns": 1 }] }] }] }
       ]
     }
   }

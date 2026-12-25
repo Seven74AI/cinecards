@@ -1,7 +1,10 @@
 {
   "notACard": ["rare"],
   "cards": {
-    "cd-mr-jourdain": { "aliases": ["Mr.Jourdain"] },
+    "cd-mr-jourdain": {
+      "aliases": ["Mr.Jourdain"],
+      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "raiseCap", "amount": 2, "who": "me" }] }]
+    },
     "cd-gedeon": {
       "abilities": [
         null,

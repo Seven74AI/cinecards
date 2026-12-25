@@ -1,7 +1,7 @@
 import { RULES } from '../rules.ts';
 import { randomInt } from '../rng.ts';
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
-import { cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, type G } from '../ctx.ts';
+import { board, holds, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, type G } from '../ctx.ts';
 import { checkWinner, damage, damagePlayer, processDeaths } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import type { EffectCtx } from '../effects/targets.ts';
@@ -103,13 +103,15 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
   }
 
   // conditional attack bonuses (Kent, Gomez)
-  for (const e of passives(g, attacker, 'attackBonusVs')) {
-    if (matches(g, player, attacker, dloc, 'enemies', e.filter)) atk += e.atk ?? 0;
-  }
+  // its own, plus those an ally gives to all its side (`who: "allies"`, story 15.4). `alternate`: one attack in two;
+  // `if`: a condition on the card that carries the bonus
+  const bonuses = [
+    ...passives(g, attacker, 'attackBonusVs').filter((e) => e.who !== 'allies').map((e) => ({ e, src: attacker })),
+    ...board(g).filter((b) => b.player === player).flatMap((b) => passives(g, b.iid, 'attackBonusVs').filter((e) => e.who === 'allies').map((e) => ({ e, src: b.iid }))),
+  ].filter(({ e, src }) => matches(g, player, src, dloc, 'enemies', e.filter) && (!e.alternate || (a.attackCount ?? 1) % 2 === 0) && holds(g, e.if, player, src));
+  for (const { e } of bonuses) atk += e.atk ?? 0;
   // "dégâts doublés contre…" (story 15.3): applied after the flat bonuses
-  for (const e of passives(g, attacker, 'attackBonusVs')) {
-    if (e.multiplier !== undefined && matches(g, player, attacker, dloc, 'enemies', e.filter)) atk *= e.multiplier;
-  }
+  for (const { e } of bonuses) if (e.multiplier !== undefined) atk *= e.multiplier;
 
   const ranged =
     hasStatus(g, attacker, 'precision') ||

@@ -400,8 +400,8 @@
           "text": "Pendant ce tour vous pouvez jouer gratuitement les cartes coûtants 3 PO ou moins.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playFree",
+              "maxCost": 3
             }
           ]
         }

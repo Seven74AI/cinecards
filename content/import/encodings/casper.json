@@ -22,7 +22,14 @@
         { "kind": "passive", "effects": [{ "op": "cycleInsensible", "every": 2 }] }
       ]
     },
-    "cp-dr-james-harvey": { "aliases": ["Dr.James-H"] },
+    "cp-dr-james-harvey": {
+      "aliases": ["Dr.James-H"],
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "who": "allies", "filter": { "rarity": "rare" }, "multiplier": 2 }] },
+        null
+      ]
+    },
     "cp-carrigan": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "allAllies", "filter": { "maxCost": 6 } }] }

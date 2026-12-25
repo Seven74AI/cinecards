@@ -59,6 +59,33 @@ export function startTurn(g: G, player: PlayerId): void {
   const before = p.coins;
   p.coins = Math.max(p.coins, Math.min(p.coins + income, coinCap(g, player)));
   events.push({ type: 'coinsGained', player, amount: p.coins - before, total: p.coins });
+  // story 15.5: what an earlier effect set for this turn
+  const next = p.nextIncome;
+  if (next) {
+    p.nextIncome = undefined;
+    if (next.add) {
+      p.coins += next.add;
+      p.bonusCoins += next.add;
+      events.push({ type: 'coinBonus', player, amount: next.add });
+    }
+    if (next.max !== undefined && p.coins > next.max) {
+      events.push({ type: 'coinsLost', player, amount: p.coins - next.max });
+      p.coins = next.max;
+    }
+    if (next.lose) {
+      const amount = Math.min(next.lose, p.coins);
+      p.coins -= amount;
+      if (amount) events.push({ type: 'coinsLost', player, amount });
+    }
+    if (next.give) {
+      const amount = Math.min(next.give, p.coins);
+      const foe = state.players[player === 0 ? 1 : 0];
+      p.coins -= amount;
+      foe.coins = Math.min(foe.coins + amount, coinCap(g, player === 0 ? 1 : 0));
+      if (amount) events.push({ type: 'coinsLost', player, amount, to: player === 0 ? 1 : 0 });
+    }
+  }
+  p.coinCap = coinCap(g, player);
 
   for (const iid of p.characters) if (iid) state.instances[iid]!.attacksUsed = 0;
 
@@ -115,6 +142,10 @@ export function finishEndTurn(g: G): void {
   p.coins = Math.min(Math.max(0, p.coins - p.bonusCoins), coinCap(g, player));
   p.bonusCoins = 0;
   p.freePlay = false;
+  // timed cost changes and cap raises end with the last turn they cover (story 15.5)
+  if (p.costMods) p.costMods = p.costMods.filter((m) => m.until > p.turnNumber);
+  if (p.capBonus) p.capBonus = p.capBonus.filter((c) => c.until === undefined || c.until > p.turnNumber);
+  p.coinCap = coinCap(g, player);
   events.push({ type: 'turnEnded', player });
   startTurn(g, other(player));
 }

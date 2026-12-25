@@ -60,6 +60,11 @@ test('hot seat: an arrival effect asks for up to N targets, and "Aucune cible" s
         if (await confirm.isDisabled()) await page.locator('.card.is-target').first().click();
         await confirm.click();
       }
+      // a card with several effects asks once per effect (Spider: lower an ATK, then destroy a card): answer the rest
+      for (let more = 0; more < 4 && (await skip.isVisible().catch(() => false)); more++) {
+        await skip.click();
+        await page.waitForTimeout(300);
+      }
       await expect(confirm).toBeHidden();
       return;
     }

@@ -46,6 +46,18 @@
         null
       ]
     },
+    "wi-airk": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "enemyOnBoard": ["wi-madmartigan", "wi-general-kael"] }, "effects": [{ "op": "modify", "target": "self", "hp": 70, "atk": 30 }] }] }
+      ]
+    },
+    "wi-reine-bavmorda-transformee": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenEnemyCard" }] }
+      ]
+    },
     "wi-general-kael": {
       "aliases": ["Kael", "Général-Khaël"]
     },

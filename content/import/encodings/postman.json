@@ -3,7 +3,7 @@
   "cards": {
     "pm-aby": {
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenEnemyCard", "filter": { "category": "terrain" } }] },
         null,
         { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 40 }] }
       ]
@@ -14,6 +14,12 @@
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["pm-ford-lincoln-mercury", "pm-shakespear"] }, "status": "stunned", "turns": 2 }] }
       ]
     },
+    "pm-bill": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "onBoard": ["pm-shakespear"] }, "effects": [{ "op": "scale", "target": "self", "atkPct": 200, "hpPct": 200 }], "else": [{ "op": "if", "cond": { "inGraveyard": ["pm-shakespear"] }, "effects": [{ "op": "scale", "target": "self", "atkPct": 200, "hpPct": 200 }] }] }] },
+        null
+      ]
+    },
     "pm-colonel-guetti": { "aliases": ["Colonel-Guetti", "C.Guetti"] },
     "pm-ford-lincoln-mercury": {
       "aliases": ["Ford"],
@@ -22,7 +28,7 @@
     "pm-general-bethleem": { "aliases": ["Général-Béthleem", "Béthléem"] },
     "pm-le-vieux-postier": {
       "abilities": [
-        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "multiplier": 2, "alternate": true }] },
         { "kind": "onPlay", "effects": [{ "op": "damage", "target": "chosenEnemy", "amount": 50 }] }
       ]
     },

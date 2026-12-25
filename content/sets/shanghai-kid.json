@@ -269,12 +269,12 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "AU prochain tour vous aurez 3 PIÈCES supplementaires.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "nextIncome",
+              "add": 3
             }
           ]
         }

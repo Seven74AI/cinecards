@@ -387,12 +387,33 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Combo « Canin » activé : « Milo » « Kwark » « Didier » gagnent STATS x3.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "allOnBoard": [
+                  "tm-milo",
+                  "cg-kwark",
+                  "dv-didier"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "all",
+                  "filter": {
+                    "ids": [
+                      "tm-milo",
+                      "cg-kwark",
+                      "dv-didier"
+                    ]
+                  },
+                  "atkPct": 200,
+                  "hpPct": 200
+                }
+              ]
             }
           ]
         }
@@ -1307,12 +1328,29 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Piochez 1 carte OU prennez 5 pièces au joueur adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Piocher 1 carte",
+                "Prendre 5 pièces à l'adversaire"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "draw",
+                    "count": 1
+                  }
+                ],
+                [
+                  {
+                    "op": "stealCoins",
+                    "amount": 5
+                  }
+                ]
+              ]
             }
           ]
         },
@@ -1373,12 +1411,13 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le plafond des 2 joueurs passe à 12 PO.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "raiseCap",
+              "amount": 2,
+              "who": "both"
             }
           ]
         },
@@ -1802,12 +1841,14 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Prive les cartes adverses d'ATQ mais pas de leurs effets au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "allEnemies",
+              "atk": 0,
+              "turns": 1
             }
           ]
         },
@@ -2214,8 +2255,11 @@
           "text": "Lyam Nesson est prêt à tout pour retrouver sa fille, lorsqu'il passe sous la MOITIÉ de ses PV il inflige le DOUBLE de ses dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "multiplier": 2,
+              "if": {
+                "selfHpBelowPct": 50
+              }
             }
           ]
         },
@@ -2399,12 +2443,17 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leur dégâts à 1 carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosen",
+              "amount": {
+                "pct": 200,
+                "stat": "atk",
+                "of": "self"
+              }
             }
           ]
         }
@@ -2507,12 +2556,17 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "( coûte 2 PO ). Inflige -80 PV à une carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cost",
+              "coins": 2
+            },
+            {
+              "op": "damage",
+              "target": "chosen",
+              "amount": 80
             }
           ]
         },
@@ -2522,12 +2576,17 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "( coûte 6 PO ). Inflige -130 PV à une carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cost",
+              "coins": 6
+            },
+            {
+              "op": "damage",
+              "target": "chosen",
+              "amount": 130
             }
           ]
         },
@@ -2537,12 +2596,17 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "( coûte 8 PO ). Inflige -90 PV à TOUTE la table adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cost",
+              "coins": 8
+            },
+            {
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 90
             }
           ]
         },
@@ -2552,12 +2616,19 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "( coûte 12 PO, usage unique ). Détruit n'importe quelle carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cost",
+              "coins": 12
+            },
+            {
+              "op": "oncePerGame"
+            },
+            {
+              "op": "destroy",
+              "target": "chosenCard"
             }
           ]
         }

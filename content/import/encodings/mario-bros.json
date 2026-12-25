@@ -167,7 +167,7 @@
             }
           ]
         },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "nextIncome", "who": "opponent", "give": 10 }] }
       ]
     },
     "mb-yoshi": {

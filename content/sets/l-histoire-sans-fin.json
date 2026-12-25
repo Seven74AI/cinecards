@@ -92,12 +92,18 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "hf-bastien"
+                ]
+              },
+              "status": "silence"
             }
           ]
         },
@@ -648,12 +654,16 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes du monde de « Fantasia » perdent -50% de leur PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "set": "l-histoire-sans-fin"
+              },
+              "hpPct": -50
             }
           ]
         }

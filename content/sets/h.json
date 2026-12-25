@@ -95,12 +95,15 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Expulse 1 carte adverse ayant 40 PV ou moins.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenEnemy",
+              "filter": {
+                "maxHp": 40
+              }
             }
           ]
         }
@@ -308,12 +311,22 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Sabri casse les couilles et vient gratter pour quelques pièces, votre adversaire n'auras que 5 pièces au prochain tour; de plus Sabri vole +30 ATQ / +30 PV à 1 carte de type COMMUNE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "nextIncome",
+              "who": "opponent",
+              "max": 5
+            },
+            {
+              "op": "drain",
+              "target": "chosen",
+              "filter": {
+                "role": "commune"
+              },
+              "atk": 30,
+              "hp": 30
             }
           ]
         }

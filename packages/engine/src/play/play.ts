@@ -1,5 +1,5 @@
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { cardOf, inst, passives, type G } from '../ctx.ts';
+import { cardOf, inst, passives, playCost, type G } from '../ctx.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
@@ -25,8 +25,7 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   const handIdx = p.hand.indexOf(iid);
   if (handIdx < 0) return err('CARD_NOT_IN_HAND');
   const card = cardOf(g, iid);
-  const printed = card.cost ?? 0;
-  const cost = p.freePlay ? 0 : printed;
+  const cost = playCost(g, player, iid);
   if (cost > p.coins) return err('NOT_ENOUGH_COINS', { cost, coins: p.coins });
   if (card.category === 'terrain' && p.noTerrainUntil >= p.turnNumber) return err('TERRAIN_LOCKED');
 
@@ -48,6 +47,7 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   p.coins -= cost;
   p.bonusCoins = Math.max(0, p.bonusCoins - cost);
   if (p.freePlay) p.freePlay = false;
+  else if (p.discountNext) p.discountNext = 0;
   enterPlay(g, player, iid, chosen, cost, targets, option);
   settle(g, true);
   return { ok: true, state, events };

@@ -71,12 +71,12 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le club est fermé, votre adversaire ne piochera pas de carte au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockDraw",
+              "turns": 1
             }
           ]
         },
@@ -156,8 +156,11 @@
           "text": "Dorian éxécute sa cible en 1 coup si elle possède - de 80PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "maxHp": 79
+              },
+              "atk": 1000
             }
           ]
         },
@@ -293,12 +296,33 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Combo « canin » activé : Milo / Kwark / Didier, STATS x3.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "allOnBoard": [
+                  "tm-milo",
+                  "cg-kwark",
+                  "dv-didier"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "all",
+                  "filter": {
+                    "ids": [
+                      "tm-milo",
+                      "cg-kwark",
+                      "dv-didier"
+                    ]
+                  },
+                  "atkPct": 200,
+                  "hpPct": 200
+                }
+              ]
             }
           ]
         }

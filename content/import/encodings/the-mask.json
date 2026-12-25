@@ -5,14 +5,14 @@
       "aliases": ["Dorian"],
       "abilities": [
         null,
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "lockDraw", "turns": 1 }] },
         { "kind": "onPlay", "effects": [{ "op": "damage", "target": "self", "amount": 50 }, { "op": "modify", "target": "self", "atk": 70 }] }
       ]
     },
     "tm-dorian-transforme": {
       "abilities": [
         null,
-        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "maxHp": 79 }, "atk": 1000 }] },
         { "kind": "passive", "effects": [{ "op": "onKill", "reattack": true }] }
       ]
     },
@@ -33,7 +33,7 @@
     "tm-milo": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["tm-masque-de-loki"], "zones": ["deck"] }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "allOnBoard": ["tm-milo", "cg-kwark", "dv-didier"] }, "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["tm-milo", "cg-kwark", "dv-didier"] }, "atkPct": 200, "hpPct": 200 }] }] }
       ]
     },
     "tm-cocobongo-club": {

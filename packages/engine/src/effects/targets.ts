@@ -23,7 +23,7 @@ export interface EffectCtx {
 }
 
 /** Target specs that need the player to choose (used by the UI and by the engine to validate). */
-export const CHOSEN_SPECS = ['chosen', 'chosenAlly', 'chosenEnemy', 'chosenCard', 'chosenEnemyOrSelfAlly'] as const;
+export const CHOSEN_SPECS = ['chosen', 'chosenAlly', 'chosenEnemy', 'chosenCard', 'chosenEnemyCard', 'chosenAllyCard', 'chosenEnemyOrSelfAlly'] as const;
 
 /** Can an effect from `ctx` affect this board card? (immunity, insensibility, spell immunity) */
 export function affectable(g: G, ctx: Pick<EffectCtx, 'player' | 'fromSpell'>, entry: BoardEntry): boolean {
@@ -35,13 +35,13 @@ export function affectable(g: G, ctx: Pick<EffectCtx, 'player' | 'fromSpell'>, e
 
 /** Legal options for a target spec, before choosing. */
 export function candidates(g: G, spec: string, ctx: Pick<EffectCtx, 'player' | 'source' | 'fromSpell'>, filter?: Eff['filter']): BoardEntry[] {
-  const pool = spec === 'chosenCard' ? board(g) : characters(g);
+  const pool = spec === 'chosenCard' || spec === 'chosenEnemyCard' || spec === 'chosenAllyCard' ? board(g) : characters(g);
   const who =
-    spec === 'chosenAlly' || spec === 'allAllies'
+    spec === 'chosenAlly' || spec === 'allAllies' || spec === 'chosenAllyCard' || spec === 'randomAlly' || spec === 'strongestAlly' || spec === 'weakestAlly'
       ? 'allies'
       : spec === 'otherAllies'
         ? 'otherAllies'
-        : spec === 'chosenEnemy' || spec === 'allEnemies' || spec === 'randomEnemy' || spec === 'highestAtkEnemy'
+        : spec === 'chosenEnemy' || spec === 'allEnemies' || spec === 'randomEnemy' || spec === 'highestAtkEnemy' || spec === 'chosenEnemyCard' || spec === 'strongestEnemy' || spec === 'weakestEnemy'
           ? 'enemies'
           : 'any';
   return pool.filter((b) => matches(g, ctx.player, ctx.source, b, who, filter) && affectable(g, ctx, b));
@@ -70,7 +70,16 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
   const pool = candidates(g, spec, ctx, e.filter);
   if (spec === 'all' || spec === 'allAllies' || spec === 'allEnemies' || spec === 'otherAllies') return pool.map((b) => b.iid);
   if (spec === 'allBoard') return board(g).filter((b) => affectable(g, ctx, b)).map((b) => b.iid);
-  if (spec === 'randomEnemy') return pool.length ? [pool[randomInt(g.s, pool.length)]!.iid] : [];
+  if (spec === 'randomEnemy' || spec === 'randomAlly' || spec === 'random') return pool.length ? [pool[randomInt(g.s, pool.length)]!.iid] : [];
+  // "la carte la plus forte / la plus faible" (story 15.4): by current ATK, or by remaining PV with `by: "hp"`;
+  // `count` takes the N first, `rank: 2` starts at the second; ties keep table order
+  const m = /^(strongest|weakest)(Enemy|Ally)?$/.exec(spec);
+  if (m) {
+    const val = (iid: string) => stats(g, iid)[e.by === 'hp' ? 'hp' : 'atk'];
+    const sorted = [...pool].sort((a, b) => (m[1] === 'strongest' ? val(b.iid) - val(a.iid) : val(a.iid) - val(b.iid)));
+    const from = Math.max(0, (e.rank ?? 1) - 1);
+    return sorted.slice(from, from + count).map((b) => b.iid);
+  }
   if (spec === 'highestAtkEnemy') {
     const sorted = [...pool].sort((a, b) => stats(g, b.iid).atk - stats(g, a.iid).atk);
     return sorted[0] ? [sorted[0].iid] : [];

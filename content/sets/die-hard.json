@@ -27,8 +27,8 @@
           "text": "Choisissez 1 carte, elle sort du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenCard"
             }
           ]
         },
@@ -42,8 +42,17 @@
           "text": "Argyle vous à trouvé quelques mignones oursonnes : +30 PV à TOUTES vos cartes / +50 PV au monde de « Die Hard ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "hp": 30
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "set": "die-hard"
+              },
+              "hp": 20
             }
           ]
         }
@@ -349,12 +358,18 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Walter tacle « John-McClane », s'il est sur le terrain Walter lui vole la moitié de ses PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "drain",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane"
+                ]
+              },
+              "hpPct": 50
             }
           ]
         },

@@ -2,7 +2,7 @@
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
     "dv-lascars": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "stealFromHand" }] }] },
-    "dv-mr-bean": { "abilities": [null, null, { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }] },
+    "dv-mr-bean": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "raiseCap", "amount": 2, "who": "both" }] }, { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }] },
     "dv-u-s-s-alabama": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["Échanger les mains", "Ne rien faire"], "options": [[{ "op": "swapHands" }], [{ "op": "none" }]] }] }
@@ -31,7 +31,7 @@
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "poison", "amount": 20, "turns": 3 }, { "op": "status", "target": "allAllies", "status": "poison", "amount": 20, "turns": 4 }] },
         { "kind": "flavor" },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "allOnBoard": ["tm-milo", "cg-kwark", "dv-didier"] }, "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["tm-milo", "cg-kwark", "dv-didier"] }, "atkPct": 200, "hpPct": 200 }] }] }
       ]
     },
     "dv-eclope-de-cul-de-jatte": {
@@ -59,7 +59,7 @@
       "aliases": ["Mimi"],
       "abilities": [
         null,
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Piocher 1 carte", "Prendre 5 pièces à l'adversaire"], "options": [[{ "op": "draw", "count": 1 }], [{ "op": "stealCoins", "amount": 5 }]] }] },
         { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "status", "target": "chosenEnemy", "status": "poison", "amount": 30 }] }
       ]
     },
@@ -98,7 +98,7 @@
       "checked": true,
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "modify", "target": "defender", "atk": -50 }] }, null]
     },
-    "dv-roi-heenok": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosen", "atkPct": 100 }] }, null] },
+    "dv-roi-heenok": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "setStats", "target": "allEnemies", "atk": 0, "turns": 1 }] }, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosen", "atkPct": 100 }] }, null] },
     "dv-schneider": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "scale", "target": "allAllies", "filter": { "rarity": "rare" }, "atkPct": 100 }] }, null] },
     "dv-stew": {
       "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "role": "commune" }, "atkPct": 100, "hpPct": 100 }] }]
@@ -108,7 +108,7 @@
     },
     "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [null, { "kind": "flavor" }] },
     "dv-tabasco": { "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "filter": { "wounded": true }, "amount": 100 }] }] },
-    "dv-warboys-squad": { "aliases": ["WarBoys"], "abilities": [{ "kind": "onPlay", "effects": [{ "op": "absorb", "target": "all", "filter": { "element": "bolt" }, "pct": 50 }] }, null] },
+    "dv-warboys-squad": { "aliases": ["WarBoys"], "abilities": [{ "kind": "onPlay", "effects": [{ "op": "absorb", "target": "all", "filter": { "element": "bolt" }, "pct": 50 }] }, { "kind": "onDeath", "effects": [{ "op": "damage", "target": "chosen", "amount": { "pct": 200, "stat": "atk", "of": "self" } }] }] },
     "dv-who-killed-captain-alex": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["La table adverse", "Ma table"], "options": [
@@ -117,7 +117,16 @@
         ] }] }
       ]
     },
-    "dv-yojimbo": { "note": { "kind": "passive", "effects": [{ "op": "haste" }] } },
+    "dv-taken": { "abilities": [{ "kind": "passive", "effects": [{ "op": "attackBonusVs", "multiplier": 2, "if": { "selfHpBelowPct": 50 } }] }, null] },
+    "dv-yojimbo": {
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "abilities": [
+        { "kind": "attack", "effects": [{ "op": "cost", "coins": 2 }, { "op": "damage", "target": "chosen", "amount": 80 }] },
+        { "kind": "attack", "effects": [{ "op": "cost", "coins": 6 }, { "op": "damage", "target": "chosen", "amount": 130 }] },
+        { "kind": "attack", "effects": [{ "op": "cost", "coins": 8 }, { "op": "damage", "target": "allEnemies", "amount": 90 }] },
+        { "kind": "attack", "effects": [{ "op": "cost", "coins": 12 }, { "op": "oncePerGame" }, { "op": "destroy", "target": "chosenCard" }] }
+      ]
+    },
     "dv-ytp-006": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "status", "target": "chosen", "status": "silence" }, { "op": "damage", "target": "previous", "amount": 80 }] },

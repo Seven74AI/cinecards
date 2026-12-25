@@ -263,8 +263,12 @@ Targets are always **cards on the table**. A player, a hand, a deck or a graveya
 | `chosenEnemy` | chosen among enemy characters | characters |
 | `chosenCard` | chosen among every card on the table, any zone, either side | all zones |
 | `chosenEnemyOrSelfAlly` | accepted, but behaves exactly like `chosen` | characters |
+| `chosenEnemyCard` / `chosenAllyCard` | chosen among the opponent's / the controller's cards, any zone ("brûlez 1 terrain adverse", with `filter.category`) | all zones |
+| `randomAlly` / `random` | one random character of the controller / of the table | characters |
+| `strongest` / `strongestEnemy` / `strongestAlly` | the character with the highest current ATK (`"by": "hp"`: the most remaining PV). `count` takes the N first, `"rank": 2` starts at the second ("la seconde carte la plus forte"); table order breaks ties | characters |
+| `weakest` / `weakestEnemy` / `weakestAlly` | the same, lowest first | characters |
 
-Absent: random ally, random card, lowest ATK, highest/lowest HP, highest-ATK ally, "adjacent to this
+Absent: "adjacent to this
 card", "the played card", "the card that died", the opponent's choice. Any other string selects nothing.
 
 ### 3.2 Effect `filter` (inside an effect, an `aura` or `attackBonusVs`)
@@ -286,7 +290,7 @@ card", "the played card", "the card that died", the opponent's choice. Any other
 All given keys must match. The state keys (`wounded`, `minHp`, `maxHp`, `minAtk`, `maxAtk`) are read when the effect
 resolves; inside an `aura` they read the stats without auras. For cards outside the table (`revive`, `fetch`) only the
 printed keys apply, and `maxHp` reads the printed PV. No filter on statuses, on gender, or on "the strongest / the
-weakest" card. `damageTaken.filter` reads `set` only.
+weakest" card. `damageTaken.filter` reads the printed keys.
 
 ### 3.3 `count`, `min`, `exactly`
 
@@ -665,6 +669,41 @@ ability, `of: "self"` reads the dead card's printed stats. With `target: "attack
 "effects": [ { "op": "modify", "target": "self", "atk": { "n": 20, "per": { "who": "otherAllies" } }, "hp": { "n": 20, "per": { "who": "otherAllies" } } } ]
 ```
 
+### `if` (story 15.4)
+`cond`, `effects`, `else` (optional). Runs `effects` when the condition holds as the effect resolves, `else`
+otherwise. Chosen targets of both branches are asked beforehand, like the branches of a die.
+
+| `cond` key | Holds when |
+|---|---|
+| `allyOnBoard` / `enemyOnBoard` / `onBoard` | one of these card ids is on the controller's / the opponent's / either table (any zone) |
+| `allOnBoard` | every listed id is on a table ("si A, B et C sont sur le terrain") |
+| `inGraveyard` | one of the ids is in a graveyard |
+| `selfHpBelow` / `selfHpBelowPct` | the source's remaining PV is under that value / that percentage of its max PV |
+| `count` | `{ "who", "filter", "min", "max" }`: the number of matching characters on the table is in range ("si vous avez 3 cartes ou plus") |
+
+All given keys must hold. The same object is accepted as `if` on `attackBonusVs`.
+```json
+"text": "Si Mork est sur le terrain, il perd 100 PV ; sinon piochez 1 carte.",
+"effects": [ { "op": "if", "cond": { "onBoard": ["hf-mork"] }, "effects": [ { "op": "damage", "target": "all", "filter": { "ids": ["hf-mork"] }, "amount": 100 } ], "else": [ { "op": "draw" } ] } ]
+```
+
+### Coins and costs (story 15.5)
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `cost` | `coins` | Marker, like `cooldown`: using this `active` / `attack` ability costs that many coins ("( coûte 2 PO )"); refused without them |
+| `stealCoins` | `amount` | Takes up to `amount` coins from the opponent now; usable this turn, the surplus over the cap is lost at the end of the turn |
+| `setCoins` | `amount`, `who` (`opponent` default, `me`) | That player's stock falls to `amount` if it is higher ("repasse à 1 PO") |
+| `nextIncome` | `who` (`me` default, `opponent`), `add`, `max`, `lose`, `give` | At the start of that player's next turn, after the income: `add` coins for that turn; `max` a ceiling on the stock ("n'aura que 5 pièces"); `lose` coins removed ("sera privé de 5 pièces"); `give` coins handed to the other player ("vous donnera 2 pièces") |
+| `raiseCap` | `amount`, `who` (`me`, `opponent`, `both`), `turns` (optional) | The stock cap rises, for good or for that many of the player's turns ("plafond à 12 PO") |
+| `costChange` | `who` (`opponent` default, `me`), `multiplier`, `add`, `turns` (1) | The cards that player plays cost more or less during their next `turns` turns (for `me`, the current turn counts) |
+| `discountNext` | `amount` | The next card the controller plays costs that much less |
+| `playFree` | `maxCost` (optional) | Without it: the next card is free. With it: every card of that printed cost or less is free until the end of this turn |
+| `costMod` (**passive**) | `who` (`enemies` default, `allies`), `multiplier`, `add`, `filter` | While the card is on the table, the cards of that side cost more or less to play ("les cartes adverses coûtent le triple") |
+
+Costs: multipliers first (rounded up), then additions, then the discount; never below 0. The existing `coins` op
+still gives bonus coins to the controller for this turn only.
+
 ### `scale` — T (story 15.3)
 `atkPct`, `hpPct` (change in percent of the **current** value: `100` = doubled, `200` = tripled, `-50` = halved),
 `turns` (optional). A permanent modifier computed when it resolves, rounded down to tens. "STATS doublés" =
@@ -678,7 +717,7 @@ these values ("passe à 200 PV / 100 ATQ").
 Current ATK and remaining PV are exchanged ("inverse les PV / ATQ"). `turns` optional.
 
 ### `drain` — T (story 15.3)
-`atk`, `hp` (int). Takes that much ATK / PV from each target (never more than it has; a target at 0 PV dies) and
+`atk`, `hp` (int) and/or `atkPct`, `hpPct` (share of the target's current stats). Takes that much ATK / PV from each target (never more than it has; a target at 0 PV dies) and
 gives the total to the source ("vole 10 ATQ à toutes les cartes adverses").
 
 ### `absorb` — T
@@ -890,6 +929,8 @@ Only for deaths at 0 HP (not `destroy`).
 ### `attackBonusVs`
 `filter` (§3.2), `atk` (int) added to this card's strike damage when the defender matches, and/or `multiplier`
 (`2` = "dégâts doublés contre…"), applied after the flat bonuses. Omit `filter` for every defender.
+`"who": "allies"`: every card of the controller gets the bonus while this card is on the table. `"alternate": true`:
+one attack in two (the 2nd, 4th…). `"if"`: a condition of the `if` op, read on the carrier (`selfHpBelowPct` …).
 ```json
 "text": "Gagne +30 ATQ quand il attaque une carte Hot Shots! adverse.",
 "effects": [ { "op": "attackBonusVs", "filter": { "set": "hot-shots" }, "atk": 30 } ]

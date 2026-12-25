@@ -20,6 +20,16 @@
       "abilities": [
         { "kind": "active", "effects": [{ "op": "status", "target": "highestAtkEnemy", "status": "poison", "amount": 40, "turns": 5 }] }
       ]
+    },
+    "pv-keuf-du-bario": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "raiseCap", "amount": 2, "who": "me" }] }
+      ]
+    },
+    "pv-le-vendeur-de-clope": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "discountNext", "amount": 2 }] }
+      ]
     }
   }
 }

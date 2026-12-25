@@ -29,12 +29,13 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire vous écoutes et plantes 5 de ses pièces, il en est privé au prochain tour Au second tour, elle vont dans votre banque.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "nextIncome",
+              "who": "opponent",
+              "give": 5
             }
           ]
         }

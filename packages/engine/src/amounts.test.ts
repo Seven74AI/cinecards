@@ -144,3 +144,63 @@ describe('15.4 filters', () => {
     expect(r.state.pending).toMatchObject({ kind: 'targets', requests: [{ options: [r.state.players[0].terrains[0]] }] });
   });
 });
+
+describe('15.4 strongest / weakest, conditions, ally-wide attack bonuses', () => {
+  it('strongest / weakest targets, by ATK or PV, with rank', () => {
+    const { catalog, state } = setup([
+      sp('top', [{ op: 'damage', target: 'strongestEnemy', amount: 10 }]),
+      sp('second', [{ op: 'damage', target: 'strongestEnemy', rank: 2, amount: 20 }]),
+      sp('low', [{ op: 'damage', target: 'weakest', by: 'hp', amount: 30 }]),
+      ...base,
+    ]);
+    const mine = put(state, 'c', 0, 'characters', 0); // 20 / 60: weakest PV of the table
+    const b = put(state, 'b', 1, 'characters', 0); // 50
+    const e = put(state, 'e', 1, 'characters', 1); // 60
+    let r = play(catalog, state, 'top');
+    r = play(catalog, r.state, 'second');
+    r = play(catalog, r.state, 'low');
+    expect([e, b, mine].map((x) => r.state.instances[x]!.damage)).toEqual([10, 20, 30]);
+  });
+
+  it('`if` runs its effects or its else from the table, a graveyard or a count', () => {
+    const fx = (cond: unknown) => sp(`if${JSON.stringify(cond).length}${Math.random()}`.slice(0, 12), [{ op: 'if', cond, effects: [{ op: 'modify', target: 'allAllies', atk: 100 }], else: [{ op: 'modify', target: 'allAllies', atk: 10 }] }]);
+    const cards = [fx({ enemyOnBoard: ['b'] }), fx({ allOnBoard: ['a', 'e'] }), fx({ inGraveyard: ['d'] }), fx({ count: { who: 'enemies', min: 2 } })];
+    const { catalog, state } = setup([...cards, ...base]);
+    const a = put(state, 'a', 0, 'characters', 0);
+    put(state, 'b', 1, 'characters', 0);
+    const dead = put(state, 'd', 1, 'hand');
+    state.players[1].hand = [];
+    state.players[1].graveyard.push(dead);
+    state.players[0].coins = 9;
+    let r = play(catalog, state, cards[0]!.id); // b is there: +100
+    r = play(catalog, r.state, cards[1]!.id); // e is missing: +10
+    r = play(catalog, r.state, cards[2]!.id); // d is dead: +100
+    r = play(catalog, r.state, cards[3]!.id); // one enemy only: +10
+    expect(st(catalog, r.state, a)[0]).toBe(30 + 220);
+  });
+
+  it('attackBonusVs for all allies, on one attack in two, and under a PV threshold', () => {
+    const chief = char('chief', 1, 200, 10, { abilities: [ab('passive', [{ op: 'attackBonusVs', who: 'allies', multiplier: 2, filter: { rarity: 'rare' } }])] });
+    const old = char('old', 1, 200, 40, { abilities: [ab('passive', [{ op: 'attackBonusVs', multiplier: 2, alternate: true }, { op: 'attackBonusVs', atk: 100, if: { selfHpBelowPct: 50 } }])] });
+    const { catalog, state } = setup([chief, old, ...base, char('wall', 1, 900, 0)]);
+    put(state, 'chief', 0, 'characters', 0);
+    const a = put(state, 'a', 0, 'characters', 1);
+    const o = put(state, 'old', 0, 'characters', 2);
+    const rare = put(state, 'b', 1, 'characters', 0);
+    const wall = put(state, 'wall', 1, 'characters', 1);
+    state.players[0].turnNumber = 2;
+    let r = ok(catalog, state, { type: 'attack', player: 0, attacker: a, target: { kind: 'card', iid: rare } });
+    expect(r.state.instances[rare]!.damage).toBe(60);
+    const hit = (s: GameState) => {
+      s.instances[o]!.attacksUsed = 0;
+      const before = s.instances[wall]!.damage;
+      const n = ok(catalog, s, { type: 'attack', player: 0, attacker: o, target: { kind: 'card', iid: wall } });
+      return [n.state, n.state.instances[wall]!.damage - before] as const;
+    };
+    const [s1, d1] = hit(r.state);
+    const [s2, d2] = hit(s1);
+    s2.instances[o]!.damage = 150;
+    const [, d3] = hit(s2);
+    expect([d1, d2, d3]).toEqual([40, 80, 140]);
+  });
+});

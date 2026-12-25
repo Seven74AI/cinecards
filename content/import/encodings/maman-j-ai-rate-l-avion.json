@@ -39,7 +39,11 @@
       ]
     },
     "ma-harry": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "allOnBoard": ["ma-harry", "ma-marvin"] }, "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["ma-harry", "ma-marvin"] }, "atkPct": 100, "hpPct": 100 }] }] },
+        null
+      ]
     },
     "ma-hotel-ding-ding-dong": {
       "checked": true,
@@ -78,7 +82,11 @@
       "aliases": [
         "Kévin"
       ],
-      "checked": true
+      "checked": true,
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "drain", "target": "all", "filter": { "ids": ["ma-buzz-mccallister"] }, "atkPct": 100 }, { "op": "status", "target": "all", "filter": { "ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"] }, "status": "silence" }] }
+      ]
     },
     "ma-le-repas": {
       "abilities": [
@@ -150,7 +158,7 @@
     },
     "ma-mitch-murphy": {
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "setStats", "target": "allEnemies", "atk": 0, "turns": 2 }] },
         {
           "kind": "onPlay",
           "effects": [

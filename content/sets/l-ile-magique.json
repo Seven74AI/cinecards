@@ -48,8 +48,12 @@
           "text": "Vos cartes infligent le DOUBLE de leur dégâts contre les cartes de type [star icon]",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "who": "allies",
+              "filter": {
+                "element": "star"
+              },
+              "multiplier": 2
             }
           ]
         }
@@ -351,8 +355,8 @@
           "text": "Votre adversaire repasse à 1 PO. Porca mizeria ..",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setCoins",
+              "amount": 1
             }
           ]
         }
@@ -601,12 +605,14 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Au prochain tour les cartes de votre adversaire couterons le double.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "costChange",
+              "who": "opponent",
+              "multiplier": 2,
+              "turns": 1
             }
           ]
         }

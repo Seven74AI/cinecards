@@ -189,12 +189,13 @@
             "icon": "leaf",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos plantations vous rapportes beaucoup, benco vous passez à un plafond de 12 PO jusqu'à la FIN de la partie.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "raiseCap",
+              "amount": 2,
+              "who": "me"
             }
           ]
         }

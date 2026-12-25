@@ -97,6 +97,35 @@ export function matches(g: G, srcOwner: PlayerId, srcIid: string, target: BoardE
   return true;
 }
 
+/**
+ * A condition read when an effect resolves (`if` op, `attackBonusVs.if`; story 15.4). All given keys must hold.
+ * `allyOnBoard` / `enemyOnBoard` / `onBoard`: one of these card ids is on that table (any zone);
+ * `allOnBoard`: every listed id is on a table; `inGraveyard`: one of the ids is in a graveyard;
+ * `selfHpBelow` (PV) / `selfHpBelowPct` (% of max PV): the source's remaining PV is under it;
+ * `count`: `{ who, filter, min, max }` number of matching characters on the table.
+ */
+export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: string): boolean {
+  if (!cond) return true;
+  const here = (ids: unknown, side?: PlayerId) => listOf(ids).some((id) => board(g).some((b) => (side === undefined || b.player === side) && g.s.instances[b.iid]!.cardId === id));
+  const foe = (1 - player) as PlayerId;
+  if (cond.allyOnBoard && !here(cond.allyOnBoard, player)) return false;
+  if (cond.enemyOnBoard && !here(cond.enemyOnBoard, foe)) return false;
+  if (cond.onBoard && !here(cond.onBoard)) return false;
+  if (cond.allOnBoard && !listOf(cond.allOnBoard).every((id) => here(id))) return false;
+  if (cond.inGraveyard && !listOf(cond.inGraveyard).some((id) => g.s.players.some((p) => p.graveyard.some((iid) => g.s.instances[iid]!.cardId === id)))) return false;
+  if (cond.selfHpBelow !== undefined || cond.selfHpBelowPct !== undefined) {
+    if (!onBoard(g, source)) return false;
+    const st = stats(g, source);
+    if (cond.selfHpBelow !== undefined && st.hp >= cond.selfHpBelow) return false;
+    if (cond.selfHpBelowPct !== undefined && st.hp * 100 >= st.maxHp * cond.selfHpBelowPct) return false;
+  }
+  if (cond.count) {
+    const n = characters(g).filter((b) => matches(g, player, source, b, cond.count.who ?? 'all', cond.count.filter)).length;
+    if (n < (cond.count.min ?? 0) || n > (cond.count.max ?? Infinity)) return false;
+  }
+  return true;
+}
+
 let inAura = false;
 const listOf = (v: unknown): string[] => (Array.isArray(v) ? (v as string[]) : [v as string]);
 
@@ -165,5 +194,36 @@ export function turnsUntilCycle(g: G, iid: string, every: number): number {
 export function coinCap(g: G, player: PlayerId): number {
   let cap = 10;
   for (const b of board(g)) if (b.player === player) for (const e of passives(g, b.iid, 'coinCap')) cap += e.amount ?? 0;
+  const p = g.s.players[player];
+  for (const c of p.capBonus ?? []) if (c.until === undefined || p.turnNumber <= c.until) cap += c.amount;
   return cap;
+}
+
+/**
+ * What a card in hand costs its player now (story 15.5): printed cost, then the `costMod` passives on the table
+ * (`who`: "allies" = the cards of the carrier's player, "enemies" = the opponent's), the player's timed changes,
+ * the discount on the next card, and free plays. Multipliers first, then additions; never below 0.
+ */
+export function playCost(g: G, player: PlayerId, iid: string): number {
+  const p = g.s.players[player];
+  const card = cardOf(g, iid);
+  const printed = card.cost ?? 0;
+  if (p.freePlay) return 0;
+  if (p.freeUnder && p.freeUnder.turn === p.turnNumber && printed <= p.freeUnder.maxCost) return 0;
+  let mult = 1;
+  let add = 0;
+  for (const b of board(g)) {
+    for (const e of passives(g, b.iid, 'costMod')) {
+      if (((e.who ?? 'enemies') === 'allies') !== (b.player === player)) continue;
+      if (!cardMatches(card, e.filter, cardOf(g, b.iid))) continue;
+      mult *= e.multiplier ?? 1;
+      add += e.add ?? 0;
+    }
+  }
+  for (const m of p.costMods ?? []) {
+    if (p.turnNumber > m.until) continue;
+    mult *= m.multiplier ?? 1;
+    add += m.add ?? 0;
+  }
+  return Math.max(0, Math.ceil(printed * mult) + add - (p.discountNext ?? 0));
 }

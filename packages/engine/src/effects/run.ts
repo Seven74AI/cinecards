@@ -3,7 +3,7 @@ import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { ownPiles } from '../state/helpers.ts';
 import type { PlayerId, Status } from '../types.ts';
-import { board, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
+import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
 import { drawCard, pileOf } from '../turn/turn.ts';
 import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
@@ -33,6 +33,11 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'cooldown':
     case 'oncePerGame':
       return; // markers read by the ability rules
+
+    case 'if':
+      // `cond` (see `holds`): runs `effects` when it holds, `else` otherwise; read when the effect resolves
+      runEffects(g, (holds(g, e.cond, ctx.player, ctx.source) ? e.effects : e.else) ?? [], ctx);
+      return;
 
     case 'chooseOne': {
       const opts = e.options as Eff[][];
@@ -93,8 +98,9 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       for (const t of resolveTargets(g, e, ctx)) {
         if (t === ctx.source) continue;
         const cur = stats(g, t);
-        const a = Math.min(cur.atk, e.atk ?? 0);
-        const h = Math.min(cur.hp, e.hp ?? 0);
+        // fixed amounts, or a share of the target's current stats (`atkPct` / `hpPct`)
+        const a = Math.min(cur.atk, (e.atk ?? 0) + roundDamage((cur.atk * (e.atkPct ?? 0)) / 100));
+        const h = Math.min(cur.hp, (e.hp ?? 0) + roundDamage((cur.hp * (e.hpPct ?? 0)) / 100));
         inst(g, t).modifiers.push({ source: ctx.source, label, atk: -a, hp: -h });
         g.ev.push({ type: 'modified', target: t, atk: -a, hp: -h, label });
         gainAtk += a;
@@ -328,7 +334,74 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'playFree':
-      g.s.players[ctx.player].freePlay = true;
+      // the next card is free; with `maxCost`, every card of that cost or less is free until the end of this turn
+      if (e.maxCost !== undefined) g.s.players[ctx.player].freeUnder = { maxCost: e.maxCost, turn: g.s.players[ctx.player].turnNumber };
+      else g.s.players[ctx.player].freePlay = true;
+      return;
+
+    // --- coins and costs (story 15.5)
+    case 'cost':
+      return; // marker read by the ability rules: the ability costs `coins`
+
+    case 'stealCoins': {
+      // takes up to `amount` coins from the opponent now; they can be spent this turn, the surplus over the cap is lost at its end
+      const me = g.s.players[ctx.player];
+      const foe = g.s.players[other(ctx.player)];
+      const amount = Math.min(num(g, e.amount, ctx), foe.coins);
+      if (!amount) return;
+      foe.coins -= amount;
+      me.coins += amount;
+      me.bonusCoins += Math.max(0, me.coins - Math.max(coinCap(g, ctx.player), me.coins - amount));
+      g.ev.push({ type: 'coinsLost', player: other(ctx.player), amount, to: ctx.player });
+      return;
+    }
+
+    case 'setCoins': {
+      // `who` ("opponent" by default, or "me") falls to `amount` coins if it has more
+      const who = e.who === 'me' ? ctx.player : other(ctx.player);
+      const p = g.s.players[who];
+      if (p.coins <= e.amount) return;
+      g.ev.push({ type: 'coinsLost', player: who, amount: p.coins - e.amount });
+      p.coins = e.amount;
+      p.bonusCoins = Math.min(p.bonusCoins, p.coins);
+      return;
+    }
+
+    case 'nextIncome': {
+      // at the start of the next turn of `who` ("me" by default, or "opponent"): `add` coins for that turn,
+      // `max` a ceiling on the stock, `give` coins handed to the other player
+      const p = g.s.players[e.who === 'opponent' ? other(ctx.player) : ctx.player];
+      const cur = p.nextIncome ?? {};
+      p.nextIncome = {
+        add: (cur.add ?? 0) + (e.add ?? 0) || undefined,
+        max: e.max !== undefined ? Math.min(cur.max ?? Infinity, e.max) : cur.max,
+        give: (cur.give ?? 0) + (e.give ?? 0) || undefined,
+        lose: (cur.lose ?? 0) + (e.lose ?? 0) || undefined,
+      };
+      return;
+    }
+
+    case 'raiseCap': {
+      // the stock cap of `who` ("me", "opponent" or "both") rises by `amount`, for good or for `turns` of their turns
+      for (const who of e.who === 'both' ? [ctx.player, other(ctx.player)] : [e.who === 'opponent' ? other(ctx.player) : ctx.player]) {
+        const p = g.s.players[who];
+        (p.capBonus ??= []).push({ amount: e.amount, ...(e.turns ? { until: p.turnNumber + e.turns - (who === g.s.active ? 1 : 0) } : {}) });
+        p.coinCap = coinCap(g, who);
+      }
+      return;
+    }
+
+    case 'costChange': {
+      // the cards `who` ("opponent" by default, or "me") plays cost `multiplier` times and/or `add` more,
+      // during their next `turns` turns (default 1; for "me" the current turn counts)
+      const who = e.who === 'me' ? ctx.player : other(ctx.player);
+      const p = g.s.players[who];
+      (p.costMods ??= []).push({ multiplier: e.multiplier, add: e.add, until: p.turnNumber + (e.turns ?? 1) - (who === g.s.active ? 1 : 0) });
+      return;
+    }
+
+    case 'discountNext':
+      g.s.players[ctx.player].discountNext = (g.s.players[ctx.player].discountNext ?? 0) + e.amount;
       return;
 
     case 'duel': {

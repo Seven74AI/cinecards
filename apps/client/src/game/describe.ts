@@ -114,6 +114,8 @@ export function describeEvent(e: GameEvent, catalog: Catalog, state: GameState, 
       return `${card(e.iid)} débarque sur la table de ${who(e.player)}.`;
     case 'diceRolled':
       return `Dé (${e.label}) : ${e.value}.`;
+    case 'coinsLost':
+      return e.to === undefined ? `${who(e.player)} perd ${e.amount} pièce${e.amount > 1 ? 's' : ''}.` : `${who(e.to)} prend ${e.amount} pièce${e.amount > 1 ? 's' : ''} : ${who(e.player)} les perd.`;
     case 'coinBonus':
       return `${who(e.player)} gagne ${e.amount} pièce${e.amount > 1 ? 's' : ''} bonus pour ce tour.`;
     case 'cardDiscarded':

@@ -720,8 +720,9 @@
           "text": "Tant que vous êtes sur le terrain les cartes adverses coûterons le TRIPLE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "costMod",
+              "who": "enemies",
+              "multiplier": 3
             }
           ]
         },

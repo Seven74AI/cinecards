@@ -7,6 +7,12 @@
         { "kind": "active", "effects": [{ "op": "damage", "target": "all", "filter": { "set": "roger-rabbit" }, "amount": 20 }] }
       ]
     },
+    "rr-benny": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "stealCoins", "amount": 1 }] },
+        null
+      ]
+    },
     "rr-sort-baby-erman": { "aliases": ["Baby-Erman"], "abilities": [null, { "kind": "active", "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 70 } }] }] },
     "rr-droopy": {
       "abilities": [

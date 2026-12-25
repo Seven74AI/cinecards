@@ -1,7 +1,7 @@
 import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import type { PlayerId } from '../types.ts';
-import { board, cardOf, characters, cycleActive, hasStatus, inst, onBoard, passives, stats, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, onBoard, passives, stats, type G } from '../ctx.ts';
 import { emit } from './triggers.ts';
 
 /** Clears a card's in-play state when it leaves the table. */
@@ -104,7 +104,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
         const who = e.who ?? 'allies';
         const sameSide = src.player === where.player;
         if ((who === 'allies' && !sameSide) || (who === 'enemies' && sameSide)) continue;
-        if (e.filter?.set && cardOf(g, target).set !== e.filter.set) continue;
+        if (!cardMatches(cardOf(g, target), e.filter, cardOf(g, src.iid))) continue;
         amount *= e.multiplier ?? 1;
       }
     }

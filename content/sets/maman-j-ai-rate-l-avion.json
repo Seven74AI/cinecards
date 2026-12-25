@@ -197,12 +197,31 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Harry » et « Marvin » sont sur le terrain ils doubles leur stats.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "allOnBoard": [
+                  "ma-harry",
+                  "ma-marvin"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "all",
+                  "filter": {
+                    "ids": [
+                      "ma-harry",
+                      "ma-marvin"
+                    ]
+                  },
+                  "atkPct": 100,
+                  "hpPct": 100
+                }
+              ]
             }
           ]
         },
@@ -474,12 +493,29 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous cherchez votre pizza, si « Buzz-McCallister » est sur le terrain vous lui prenez son ATQ et « Roi-Koopa » perds ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "drain",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ma-buzz-mccallister"
+                ]
+              },
+              "atkPct": 100
+            },
+            {
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "mb-roi-koopa",
+                  "mb-roi-koopa-transforme"
+                ]
+              },
+              "status": "silence"
             }
           ]
         }
@@ -737,12 +773,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "D'un air innocent vous vous rendez sur le terrain adverse et semez la pagaille, pendant 2 tours les cartes adverses se retrouvent à 0 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "allEnemies",
+              "atk": 0,
+              "turns": 2
             }
           ]
         },

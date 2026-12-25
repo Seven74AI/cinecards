@@ -306,8 +306,12 @@
           "text": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leur dégât contre les cartes de type « rare ». ( cadre bleu )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "who": "allies",
+              "filter": {
+                "rarity": "rare"
+              },
+              "multiplier": 2
             }
           ]
         },

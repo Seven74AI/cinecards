@@ -6,10 +6,10 @@ import { isKnownKind } from './effects/triggers.ts';
 export const KNOWN_OPS = new Set([
   'none', 'cooldown', 'oncePerGame', 'chooseOne', 'modify', 'damage', 'damageEnemies', 'heal', 'status', 'cleanse', 'reset', 'draw',
   'lookAndPick', 'returnToHand', 'summonFrom', 'destroyWhere', 'destroy', 'dice', 'copyStats', 'absorb', 'absorbAllyAtk', 'coinBonus',
-  'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'scale', 'setStats', 'swapStats', 'drain', 'playFree', 'duel', 'lockTerrain', 'lockDraw', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
+  'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'if', 'cost', 'stealCoins', 'setCoins', 'nextIncome', 'raiseCap', 'costChange', 'discountNext', 'scale', 'setStats', 'swapStats', 'drain', 'playFree', 'duel', 'lockTerrain', 'lockDraw', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
-  'immuneTo', 'attackBonusVs', 'coinCap', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',
+  'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',
   'counterAttack', 'cancelDeath', 'returnOnDeath',
 ]);
 

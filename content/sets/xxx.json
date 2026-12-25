@@ -432,12 +432,27 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Lancez de dés : 1=+10 ATQ / 6=+60 ATQ. (à chaque attaque)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "self",
+                      "atk": {
+                        "roll": 10
+                      },
+                      "turns": 1
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }

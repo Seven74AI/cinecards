@@ -1,4 +1,4 @@
-Status: in-progress
+Status: done
 
 # Story 15.7: Nouveaux déclencheurs et limites d'usage
 
@@ -15,8 +15,14 @@ As a joueur, I want des capacités qui réagissent à la mort d'une autre carte,
 - [x] Ops `reorder`, `fight`, `mark`, `pay`, `discardHand`, `regrow` ; passifs `dodge`, `miss`, `splash`, `ignoreEffects`, `pierce` ; statut `dodge` ; retour en main à prix ou stats réduits.
 - [x] Client : phrases du choix de cartes (pioche adverse, ordre), libellés des options, icône « Esquive » (icône existante).
 - [x] Tests `dodge-piles.test.ts`, référence `docs/effect-dsl.md`, encodage de 48 cartes.
-- [ ] `pnpm typecheck`, `pnpm test` (simulation comprise), e2e.
+- [x] `pnpm typecheck`, `pnpm test` (simulation comprise), e2e.
 
 ## Dev Notes
 - « Quand une carte est soignée » : aucune carte restante n'en a besoin seule (Johny le mafieu demande aussi la prise de contrôle, 15.9) ; pas ajouté.
 - `Pending.option.labels` est facultatif : un ancien client garde ses libellés. Le choix `to: "top"` marche aussi sur un ancien client (il renvoie l'ordre touché).
+
+## Dev Agent Record
+### Completion Notes List
+- 605 tests unitaires, simulation comprise ; e2e 81 sur 81. Un premier passage avait donné 80 sur 81 : « a tap skips the spotlight », 715 ms au lieu de 500 sous charge ; 6 sur 6 seul, puis vert dans la suite complète.
+- 214 cartes jouables (166 avant), 266 capacités en attente.
+- Lectures : section « Story 15.7 » de `a-valider-par-root.md` ; 6 questions ajoutées à la page « Cartes à expliquer ».

@@ -83,12 +83,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes de type « rare » (bleu) gagnes : +30 PV / + 30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "rarity": "rare"
+              },
+              "hp": 30,
+              "atk": 30
             }
           ]
         }
@@ -144,12 +149,19 @@
             "icon": "leaf",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Toutes les cartes de la même énergie perdent -150 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "all",
+              "filter": {
+                "element": "same",
+                "notIds": [
+                  "cd-mr-henry"
+                ]
+              },
+              "amount": 150
             }
           ]
         }

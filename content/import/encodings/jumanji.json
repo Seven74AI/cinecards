@@ -4,6 +4,12 @@
     "ju-alan-parrish": {
       "aliases": ["Allan-Parrish", "Alan", "Allan"]
     },
+    "ju-van-pelt": {
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["ju-alan-parrish"] }, "multiplier": 2 }] }
+      ]
+    },
     "ju-peter-judy": {
       "aliases": ["Peter&Judy", "Peter"],
       "hp": [60, 70], "atk": [40, 50], "bodies": 2,

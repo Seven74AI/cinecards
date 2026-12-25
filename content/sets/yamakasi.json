@@ -75,8 +75,11 @@
           "text": "Le conseiller vous à douillé, vous infligez le DOUBLE de vos dégâts aux cartes de la MÊME ENERGIE que vous.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "element": "same"
+              },
+              "multiplier": 2
             }
           ]
         }

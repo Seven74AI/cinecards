@@ -12,6 +12,10 @@
     "hh-jamel-1": {
       "aliases": [
         "Jamel"
+      ],
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosenEnemy", "filter": { "maxHp": 90 }, "status": "stunned", "turns": 2 }] },
+        null
       ]
     },
     "hh-tonio-r-i-p": {

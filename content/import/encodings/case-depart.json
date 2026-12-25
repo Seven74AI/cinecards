@@ -1,6 +1,17 @@
 {
   "notACard": ["rare"],
   "cards": {
-    "cd-mr-jourdain": { "aliases": ["Mr.Jourdain"] }
+    "cd-mr-jourdain": { "aliases": ["Mr.Jourdain"] },
+    "cd-gedeon": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "rarity": "rare" }, "hp": 30, "atk": 30 }] }
+      ]
+    },
+    "cd-mr-henry": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "all", "filter": { "element": "same", "notIds": ["cd-mr-henry"] }, "amount": 150 }] }
+      ]
+    }
   }
 }

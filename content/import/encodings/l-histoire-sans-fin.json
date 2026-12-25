@@ -1,6 +1,15 @@
 {
   "notACard": ["L'Imperatrice"],
   "cards": {
+    "hf-atreyu": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "copyStats", "target": "chosenEnemy", "filter": { "wounded": true }, "from": "target", "only": "atk" }] },
+        { "kind": "onPlay", "effects": [
+          { "op": "scale", "target": "all", "filter": { "ids": ["hf-mork"] }, "hpPct": -50 },
+          { "op": "modify", "target": "self", "atk": { "n": 20, "per": { "who": "all", "filter": { "set": "l-histoire-sans-fin" } } } }
+        ] }
+      ]
+    },
     "hf-bastien": {
       "abilities": [
         { "kind": "onDeath", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "l-histoire-sans-fin" }, "hp": 200, "atk": 200 }] },
@@ -13,7 +22,7 @@
       "checked": true,
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "lookAtHand", "pick": 1 }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "wounded": false }, "hp": 50 }, { "op": "heal", "target": "allAllies", "amount": 9999 }] }
       ]
     },
     "hf-falkor": {

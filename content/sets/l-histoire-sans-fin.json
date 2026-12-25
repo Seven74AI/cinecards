@@ -23,12 +23,17 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Atreyu connais la chasse et la traquet, il peut copier l'ATQ d'une carte adverse BLÉSSÉE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyStats",
+              "target": "chosenEnemy",
+              "filter": {
+                "wounded": true
+              },
+              "from": "target",
+              "only": "atk"
             }
           ]
         },
@@ -38,12 +43,31 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Mork » est sur le terrain, il perd la moitié de ses PV. Atreyu n'en a pas finit, il puise sa force du monde de « Fantasia » : +20 ATQ / carte de ce monde.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "hf-mork"
+                ]
+              },
+              "hpPct": -50
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "n": 20,
+                "per": {
+                  "who": "all",
+                  "filter": {
+                    "set": "l-histoire-sans-fin"
+                  }
+                }
+              }
             }
           ]
         }
@@ -241,12 +265,21 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Grâce aux potions d'Urgl vous soignez TOUTES vos cartes blessées et octroyez +50 PV aux autres.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "wounded": false
+              },
+              "hp": 50
+            },
+            {
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 9999
             }
           ]
         }

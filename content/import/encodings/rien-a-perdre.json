@@ -13,9 +13,27 @@
       ]
     },
     "rp-nick-beam": { "aliases": ["Nick"] },
-    "rp-terrens": {
+    "rp-charly": {
       "abilities": [
         null,
+        { "kind": "passive", "effects": [
+          { "op": "aura", "who": "self", "hp": 220, "atk": 80, "if": { "allyOnBoard": "rp-rig" } },
+          { "op": "aura", "who": "allies", "filter": { "ids": ["rp-rig"] }, "hp": 200, "atk": 80 }
+        ] }
+      ]
+    },
+    "rp-rig": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [
+          { "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 },
+          { "op": "modify", "target": "self", "hp": { "n": 20, "per": { "who": "enemies" } } }
+        ] }
+      ]
+    },
+    "rp-terrens": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "drain", "target": "allEnemies", "hp": 20, "atk": 10 }] },
         { "kind": "passive", "effects": [{ "op": "haste" }] }
       ]
     }

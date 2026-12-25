@@ -34,7 +34,10 @@
         null
       ]
     },
-    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"] },
+    "dv-eclope-de-cul-de-jatte": {
+      "abilities": [{ "kind": "active", "effects": [{ "op": "dice", "branches": [{ "min": 4, "max": 6, "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 49 } }] }] }] }, null]
+    },
+    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"], "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "swapStats", "target": "chosen" }] }, null] },
     "dv-francois-l-embrouille": {
       "aliases": ["François"],
       "atk": 30,
@@ -60,7 +63,16 @@
         { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "status", "target": "chosenEnemy", "status": "poison", "amount": 30 }] }
       ]
     },
-    "dv-mr-kouchnoukof": { "aliases": ["Mr.K"] },
+    "dv-milliardaire-russe": {
+      "abilities": [null, null, { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Donner toute mon ATQ", "Donner la moitié de mes PV"], "options": [
+        [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "atk": { "pct": 100, "stat": "atk", "of": "self" } }, { "op": "setStats", "target": "self", "atk": 0 }],
+        [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "hp": { "pct": 50, "stat": "hp", "of": "self" } }, { "op": "scale", "target": "self", "hpPct": -50 }]
+      ] }] }]
+    },
+    "dv-mr-kouchnoukof": {
+      "aliases": ["Mr.K"],
+      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "lockDraw", "turns": 1 }] }, { "kind": "onAttack", "effects": [{ "op": "swapStats", "target": "defender" }] }, null]
+    },
     "dv-mr-romano-choukalesku": { "abilities": [null, { "kind": "flavor" }] },
     "dv-ong-bak-yin": {
       "abilities": [
@@ -86,14 +98,17 @@
       "checked": true,
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "modify", "target": "defender", "atk": -50 }] }, null]
     },
+    "dv-roi-heenok": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosen", "atkPct": 100 }] }, null] },
+    "dv-schneider": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "scale", "target": "allAllies", "filter": { "rarity": "rare" }, "atkPct": 100 }] }, null] },
     "dv-stew": {
-      "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, null]
+      "abilities": [{ "kind": "startOfTurn", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }, { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "role": "commune" }, "atkPct": 100, "hpPct": 100 }] }]
     },
     "dv-super-c-13": {
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "stunned", "turns": 1 }] }]
     },
     "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [null, { "kind": "flavor" }] },
-    "dv-warboys-squad": { "aliases": ["WarBoys"] },
+    "dv-tabasco": { "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "filter": { "wounded": true }, "amount": 100 }] }] },
+    "dv-warboys-squad": { "aliases": ["WarBoys"], "abilities": [{ "kind": "onPlay", "effects": [{ "op": "absorb", "target": "all", "filter": { "element": "bolt" }, "pct": 50 }] }, null] },
     "dv-who-killed-captain-alex": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["La table adverse", "Ma table"], "options": [

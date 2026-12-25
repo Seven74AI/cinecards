@@ -124,12 +124,15 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournes dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "allAllies",
+              "filter": {
+                "maxCost": 6
+              }
             }
           ]
         }
@@ -504,12 +507,15 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Renvoi 1 carte bléssée dans la main de son propriétaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "chosen",
+              "filter": {
+                "wounded": true
+              }
             }
           ]
         },

@@ -4,9 +4,9 @@
     "ij-demi-lune": {
       "aliases": ["Demi Lune"],
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "element": "drop" }, "atk": 50, "hp": 50 }] },
         { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "dice", "branches": [{ "min": 1, "max": 1, "effects": [{ "op": "modify", "target": "allAllies", "atk": 10 }] }, { "min": 2, "max": 2, "effects": [{ "op": "modify", "target": "allAllies", "atk": 20 }] }, { "min": 3, "max": 3, "effects": [{ "op": "modify", "target": "allAllies", "atk": 30 }] }, { "min": 4, "max": 4, "effects": [{ "op": "modify", "target": "allAllies", "atk": 40 }] }, { "min": 5, "max": 5, "effects": [{ "op": "modify", "target": "allAllies", "atk": 50 }] }, { "min": 6, "max": 6, "effects": [{ "op": "modify", "target": "allAllies", "atk": 60 }] }] }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "absorb", "target": "all", "filter": { "rarity": "epic" }, "pct": 50 }] }
       ]
     },
     "ij-wang": {
@@ -23,7 +23,7 @@
     "ij-dr-jones": {
       "aliases": ["Indiana-Jones", "Indiana Jones", "Indy"],
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "summonFrom", "ids": ["ij-demi-lune"], "zones": ["anyHand", "anyGraveyard", "enemyBoard"] }, { "op": "modify", "target": "allAllies", "atk": { "n": 20, "per": { "zone": "enemyHand" } } }] },
         { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 9999 }, { "op": "lookAndPick", "from": "graveyard", "pick": 2 }] },
         null
       ]
@@ -37,6 +37,18 @@
       "abilities": [
         null,
         { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 40 }] }
+      ]
+    },
+    "ij-la-brute": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["ij-dr-jones", "ij-demi-lune"] }, "multiplier": 2 }] }
+      ]
+    },
+    "ij-le-sang-de-kalima": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "swapStats", "target": "all" }, { "op": "destroyWhere", "ids": ["ij-dr-jones"] }] }
       ]
     }
   }

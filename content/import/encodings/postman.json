@@ -35,7 +35,10 @@
     "pm-shakespear": {
       "aliases": ["Postman", "The Postman"],
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [
+          { "op": "status", "target": "all", "filter": { "ids": ["pm-general-bethleem"] }, "status": "silence" },
+          { "op": "scale", "target": "all", "filter": { "ids": ["pm-general-bethleem"] }, "atkPct": -50, "hpPct": -50 }
+        ] },
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "self", "status": "immune" }] },
         null
       ]
@@ -44,7 +47,7 @@
       "aliases": ["Sherif Briscot"],
       "abilities": [
         { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 3, "effects": [{ "op": "draw", "count": { "roll": 1 } }] }] }] }
       ]
     },
     "pm-terebenthine": {

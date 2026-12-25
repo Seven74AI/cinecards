@@ -359,8 +359,13 @@
           "text": "Vous venez de faire le plein de munition, si vous ciblez « Allan-Parrish » les dégâts sont doublés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "ju-alan-parrish"
+                ]
+              },
+              "multiplier": 2
             }
           ]
         }

@@ -26,12 +26,17 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Confères +50 PV/ATQ à TOUTES les cartes de type : [blue drop icon]",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "element": "drop"
+              },
+              "atk": 50,
+              "hp": 50
             }
           ]
         },
@@ -126,12 +131,16 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Demi-Lune absorbe la moitié des STATS des autres cartes de type « épique ». (cadre violet)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "absorb",
+              "target": "all",
+              "filter": {
+                "rarity": "epic"
+              },
+              "pct": 50
             }
           ]
         }
@@ -224,12 +233,29 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si la carte « Demi-Lune » se trouve en dehors d'une pioche elle passe sur votre terrain, de plus, vos cartes gagnent +20 ATQ PAR cartes dans la main adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "summonFrom",
+              "ids": [
+                "ij-demi-lune"
+              ],
+              "zones": [
+                "anyHand",
+                "anyGraveyard",
+                "enemyBoard"
+              ]
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "atk": {
+                "n": 20,
+                "per": {
+                  "zone": "enemyHand"
+                }
+              }
             }
           ]
         },
@@ -324,8 +350,14 @@
           "text": "Vos dégâts sont doublés contre « Dr.Jones », « Demi-Lune » et « Willy ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "ij-dr-jones",
+                  "ij-demi-lune"
+                ]
+              },
+              "multiplier": 2
             }
           ]
         }
@@ -524,8 +556,14 @@
           "text": "Inverse les points d'ATQ et PV de TOUTES les cartes sur le terrain. Désolé mais si le « Dr.Jones » est sur le terrain il disparaît.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapStats",
+              "target": "all"
+            },
+            {
+              "op": "destroyWhere",
+              "ids": [
+                "ij-dr-jones"
+              ]
             }
           ]
         }

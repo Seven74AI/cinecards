@@ -75,12 +75,17 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Empêche pendant 2 tours une carte adverse ayant 90 PV ou moins de faire d'actions.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "filter": {
+                "maxHp": 90
+              },
+              "status": "stunned",
+              "turns": 2
             }
           ]
         },

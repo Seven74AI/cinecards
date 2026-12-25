@@ -139,12 +139,24 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque Gus rentre sur le terrain, les autres cartes lui montrent du respect et se mettent à danser. Gus gagne +20 PV / +20 ATQ par cartes adverses présentent lors de son entrée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "hp": {
+                "n": 20,
+                "per": {
+                  "who": "enemies"
+                }
+              },
+              "atk": {
+                "n": 20,
+                "per": {
+                  "who": "enemies"
+                }
+              }
             }
           ]
         },
@@ -580,12 +592,19 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Linnie ridiculise ses frères devant tous le monde, si « Jeff-McCallister » et « Kévin-McCallister » se trouvent sur le terrain leurs PV passent sont réduits de moitié.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ma-jeff-mccallister",
+                  "ma-kevin-mccallister"
+                ]
+              },
+              "hpPct": -50
             }
           ]
         },
@@ -764,12 +783,17 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous traumatisez 1 carte adverse qui passe à : 200 PV / 100 ATQ. (ne fonctionne que sur les cartes ayant + de 200 PV)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "chosenEnemy",
+              "filter": {
+                "minHp": 201
+              },
+              "hp": 200,
+              "atk": 100
             }
           ]
         },

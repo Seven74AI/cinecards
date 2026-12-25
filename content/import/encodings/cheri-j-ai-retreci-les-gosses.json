@@ -34,12 +34,13 @@
       "hp": [20, 20], "atk": [10, 10], "bodies": 2,
       "checked": true
     },
+    "cg-rossel": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] }] },
     "cg-zalinski": {
       "aliases": ["Mr.Zalinski"],
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 3 }] },
         { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["cg-le-lazer-equipement"], "zones": ["anyGraveyard", "enemyBoard"] }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "set": "cheri-j-ai-retreci-les-gosses" }, "atkPct": 100, "hpPct": 100 }] }
       ]
     }
   }

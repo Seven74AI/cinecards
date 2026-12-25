@@ -23,12 +23,17 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Sayez l'instructeur est là, finit l'entrainement, les cartes de type « commune » DOUBLE leurs STATS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "role": "commune"
+              },
+              "atkPct": 100,
+              "hpPct": 100
             }
           ]
         }
@@ -71,12 +76,16 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Baisse de 60 l'ATQ d'une carte adverse ayant 100 d'ATQ ou plus.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenEnemy",
+              "filter": {
+                "minAtk": 100
+              },
+              "atk": -60
             }
           ]
         }

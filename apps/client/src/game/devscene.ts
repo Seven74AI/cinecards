@@ -121,10 +121,14 @@ const EXTRA: Record<string, (state: GameState, take: Take, iidOf: (cardId: strin
 const BOT_SEEDS: Record<string, number> = { retrait: 9, pioche: 1, mort: 7 };
 export const devBotSeed = (name: string): number | undefined => BOT_SEEDS[name];
 
+const SCENE_SETS = ['matrix', 'holy-grail', 'hot-shots', 'white-chicks'];
+
 export function devScene(catalog: Catalog, name: string): GameState | null {
   const scene = SCENES[name];
   if (!scene) return null;
-  const { state } = createGame(catalog, { seed: 7, autoStart: false });
+  // the scenes are fixtures: their pile holds the four first sets only, so that importing cards never changes them
+  const base = new Map([...catalog].filter(([, c]) => SCENE_SETS.includes(c.set)));
+  const { state } = createGame(base, { seed: 7, autoStart: false });
   const byCard = new Map(Object.values(state.instances).map((i) => [i.cardId, i.iid]));
   const take = (cardId: string, player: PlayerId) => {
     const iid = byCard.get(cardId);

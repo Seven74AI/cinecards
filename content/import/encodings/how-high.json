@@ -1,5 +1,13 @@
 {
   "cards": {
-    "ho-agent-de-vigilance-biglestein": { "aliases": ["Biglestein"] }
+    "ho-agent-de-vigilance-biglestein": {
+      "aliases": ["Biglestein"],
+      "abilities": [
+        { "kind": "onPlay", "effects": [
+          { "op": "modify", "target": "self", "hp": { "n": 30, "per": { "who": "otherAllies" } }, "atk": { "n": 30, "per": { "who": "otherAllies" } } },
+          { "op": "modify", "target": "self", "hp": { "n": -30, "per": { "who": "enemies" } }, "atk": { "n": -30, "per": { "who": "enemies" } } }
+        ] }
+      ]
+    }
   }
 }

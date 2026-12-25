@@ -25,7 +25,11 @@
       "aliases": [
         "Euzebius"
       ],
-      "checked": true
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "chosenAlly", "amount": 9999 }, { "op": "cleanse", "target": "previous" }, { "op": "stealFromHand", "count": 1 }] },
+        { "kind": "onPlay", "effects": [{ "op": "swapStats", "target": "all" }] }
+      ]
     },
     "vi-jacqouille": {
       "checked": true

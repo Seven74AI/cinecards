@@ -101,12 +101,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Burglekutt se moque de TOUS le monde et vole à tous 10 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "drain",
+              "target": "all",
+              "atk": 10
             }
           ]
         },
@@ -149,12 +150,30 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les Brownies sureveillent et protèges Elora. Pour chaque carte adverse du mon de « WILLOW » sur le terrain vous gagnez : +30 PV / +40 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "n": 40,
+                "per": {
+                  "who": "enemies",
+                  "filter": {
+                    "set": "willow"
+                  }
+                }
+              },
+              "hp": {
+                "n": 30,
+                "per": {
+                  "who": "enemies",
+                  "filter": {
+                    "set": "willow"
+                  }
+                }
+              }
             }
           ]
         }
@@ -785,12 +804,29 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Madmartigan » est sur le terrain il perd ses EFFETS et la moitié de ses STATS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "wi-madmartigan"
+                ]
+              },
+              "status": "silence"
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "wi-madmartigan"
+                ]
+              },
+              "atkPct": -50,
+              "hpPct": -50
             }
           ]
         },

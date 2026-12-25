@@ -1,6 +1,17 @@
 {
   "notACard": ["commune"],
   "cards": {
-    "et-escouade-j": { "aliases": ["Escouade J"] }
+    "et-escouade-j": {
+      "aliases": ["Escouade J"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "filter": { "minAtk": 100 }, "atk": -60 }] }
+      ]
+    },
+    "et-bleu-bite": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "role": "commune" }, "atkPct": 100, "hpPct": 100 }] }
+      ]
+    }
   }
 }

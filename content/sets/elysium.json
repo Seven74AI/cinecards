@@ -483,8 +483,21 @@
           "text": "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger » , « Krüger Squad » , « Le contremaitre » et « Jhon Carlyle ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "el-robot-d-armadin-doc",
+                  "el-robot-d-armadin-dore",
+                  "el-robot-d-armadin-noir",
+                  "el-robot-d-armadin-rouge",
+                  "el-agent-kruger",
+                  "el-agent-kruger-transforme",
+                  "el-kruger-squad",
+                  "el-contremaitre",
+                  "el-jhon-carlyle"
+                ]
+              },
+              "multiplier": 2
             }
           ]
         }
@@ -779,12 +792,23 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Baisse l'ATQ d'une carte à 100 et sort une carte du terrain avec 120 PV ou moins.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "chosen",
+              "filter": {
+                "minAtk": 100
+              },
+              "atk": 100
+            },
+            {
+              "op": "destroy",
+              "target": "chosen",
+              "filter": {
+                "maxHp": 120
+              }
             }
           ]
         }

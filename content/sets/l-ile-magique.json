@@ -568,12 +568,30 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous gagnez 10 ATQ / 10 PV par cartes bléssées sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "n": 10,
+                "per": {
+                  "who": "all",
+                  "filter": {
+                    "wounded": true
+                  }
+                }
+              },
+              "hp": {
+                "n": 10,
+                "per": {
+                  "who": "all",
+                  "filter": {
+                    "wounded": true
+                  }
+                }
+              }
             }
           ]
         },

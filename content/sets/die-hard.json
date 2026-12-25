@@ -143,12 +143,31 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Connie DOUBLE les stats du « Lieutenant-Mc-Clane » , « Walter-Cobb », « Lambert », « Charlie »; de plus elle peut rendre 80 PV à 1 carte lors de son arrivée et enlever les effets néfastses ( poison, sommeil, ..) d'une carte 1 seule fois.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane",
+                  "dh-inspecteur-walter-cobb",
+                  "dh-lambert",
+                  "dh-charlie"
+                ]
+              },
+              "atkPct": 100,
+              "hpPct": 100
+            },
+            {
+              "op": "heal",
+              "target": "chosen",
+              "amount": 80
+            },
+            {
+              "op": "cleanse",
+              "target": "chosen"
             }
           ]
         }
@@ -467,8 +486,9 @@
           "text": "Votre adversaire est à l'étroi, ses cartes perdent la MOITIÉ de leur ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "allEnemies",
+              "atkPct": -50
             }
           ]
         }
@@ -815,12 +835,15 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous SUPPRIMEZ 1 carte lors de votre arrivée. (hors carte LÉGENDAIRE)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenCard",
+              "filter": {
+                "notRarity": "legendary"
+              }
             }
           ]
         },
@@ -1115,12 +1138,16 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Théo est un hacker TOUS les 2 tours il peut choisir d'inverser l'ATQ/PV d'une carte de son choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 2
+            },
+            {
+              "op": "swapStats",
+              "target": "chosen"
             }
           ]
         }

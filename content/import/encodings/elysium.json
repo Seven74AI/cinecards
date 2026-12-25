@@ -9,6 +9,13 @@
         { "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "anyGraveyard", "to": "hand", "order": "chosen", "filter": { "minCost": 8 } }] }
       ]
     },
+    "el-spider": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "setStats", "target": "chosen", "filter": { "minAtk": 100 }, "atk": 100 }, { "op": "destroy", "target": "chosen", "filter": { "maxHp": 120 } }] }
+      ]
+    },
     "el-sandro": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "giveTop" }] }] },
     "el-contremaitre": {
       "abilities": [
@@ -47,7 +54,10 @@
     },
     "el-max-dacosta": {
       "aliases": ["Max"],
-      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["el-robot-d-armadin-doc", "el-robot-d-armadin-dore", "el-robot-d-armadin-noir", "el-robot-d-armadin-rouge", "el-agent-kruger", "el-agent-kruger-transforme", "el-kruger-squad", "el-contremaitre", "el-jhon-carlyle"] }, "multiplier": 2 }] }
+      ]
     },
     "el-robot-d-armadin-dore": {
       "note": { "kind": "flavor" },

@@ -421,8 +421,22 @@
           "text": "Choisissez une carte sur le terrain infèrieure à 50 PV : pile, la carte reste / face, la carte sort.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 4,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "destroy",
+                      "target": "chosen",
+                      "filter": {
+                        "maxHp": 49
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -481,12 +495,12 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Eddy choisi 1 carte et INVERSE ses PV / ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapStats",
+              "target": "chosen"
             }
           ]
         },
@@ -1197,12 +1211,59 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIE de vos PV à la carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Donner toute mon ATQ",
+                "Donner la moitié de mes PV"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosen",
+                    "filter": {
+                      "notIds": [
+                        "dv-milliardaire-russe"
+                      ]
+                    },
+                    "atk": {
+                      "pct": 100,
+                      "stat": "atk",
+                      "of": "self"
+                    }
+                  },
+                  {
+                    "op": "setStats",
+                    "target": "self",
+                    "atk": 0
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "chosen",
+                    "filter": {
+                      "notIds": [
+                        "dv-milliardaire-russe"
+                      ]
+                    },
+                    "hp": {
+                      "pct": 50,
+                      "stat": "hp",
+                      "of": "self"
+                    }
+                  },
+                  {
+                    "op": "scale",
+                    "target": "self",
+                    "hpPct": -50
+                  }
+                ]
+              ]
             }
           ]
         }
@@ -1359,12 +1420,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous êtes pris au piège chez Mr.K, votre adversaire passe 1 tour SANS piocher.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockDraw",
+              "turns": 1
             }
           ]
         },
@@ -1374,12 +1435,12 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Bourré vous inversez les PV/ATQ de votre cible quand vous attaquez.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapStats",
+              "target": "defender"
             }
           ]
         },
@@ -1756,12 +1817,13 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Double l'ATQ d'une carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "chosen",
+              "atkPct": 100
             }
           ]
         },
@@ -1834,12 +1896,16 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous doublez l'attaque de vos cartes de type « rare ». (bleus)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "allAllies",
+              "filter": {
+                "rarity": "rare"
+              },
+              "atkPct": 100
             }
           ]
         },
@@ -1999,12 +2065,17 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Stew double les stats de TOUTES les cartes de type « COMMUNE » arrogantes comme lui.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "role": "commune"
+              },
+              "atkPct": 100,
+              "hpPct": 100
             }
           ]
         }
@@ -2108,8 +2179,12 @@
           "text": "TOUTES les cartes adverses BLÉSSÉES subisent : -100 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "filter": {
+                "wounded": true
+              },
+              "amount": 100
             }
           ]
         }
@@ -2305,12 +2380,16 @@
             "icon": "star",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous absorbez la moitié des STATS des cartes de type [bolt icon] présentes sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "absorb",
+              "target": "all",
+              "filter": {
+                "element": "bolt"
+              },
+              "pct": 50
             }
           ]
         },

@@ -42,8 +42,16 @@
           "text": "Si « Roy O'Banon » et « Shangai Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sk-roy-o-bannon",
+                  "sk-shangai-kid"
+                ]
+              },
+              "atk": 100,
+              "hp": 100
             }
           ]
         }
@@ -143,12 +151,20 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "« Shangaï-Kid » et « Princesse PeyPey » voit leur stat diminué de 50%.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sk-shangai-kid",
+                  "sk-princesse-peypey"
+                ]
+              },
+              "atkPct": -50,
+              "hpPct": -50
             }
           ]
         }
@@ -236,8 +252,14 @@
           "text": "Van Cleef inflige le DOUBLE de ses dégâts à « Roy O'bannon » et « Shangaï Kid ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "sk-roy-o-bannon",
+                  "sk-shangai-kid"
+                ]
+              },
+              "multiplier": 2
             }
           ]
         },

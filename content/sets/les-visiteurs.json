@@ -74,12 +74,21 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lors de votre arrivée, vous remettez à neuf l'une de vos cartes sur le terrain et prenez 1 carte dans la main adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "chosenAlly",
+              "amount": 9999
+            },
+            {
+              "op": "cleanse",
+              "target": "previous"
+            },
+            {
+              "op": "stealFromHand",
+              "count": 1
             }
           ]
         },
@@ -89,12 +98,12 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Euzebius s'est trompé dans sa formule, TOUTES les cartes de la table voient leur PV/ATQ inversés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapStats",
+              "target": "all"
             }
           ]
         }

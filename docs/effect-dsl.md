@@ -271,13 +271,22 @@ card", "the played card", "the card that died", the opponent's choice. Any other
 
 | Key | Test on the target card |
 |---|---|
-| `set` | `set` equals it ("les cartes du monde de Matrix") |
+| `set` | `set` equals it, or is in the list ("les cartes du monde de Matrix") |
 | `ids` | `id` is in the list (a named card: "Topper") |
-| `role` | `role` contains it (`"traqueur"` also matches `boss/traqueur`) |
+| `notIds` | `id` is not in the list ("sauf …") |
+| `role` | `role` contains it, or one of the list (`"traqueur"` also matches `boss/traqueur`) |
+| `rarity` / `notRarity` | `common`, `rare`, `epic`, `legendary`, or a list ("les cartes communes", "sauf les légendaires") |
+| `category` | `character`, `spell`, `equipment`, `terrain`, or a list (with a pool that holds them: `chosenCard`, `all` …) |
+| `element` | the card's printed energy icon (`bolt`, `star`, `fist`, `eye`, `leaf`, `flame`, `drop`), a list, or `"same"` = the energy of the card that carries the effect |
+| `minCost` / `maxCost` | printed cost ("les cartes de 8 PO ou plus") |
+| `wounded` | `true`: has lost PV; `false`: is at full PV (characters only) |
+| `minHp` / `maxHp` | current remaining PV ("une carte avec 120 PV ou moins") |
+| `minAtk` / `maxAtk` | current ATK |
 
-All given keys must match. **No `category` key here** (only the trigger filter of §2.3 has it; the pool
-already decides characters vs all zones). No filter on stats, cost, rarity, damage taken or statuses.
-`damageTaken.filter` reads `set` only.
+All given keys must match. The state keys (`wounded`, `minHp`, `maxHp`, `minAtk`, `maxAtk`) are read when the effect
+resolves; inside an `aura` they read the stats without auras. For cards outside the table (`revive`, `fetch`) only the
+printed keys apply, and `maxHp` reads the printed PV. No filter on statuses, on gender, or on "the strongest / the
+weakest" card. `damageTaken.filter` reads `set` only.
 
 ### 3.3 `count`, `min`, `exactly`
 
@@ -628,13 +637,49 @@ No parameter. Sends each target to the graveyard. **Never prevented** by `surviv
 ```
 
 ### `copyStats` — T
-No parameter. Each target gets a permanent modifier that sets its current ATK and current HP to those of
-the **source** card. One direction only (targets copy the source); the source must be a character on the
-table.
+Each target gets a permanent modifier that sets its current ATK and current HP to those of the **source** card (the
+source must be a character on the table). `from: "target"` reverses it: the source takes the stats of the (first)
+target. `only: "atk"` or `"hp"` copies one stat.
 ```json
 "text": "À l'arrivée : vos autres cartes … copient ses PV et son ATQ actuels.",
 "effects": [ { "op": "copyStats", "target": "otherAllies" } ]
 ```
+
+### Computed numbers (story 15.3)
+Wherever these parameters take a number — `modify.atk` / `.hp`, `damage.amount`, `damageEnemies.amount`,
+`heal.amount`, `draw.count`, `coins.amount`, `setStats.atk` / `.hp` — they also take an object, computed when the
+effect resolves:
+
+| Form | Value |
+|---|---|
+| `{ "n": 20, "per": { "who": "otherAllies", "filter": {…} } }` | 20 for each matching **character** on the table. `who`: `allies`, `otherAllies`, `enemies`, `all` (default); `filter` as in §3.2 |
+| `{ "n": 1, "per": { "zone": "enemyHand" } }` | n for each card of a zone: `hand`, `enemyHand`, `graveyard`, `enemyGraveyard`, `anyGraveyard` |
+| `{ "roll": 10 }` | 10 × the die rolled by the `dice` op earlier in the same ability (inside its branches too) |
+| `{ "pct": 50, "stat": "hp", "of": "target" }` | a percentage of the current `atk` or `hp` of `self` (the source) or of the `target` being affected, rounded down to tens |
+
+The value is computed once, when the effect resolves; it does not follow later changes (not for an `aura`). In an `onDeath`
+ability, `of: "self"` reads the dead card's printed stats. With `target: "attacker"` or `"defender"`, an effect
+`filter` makes the effect apply only when that card matches ("si la cible a 70 PV ou moins, elle est détruite").
+```json
+"text": "Gagne +20 PV / +20 ATQ par autre carte alliée sur le terrain.",
+"effects": [ { "op": "modify", "target": "self", "atk": { "n": 20, "per": { "who": "otherAllies" } }, "hp": { "n": 20, "per": { "who": "otherAllies" } } } ]
+```
+
+### `scale` — T (story 15.3)
+`atkPct`, `hpPct` (change in percent of the **current** value: `100` = doubled, `200` = tripled, `-50` = halved),
+`turns` (optional). A permanent modifier computed when it resolves, rounded down to tens. "STATS doublés" =
+`atkPct: 100, hpPct: 100`.
+
+### `setStats` — T (story 15.3)
+`atk`, `hp` (each optional; number or computed number), `turns`. The target's current ATK / remaining PV become
+these values ("passe à 200 PV / 100 ATQ").
+
+### `swapStats` — T (story 15.3)
+Current ATK and remaining PV are exchanged ("inverse les PV / ATQ"). `turns` optional.
+
+### `drain` — T (story 15.3)
+`atk`, `hp` (int). Takes that much ATK / PV from each target (never more than it has; a target at 0 PV dies) and
+gives the total to the source ("vole 10 ATQ à toutes les cartes adverses").
 
 ### `absorb` — T
 `pct` (int, default 50). Each target except the source loses `pct` % of its current ATK and of its
@@ -843,7 +888,8 @@ Only for deaths at 0 HP (not `destroy`).
 ```
 
 ### `attackBonusVs`
-`filter` (`{set, ids, role}`), `atk` (int). Added to this card's strike damage when the defender matches.
+`filter` (§3.2), `atk` (int) added to this card's strike damage when the defender matches, and/or `multiplier`
+(`2` = "dégâts doublés contre…"), applied after the flat bonuses. Omit `filter` for every defender.
 ```json
 "text": "Gagne +30 ATQ quand il attaque une carte Hot Shots! adverse.",
 "effects": [ { "op": "attackBonusVs", "filter": { "set": "hot-shots" }, "atk": 30 } ]
@@ -955,7 +1001,7 @@ Unless said otherwise the kind follows the text: "À l'arrivée" → `onPlay`; a
 | Double l'ATQ tous les 2 tours | `passive`: `cycleAtkDouble` |
 | Double l'ATQ / les PV d'une carte (one shot) | not expressible (amounts are constants); `summonFrom.double` only for a summoned named card |
 | Fixe l'ATQ à 0 / échange ATQ et PV | not expressible |
-| +10 ATQ par carte X en jeu / par carte en main | not expressible (no variable amounts) |
+| +10 ATQ par carte X en jeu / par carte en main | `modify` with a computed number `{ "n": 10, "per": {…} }` (one-shot, not an aura) |
 
 ### Damage, healing, destruction
 
@@ -1116,7 +1162,7 @@ acceptable reading only if Root agrees (it changes the rule).
 | Conditions on one-shot effects: "si X est en jeu", "si vous avez moins de PV", "si la cible est blessée", "si votre main est vide" | Missing: no `if` on executable ops | `aura.if` (`allyOnBoard`, `enemyOnBoard`, `selfHpBelow`), `haste.ifAlly`, `summonFrom` … `else`, `dice` |
 | Variable amounts: "par carte en jeu", "autant que son ATQ", "la moitié de ses PV", dice result as a number, ×2 of a stat | Missing: every amount is a constant | `absorb` (percent), `copyStats`, `cycleAtkDouble`, `enemiesHitAdjacent`, `summonFrom.double` |
 | Setting or swapping stats (ATQ = 0, échange ATQ/PV, PV = 10) | Missing | `modify` with constants; `copyStats` (to the source's stats) |
-| Target by stat, cost, rarity, status or damage ("la plus faible", "moins de 100 PV", "carte blessée"), random ally, lowest ATK | Missing | `highestAtkEnemy`, `randomEnemy`, filters `set` / `ids` / `role` |
+| Target by status, "la plus faible", random ally, lowest ATK | Missing (stat, cost, rarity, category, wounded: filters of §3.2) | `highestAtkEnemy`, `randomEnemy` |
 | Restricting a target to terrains or to equipment only | Missing (no `category` in effect filters) | `chosenCard` (any card on the table), `destroyWhere` by ids |
 | The opponent chooses (sacrifice, target, option) | Missing | — |
 | Triggers: an ally dies, an enemy dies (other than by its own strike), a card is damaged by an effect, healed, drawn, discarded, returned to hand; start / end of the **opponent's** turn; a player loses HP | Missing | `onDeath` (itself), `onKill` (its own strike), `onAttacked`, `onEnemyPlayed`, reactions `cancelDeath` / `returnOnDeath` |

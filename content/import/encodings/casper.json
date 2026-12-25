@@ -23,11 +23,16 @@
       ]
     },
     "cp-dr-james-harvey": { "aliases": ["Dr.James-H"] },
+    "cp-carrigan": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "allAllies", "filter": { "maxCost": 6 } }] }
+      ]
+    },
     "cp-les-cleons-de-casper": {
       "hp": [90, 90, 90], "atk": [60, 60, 60], "bodies": 3,
       "checked": true,
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] },
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "chosen", "status": "silence" }] },
         null
       ]

@@ -26,12 +26,40 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Biglestein est à la Rche de tous ce qui se fumes ! Pour chaques cartes ALLIÉS présentes sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaques cartes ADVERSES vous perdez : -30 PV / -30 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "hp": {
+                "n": 30,
+                "per": {
+                  "who": "otherAllies"
+                }
+              },
+              "atk": {
+                "n": 30,
+                "per": {
+                  "who": "otherAllies"
+                }
+              }
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "hp": {
+                "n": -30,
+                "per": {
+                  "who": "enemies"
+                }
+              },
+              "atk": {
+                "n": -30,
+                "per": {
+                  "who": "enemies"
+                }
+              }
             }
           ]
         }

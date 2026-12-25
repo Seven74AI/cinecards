@@ -94,8 +94,11 @@
           "text": "Ca chiale sec, cete raclure de Baby fait des caprices de chiottar. Vous pouvez sortir du terrain une carte ayant 70 PV ou moins.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosen",
+              "filter": {
+                "maxHp": 70
+              }
             }
           ]
         }

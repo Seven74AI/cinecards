@@ -146,8 +146,8 @@ development_status:
   epic-15: in-progress
   15-1-encoder-ce-que-le-moteur-sait-deja-faire: done
   15-2-main-pioche-et-cimetiere: done
-  15-3-montants-variables-et-valeurs-fixees: in-progress
-  15-4-cibles-par-rarete-role-cout-categorie-ou-etat: backlog
+  15-3-montants-variables-et-valeurs-fixees: done
+  15-4-cibles-par-rarete-role-cout-categorie-ou-etat: in-progress
   15-5-pieces-et-couts: backlog
   15-6-conditions-effets-retardes-et-repetes: backlog
   15-7-nouveaux-declencheurs-et-limites-d-usage: backlog

@@ -219,8 +219,21 @@
           "text": "STATS doublés pour Korben & Lilou.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "hp": 350,
+              "atk": 140
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "ce-lilou"
+                ]
+              },
+              "hp": 190,
+              "atk": 100
             }
           ]
         }

@@ -23,7 +23,7 @@
         "McClane"
       ],
       "abilities": [
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenCard", "filter": { "notRarity": "legendary" } }] },
         null,
         {
           "kind": "onPlay",
@@ -210,7 +210,18 @@
             }
           ]
         },
-        null
+        { "kind": "attack", "effects": [{ "op": "cooldown", "every": 2 }, { "op": "swapStats", "target": "chosen" }] }
+      ]
+    },
+    "dh-connie": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane", "dh-inspecteur-walter-cobb", "dh-lambert", "dh-charlie"] }, "atkPct": 100, "hpPct": 100 }, { "op": "heal", "target": "chosen", "amount": 80 }, { "op": "cleanse", "target": "chosen" }] }
+      ]
+    },
+    "dh-john-au-nakatomi": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "scale", "target": "allEnemies", "atkPct": -50 }] }
       ]
     },
     "dh-karl": {

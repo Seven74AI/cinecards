@@ -42,8 +42,24 @@
           "text": "« Rig » et « Charly » forment un duo compétant, s'ils sont réunis leurs STATS sont doublés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "hp": 220,
+              "atk": 80,
+              "if": {
+                "allyOnBoard": "rp-rig"
+              }
+            },
+            {
+              "op": "aura",
+              "who": "allies",
+              "filter": {
+                "ids": [
+                  "rp-rig"
+                ]
+              },
+              "hp": 200,
+              "atk": 80
             }
           ]
         }
@@ -223,12 +239,24 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Rig fait chialer ses adversaires et les immobilisent pour 1 tour. Vous gagnez +20 PV / adversaires immobilisés.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "stunned",
+              "turns": 1
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "hp": {
+                "n": 20,
+                "per": {
+                  "who": "enemies"
+                }
+              }
             }
           ]
         }
@@ -253,12 +281,14 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous volez +20 PV / +10 ATQ à TOUTES les cartes adverses sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "drain",
+              "target": "allEnemies",
+              "hp": 20,
+              "atk": 10
             }
           ]
         },

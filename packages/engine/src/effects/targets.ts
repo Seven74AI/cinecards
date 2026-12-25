@@ -59,8 +59,14 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
   const spec: string = e.target ?? 'self';
   const count: number = e.count ?? 1;
   if (spec === 'self') return [ctx.source];
-  if (spec === 'attacker') return ctx.attacker ? [ctx.attacker] : [];
-  if (spec === 'defender') return ctx.defender ? [ctx.defender] : [];
+  // the other card of the fight; an effect `filter` restricts it (story 15.4: "si la cible a 70 PV ou moins")
+  if (spec === 'attacker' || spec === 'defender') {
+    const iid = spec === 'attacker' ? ctx.attacker : ctx.defender;
+    const loc = iid ? board(g).find((b) => b.iid === iid) : undefined;
+    if (!iid) return [];
+    if (e.filter && (!loc || !matches(g, ctx.player, ctx.source, loc, 'all', e.filter))) return [];
+    return [iid];
+  }
   const pool = candidates(g, spec, ctx, e.filter);
   if (spec === 'all' || spec === 'allAllies' || spec === 'allEnemies' || spec === 'otherAllies') return pool.map((b) => b.iid);
   if (spec === 'allBoard') return board(g).filter((b) => affectable(g, ctx, b)).map((b) => b.iid);

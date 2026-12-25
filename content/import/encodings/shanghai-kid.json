@@ -12,7 +12,27 @@
         }
       ]
     },
-    "sk-marchal-natan-van-cleef": { "aliases": ["Van Cleef"] },
+    "sk-marchal-natan-van-cleef": {
+      "aliases": ["Van Cleef"],
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["sk-roy-o-bannon", "sk-shangai-kid"] }, "multiplier": 2 }] },
+        null
+      ]
+    },
+    "sk-lao-fang": {
+      "abilities": [
+        null,
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["sk-shangai-kid", "sk-princesse-peypey"] }, "atkPct": -50, "hpPct": -50 }] }
+      ]
+    },
+    "sk-a-la-tienne-john": {
+      "abilities": [
+        null,
+        { "kind": "active", "effects": [{ "op": "modify", "target": "all", "filter": { "ids": ["sk-roy-o-bannon", "sk-shangai-kid"] }, "atk": 100, "hp": 100 }] }
+      ]
+    },
     "sk-roy-o-bannon": { "aliases": ["Roy O'Banon", "Roy"] },
     "sk-shangai-kid": { "aliases": ["Shangai Kid", "Shangaï Kid"] },
     "sk-princesse-peypey": {

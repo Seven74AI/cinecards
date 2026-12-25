@@ -10,7 +10,7 @@
       "abilities": [
         { "kind": "passive", "effects": [{ "op": "haste" }, { "op": "aura", "who": "allies", "atk": 70 }] },
         { "kind": "passive", "effects": [{ "op": "aura", "who": "enemies", "atk": -70 }] },
-        null
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "self", "hp": 350, "atk": 140 }, { "op": "aura", "who": "allies", "filter": { "ids": ["ce-lilou"] }, "hp": 190, "atk": 100 }] }
       ]
     },
     "ce-lilou": {

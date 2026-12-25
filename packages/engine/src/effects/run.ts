@@ -533,7 +533,8 @@ export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
   if (x.pct !== undefined) {
     const iid = x.of === 'target' ? target : ctx.source;
-    if (!iid || !onBoard(g, iid)) return 0;
+    // a source that has just died still counts, with its printed stats ("à sa mort, inflige le double de son ATQ")
+    if (!iid || !g.s.instances[iid] || (x.of === 'target' && !onBoard(g, iid))) return 0;
     return roundDamage((stats(g, iid)[x.stat ?? 'atk'] * x.pct) / 100);
   }
   if (x.per) {

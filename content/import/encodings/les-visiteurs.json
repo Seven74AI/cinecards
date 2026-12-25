@@ -3,6 +3,12 @@
     "snitch"
   ],
   "cards": {
+    "vi-jacquart": {
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "anyGraveyard", "order": "chosen", "filter": { "role": "snitch" } }] }
+      ]
+    },
     "vi-dame-ginette": {
       "abilities": [
         null,

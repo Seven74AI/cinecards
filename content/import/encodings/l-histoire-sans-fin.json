@@ -4,13 +4,17 @@
     "hf-bastien": {
       "abilities": [
         { "kind": "onDeath", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "l-histoire-sans-fin" }, "hp": 200, "atk": 200 }] },
-        null
+        { "kind": "attack", "effects": [{ "op": "cooldown", "every": 3 }, { "op": "revive", "count": 1, "from": "graveyard", "to": "board", "order": "chosen" }] }
       ]
     },
     "hf-engywok-urgl": {
       "aliases": ["Engywok", "Urgl"],
       "hp": [120, 120], "atk": [20, 30], "bodies": 2,
-      "checked": true
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "lookAtHand", "pick": 1 }] },
+        null
+      ]
     },
     "hf-falkor": {
       "abilities": [

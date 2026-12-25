@@ -1009,8 +1009,38 @@
           "text": "3 choix s'offrent à vous : _ Vous piochez 1 carte _ Vous ramenez dans votre main 1 carte aléatoire de VOTRE cimetière choisie par votre adversaire. _ Vous pouvez jouer 1 carte gratuite ce tour-ci.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Piocher 1 carte",
+                "Reprendre 1 carte au hasard de mon cimetière",
+                "Jouer 1 carte gratuitement ce tour-ci"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "draw",
+                    "count": 1
+                  }
+                ],
+                [
+                  {
+                    "op": "revive",
+                    "count": 1,
+                    "to": "hand",
+                    "order": "random",
+                    "filter": {
+                      "notIds": [
+                        "wi-les-ossements"
+                      ]
+                    }
+                  }
+                ],
+                [
+                  {
+                    "op": "playFree"
+                  }
+                ]
+              ]
             }
           ]
         }

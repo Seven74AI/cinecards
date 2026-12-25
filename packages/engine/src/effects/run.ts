@@ -3,7 +3,7 @@ import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { ownPiles } from '../state/helpers.ts';
 import type { PlayerId, Status } from '../types.ts';
-import { board, cardOf, characters, coinCap, immuneTo, inst, onBoard, stats, type Eff, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
 import { drawCard, pileOf } from '../turn/turn.ts';
 import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
@@ -42,7 +42,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'modify': {
       for (const t of resolveTargets(g, e, ctx)) {
-        const m = { source: ctx.source, label, atk: e.atk ?? 0, hp: e.hp ?? 0, ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        const m = { source: ctx.source, label, atk: num(g, e.atk, ctx, t), hp: num(g, e.hp, ctx, t), ...(e.turns ? { turnsLeft: e.turns } : {}) };
         inst(g, t).modifiers.push(m);
         g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
       }
@@ -50,9 +50,67 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       return;
     }
 
+    // --- computed stats (story 15.3)
+    case 'scale': {
+      // multiplies current stats: atkPct / hpPct are the change in percent (100 = doubled, -50 = halved, 200 = tripled)
+      for (const t of resolveTargets(g, e, ctx)) {
+        const cur = stats(g, t);
+        const m = { source: ctx.source, label, atk: roundDamage(Math.abs(cur.atk * (e.atkPct ?? 0)) / 100) * Math.sign(e.atkPct ?? 0), hp: roundDamage(Math.abs(cur.hp * (e.hpPct ?? 0)) / 100) * Math.sign(e.hpPct ?? 0), ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        inst(g, t).modifiers.push(m);
+        g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
+      }
+      processDeaths(g);
+      return;
+    }
+
+    case 'setStats': {
+      // the target's current ATK and/or remaining PV become the given values
+      for (const t of resolveTargets(g, e, ctx)) {
+        const cur = stats(g, t);
+        const m = { source: ctx.source, label, atk: e.atk === undefined ? 0 : num(g, e.atk, ctx, t) - cur.atk, hp: e.hp === undefined ? 0 : num(g, e.hp, ctx, t) - cur.hp, ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        inst(g, t).modifiers.push(m);
+        g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
+      }
+      processDeaths(g);
+      return;
+    }
+
+    case 'swapStats': {
+      for (const t of resolveTargets(g, e, ctx)) {
+        const cur = stats(g, t);
+        const m = { source: ctx.source, label, atk: cur.hp - cur.atk, hp: cur.atk - cur.hp, ...(e.turns ? { turnsLeft: e.turns } : {}) };
+        inst(g, t).modifiers.push(m);
+        g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
+      }
+      processDeaths(g);
+      return;
+    }
+
+    case 'drain': {
+      // takes fixed ATK / PV from each target (never more than it has) and gives the total to the source
+      let gainAtk = 0;
+      let gainHp = 0;
+      for (const t of resolveTargets(g, e, ctx)) {
+        if (t === ctx.source) continue;
+        const cur = stats(g, t);
+        const a = Math.min(cur.atk, e.atk ?? 0);
+        const h = Math.min(cur.hp, e.hp ?? 0);
+        inst(g, t).modifiers.push({ source: ctx.source, label, atk: -a, hp: -h });
+        g.ev.push({ type: 'modified', target: t, atk: -a, hp: -h, label });
+        gainAtk += a;
+        gainHp += h;
+      }
+      if (onBoard(g, ctx.source) && (gainAtk || gainHp)) {
+        inst(g, ctx.source).modifiers.push({ source: ctx.source, label, atk: gainAtk, hp: gainHp });
+        g.ev.push({ type: 'modified', target: ctx.source, atk: gainAtk, hp: gainHp, label });
+      }
+      processDeaths(g);
+      return;
+    }
+
     case 'damage': {
       for (const t of resolveTargets(g, e, ctx)) {
-        damage(g, t, e.amount, { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
+        damage(g, t, num(g, e.amount, ctx, t), { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
         if (e.adjacent) {
           const where = onBoard(g, t);
           if (where) for (const d of [-1, 1]) {
@@ -67,13 +125,13 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'damageEnemies': {
       // all enemy characters (and nothing else) take `amount`
-      for (const b of characters(g, other(ctx.player))) damage(g, b.iid, e.amount, { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
+      for (const b of characters(g, other(ctx.player))) damage(g, b.iid, num(g, e.amount, ctx, b.iid), { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
       processDeaths(g);
       return;
     }
 
     case 'heal':
-      for (const t of resolveTargets(g, e, ctx)) heal(g, t, e.amount);
+      for (const t of resolveTargets(g, e, ctx)) heal(g, t, num(g, e.amount, ctx, t));
       return;
 
     case 'status':
@@ -127,7 +185,8 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
         }
         return;
       }
-      for (let k = 0; k < (e.count ?? 1); k++) drawCard(g.s, ctx.player, g.ev, e.overLimit === true);
+      // `fill`: draw until the hand is full
+      for (let k = 0, n = e.fill ? Math.max(0, RULES.MAX_HAND - p.hand.length) : e.count === undefined ? 1 : num(g, e.count, ctx); k < n; k++) drawCard(g.s, ctx.player, g.ev, e.overLimit === true);
       return;
     }
 
@@ -176,6 +235,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'dice': {
       const value = rollD6(g.s);
+      ctx.roll = value;
       g.ev.push({ type: 'diceRolled', player: ctx.player, value, label });
       const branch = (e.branches as { min: number; max: number; effects: Eff[] }[]).find((b) => value >= b.min && value <= b.max);
       if (branch) runEffects(g, branch.effects, ctx);
@@ -183,12 +243,16 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'copyStats': {
-      const src = stats(g, ctx.source);
+      // default: the targets take the source's stats; `from: "target"`: the source takes the (first) target's stats
       for (const t of resolveTargets(g, e, ctx)) {
-        const cur = stats(g, t);
-        const m = { source: ctx.source, label, atk: src.atk - cur.atk, hp: src.hp - cur.hp };
-        inst(g, t).modifiers.push(m);
-        g.ev.push({ type: 'modified', target: t, atk: m.atk, hp: m.hp, label });
+        const [model, pupil] = e.from === 'target' ? [t, ctx.source] : [ctx.source, t];
+        if (!onBoard(g, pupil) || !onBoard(g, model)) continue;
+        const src = stats(g, model);
+        const cur = stats(g, pupil);
+        const m = { source: ctx.source, label, atk: e.only === 'hp' ? 0 : src.atk - cur.atk, hp: e.only === 'atk' ? 0 : src.hp - cur.hp };
+        inst(g, pupil).modifiers.push(m);
+        g.ev.push({ type: 'modified', target: pupil, atk: m.atk, hp: m.hp, label });
+        if (e.from === 'target') break;
       }
       processDeaths(g);
       return;
@@ -229,9 +293,10 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'coinBonus': {
       const p = g.s.players[ctx.player];
-      p.coins += e.amount;
-      p.bonusCoins += e.amount;
-      g.ev.push({ type: 'coinBonus', player: ctx.player, amount: e.amount });
+      const amount = num(g, e.amount, ctx);
+      p.coins += amount;
+      p.bonusCoins += amount;
+      g.ev.push({ type: 'coinBonus', player: ctx.player, amount });
       return;
     }
 
@@ -274,6 +339,13 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const b = stats(g, theirs).atk;
       if (a < b) destroy(g, mine);
       else if (b < a) destroy(g, theirs);
+      return;
+    }
+
+    case 'lockDraw': {
+      // the opponent draws no card at the start of their next `turns` turns (default 1)
+      const foe = g.s.players[other(ctx.player)];
+      foe.noDrawUntil = Math.max(foe.noDrawUntil ?? 0, foe.turnNumber) + (e.turns ?? 1);
       return;
     }
 
@@ -436,26 +508,40 @@ function take(g: G, iid: string, to: PlayerId, giver?: PlayerId): void {
   g.ev.push({ type: 'cardTaken', player: to, from: giver ?? was.player, iid, zone: was.zone });
 }
 
-/** Does a card (wherever it is) match a card filter? Used for cards that are not on the table. */
-export function cardMatches(card: { id: string; set: string; role: string; category: string; cost?: number | null; hp?: unknown }, f: Eff['filter']): boolean {
-  if (!f) return true;
-  if (f.set && card.set !== f.set) return false;
-  if (f.ids && !(f.ids as string[]).includes(card.id)) return false;
-  if (f.role && !card.role.includes(f.role)) return false;
-  if (f.category && card.category !== f.category) return false;
-  if (f.minCost !== undefined && (card.cost ?? 0) < f.minCost) return false;
-  if (f.maxCost !== undefined && (card.cost ?? 0) > f.maxCost) return false;
-  if (f.maxHp !== undefined) {
-    const hp = Array.isArray(card.hp) ? (card.hp as number[]).reduce((a, b) => a + b, 0) : typeof card.hp === 'number' ? card.hp : 0;
-    if (hp > f.maxHp) return false;
-  }
-  return true;
-}
-
 /** Graveyard cards a `revive` may bring back, oldest first (my graveyard, then the opponent's with `from: "anyGraveyard"`). */
 function reviveOptions(g: G, e: Eff, me: PlayerId, toBoard: boolean): string[] {
   const players: PlayerId[] = e.from === 'anyGraveyard' ? [other(me), me] : e.from === 'enemyGraveyard' ? [other(me)] : [me];
   return players
     .flatMap((p) => g.s.players[p].graveyard)
-    .filter((iid) => cardMatches(cardOf(g, iid), e.filter) && (!toBoard || cardOf(g, iid).category === 'character'));
+    .filter((iid) => cardMatches(cardOf(g, iid), e.filter) && (e.filter?.maxHp === undefined || printedHp(cardOf(g, iid)) <= e.filter.maxHp) && (!toBoard || cardOf(g, iid).category === 'character'));
+}
+
+
+const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? (card.hp as number[]).reduce((a, b) => a + b, 0) : typeof card.hp === 'number' ? card.hp : 0);
+
+/**
+ * A number written on a card, or computed when the effect resolves (story 15.3):
+ * `{ n, per: { who, filter } }` n for each matching character on the table (`who`: allies, otherAllies, enemies, all);
+ * `{ n, per: { zone } }` n for each card of a zone (hand, enemyHand, graveyard, enemyGraveyard, anyGraveyard);
+ * `{ roll: n }` n times the die rolled earlier in the ability;
+ * `{ pct, stat, of }` a percentage of the current `atk` or `hp` of `self` or of the `target` being affected.
+ */
+export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
+  if (typeof v === 'number') return v;
+  if (!v || typeof v !== 'object') return 0;
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' };
+  if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
+  if (x.pct !== undefined) {
+    const iid = x.of === 'target' ? target : ctx.source;
+    if (!iid || !onBoard(g, iid)) return 0;
+    return roundDamage((stats(g, iid)[x.stat ?? 'atk'] * x.pct) / 100);
+  }
+  if (x.per) {
+    const me = g.s.players[ctx.player];
+    const foe = g.s.players[other(ctx.player)];
+    const zones: Record<string, number> = { hand: me.hand.length, enemyHand: foe.hand.length, graveyard: me.graveyard.length, enemyGraveyard: foe.graveyard.length, anyGraveyard: me.graveyard.length + foe.graveyard.length };
+    const count = x.per.zone ? (zones[x.per.zone] ?? 0) : characters(g).filter((b) => matches(g, ctx.player, ctx.source, b, x.per!.who ?? 'all', x.per!.filter)).length;
+    return (x.n ?? 1) * count;
+  }
+  return x.n ?? 0;
 }

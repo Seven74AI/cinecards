@@ -273,12 +273,17 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lors de son arrivée, Milo trouve « le masque de Loki » dans votre Deck.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "tm-masque-de-loki"
+              ],
+              "zones": [
+                "deck"
+              ]
             }
           ]
         },

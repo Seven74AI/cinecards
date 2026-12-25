@@ -52,6 +52,8 @@ export interface PlayerState {
   bonusCoins: number; // coins granted for this turn only (may exceed the cap)
   freePlay: boolean; // next card costs nothing
   noTerrainUntil: number; // cannot play terrains while turnNumber <= this
+  /** Story 15.2: no card is drawn at the start of the turn while turnNumber <= this. Absent in older states. */
+  noDrawUntil?: number;
   usedOncePerGame: string[]; // "iid:ability" keys
 }
 

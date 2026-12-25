@@ -685,8 +685,11 @@
           "text": "Réssuscite vos 3 dernières cartes détruites ou enlevées du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 3,
+              "from": "graveyard",
+              "to": "board",
+              "order": "last"
             }
           ]
         }

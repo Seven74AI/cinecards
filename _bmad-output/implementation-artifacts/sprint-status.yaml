@@ -145,8 +145,8 @@ development_status:
   # epic-15 (mécaniques des cartes de Root) : ouvert le 2026-12-25 à la demande de Root, ordre = cartes rendues jouables
   epic-15: in-progress
   15-1-encoder-ce-que-le-moteur-sait-deja-faire: done
-  15-2-main-pioche-et-cimetiere: in-progress
-  15-3-montants-variables-et-valeurs-fixees: backlog
+  15-2-main-pioche-et-cimetiere: done
+  15-3-montants-variables-et-valeurs-fixees: in-progress
   15-4-cibles-par-rarete-role-cout-categorie-ou-etat: backlog
   15-5-pieces-et-couts: backlog
   15-6-conditions-effets-retardes-et-repetes: backlog

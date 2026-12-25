@@ -30,6 +30,12 @@
         null
       ]
     },
+    "tm-milo": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["tm-masque-de-loki"], "zones": ["deck"] }] },
+        null
+      ]
+    },
     "tm-cocobongo-club": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 3 }] }

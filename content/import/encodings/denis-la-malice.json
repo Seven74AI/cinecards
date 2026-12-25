@@ -10,7 +10,7 @@
     },
     "dm-le-cambrioleur": {
       "abilities": [
-        null,
+        { "kind": "active", "effects": [{ "op": "stealFromHand", "count": 1 }] },
         { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] }
       ]
     },

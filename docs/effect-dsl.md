@@ -385,7 +385,7 @@ Marker (§2.2). No parameter.
 | Param | Type | Meaning |
 |---|---|---|
 | `options` | Effect[][] | One effect list per option |
-| `labels` | string[2] | Optional button labels (French), for a text that does not read `… : A OU B` |
+| `labels` | string[] | Optional button labels (French), one per option, for a text that does not read `… : A OU B` or that has more than two options |
 
 The controller is asked which option when the ability triggers; only that list runs (its chosen targets
 are asked after the option). Must be at the **top level** of the ability (nested, it silently takes
@@ -567,6 +567,13 @@ can come back. Add a filter (`category: "character"`) when the text means charac
 
 The card enters play for free as if played from the hand: a character, terrain or equipment takes a free slot and
 its arrival effects fire; an instant spell resolves. No free slot (or terrains locked): the card goes to your hand.
+
+#### `lockDraw`
+`turns` (default 1): the opponent draws no card at the start of their next turn(s) ("passe 1 tour SANS piocher",
+"gèle la pioche adverse au prochain tour"). Effects that draw still work.
+
+#### `draw` — `fill`
+`"fill": true` on `draw` draws until the hand holds 10 cards (`count` is ignored).
 
 #### `draw` — `overLimit`
 `"overLimit": true` on `draw` lets the hand go past 10 cards ("même si vous êtes à 10 cartes"). Later normal draws
@@ -1119,4 +1126,4 @@ acceptable reading only if Root agrees (it changes the rule).
 | Per-card damage reduction or vulnerability, flat reduction ("−20 dégâts reçus") | Missing: `damageTaken` is a multiplier by side and set | `shield`, `insensible` |
 | Extra turns, skipping a turn, changing hand size or slots, moving a card to another slot | Missing | `stunned` on all enemies (no attacks for a turn), `lockTerrain` |
 | Preventing the play of cards other than terrains (no spells, no characters) | Missing | `lockTerrain` |
-| A `chooseOne` with more than two labelled options, or nested in a die branch | Engine accepts N top-level options; the client labels only two | Two options |
+| A `chooseOne` nested in a die branch or in another effect | Missing (top level only; more than two options need `labels`) | — |

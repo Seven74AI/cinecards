@@ -409,12 +409,18 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrai adverse il passe dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "cg-le-lazer-equipement"
+              ],
+              "zones": [
+                "anyGraveyard",
+                "enemyBoard"
+              ]
             }
           ]
         },

@@ -82,11 +82,40 @@ export function matches(g: G, srcOwner: PlayerId, srcIid: string, target: BoardE
   if (who === 'otherAllies' && (target.player !== srcOwner || target.iid === srcIid)) return false;
   if (who === 'enemies' && target.player === srcOwner) return false;
   if (filter) {
-    const c = cardOf(g, target.iid);
-    if (filter.set && c.set !== filter.set) return false;
-    if (filter.ids && !(filter.ids as string[]).includes(c.id)) return false;
-    if (filter.role && !c.role.includes(filter.role)) return false;
+    if (!cardMatches(cardOf(g, target.iid), filter, g.s.instances[srcIid] ? cardOf(g, srcIid) : undefined)) return false;
+    // filters on the card's current state (stories 15.3 / 15.4); inside an aura they read the stats without auras
+    if (filter.wounded !== undefined || filter.maxHp !== undefined || filter.minHp !== undefined || filter.maxAtk !== undefined || filter.minAtk !== undefined) {
+      if (target.kind !== 'characters') return false;
+      const st = inAura ? computeStats(g.catalog, g.s, target.iid) : stats(g, target.iid);
+      if (filter.wounded !== undefined && (st.hp < st.maxHp) !== filter.wounded) return false;
+      if (filter.maxHp !== undefined && st.hp > filter.maxHp) return false;
+      if (filter.minHp !== undefined && st.hp < filter.minHp) return false;
+      if (filter.maxAtk !== undefined && st.atk > filter.maxAtk) return false;
+      if (filter.minAtk !== undefined && st.atk < filter.minAtk) return false;
+    }
   }
+  return true;
+}
+
+let inAura = false;
+const listOf = (v: unknown): string[] => (Array.isArray(v) ? (v as string[]) : [v as string]);
+
+/**
+ * Does a card, as printed, match the static part of a filter? `source` is the card that carries the effect
+ * (for `element: "same"`). Used for cards anywhere (table, graveyard, pile); `matches` adds the current-state keys.
+ */
+export function cardMatches(card: Card, f: Eff['filter'], source?: Card): boolean {
+  if (!f) return true;
+  if (f.set && !listOf(f.set).includes(card.set)) return false;
+  if (f.ids && !(f.ids as string[]).includes(card.id)) return false;
+  if (f.notIds && (f.notIds as string[]).includes(card.id)) return false;
+  if (f.role && !listOf(f.role).some((r) => card.role.includes(r))) return false;
+  if (f.rarity && !listOf(f.rarity).includes(card.rarity)) return false;
+  if (f.notRarity && listOf(f.notRarity).includes(card.rarity)) return false;
+  if (f.category && !listOf(f.category).includes(card.category)) return false;
+  if (f.element && !listOf(f.element === 'same' ? source?.element ?? '' : f.element).includes(card.element ?? '')) return false;
+  if (f.minCost !== undefined && (card.cost ?? 0) < f.minCost) return false;
+  if (f.maxCost !== undefined && (card.cost ?? 0) > f.maxCost) return false;
   return true;
 }
 
@@ -99,7 +128,10 @@ export function auraModifiers(g: G, iid: string): Modifier[] {
   const out: Modifier[] = [];
   for (const src of board(g)) {
     for (const a of passives(g, src.iid, 'aura')) {
-      if (!matches(g, src.player, src.iid, target, a.who ?? 'allies', a.filter)) continue;
+      inAura = true;
+      const hit = matches(g, src.player, src.iid, target, a.who ?? 'allies', a.filter);
+      inAura = false;
+      if (!hit) continue;
       const cond = a.if as Eff | undefined;
       if (cond?.allyOnBoard && !cardOnBoard(g, src.player, cond.allyOnBoard)) continue;
       if (cond?.enemyOnBoard && !cardOnBoard(g, (1 - src.player) as PlayerId, cond.enemyOnBoard)) continue;

@@ -38,7 +38,7 @@
       "aliases": ["Mr.Zalinski"],
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "draw", "count": 3 }] },
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["cg-le-lazer-equipement"], "zones": ["anyGraveyard", "enemyBoard"] }] },
         null
       ]
     }

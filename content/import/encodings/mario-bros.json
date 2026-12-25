@@ -191,13 +191,13 @@
           ]
         },
         null,
-        null
+        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["mb-princesse-daisy", "mb-le-collier-de-daisy"], "zones": ["anyGraveyard", "enemyBoard"] }] }
       ]
     },
     "mb-la-grosse-berta": {
       "abilities": [
         null,
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["mb-le-collier-de-daisy"], "zones": ["anyGraveyard", "enemyHand"] }] },
         {
           "kind": "onAttacked",
           "effects": [

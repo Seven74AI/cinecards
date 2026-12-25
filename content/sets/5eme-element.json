@@ -26,12 +26,11 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Lorsque que Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. ( s'il sagit d'un « sort » il s'éxécute aussitôt ! )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playTop"
             }
           ]
         },
@@ -663,8 +662,8 @@
           "text": "gèle la pioche adverse au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockDraw",
+              "turns": 1
             }
           ]
         }

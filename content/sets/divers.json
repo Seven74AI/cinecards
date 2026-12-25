@@ -874,12 +874,11 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous piochez une carte dans la main de votre adversaire sans regarder.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealFromHand"
             }
           ]
         }
@@ -1328,12 +1327,11 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "*grognements incompréhensibles*. Vous regardez la main adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAtHand"
             }
           ]
         }
@@ -2232,8 +2230,23 @@
           "text": "Vous pouvez si vous le souhaitez échanger votre main avec celle de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Échanger les mains",
+                "Ne rien faire"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "swapHands"
+                  }
+                ],
+                [
+                  {
+                    "op": "none"
+                  }
+                ]
+              ]
             }
           ]
         }

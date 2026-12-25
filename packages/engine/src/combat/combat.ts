@@ -106,6 +106,10 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
   for (const e of passives(g, attacker, 'attackBonusVs')) {
     if (matches(g, player, attacker, dloc, 'enemies', e.filter)) atk += e.atk ?? 0;
   }
+  // "dégâts doublés contre…" (story 15.3): applied after the flat bonuses
+  for (const e of passives(g, attacker, 'attackBonusVs')) {
+    if (e.multiplier !== undefined && matches(g, player, attacker, dloc, 'enemies', e.filter)) atk *= e.multiplier;
+  }
 
   const ranged =
     hasStatus(g, attacker, 'precision') ||

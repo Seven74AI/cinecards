@@ -100,12 +100,18 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous repêchez 2 cartes coûtant 8 PO ou + dans les un des CIMETIÈRES.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 2,
+              "from": "anyGraveyard",
+              "to": "hand",
+              "order": "chosen",
+              "filter": {
+                "minCost": 8
+              }
             }
           ]
         }
@@ -713,12 +719,11 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Sâle traitre, vous donnez la prochaine carte de votre pioche à votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "giveTop"
             }
           ]
         }

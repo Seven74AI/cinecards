@@ -1,7 +1,10 @@
 {
   "notACard": ["sort"],
   "cards": {
-    "ce-aknot-squad": { "aliases": ["Aknot"] },
+    "ce-aknot-squad": {
+      "aliases": ["Aknot"],
+      "abilities": [{ "kind": "onDeath", "effects": [{ "op": "playTop" }] }, null]
+    },
     "ce-korben-dallas": {
       "aliases": ["Korben", "Corben"],
       "abilities": [
@@ -38,7 +41,8 @@
         { "kind": "active", "effects": [{ "op": "damage", "target": "chosen", "amount": 100, "adjacent": 50 }] },
         { "kind": "active", "effects": [{ "op": "status", "target": "chosen", "status": "poison", "amount": 30 }] },
         { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "stunned", "turns": 2 }] },
-        { "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 70 }] }
+        { "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 70 }] },
+        { "kind": "active", "effects": [{ "op": "lockDraw", "turns": 1 }] }
       ]
     }
   }

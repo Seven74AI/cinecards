@@ -88,8 +88,7 @@
           "text": "Ce sacré Pascal toujours à faire des blagues, cette fois ci on rigoles pas, les joueurs échangent leur DECK.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapDecks"
             }
           ]
         }

@@ -50,7 +50,7 @@
     "pm-terebenthine": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "heal", "target": "allAllies", "amount": 50 }] },
-        null
+        { "kind": "active", "effects": [{ "op": "revive", "count": 3, "from": "graveyard", "to": "board", "order": "last" }] }
       ]
     }
   }

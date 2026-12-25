@@ -1,6 +1,13 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-lascars": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "stealFromHand" }] }] },
+    "dv-mr-bean": { "abilities": [null, null, { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }] },
+    "dv-u-s-s-alabama": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["Échanger les mains", "Ne rien faire"], "options": [[{ "op": "swapHands" }], [{ "op": "none" }]] }] }
+      ]
+    },
     "dv-anakin": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "role": "commune" }, "atk": 50, "hp": 100 }] },

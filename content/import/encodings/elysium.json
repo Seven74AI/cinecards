@@ -3,8 +3,13 @@
   "cards": {
     "el-agent-kruger": {
       "aliases": ["Krüger"],
-      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "anyGraveyard", "to": "hand", "order": "chosen", "filter": { "minCost": 8 } }] }
+      ]
     },
+    "el-sandro": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "giveTop" }] }] },
     "el-contremaitre": {
       "abilities": [
         null,

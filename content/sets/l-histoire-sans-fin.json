@@ -179,12 +179,19 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Bastien peut réssuciter 1 carte tous les 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 3
+            },
+            {
+              "op": "revive",
+              "count": 1,
+              "from": "graveyard",
+              "to": "board",
+              "order": "chosen"
             }
           ]
         }
@@ -219,12 +226,12 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Grâce aux sciences d'Engywok vous pouvez regarder la main de votre adversaire et choisir d'en voler 1.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAtHand",
+              "pick": 1
             }
           ]
         },

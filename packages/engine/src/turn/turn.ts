@@ -76,7 +76,7 @@ export function startTurn(g: G, player: PlayerId): void {
   processDeaths(g);
   checkWinner(g);
   if (state.phase === 'finished') return;
-  drawCard(state, player, events);
+  if ((p.noDrawUntil ?? 0) < p.turnNumber) drawCard(state, player, events);
   // start-of-turn triggers (story 11.4): queued, resolved by drain()
   emit(g, { type: 'turnStarted', player });
 }

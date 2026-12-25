@@ -234,8 +234,7 @@
           "text": "Vous échangez votre main avec celle de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapHands"
             }
           ]
         }
@@ -261,12 +260,20 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Linnie » McCallister\" se trouve dans quelque part elle passe dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "ma-linnie-mccallister"
+              ],
+              "zones": [
+                "anyDeck",
+                "anyGraveyard",
+                "enemyHand",
+                "anyBoard"
+              ]
             }
           ]
         },

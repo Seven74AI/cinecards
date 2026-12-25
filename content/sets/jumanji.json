@@ -257,12 +257,18 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorsque vous jouez « Peter&Judy » la carte « coffret Jumanji » passe dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "ju-coffret-jumanji"
+              ],
+              "zones": [
+                "deck",
+                "graveyard"
+              ]
             }
           ]
         }

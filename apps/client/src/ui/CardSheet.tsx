@@ -15,10 +15,10 @@ export interface SheetAction {
 }
 
 /** Splits "… : A OU B" style texts into two short labels for chooseOne abilities. */
-export function choiceLabels(text: string, effects?: readonly { op: string; labels?: unknown }[]): [string, string] {
+export function choiceLabels(text: string, effects?: readonly { op: string; labels?: unknown }[]): string[] {
   // a card whose text does not read "A OU B" names its two options itself (story 15.1)
   const own = effects?.find((e) => e.op === 'chooseOne')?.labels;
-  if (Array.isArray(own) && own.length >= 2) return [String(own[0]), String(own[1])];
+  if (Array.isArray(own) && own.length >= 2) return own.map(String);
   const parts = text.split(/\s+(?:OU|ou)\s+|\s*\/\s*/);
   if (parts.length >= 2) return [parts[0]!.replace(/^.*?:\s*/, '').slice(0, 60), parts[1]!.slice(0, 60)];
   return ['Choix 1', 'Choix 2'];

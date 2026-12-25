@@ -1,5 +1,6 @@
 {
   "cards": {
+    "ax-le-cuisto": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "draw", "fill": true }] }] },
     "ax-cesar": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "atk": 100, "hp": 200 }] }

@@ -2,5 +2,11 @@
   "notACard": [
     "commune"
   ],
-  "cards": {}
+  "cards": {
+    "ps-sainte-catherine": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "swapDecks" }] }
+      ]
+    }
+  }
 }

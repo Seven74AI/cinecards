@@ -217,12 +217,17 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Ramène 2 carte de famille « snitch » des 2 cimetières sur votre terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 2,
+              "from": "anyGraveyard",
+              "order": "chosen",
+              "filter": {
+                "role": "snitch"
+              }
             }
           ]
         }

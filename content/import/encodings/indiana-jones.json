@@ -28,6 +28,11 @@
         null
       ]
     },
+    "ij-molaham": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "swapDecks" }, { "op": "stealFromHand", "count": 2 }] }
+      ]
+    },
     "ij-village-pauvre": {
       "abilities": [
         null,

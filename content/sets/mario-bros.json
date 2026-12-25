@@ -711,12 +711,18 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si le « collier de Daisy » est dans un cimetière ou dans la main adverse, il passe dans la votre.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "mb-le-collier-de-daisy"
+              ],
+              "zones": [
+                "anyGraveyard",
+                "enemyHand"
+              ]
             }
           ]
         },
@@ -834,12 +840,19 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Daisy » ou son collier sont sur le terrain ou dans un cimetière ils viennent dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "mb-princesse-daisy",
+                "mb-le-collier-de-daisy"
+              ],
+              "zones": [
+                "anyGraveyard",
+                "enemyBoard"
+              ]
             }
           ]
         }

@@ -1,6 +1,24 @@
 {
   "notACard": ["WILLOW", "Nelwins", "Nellwins"],
   "cards": {
+    "wi-les-ossements": {
+      "abilities": [
+        {
+          "kind": "active",
+          "effects": [
+            {
+              "op": "chooseOne",
+              "labels": ["Piocher 1 carte", "Reprendre 1 carte au hasard de mon cimetière", "Jouer 1 carte gratuitement ce tour-ci"],
+              "options": [
+                [{ "op": "draw", "count": 1 }],
+                [{ "op": "revive", "count": 1, "to": "hand", "order": "random", "filter": { "notIds": ["wi-les-ossements"] } }],
+                [{ "op": "playFree" }]
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "wi-burglekutt": {
       "aliases": ["Burgelkut"],
       "abilities": [null, { "kind": "flavor" }]

@@ -77,8 +77,8 @@
           "text": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main.)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealFromHand",
+              "count": 1
             }
           ]
         },

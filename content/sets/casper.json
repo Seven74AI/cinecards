@@ -172,12 +172,11 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous regardez la main de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lookAtHand"
             }
           ]
         }
@@ -430,12 +429,19 @@
             "icon": "bolt",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "attack",
           "text": "Le Lazar vous permets de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. ( ne fonctionne pas avec les sorts )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 3
+            },
+            {
+              "op": "revive",
+              "count": 1,
+              "from": "graveyard",
+              "to": "board",
+              "order": "last"
             }
           ]
         }
@@ -774,12 +780,12 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous choissiez 1 carte au hasard dans la main de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealFromHand",
+              "count": 1
             }
           ]
         },

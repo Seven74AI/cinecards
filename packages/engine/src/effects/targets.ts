@@ -16,6 +16,8 @@ export interface EffectCtx {
   attacker?: string;
   defender?: string;
   cancelAttack?: boolean;
+  /** The last die rolled in this ability (story 15.3), for amounts written `{ roll: n }`. */
+  roll?: number;
   /** Targets chosen at trigger time, per effect (story 11.4); consumed one list per resolution. */
   picks?: Map<Eff, string[][]>;
 }

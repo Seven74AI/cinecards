@@ -8,7 +8,13 @@
         { "kind": "onDeath", "effects": [{ "op": "destroy", "target": "allBoard" }] }
       ]
     },
-    "cp-casper-1995-r-i-p": { "aliases": ["Casper"] },
+    "cp-casper-1995-r-i-p": {
+      "aliases": ["Casper"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }
+      ]
+    },
     "cp-chris-carson": {
       "aliases": ["Chris-Carson", "Chris"],
       "abilities": [
@@ -38,8 +44,13 @@
     "cp-crapule": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "playFree" }] },
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "stealFromHand", "count": 1 }] },
         null
+      ]
+    },
+    "cp-le-lazar": {
+      "abilities": [
+        { "kind": "attack", "effects": [{ "op": "cooldown", "every": 3 }, { "op": "revive", "count": 1, "from": "graveyard", "to": "board", "order": "last" }] }
       ]
     },
     "cp-brok-squad": {

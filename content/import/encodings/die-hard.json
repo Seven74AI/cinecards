@@ -87,7 +87,7 @@
             }
           ]
         },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "playTop" }, { "op": "modify", "target": "allAllies", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "atk": 50, "hp": 50 }] }
       ]
     },
     "dh-harlem-squad": {
@@ -113,7 +113,7 @@
         "Jerry"
       ],
       "abilities": [
-        null,
+        { "kind": "active", "effects": [{ "op": "draw", "count": 3, "overLimit": true }] },
         {
           "kind": "active",
           "effects": [

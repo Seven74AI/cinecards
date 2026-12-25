@@ -200,3 +200,18 @@ describe('15.2 named cards and graveyards', () => {
     expect(r2.state.players[0].graveyard).toContain(mine);
   });
 });
+
+describe('15.2 draws', () => {
+  it('draw with `fill` tops the hand up to 10; lockDraw makes the opponent skip the next start-of-turn draw only', () => {
+    const { catalog, state } = setup([sp('fill', [{ op: 'draw', fill: true }]), sp('lock', [{ op: 'lockDraw' }]), ...fill, ...Array.from({ length: 20 }, (_, i) => char(`g${i}`, 1, 50, 10))]);
+    put(state, 'f0', 0, 'hand');
+    const r = play(catalog, state, 'fill');
+    expect(r.state.players[0].hand).toHaveLength(10);
+    const r2 = play(catalog, r.state, 'lock');
+    const r3 = ok(catalog, r2.state, { type: 'endTurn', player: 0 });
+    expect(r3.state.active).toBe(1);
+    expect(r3.state.players[1].hand).toHaveLength(0);
+    const r4 = ok(catalog, ok(catalog, r3.state, { type: 'endTurn', player: 1 }).state, { type: 'endTurn', player: 0 });
+    expect(r4.state.players[1].hand).toHaveLength(1);
+  });
+});

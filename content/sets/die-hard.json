@@ -398,8 +398,9 @@
           "text": "Jerry vous montre le chemin, vous piochez 3 cartes. (même si vous êtes à 10 cartes)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 3,
+              "overLimit": true
             }
           ]
         },
@@ -970,12 +971,22 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous faites entrer la 1ère carte jouable de la pioche directement sur votre terrain; de plus il boost « John-McClaine » +50 ATQ / +50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "playTop"
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "dh-lieutenant-mc-clane"
+                ]
+              },
+              "atk": 50,
+              "hp": 50
             }
           ]
         }

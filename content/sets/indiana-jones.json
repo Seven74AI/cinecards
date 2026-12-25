@@ -461,8 +461,11 @@
           "text": "Vous échangez votre PIOCHE avec celle de votre adversaire. Vous prenez 2 cartes sans les regarder dans la main de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapDecks"
+            },
+            {
+              "op": "stealFromHand",
+              "count": 2
             }
           ]
         }

@@ -11,7 +11,7 @@
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "set": "jumanji" }, "hp": 50, "atk": 40 }] },
         null,
-        null
+        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["ju-coffret-jumanji"], "zones": ["deck", "graveyard"] }] }
       ]
     }
   }

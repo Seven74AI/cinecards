@@ -1,0 +1,49 @@
+{
+  "ij-demi-lune": {
+    "Ahah ! Très drôle ! Ca mouille :)": "Ahah ! Très drôle ! Ça mouille :)",
+    "Confères +50 PV/ATQ à TOUTES les cartes de type : [blue drop icon]": "Confère +50 PV/ATQ à TOUTES les cartes de type : goutte bleue",
+    "Lancez de dés : 1 : +10 ATQ / 6 : +60 ATQ , à TOUTES vos cartes. ( usage unqiue )": "Lancer de dés : 1 : +10 ATQ / 6 : +60 ATQ, à TOUTES vos cartes. (usage unique)"
+  },
+  "ij-sort-demi-lune": {
+    "Vous sureprenez Dr.Jones en train de tricher. VOUS piochez 4 cartes.": "Vous surprenez Dr.Jones en train de tricher. VOUS piochez 4 cartes."
+  },
+  "ij-dr-jones": {
+    "Dr.Jones a.k.a Indiana Jomes": "Dr.Jones a.k.a Indiana Jones",
+    "Si la carte « Demi-Lune » se trouve en dehors d'une pioche elle passe sur votre terrain, de plus, vos cartes gagnent +20 ATQ PAR cartes dans la main adverse.": "Si la carte « Demi-Lune » se trouve en dehors d'une pioche, elle passe sur votre terrain, de plus, vos cartes gagnent +20 ATQ PAR carte dans la main adverse.",
+    "WILLIE ! NOUS ALLONS MOURIR J'VOUS DITS !": "WILLIE ! NOUS ALLONS MOURIR J'VOUS DIS !"
+  },
+  "ij-la-brute": {
+    "Pour chaque dégâts subit vous gagnez +30 PV.": "Pour chaque dégât subi vous gagnez +30 PV."
+  },
+  "ij-le-maradja": {
+    "J'ai entendu parlez de la secte du culte des thugs .. Je sais que ce qu'ils ont faits est atroce.. Mais cela ne se reproduira plus tant que je regnerai !": "J'ai entendu parler de la secte du culte des thugs .. Je sais que ce qu'ils ont fait est atroce.. Mais cela ne se reproduira plus tant que je régnerai !",
+    "TANT que le « Maradja » est sur le terrain : « Indiana-Jones » , « Demi-Lune » , « Willy » perdent -30 PV/tours jusqu'à ce qu'ils meurent. De plus : -100 PV aux cartes de types « héros » Les effets et stats des cartes du Culte des Thugs sont DOUBLÉS.": "TANT que le « Maradja » est sur le terrain : « Indiana-Jones », « Demi-Lune », « Willy » perdent -30 PV/tour jusqu'à ce qu'ils meurent. De plus : -100 PV aux cartes de type « héros ». Les effets et stats des cartes du Culte des Thugs sont DOUBLÉS."
+  },
+  "ij-le-culte-des-thugs": {
+    "Cette carte se place a côté de votre deck pendant 5 tours.": "Cette carte se place à côté de votre deck pendant 5 tours."
+  },
+  "ij-le-repas-maudit": {
+    "Méfiez vous du sumum de l'odeur .. Nourriture locale... Intoxication alimentaire brute et réelle ! Chiasse carabinée, 40 de fièvre !": "Méfiez-vous du summum de l'odeur .. Nourriture locale... Intoxication alimentaire brute et réelle ! Chiasse carabinée, 40 de fièvre !",
+    "Vous offrez un buffet avarié a votre adversaire, « Indiana Jones » « Willie » « Demi Lune » meurt nstantanément; de plus les cartes adverses subissent -60 PV/t jusqu'à ce qu'elles tombent à 50 PV.": "Vous offrez un buffet avarié à votre adversaire, « Indiana Jones » « Willie » « Demi Lune » meurent instantanément ; de plus les cartes adverses subissent -60 PV/t jusqu'à ce qu'elles tombent à 50 PV."
+  },
+  "ij-molaham": {
+    "Molaham ! Prépares toi à comparaitre devant Kali.. EN ENFER !!! * NON ne fais pas ca ! *": "Molaham ! Prépare-toi à comparaître devant Kali.. EN ENFER !!! * NON ne fais pas ça ! *"
+  },
+  "ij-pierres-de-sankara": {
+    "Sankara , Sankara !": "Sankara, Sankara !"
+  },
+  "ij-le-sang-de-kalima": {
+    "Vous vous endormez.. et vous ne vous réveillez jamais, vous buvez le sang et vous buvez toujours Le cauchemar de Kalima... Et chaque soir la déesse m'appelle et je.. je bois le sang ! RIP Dr.Jones": "Vous vous endormez.. et vous ne vous réveillez jamais, vous buvez le sang et vous buvez toujours. Le cauchemar de Kalima... Et chaque soir la déesse m'appelle et je.. je bois le sang ! RIP Dr.Jones"
+  },
+  "ij-village-pauvre": {
+    "Ce qu'ils vous offrent c'est ce qu'il mangent en 2 s'maines, Aller, Mangez *Apoltokan*": "Ce qu'ils vous offrent, c'est ce qu'ils mangent en 2 s'maines, Allez, Mangez *Apoltokan*",
+    "(méfiez vous des odeurs). La famine s'abât sur TOUTES les cartes : -40 PV.": "(méfiez-vous des odeurs). La famine s'abat sur TOUTES les cartes : -40 PV."
+  },
+  "ij-wang": {
+    "INDI ! ... Je vous ai suivis dans toutes vos aventures.. mais aujourd'hui je prends la route du grand mystère.. et je la prends seul ... Hurgh.. X_X": "INDI ! ... Je vous ai suivi dans toutes vos aventures.. mais aujourd'hui je prends la route du grand mystère.. et je la prends seul ... Hurgh.. X_X",
+    "Indy vois son soit disant collègue mourir devant lui, « Demi-Lune » et « Indiana-Jones » gagnent : +150 PV / +150 ATQ.": "Indy voit son soi-disant collègue mourir devant lui, « Demi-Lune » et « Indiana-Jones » gagnent : +150 PV / +150 ATQ."
+  },
+  "ij-chef-du-village-pauvre": {
+    "Vous irez au Palais, de Pantcote C'est Shiva qui vous as fait TOMBER du ciel :) , c'est Shiva qui veut que vous alliez au Palais de Pantcote": "Vous irez au Palais de Pantcote. C'est Shiva qui vous a fait TOMBER du ciel :), c'est Shiva qui veut que vous alliez au Palais de Pantcote"
+  }
+}

@@ -18,7 +18,7 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Oh le vile encorNÉ ! BÊTE à cornes ! Cette chaleur te fait bouillir la cervelle courte paille !",
+          "name": "Oh le vil encorNÉ ! BÊTE à cornes ! Cette chaleur te fait bouillir la cervelle courte paille !",
           "power": {
             "icon": "drop",
             "count": 2
@@ -39,13 +39,13 @@
           ]
         },
         {
-          "name": "Elle réveille ton rhumatisme mmh.. Buuurp ! Tas dbernicles à chaloupe ! Vous n'valez même pas votre pesant de snif !",
+          "name": "Elle réveille ton rhumatisme mmh.. Buuurp ! Tas d'bernicles à chaloupe ! Vous n'valez même pas votre pesant de snif !",
           "power": {
             "icon": "drop",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vos cartes infligent le DOUBLE de leur dégâts contre les cartes de type [star icon]",
+          "text": "Vos cartes infligent le DOUBLE de leurs dégâts contre les cartes de type étoile.",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -73,7 +73,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "* Ma beusasse magique ! * Par tous les démons d'lenfer ! Ca n'peut être que le royaume des revenants !",
+          "name": "* Ma beusasse magique ! * Par tous les démons d'l'enfer ! Ça n'peut être que le royaume des revenants !",
           "power": {
             "icon": "leaf",
             "count": 3
@@ -88,7 +88,7 @@
           ]
         }
       ],
-      "flavor": "Le porteur peut utiliser les 3 compétences quand il le souhaite , usage unique.",
+      "flavor": "Le porteur peut utiliser les 3 compétences quand il le souhaite, usage unique.",
       "image": null
     },
     {
@@ -104,13 +104,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Dans la terre ! Dans l'eau ! Et dans l'air que tu respire ! Elle se nourrie de nos frayeurs !",
+          "name": "Dans la terre ! Dans l'eau ! Et dans l'air que tu respires ! Elle se nourrit de nos frayeurs !",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "passive",
-          "text": "Vous avez charge. Vous étourdissez votre cible pdt 2 tours ( usage unique ).",
+          "text": "Vous avez charge. Vous étourdissez votre cible pendant 2 tours (usage unique).",
           "effects": [
             {
               "op": "haste"
@@ -141,7 +141,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Pendant les 2 prochains tours TOUTES les cartes de type « soins » enlèves des PV.",
+          "text": "Pendant les 2 prochains tours TOUTES les cartes de type « soins » enlèvent des PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -165,13 +165,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Gwen Laegton la plus fine lâme d'Irlande",
+          "name": "Gwen Laegton la plus fine lame d'Irlande",
           "power": {
             "icon": "drop",
             "count": 2
           },
           "kind": "active",
-          "text": "Gwen vous transmets sont savoir et vous permet d'attaquer les points d'ATQ et non les PV de vos ennemies ( ne s'applique que sur 1 carte de votre choix )",
+          "text": "Gwen vous transmet son savoir et vous permet d'attaquer les points d'ATQ et non les PV de vos ennemis (ne s'applique que sur 1 carte de votre choix).",
           "effects": [
             {
               "op": "unsupported",
@@ -217,7 +217,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vos yeux ce sont allumés, le golem est activé, vous étourdissez TOUS les adversaire au début du 4ème tour.",
+          "text": "Vos yeux se sont allumés, le golem est activé, vous étourdissez TOUS les adversaires au début du 4ème tour.",
           "effects": [
             {
               "op": "schedule",
@@ -241,7 +241,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Le géant proteges le trésor, lorsqu'il meurt, placez le « Géant de pierre » à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie.",
+          "text": "Le géant protège le trésor, lorsqu'il meurt, placez le « Géant de pierre » à côté de votre banque, vos pièces sont protégées jusqu'à la FIN de la partie.",
           "effects": [
             {
               "op": "unsupported",
@@ -291,7 +291,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "« Y t'faut combien ? ». Lacritia rêve de sa cabane où elle se plaît tant, vous piochez autant de cartes qu'indique votre lancez de dés.",
+          "text": "« Y t'faut combien ? ». Lacritia rêve de sa cabane où elle se plaît tant, vous piochez autant de cartes qu'indique votre lancer de dés.",
           "effects": [
             {
               "op": "dice",
@@ -376,13 +376,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Et le PORTE FEUILLE DE GRIBIN ALORS ?! Je vais me faire une super paye j'ai mêmes des chances de gagner plus que ton père !",
+          "name": "Et le PORTEFEUILLE DE GRIBIN ALORS ?! Je vais me faire une super paye j'ai même des chances de gagner plus que ton père !",
           "power": {
             "icon": "bolt",
             "count": 2
           },
           "kind": "active",
-          "text": "Votre adversaire repasse à 1 PO. Porca mizeria ..",
+          "text": "Votre adversaire repasse à 1 PO. Porca miseria ..",
           "effects": [
             {
               "op": "setCoins",
@@ -391,7 +391,7 @@
           ]
         }
       ],
-      "flavor": "Et la moquette de GRIBIN alors ? .. Elle est mouelleuse ? ...",
+      "flavor": "Et la moquette de GRIBIN alors ? .. Elle est moelleuse ? ...",
       "image": null
     },
     {
@@ -413,7 +413,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Obligent 2 cartes adverses à attaquer votre carte avec l'ATQ la plus élevée.",
+          "text": "Oblige 2 cartes adverses à attaquer votre carte avec l'ATQ la plus élevée.",
           "effects": [
             {
               "op": "unsupported",
@@ -422,7 +422,7 @@
           ]
         },
         {
-          "name": "MadJack bois du Coca porte des T-shirt XL regarde MTV",
+          "name": "MadJack boit du Coca, porte des T-shirts XL, regarde MTV",
           "power": {
             "icon": "leaf",
             "count": 1
@@ -470,7 +470,7 @@
           ]
         },
         {
-          "name": "Et bien MadJack que dis ton livre magique ? Nous t'attendons ..",
+          "name": "Eh bien MadJack, que dit ton livre magique ? Nous t'attendons ..",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -500,7 +500,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Ausecour à moi ! J'vais m'faire bequeter par un requin des sables !",
+          "name": "Au secours à moi ! J'vais m'faire becqueter par un requin des sables !",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -521,7 +521,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Pizza au chewingum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain.",
+          "text": "Pizza au chewing-gum... TOUTES les cartes que vous blessez ne peuvent recevoir de SOINS ou de BUFF ni sortir du terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -545,13 +545,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "name": "*C'est c'que j'ai dit ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "passive",
-          "text": "Grand froussard, Sapperstein prends peur et devient impossible à cibler pendant 2 tours dés son arrivée.",
+          "text": "Grand froussard, Sapperstein prend peur et devient impossible à cibler pendant 2 tours dès son arrivée.",
           "effects": [
             {
               "op": "unsupported",
@@ -566,7 +566,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Sapperstein a tellement peur qu\"il ne peut pas attaquer si vous ne possédez pas d'autre carte sur le terrain.",
+          "text": "Sapperstein a tellement peur qu'il ne peut pas attaquer si vous ne possédez pas d'autre carte sur le terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -575,7 +575,7 @@
           ]
         }
       ],
-      "flavor": "Ils se sont sauvez comme des couards !",
+      "flavor": "Ils se sont sauvés comme des couards !",
       "image": null
     },
     {
@@ -597,13 +597,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Que ne donnerai-je pas pour un crouton d'pain .. avec une bonne et juteuse cuisse de dinde x_x ...",
+          "name": "Que ne donnerais-je pas pour un croûton d'pain .. avec une bonne et juteuse cuisse de dinde x_x ...",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous gagnez 10 ATQ / 10 PV par cartes bléssées sur le terrain.",
+          "text": "Vous gagnez 10 ATQ / 10 PV par carte blessée sur le terrain.",
           "effects": [
             {
               "op": "modify",
@@ -630,13 +630,13 @@
           ]
         },
         {
-          "name": "Un arbre a cuisse de dinde rien qu'ca un bouchon dans l'gosier voilà c'qui te faudrait ! * Mais... *",
+          "name": "Un arbre à cuisses de dinde, rien qu'ça, un bouchon dans l'gosier voilà c'qui te faudrait ! * Mais... *",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Au prochain tour les cartes de votre adversaire couterons le double.",
+          "text": "Au prochain tour les cartes de votre adversaire coûteront le double.",
           "effects": [
             {
               "op": "costChange",

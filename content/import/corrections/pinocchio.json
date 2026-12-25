@@ -1,0 +1,23 @@
+{
+  "pi-feline-renard": {
+    "Votre adversaire vous écoutes et plantes 5 de ses pièces, il en est privé au prochain tour Au second tour, elle vont dans votre banque.": "Votre adversaire vous écoute et plante 5 de ses pièces, il en est privé au prochain tour. Au second tour, elles vont dans votre banque."
+  },
+  "pi-gepetto": {
+    "Pinocchio, tu ne dois pas sortir le soir Non.. Tu es un pantin !": "Pinocchio, tu ne dois pas sortir le soir. Non.. Tu es un pantin !",
+    "Pinocchio est privé de sortie et de déssert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ.": "Pinocchio est privé de sortie et de dessert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ."
+  },
+  "pi-lorenzini-humain": {
+    "Prends le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)": "Prend le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)",
+    "Vendez moi votre atelier Jépeto Pressons !": "Vendez-moi votre atelier Jépeto Pressons !",
+    "Lorenzini soudoye vos alliés qui ont moins de charisme que lui : +20 ATQ à chacuns.": "Lorenzini soudoie vos alliés qui ont moins de charisme que lui : +20 ATQ à chacun."
+  },
+  "pi-lorenzini-transforme": {
+    "Lorenzi est un monstre": "Lorenzini est un monstre",
+    "Une saloperie de cachalot, avec son corps de 52,78 tonnes il inflige 100 de dégâts à TOUTES les cartes 2/t. ( le tirage se fait au dés )": "Une saloperie de cachalot, avec son corps de 52,78 tonnes, il inflige 100 de dégâts à TOUTES les cartes 2/t. (le tirage se fait aux dés)"
+  },
+  "pi-pinocchio": {
+    "Grâce à Gépéto vous pouvez mentir sans retenu et schoisir de placer (ou non) votre prochaine carte sur le terrain face cachée.": "Grâce à Gépéto vous pouvez mentir sans retenue et choisir de placer (ou non) votre prochaine carte sur le terrain face cachée.",
+    "Fiche lui la paix tête de bois": "Fiche-lui la paix, tête de bois",
+    "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent": "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour ; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent"
+  }
+}

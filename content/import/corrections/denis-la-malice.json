@@ -1,0 +1,19 @@
+{
+  "dm-denis-la-malice": {
+    "Bonjour.. J'mappelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...": "Bonjour.. J'm'appelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...",
+    "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perds la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but e soigner infliges des dégâts.": "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perd la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but de soigner infligent des dégâts."
+  },
+  "dm-le-cambrioleur": {
+    "Qu'est c'que tu mange là mon pote .. Mmh ? *Une pomme*": "Qu'est-c'que tu manges là mon pote .. Mmh ? *Une pomme*",
+    "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main.)": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main).",
+    "*Dépêchez vous de manger les bons haricots, Aller, Aller, Aller* GniiIIieeuuUuh !": "*Dépêchez-vous de manger les bons haricots, Allez, Allez, Allez* GniiIIieeuuUuh !",
+    "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chaud, elle pète partout et gaze le terrain : -30 PV à TOUS.": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chauds, elle pète partout et gaze le terrain : -30 PV à TOUS."
+  },
+  "dm-mickey": {
+    "Comment ca peut grandir un train ?": "Comment ça peut grandir un train ?",
+    "Attaque bégueillante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer.": "Attaque bégayante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer."
+  },
+  "dm-mr-willson": {
+    "Sayez... Mr.Willson en a marre ! Courrez !": "Ça y est... Mr.Willson en a marre ! Courez !"
+  }
+}

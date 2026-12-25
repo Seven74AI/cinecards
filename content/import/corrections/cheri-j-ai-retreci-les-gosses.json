@@ -1,0 +1,39 @@
+{
+  "cg-donald-gloria": {
+    "De lamentable campeur.. Dis bonjour Gigi ! Vieux cleps !": "De lamentables campeurs.. Dis bonjour Gigi ! Vieux cleps !",
+    "Gloria est sous traitement ca va pas fort": "Gloria est sous traitement, ça va pas fort.",
+    "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était": "Y'a tellement d'poissons dans l'lac ! Étiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'qu'il était"
+  },
+  "cg-ferme-la": {
+    "Ferme là": "Ferme-la",
+    "Oh toi ca va hein, retourne sur ta planète et ferme là !": "Oh toi, ça va hein, retourne sur ta planète et ferme-la !"
+  },
+  "cg-la-tondeuse": {
+    "*Un tremblement d'teeeeeerre !* NON pire que ca! ... C'EST LA TONDEUSE !": "*Un tremblement d'teeeeeerre !* NON pire que ça ! ... C'EST LA TONDEUSE !"
+  },
+  "cg-le-lazer-equipement": {
+    "Equipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaire au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meurt; le Lazer est détruit si son porteur meurt)": "Équipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaires au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meure ; le Lazer est détruit si son porteur meurt)"
+  },
+  "cg-le-cookie": {
+    "Rends +80 PV à TOUTES vos cartes. (bléssées ou non)": "Rend +80 PV à TOUTES vos cartes. (blessées ou non)"
+  },
+  "cg-les-banstein": {
+    "Les banstein": "Les Banstein",
+    "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez vous de là !*": "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez-vous de là !*",
+    "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancez de dés : 1/3 = lancez nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse.": "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancer de dés : 1/3 = lancer nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse."
+  },
+  "cg-nicky-extreme-abeille": {
+    "Elles ont beau êtres faibles, les misérables cartes communes peuvent êtres efficaces en nombres, pour chacunes d'entres elles sur TOUT le terrain : +10 ATQ/PV.": "Elles ont beau être faibles, les misérables cartes communes peuvent être efficaces en nombre, pour chacune d'entre elles sur TOUT le terrain : +10 ATQ/PV."
+  },
+  "cg-ross-thomson": {
+    "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j'tespionnais pas tu sais ! ..": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j't'espionnais pas tu sais ! .."
+  },
+  "cg-rossel": {
+    "Tu sais y'a s'poisson qui tends les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*": "Tu sais y'a c'poisson qui tend les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*",
+    "Renvoi 1 carte bléssée dans la main de son propriétaire.": "Renvoie 1 carte blessée dans la main de son propriétaire."
+  },
+  "cg-zalinski": {
+    "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrai adverse il passe dans votre main.": "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrain adverse, il passe dans votre main.",
+    "Vous venez de vous faire rabaisser, vous bosstez TOUTES les cartes du monde de « Chérie j'ai rétréci les gosses » : STATS x2.": "Vous venez de vous faire rabaisser, vous boostez TOUTES les cartes du monde de « Chérie, j'ai rétréci les gosses » : STATS x2."
+  }
+}

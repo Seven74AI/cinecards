@@ -18,13 +18,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Avez vous entendu parler d'Hercule ? * Hercule Minus le marchand d'enforts ? * NON ! noon.. Le DIEU Hercule",
+          "name": "Avez-vous entendu parler d'Hercule ? * Hercule Minus le marchand d'enforts ? * NON ! noon.. Le DIEU Hercule",
           "power": {
             "icon": "bolt",
             "count": 4
           },
           "kind": "active",
-          "text": "César va vous donner une petite leçon de mythologie, choisissez 1 de vos cartes sur le terrain, elle incarne désormais HERCULE et gagne : +100 ATQ / +200 PV de manière permanante.",
+          "text": "César va vous donner une petite leçon de mythologie, choisissez 1 de vos cartes sur le terrain, elle incarne désormais HERCULE et gagne : +100 ATQ / +200 PV de manière permanente.",
           "effects": [
             {
               "op": "modify",
@@ -56,7 +56,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous êtes gourmand et cherché de nouvelles saveurs, vous piochez jusqu'à ce que votre main soit pleine. ( x10 cartes max )",
+          "text": "Vous êtes gourmand et cherchez de nouvelles saveurs, vous piochez jusqu'à ce que votre main soit pleine. (x10 cartes max)",
           "effects": [
             {
               "op": "draw",
@@ -70,7 +70,7 @@
     {
       "id": "ax-mais-ecoutez-nous-sommes-des-fantomes",
       "set": "asterix",
-      "name": "Mais écoutez nous sommes des fantômes",
+      "name": "Mais écoutez, nous sommes des fantômes",
       "rarity": "rare",
       "category": "spell",
       "role": "sort",
@@ -80,13 +80,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "*Mais nous n'avons pas dormis ! * Mais écoutez nous sommes des fantômes .. * SILEEEEENCE ! * AaaHh * POF *",
+          "name": "*Mais nous n'avons pas dormi ! * Mais écoutez, nous sommes des fantômes .. * SILEEEEENCE ! * AaaHh * POF *",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Expules TOUT les fantômes du terrain et les prives des leurs passifs.",
+          "text": "Expulse TOUS les fantômes du terrain et les prive de leurs passifs.",
           "effects": [
             {
               "op": "unsupported",
@@ -95,8 +95,11 @@
           ]
         }
       ],
-      "flavor": "Nous non plus on dorts pas beaucoup pour faire ce jeu ....",
-      "image": null
+      "flavor": "Nous non plus on dort pas beaucoup pour faire ce jeu ....",
+      "image": null,
+      "aliases": [
+        "Mais écoutez nous sommes des fantômes"
+      ]
     },
     {
       "id": "ax-la-maison-qui-rend-fou",
@@ -111,13 +114,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Qui vous a parmis d'entrer, dans mon bureau ?!",
+          "name": "Qui vous a permis d'entrer dans mon bureau ?!",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Le ministre de la maison qui rends fou attaque de sa balançoire. Il peut esquiver 1 attaque sur 2.",
+          "text": "Le ministre de la maison qui rend fou attaque de sa balançoire. Il peut esquiver 1 attaque sur 2.",
           "effects": [
             {
               "op": "unsupported",

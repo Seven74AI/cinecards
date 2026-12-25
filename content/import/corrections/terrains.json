@@ -1,0 +1,18 @@
+{
+  "te-terrain-desert": {
+    "La sècheresse à perte de vue": "La sécheresse à perte de vue",
+    "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shangai-Kid / Rien à perdre / The Postman , gagnent : + 20 ATQ / + 10 PV .": "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shanghai Kid / Rien à perdre / The Postman : +20 ATQ / +10 PV."
+  },
+  "te-terrain-foret": {
+    "Terrain - Fôret": "Terrain - Forêt",
+    "Ca sent l'sapin ...": "Ça sent l'sapin ...",
+    "« Terrain-Fôret » confère à TOUTES vos cartes du monde de : WILLOW / LILE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ.": "« Terrain-Forêt » confère à TOUTES vos cartes du monde de : WILLOW / L'ÎLE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ."
+  },
+  "te-terrain-maison": {
+    "Ca s'cache dans les placards": "Ça s'cache dans les placards",
+    "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN JAI RATÉ L'AVION / MAMAN J'AI RÉTRÉCIS LES GOSSES : +40 PV.": "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN, J'AI RATÉ L'AVION / CHÉRIE, J'AI RÉTRÉCI LES GOSSES : +40 PV."
+  },
+  "te-terrain-toon-ville": {
+    "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTERIX ET OBELIX / DBZ / LES LASCARS : +30 PV / + 10 ATQ.": "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTÉRIX ET OBÉLIX / DBZ / LES LASCARS : +30 PV / +10 ATQ."
+  }
+}

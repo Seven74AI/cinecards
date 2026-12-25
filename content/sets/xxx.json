@@ -18,13 +18,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Tu es ici parce que ton gouvernement fait pression sur mon gouvernement , tu fout pas la merde , tu fais ta mission.. ET DÉGAGE !!! J'ai rien fais du tout... Qu'est c'que vous faites ?! Arrêtez ! Lâchez moi !",
+          "name": "Tu es ici parce que ton gouvernement fait pression sur mon gouvernement, tu fous pas la merde, tu fais ta mission.. ET DÉGAGE !!! J'ai rien fait du tout... Qu'est-c'que vous faites ?! Arrêtez ! Lâchez-moi !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Les 2 joueurs posent leurs mains face VISIBLE sur la table , ils doivent échanger 2 cartes MINIMUM ou plus s'ils le souhaitent.",
+          "text": "Les 2 joueurs posent leurs mains face VISIBLE sur la table, ils doivent échanger 2 cartes MINIMUM ou plus s'ils le souhaitent.",
           "effects": [
             {
               "op": "unsupported",
@@ -48,13 +48,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Ce p'tit bijoux là il tire des fléchettes empoisonnées.. Haa on s'y connait en braquage de superette a c'que j'vois Le rêve de tout les collégiens, régalez vous .. *La ferme noobie !*",
+          "name": "Ce p'tit bijou-là, il tire des fléchettes empoisonnées.. Haa on s'y connaît en braquage de supérettes à c'que j'vois Le rêve de tous les collégiens, régalez-vous .. *La ferme noobie !*",
           "power": {
             "icon": "star",
             "count": 3
           },
           "kind": "passive",
-          "text": "Lors de votre arrivée vous rechargez « Le flingue de XXX » s'il est équipé sur 1 carte; s'il se trouve dans un deck il passe dans votre main.",
+          "text": "Lors de votre arrivée vous rechargez « Le flingue de XXX » s'il est équipé sur 1 carte ; s'il se trouve dans un deck il passe dans votre main.",
           "effects": [
             {
               "op": "unsupported",
@@ -78,13 +78,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Maintenant je comprends pourquoi ils l'ont appelés paisible nuit",
+          "name": "Maintenant je comprends pourquoi ils l'ont appelé paisible nuit",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Yorgi à envoyé son arme de destruction massive vos rockettes endorment les cartes ADVERSES pendant 3 tours et les empoisonnent jusqu'à ce qu'elles meurent : -50 PV/t.",
+          "text": "Yorgi a envoyé son arme de destruction massive, vos roquettes endorment les cartes ADVERSES pendant 3 tours et les empoisonnent jusqu'à ce qu'elles meurent : -50 PV/t.",
           "effects": [
             {
               "op": "unsupported",
@@ -98,7 +98,7 @@
     {
       "id": "xx-augustus-gibons",
       "set": "xxx",
-      "name": "Augustus Gibons a.k.a beauté fatal",
+      "name": "Augustus Gibons a.k.a beauté fatale",
       "rarity": "rare",
       "category": "character",
       "role": "stratège",
@@ -135,13 +135,13 @@
           ]
         },
         {
-          "name": "Ou est c'que va t'faire mettre scarface est votre dernier mot ?",
+          "name": "Ou est-c'que va t'faire mettre Scarface est votre dernier mot ?",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "passive",
-          "text": "Si « Xender Cage » est sur le terrain vous lui mettez la pression au cul lui permettant d'attaquer 2 fois/tour.",
+          "text": "Si « Xender Cage » est sur le terrain vous lui mettez la pression au cul, lui permettant d'attaquer 2 fois/tour.",
           "effects": [
             {
               "op": "unsupported",
@@ -156,7 +156,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Vous contrôlez le réseau,DROGUEZ vos adversaires ou DOPEZ vos cartes : - 80 PV / +40 ATQ.",
+          "text": "Vous contrôlez le réseau, DROGUEZ vos adversaires ou DOPEZ vos cartes : -80 PV / +40 ATQ.",
           "effects": [
             {
               "op": "chooseOne",
@@ -184,7 +184,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Augustus Gibons a.k.a beauté fatal"
+      ]
     },
     {
       "id": "xx-fumeur-a-yorgi",
@@ -199,13 +202,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Donnes moi ton manteau !",
+          "name": "Donne-moi ton manteau !",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "passive",
-          "text": "Vous êtes amoureux et gagnez +30 PV/ATQ pour CHAQUE personnage féminin présent sur le terrain; cependant vous ne pouvez pas les attaquer et l'effet est doublé si « Illiana » est présente.",
+          "text": "Vous êtes amoureux et gagnez +30 PV/ATQ pour CHAQUE personnage féminin présent sur le terrain ; cependant vous ne pouvez pas les attaquer et l'effet est doublé si « Illiana » est présente.",
           "effects": [
             {
               "op": "unsupported",
@@ -214,7 +217,7 @@
           ]
         },
         {
-          "name": "Si je pouvais je fumerai en dormant et quand elle aura eu ma peau je fumerai encore",
+          "name": "Si je pouvais je fumerais en dormant et quand elle aura eu ma peau je fumerai encore",
           "power": {
             "icon": "flame",
             "count": 2
@@ -244,13 +247,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Il dit que les jeux vidéos diminuent l'intélligence de nos jeunes, bons sang Dyck ! C'est la seule école qui nous reste !",
+          "name": "Il dit que les jeux vidéos diminuent l'intelligence de nos jeunes, bon sang Dyck ! C'est la seule école qui nous reste !",
           "power": {
             "icon": "star",
             "count": 3
           },
           "kind": "active",
-          "text": "Au prochain tour, vos cartes coûtent moitié PRIX Cadeau Papa !",
+          "text": "Au prochain tour, vos cartes coûtent moitié PRIX. Cadeau Papa !",
           "effects": [
             {
               "op": "schedule",
@@ -288,7 +291,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte se joue face cachée",
+          "text": "Cette carte se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -312,13 +315,13 @@
           ]
         },
         {
-          "name": "Bon matin .. Tu veux un peu de glace ? faudrait pas que ca chauffe trop la haut",
+          "name": "Bon matin .. Tu veux un peu de glace ? Faudrait pas que ça chauffe trop là-haut",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "passive",
-          "text": "Illiana BOOST les autres femmes du terrain : +50 PV / +50 ATQ.",
+          "text": "Illiana BOOSTE les autres femmes du terrain : +50 PV / +50 ATQ.",
           "effects": [
             {
               "op": "unsupported",
@@ -342,13 +345,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "*Est c'que j'rêve ou est c'que c'mec viens d'se soulager sur ma jambe ?*",
+          "name": "*Est-c'que j'rêve ou est-c'que c'mec vient d'se soulager sur ma jambe ?*",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "Kolia est un grand fan de Xender Cage, s'il est sur le terrain Kolia gagne le TRIPLE de ses stats.",
+          "text": "Kolia est un grand fan de Xender Cage : s'il est sur le terrain, Kolia gagne le TRIPLE de ses stats.",
           "effects": [
             {
               "op": "unsupported",
@@ -388,13 +391,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Bébé de l'Agent Sheperd Magnum 3.5.7 chrome et carbonne",
+          "name": "Bébé de l'Agent Sheperd Magnum 3.5.7 chrome et carbone",
           "power": {
             "icon": "bolt",
             "count": 4
           },
           "kind": "passive",
-          "text": "Fléchette 1 : endors 1 carte pendant 2 tours. Fléchette 2 : empoisonne 1 carte pendant 4 tours -40 PV/t. Fléchette 3 : +80 ATQ à votre prochaine attaque. Fléchette 4 : TOUTE la table adverse subit : -50 PV. 1 fléchette est utilisable par tour dans l'ordre indiqué, de plus les effets sont doublés si « Xender Cage » est le porteur.",
+          "text": "Fléchette 1 : endort 1 carte pendant 2 tours. Fléchette 2 : empoisonne 1 carte pendant 4 tours -40 PV/t. Fléchette 3 : +80 ATQ à votre prochaine attaque. Fléchette 4 : TOUTE la table adverse subit : -50 PV. 1 fléchette est utilisable par tour dans l'ordre indiqué, de plus les effets sont doublés si « Xender Cage » est le porteur.",
           "effects": [
             {
               "op": "unsupported",
@@ -418,7 +421,7 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "C'est un voyou au coeur d'artichaud... MmMmheuHaar !",
+          "name": "C'est un voyou au coeur d'artichaut... MmMmheuHaar !",
           "power": {
             "icon": "flame",
             "count": 2
@@ -439,7 +442,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Votre carte charge, vous pouvez attaquer dés votre arrivée.",
+          "text": "Votre carte charge, vous pouvez attaquer dès votre arrivée.",
           "effects": [
             {
               "op": "haste"
@@ -453,7 +456,7 @@
             "count": 1
           },
           "kind": "onAttack",
-          "text": "Lancez de dés : 1=+10 ATQ / 6=+60 ATQ. (à chaque attaque)",
+          "text": "Lancer de dés : 1=+10 ATQ / 6=+60 ATQ. (à chaque attaque)",
           "effects": [
             {
               "op": "dice",
@@ -477,7 +480,7 @@
           ]
         }
       ],
-      "flavor": "( C'est un dialècte Russe... N'est-ce pas Nestor ? )",
+      "flavor": "( C'est un dialecte russe... N'est-ce pas Nestor ? )",
       "image": null
     },
     {
@@ -493,13 +496,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "La politique ? Quelle politique ?! PAS la Notre ! Et c'est pk Anarchi 99 Qu'est c'qui se passe mon amis ?!",
+          "name": "La politique ? Quelle politique ?! PAS la nôtre ! Et c'est pourquoi Anarchi 99 Qu'est-c'qui se passe mon ami ?!",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "passive",
-          "text": "A chaque tours Yorgi vous fait piocher 1 carte supplémentaire, tue « Xender-Cage » & « Augustus Gibons » en 1 attaque, BOOST « Kolia » « Lieutenant de Yorgi » « Fumeur à Yorgi » : TRIPLE STATS, vous pouvez jouer la carte « A.H.A.B » gratuitement , TOUTES les cartes de type « héros » perdent : -100 PV / -50 ATQ.",
+          "text": "À chaque tour Yorgi vous fait piocher 1 carte supplémentaire, tue « Xender-Cage » & « Augustus Gibons » en 1 attaque, BOOSTE « Kolia » « Lieutenant de Yorgi » « Fumeur à Yorgi » : TRIPLE STATS, vous pouvez jouer la carte « A.H.A.B » gratuitement, TOUTES les cartes de type « héros » perdent : -100 PV / -50 ATQ.",
           "effects": [
             {
               "op": "unsupported",

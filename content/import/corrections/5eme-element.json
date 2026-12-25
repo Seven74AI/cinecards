@@ -1,0 +1,64 @@
+{
+  "ce-aknot-squad": {
+    "Dis a Aknot que le plan A à foiré on passe au Plan B *Okay !*": "Dis à Aknot que le plan A a foiré on passe au Plan B *Okay !*",
+    "Lorsque que Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. ( s'il sagit d'un « sort » il s'éxécute aussitôt ! )": "Lorsque Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. (s'il s'agit d'un « sort », il s'exécute aussitôt !)",
+    "Nous avons risquez nos vies pour vous on avons droit à une petite compensation il me semble ! Blyark !": "Nous avons risqué nos vies pour vous on a droit à une petite compensation il me semble ! Blyark !"
+  },
+  "ce-barrage-de-keufs": {
+    "Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du votre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclus, vous prenez un pôt de vin dans la banque adverse de 1 PO DEFINITIF augmentant votre plafond de +1 PO. ( le joueur adverse retrouve lui son PO au tour suivant mais reste à un plafond de 11 PO )": "Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du vôtre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclues, vous prenez un pot-de-vin dans la banque adverse de 1 PO DÉFINITIF augmentant votre plafond de +1 PO. (le joueur adverse, lui, retrouve son PO au tour suivant mais reste à un plafond de 11 PO)"
+  },
+  "ce-chang-le-vieux-cuisto": {
+    "Carte piège - ce joue face cachée.": "Carte piège - se joue face cachée.",
+    "Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie je pari votre lunch ! Donnez moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo ..": "Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie, je parie votre lunch ! Donnez-moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo .."
+  },
+  "ce-korben-dallas": {
+    "T'as un.. T'as un chapeau extra * Y vous plait ?!! Uu Uurgh*": "T'as un.. T'as un chapeau extra * Y vous plaît ?!! Uu Uurgh*",
+    "Vous avez la charge. Korben à un putin d'arsenal chez lui, il donne 1 arme a chacune de vos cartes : +70 ATQ.": "Vous avez la charge. Korben a un putain d'arsenal chez lui, il donne 1 arme à chacune de vos cartes : +70 ATQ.",
+    "J'ai recus une lettre de ma femme pour me dire qu'elle me quittait, et une de mon avocat pour me dire que lui aussi me quittait, avec ma femme": "J'ai reçu une lettre de ma femme pour me dire qu'elle me quittait, et une de mon avocat pour me dire que lui aussi me quittait, avec ma femme",
+    "1m85 la peau douce.. doux *Et cette perfection à un nom?* Oui LiLou...": "1m85 la peau douce.. doux *Et cette perfection a un nom?* Oui LiLou..."
+  },
+  "ce-le-mal": {
+    "Est c'que j'vous déranges ? Je n'suis plus très loin maintenant.. Je veux les pierres ! ...": "Est-c'que j'vous dérange ? Je n'suis plus très loin maintenant.. Je veux les pierres ! ...",
+    "Le mal approche dangeureusement du terrain et menace de tout faire disparaitre. S'il n'est pas tué au bout de 6 tours, TOUTES la table est balayée. ( terrain compris )": "Le mal approche dangereusement du terrain et menace de tout faire disparaître. S'il n'est pas tué au bout de 6 tours, TOUTE la table est balayée. (terrain compris)"
+  },
+  "ce-le-taxi-a-corben": {
+    "Salut bien dormis ? j'ai fais un cauchemar .. *Bienvenue Mr.Corben il vous reste 5 point sur votre permis, bonne journée Mr.Corben* Ouais on lui diras": "Salut, bien dormi ? J'ai fait un cauchemar .. *Bienvenue Mr.Corben il vous reste 5 points sur votre permis, bonne journée Mr.Corben* Ouais on lui dira",
+    "Corben est intouchable pendant le tour advesre tant qu'il est dans son Taxi, de plus il peut prendre jusqu'à 2 passagers dans son Taxi jusqu'à ce qu'il soit détruit.": "Corben est intouchable pendant le tour adverse tant qu'il est dans son Taxi, de plus il peut prendre jusqu'à 2 passagers dans son Taxi jusqu'à ce qu'il soit détruit."
+  },
+  "ce-lilou": {
+    "Moi être suprême , moi protéger toi": "Moi être suprême, moi protéger toi",
+    "Mirroir, renvoi les dégâts que votre prochaine carte doit subir.": "Miroir, renvoie les dégâts que votre prochaine carte doit subir.",
+    "Confères un bouclier de 100 PV à TOUTES votre table.": "Confère un bouclier de 100 PV à TOUTE votre table.",
+    "Vous aller chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main.": "Vous allez chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main."
+  },
+  "ce-major-frigo": {
+    "Major Major !!! *quoi ?!* Il n'y a pas assez de place pour 3 là d'dans ! *Mais si vous allez voir!* AaaAahh !": "Major Major !!! *quoi ?!* Il n'y a pas assez de place pour 3 là d'dans ! *Mais si, vous allez voir !* AaaAahh !",
+    "Pendant 3 tours, limite le nombre de carte sur le terrain adverse à 3 MAXIMUM.": "Pendant 3 tours, limite le nombre de cartes sur le terrain adverse à 3 MAXIMUM."
+  },
+  "ce-pierres-du-5eme-element": {
+    "Elle a dit « le vent » .. le vent souffle.. Le feu pour le feu l'eau pour l'eau la terre pour la terre aller aller !": "Elle a dit « le vent » .. le vent souffle.. Le feu pour le feu l'eau pour l'eau la terre pour la terre allez allez !",
+    "Lorsque Lilou et les pierres sont réunis vous activez les forces du cosmos : détruit la carte « Le Mal » , crée un champ de force sur votre table qui boost vos cartes : +100 ATQ / +150 PV.": "Lorsque Lilou et les pierres sont réunis vous activez les forces du cosmos : détruisent la carte « Le Mal », créent un champ de force sur votre table qui booste vos cartes : +100 ATQ / +150 PV."
+  },
+  "ce-ruby-rhod": {
+    "Korben mon ange qu'est s'tu m'a fait là ? .. C'était NaAaze ! Y'avait rien aucune pêche aucune énergie, faut qu'sa Pop Pop Pop ! Faut qu'ce soit GREEN Okay ?! Okay ?": "Korben mon ange qu'est-c'tu m'as fait là ? .. C'était NaAaze ! Y'avait rien aucune pêche aucune énergie, faut qu'ça Pop Pop Pop ! Faut qu'ce soit GREEN Okay ?! Okay ?"
+  },
+  "ce-terrain-floston-paradise": {
+    "Bienvenue à FLOSTON PARADISE ! Le grand concours Gémini Crockets vous attends": "Bienvenue à FLOSTON PARADISE ! Le grand concours Gémini Croquettes vous attend",
+    "« Terrain-Floston Paradise » confère à TOUTES vos cartes du monde de : 5ème ELEMENT : charge.": "« Terrain-Floston Paradise » confère à TOUTES vos cartes du monde de : 5ème ÉLÉMENT : charge."
+  },
+  "ce-zf1-equipement": {
+    "Léger, extrêment maniable adapté aux droitiers comme aux gauchers démontable en 4 pièces indétectable aux rayons X magasin rotatif permettant de tirer 3000 coups d'une puissance de 3 à 300": "Léger, extrêmement maniable adapté aux droitiers comme aux gauchers démontable en 4 pièces indétectable aux rayons X magasin rotatif permettant de tirer 3000 coups d'une puissance de 3 à 300",
+    "Lance rockette": "Lance-roquettes",
+    "inflige -100 PV à 1 carte et -50 PV aux cartes adjacentes.": "Inflige -100 PV à 1 carte et -50 PV aux cartes adjacentes.",
+    "inflige -30 PV/t à 1 carte.(jusqu'à ce qu'elle meurt)": "Inflige -30 PV/t à 1 carte (jusqu'à ce qu'elle meure)",
+    "Célèbre lance filet": "Célèbre lance-filet",
+    "entrave 1 adversaire pendant 2 tours. (il ne peut faire d'action)": "Entrave 1 adversaire pendant 2 tours. (il ne peut faire d'action)",
+    "Lance flamme": "Lance-flammes",
+    "-70 PV à TOUT les adversaires.": "-70 PV à TOUS les adversaires.",
+    "gèle la pioche adverse au prochain tour.": "Gèle la pioche adverse au prochain tour."
+  },
+  "ce-zorg": {
+    "Tant que vous êtes sur le terrain les cartes adverses coûterons le TRIPLE.": "Tant que vous êtes sur le terrain les cartes adverses coûteront le TRIPLE.",
+    "VOUS SAVEZ COMPTER NAN ?! Regardez bien Aknot regardez.. *slap* 4 pierres, 0 pierres, 0 CONTENNAIRES": "VOUS SAVEZ COMPTER NAN ?! Regardez bien Aknot regardez.. *slap* 4 pierres, 0 pierres, 0 CONTAINERS"
+  }
+}

@@ -21,13 +21,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "La sècheresse à perte de vue",
+          "name": "La sécheresse à perte de vue",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shangai-Kid / Rien à perdre / The Postman , gagnent : + 20 ATQ / + 10 PV .",
+          "text": "« Terrain-Désert » confère à TOUTES vos cartes du monde de : Shanghai Kid / Rien à perdre / The Postman : +20 ATQ / +10 PV.",
           "effects": [
             {
               "op": "aura",
@@ -149,9 +149,11 @@
     {
       "id": "te-terrain-foret",
       "set": "terrains",
-      "name": "Terrain - Fôret",
+      "name": "Terrain - Forêt",
       "aliases": [
-        "Terrain-Fôret"
+        "Terrain-Forêt",
+        "Terrain-Fôret",
+        "Terrain - Fôret"
       ],
       "rarity": "common",
       "category": "terrain",
@@ -162,13 +164,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Ca sent l'sapin ...",
+          "name": "Ça sent l'sapin ...",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "passive",
-          "text": "« Terrain-Fôret » confère à TOUTES vos cartes du monde de : WILLOW / LILE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ.",
+          "text": "« Terrain-Forêt » confère à TOUTES vos cartes du monde de : WILLOW / L'ÎLE MAGIQUE / JUMANJI / INDIANA-JONES : +20 PV / +20 ATQ.",
           "effects": [
             {
               "op": "aura",
@@ -227,13 +229,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Ca s'cache dans les placards",
+          "name": "Ça s'cache dans les placards",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN JAI RATÉ L'AVION / MAMAN J'AI RÉTRÉCIS LES GOSSES : +40 PV.",
+          "text": "« Terrain-Maison » confère à TOUTES vos cartes du monde de : DENIS LA MALICE / CASPER / MAMAN, J'AI RATÉ L'AVION / CHÉRIE, J'AI RÉTRÉCI LES GOSSES : +40 PV.",
           "effects": [
             {
               "op": "aura",
@@ -294,7 +296,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTERIX ET OBELIX / DBZ / LES LASCARS : +30 PV / + 10 ATQ.",
+          "text": "« Terrain-Toon-Ville » confère à TOUTES vos cartes du monde de : QUI VEUT LA PEAU DE ROGER RABBIT / ASTÉRIX ET OBÉLIX / DBZ / LES LASCARS : +30 PV / +10 ATQ.",
           "effects": [
             {
               "op": "aura",

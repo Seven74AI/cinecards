@@ -8,7 +8,7 @@
     {
       "id": "el-agent-kruger-transforme",
       "set": "elysium",
-      "name": "Agent Krüger ( transformé )",
+      "name": "Agent Krüger (transformé)",
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -33,13 +33,13 @@
           ]
         },
         {
-          "name": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MNT PUTIN !!!",
+          "name": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MAINTENANT PUTAIN !!!",
           "power": {
             "icon": "star",
             "count": 4
           },
           "kind": "passive",
-          "text": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemies vous cibles. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table.",
+          "text": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemis vous ciblent. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table.",
           "effects": [
             {
               "op": "unsupported",
@@ -48,7 +48,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Agent Krüger ( transformé )"
+      ]
     },
     {
       "id": "el-agent-kruger",
@@ -95,13 +98,13 @@
           ]
         },
         {
-          "name": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
+          "name": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTAINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous repêchez 2 cartes coûtant 8 PO ou + dans les un des CIMETIÈRES.",
+          "text": "Vous repêchez 2 cartes coûtant 8 PO ou + dans l'un des CIMETIÈRES.",
           "effects": [
             {
               "op": "revive",
@@ -116,7 +119,7 @@
           ]
         }
       ],
-      "flavor": "Je suis dsl qu'on ai écrasé notre vaisseau sur du gazon :) ....",
+      "flavor": "Je suis désolé qu'on ait écrasé notre vaisseau sur du gazon :) ....",
       "image": null
     },
     {
@@ -132,7 +135,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que, violence, vol de voiture, armes.. Êtes vous sarcastique et/ou injurieux ? *négatif* Accélération du pou détécté, voulez vous un comprimé ? *non merci..* Durée de probation ralongée de 6 mois ! *bien reçus..*",
+          "name": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que violence, vol de voiture, armes.. Êtes-vous sarcastique et/ou injurieux ? *négatif* Accélération du pouls détectée, voulez vous un comprimé ? *non merci..* Durée de probation rallongée de 6 mois ! *bien reçu..*",
           "power": {
             "icon": "bolt",
             "count": 1
@@ -153,7 +156,7 @@
     {
       "id": "el-contremaitre",
       "set": "elysium",
-      "name": "Contremaitre",
+      "name": "Contremaître",
       "rarity": "common",
       "category": "character",
       "role": "snitch/casse-couilles",
@@ -163,13 +166,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Dacosta ! Vous êtes en retard , vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retir une demi journée et souvenez vous que vous avez de la chance de travailler ici !",
+          "name": "Dacosta ! Vous êtes en retard, vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retire une demi-journée et souvenez vous que vous avez de la chance de travailler ici !",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "passive",
-          "text": "Max se fait exploiter, toutes les cartes sur le terrains adverse coutant 3 PO ou moins passent sur votre terrain.",
+          "text": "Max se fait exploiter, toutes les cartes sur le terrain adverse coûtant 3 PO ou moins passent sur votre terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -178,7 +181,7 @@
           ]
         },
         {
-          "name": "*La porte est en carafe !* Qu'est c'que vous avez fait ?! Entrez la dedans",
+          "name": "*La porte est en carafe !* Qu'est-c'que vous avez fait ?! Entrez là-dedans",
           "power": {
             "icon": "eye",
             "count": 2
@@ -196,7 +199,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Contremaitre"
+      ]
     },
     {
       "id": "el-jhon-carlyle",
@@ -211,7 +217,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Couvrez vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matèriel médical",
+          "name": "Couvrez-vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est-ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matériel médical",
           "power": {
             "icon": "bolt",
             "count": 3
@@ -228,13 +234,13 @@
           ]
         },
         {
-          "name": "Robots je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerai bien voir morts",
+          "name": "Robots, je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerais bien voir morts",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "passive",
-          "text": "Lancez de dés : 1-2 - -30 PV adverse / 3-4 - -70 PV / 5-6 - -120 PV.",
+          "text": "Lancer de dés : 1-2 : -30 PV adverse / 3-4 : -70 PV / 5-6 : -120 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -264,13 +270,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Aller viens j'te présente les gars ! *Alors gros dur ca roule ?* La ferme Dréky !",
+          "name": "Allez viens j'te présente les gars ! *Alors gros dur ça roule ?* La ferme Dréky !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Vous faites la connaissances de la team, réduit TOUTES les cartes adverses au SILENCE au prochain tour.",
+          "text": "Vous faites la connaissance de la team, réduisez TOUTES les cartes adverses au SILENCE au prochain tour.",
           "effects": [
             {
               "op": "status",
@@ -281,7 +287,7 @@
           ]
         },
         {
-          "name": "On va lâcher les fifilles C'est quoi ca ? *Des cochons patron..* PUTIN TROUVE LE CONNARD !!!",
+          "name": "On va lâcher les fifilles C'est quoi ça ? *Des cochons patron..* PUTAIN TROUVE LE CONNARD !!!",
           "power": {
             "icon": "star",
             "count": 2
@@ -319,7 +325,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte ce joue face cachée.",
+          "text": "Cette carte se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -328,13 +334,13 @@
           ]
         },
         {
-          "name": "*Madame voulez vous un rafraichissement ?* Commande invalidée !",
+          "name": "*Madame voulez-vous un rafraîchissement ?* Commande invalidée !",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vol les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.",
+          "text": "Vole les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.",
           "effects": [
             {
               "op": "unsupported",
@@ -364,7 +370,7 @@
     {
       "id": "el-max-dacosta-transforme",
       "set": "elysium",
-      "name": "Max DaCosta ( transformé )",
+      "name": "Max DaCosta (transformé)",
       "rarity": "common",
       "category": "character",
       "role": "héros",
@@ -404,7 +410,7 @@
           ]
         },
         {
-          "name": "J'ai recus une bonne dose j'vais t'dire BWEUAARGGG!! ....",
+          "name": "J'ai reçu une bonne dose j'vais t'dire BWEUAARGGG!! ....",
           "power": {
             "icon": "star",
             "count": 2
@@ -425,7 +431,7 @@
           ]
         },
         {
-          "name": "J'ai tellement de radiation en moi que ca m'étonnerai pas que tu tombe un peu malade",
+          "name": "J'ai tellement de radiation en moi que ça m'étonnerait pas que tu tombes un peu malade",
           "power": {
             "icon": "star",
             "count": 2
@@ -442,7 +448,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Max DaCosta ( transformé )"
+      ]
     },
     {
       "id": "el-max-dacosta",
@@ -466,7 +475,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Charge",
+          "text": "Charge.",
           "effects": [
             {
               "op": "haste"
@@ -474,13 +483,13 @@
           ]
         },
         {
-          "name": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéisence mineure* AaaAaargh ! *Arrêtez de parler!*",
+          "name": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéissance mineure* AaaAaargh ! *Arrêtez de parler!*",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "passive",
-          "text": "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger » , « Krüger Squad » , « Le contremaitre » et « Jhon Carlyle ».",
+          "text": "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger », « Krüger Squad », « Le contremaître » et « Jhon Carlyle ».",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -518,13 +527,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés",
+          "name": "Miporol, extrêmement puissant, vous permettra de fonctionner normalement jusqu'à votre décès",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DETRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.",
+          "text": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DÉTRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.",
           "effects": [
             {
               "op": "unsupported",
@@ -563,7 +572,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #0000000001. Lors de votre arrivé vous soignez tout vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t.",
+          "text": "Un des modèles de la chaîne de production d'Armadin, numéro : #0000000001. Lors de votre arrivée vous soignez tous vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t.",
           "effects": [
             {
               "op": "heal",
@@ -618,7 +627,7 @@
             "count": 1
           },
           "kind": "onDeath",
-          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à ca cible et -20 PV aux cartes adjacentes.",
+          "text": "Un des modèles de la chaîne de production d'Armadin, numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à sa cible et -20 PV aux cartes adjacentes.",
           "effects": [
             {
               "op": "damage",
@@ -659,13 +668,13 @@
           ]
         },
         {
-          "name": "Y'a quoi dans se sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...",
+          "name": "Y'a quoi dans ce sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2."
+          "text": "Un des modèles de la chaîne de production d'Armadin, numéro : #4482@!b2."
         }
       ],
       "image": null
@@ -698,7 +707,7 @@
             "count": 1
           },
           "kind": "onAttack",
-          "text": "Un des modèle de la chaine de production d'Armadin , numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible.",
+          "text": "Un des modèles de la chaîne de production d'Armadin, numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible.",
           "effects": [
             {
               "op": "damage",
@@ -728,13 +737,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "* MAIS PUTIIIN TU VAS Oùù SAANDROOOOOO ??!!??!!! *",
+          "name": "* MAIS PUTAIIIN TU VAS OÙÙ SAANDROOOOOO ??!!??!!! *",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous détalez du terrain lorsquil vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)",
+          "text": "Vous détalez du terrain lorsqu'il vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)",
           "effects": [
             {
               "op": "unsupported",
@@ -743,13 +752,13 @@
           ]
         },
         {
-          "name": "*Relance le chargement !* NAN J'EN AI RIEN FOUTRE TU M'LACHE MNT !",
+          "name": "*Relance le chargement !* NAN J'EN AI RIEN À FOUTRE, TU M'LÂCHES MAINTENANT !",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Sâle traitre, vous donnez la prochaine carte de votre pioche à votre adversaire.",
+          "text": "Sale traître, vous donnez la prochaine carte de votre pioche à votre adversaire.",
           "effects": [
             {
               "op": "giveTop"
@@ -757,7 +766,7 @@
           ]
         }
       ],
-      "flavor": "T'inquiètes pas ma pétasse t'auras le droit à une douleur bien sympas Amènes moi la scie à Os sale pute",
+      "flavor": "T'inquiète pas ma pétasse t'auras le droit à une douleur bien sympa. Amène-moi la scie à os, sale pute",
       "image": null
     },
     {
@@ -773,7 +782,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Lazaro c'est quoi ca on est r'partis ?! *Sayez Spider on est connectés !*",
+          "name": "Lazaro c'est quoi ça on est r'partis ?! *Ça y est Spider on est connectés !*",
           "power": {
             "icon": "bolt",
             "count": 2
@@ -788,7 +797,7 @@
           ]
         },
         {
-          "name": "Ok Spider on as 3 codes transpondeurs *balance moi ca a l'écran ! Démarrez les navettes ! Attention au départ !*",
+          "name": "Ok Spider on a 3 codes transpondeurs *balance moi ça à l'écran ! Démarrez les navettes ! Attention au départ !*",
           "power": {
             "icon": "bolt",
             "count": 1
@@ -847,13 +856,13 @@
       "atk": null,
       "abilities": [
         {
-          "name": "Elysium citadelle des riches et privillégiés",
+          "name": "Elysium citadelle des riches et privilégiés",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "« Terrain- Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV/ +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.",
+          "text": "« Terrain - Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV / +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.",
           "effects": [
             {
               "op": "unsupported",
@@ -883,7 +892,7 @@
             "count": 3
           },
           "kind": "active",
-          "text": "Vous volez 50 ATQ à chaques adverses sur le terrain pour les redistribuer à 1 carte de votre choix.",
+          "text": "Vous volez 50 ATQ à chaque adversaire sur le terrain pour les redistribuer à 1 carte de votre choix.",
           "effects": [
             {
               "op": "unsupported",
@@ -892,13 +901,13 @@
           ]
         },
         {
-          "name": "POLITICARS DE MERDES ! JVOUS EMMERDES !",
+          "name": "POLITICARDS DE MERDE ! J'VOUS EMMERDES !",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "active",
-          "text": "Fuck MACRON. Corruption 2.0 , pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire.",
+          "text": "Fuck MACRON. Corruption 2.0, pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire.",
           "effects": [
             {
               "op": "unsupported",

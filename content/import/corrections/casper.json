@@ -1,0 +1,79 @@
+{
+  "cp-bill-case": {
+    "*Est c'que c'est un vrai ?* AFFIRMATIF": "*Est-c'que c'est un vrai ?* AFFIRMATIF",
+    "Négatoire ! Tas de lopettes libérales et pleunicheuses ! Ma bombe a un défaut de mécanisme": "Négatoire ! Tas de lopettes libérales et pleurnicheuses ! Ma bombe a un défaut de mécanisme"
+  },
+  "cp-brok-squad": {
+    "Eh r'gardez les mecs ! C'est Chris Carson le déjanté. *Y parait qu'il élève les araignées* « Oh ouais ? J'pari qu'il les manges ! »": "Eh, r'gardez les mecs ! C'est Chris Carson le déjanté. *Y paraît qu'il élève les araignées* « Oh ouais ? J'parie qu'il les mange ! »",
+    "La squad en as après Bastien, s'il est sur le terrain il perds ses effets.": "La squad en a après Bastien, s'il est sur le terrain il perd ses effets."
+  },
+  "cp-carrigan": {
+    "Est ce que vous avez de la glace HagënDas ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !": "Est-ce que vous avez de la glace Häagen-Dazs ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !",
+    "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournes dans votre main.": "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournent dans votre main."
+  },
+  "cp-casper-1995-r-i-p": {
+    "mon tresor... ya aps de tresor calla boka casper.": "Mon trésor... Y'a pas de trésor calla boka casper.",
+    "Lorsque que Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours.": "Lorsque Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours.",
+    "et ca je connais ca .teuf teuf": "Et ça je connais ça. Teuf teuf"
+  },
+  "cp-chris-carson": {
+    "Chris est vnr et veut casser des gueules ! À chaques attaques, Chris gagne : +30 ATQ.": "Chris est vnr et veut casser des gueules ! À chaque attaque, Chris gagne : +30 ATQ.",
+    "Les banshee ! Elles font pleins d'bruits et personnes ne peut les entendres, elles sont seules vous savez ... Il lui avait craché de la bile !": "Les banshees ! Elles font plein d'bruits et personne ne peut les entendre, elles sont seules vous savez ... Il lui avait craché de la bile !",
+    "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pour 1 tour": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pendant 1 tour."
+  },
+  "cp-dibs": {
+    "Boucanier et PUtin d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez Le ! Mais retirez Le !*": "Boucanier et PUtain d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez-Le ! Mais retirez-Le !*"
+  },
+  "cp-dr-james-harvey": {
+    "Votre..térapeuthe. T'façon vous pouvez faire ce que vous voulez c'est votre séance.": "Votre..thérapeute. D'toute façon vous pouvez faire ce que vous voulez c'est votre séance.",
+    "Je vais te tuer.. toi, ta maman et toutes ses copines de bridges !": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridge !",
+    "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leur dégât contre les cartes de type « rare ». ( cadre bleu )": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leurs dégâts contre les cartes de type « rare ». (cadre bleu)"
+  },
+  "cp-la-classe-de-kate": {
+    "Et où habitez vous ? * Dans l'espace *": "Et où habitez-vous ? * Dans l'espace *"
+  },
+  "cp-la-demeure-applegate": {
+    "Patrimoine de la ville de Dipstown , avant c'était l'ancienne mairie": "Patrimoine de la ville de Dipstown, avant c'était l'ancienne mairie",
+    "Tant que la demeure Applegate est sur le terrain le passif de TOUT les fantômes devient permanent; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour.": "Tant que la demeure Applegate est sur le terrain le passif de TOUS les fantômes devient permanent ; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour."
+  },
+  "cp-la-gare-du-cortege": {
+    "Où est c'que j'me trouve ? * C'est simple petit brouillard trop près d'moi ! * OuaaahwWw !!!": "Où est-c'que j'me trouve ? * C'est simple, petit brouillard trop près d'moi ! * OuaaahwWw !!!",
+    "Ramènes TOUT les fantômes des 2 cimetières sur votre terrain.": "Ramène TOUS les fantômes des 2 cimetières sur votre terrain."
+  },
+  "cp-le-lazar": {
+    "Le Lazar vous permets de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. ( ne fonctionne pas avec les sorts )": "Le Lazar vous permet de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. (ne fonctionne pas avec les sorts)"
+  },
+  "cp-le-proviseur": {
+    "Ca sera noté sur ton BullEtiN ScolairE": "Ça sera noté sur ton BullEtiN ScolairE",
+    "Le proviseur vous à attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2.": "Le proviseur vous a attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2."
+  },
+  "cp-les-cleons-de-casper": {
+    "Eh ! Ce sol était tellement sal qu'on aurait pu manger dessus ! * mais on as d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !": "Eh ! Ce sol était tellement sale qu'on aurait pu manger dessus ! * mais on a d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
+    "Renvoi 1 carte bléssée dans la main de son propriétaire.": "Renvoie 1 carte blessée dans la main de son propriétaire.",
+    "Trio fantômatique": "Trio fantomatique",
+    "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLES leurs STATS.": "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLENT leurs STATS."
+  },
+  "cp-l-uniforme-du-jour": {
+    "Lancez de dés : 1-3 - DOUBLE dégâts contre les fantômes. 4-6 - DOUBLE l'ATQ des fantômes.": "Lancer de dés : 1-3 : DOUBLE dégâts contre les fantômes. 4-6 : DOUBLE l'ATQ des fantômes."
+  },
+  "cp-sheila-fistergraff": {
+    "MILITANTS ?! Mais il sagit de notre patrimoine !! Quelle fripouille , quelle fouine ! Ecoute moi gaillard, tu n'as pas encore entendu parlé de Sheila Fistergraff !!!!!!!": "MILITANTS ?! Mais il s'agit de notre patrimoine !! Quelle fripouille, quelle fouine ! Écoute-moi gaillard, tu n'as pas encore entendu parler de Sheila Fistergraff !!!!!!!",
+    "Sheila est vnr, Féminisme-Power : -100 ATQ à tout les Hommes.": "Sheila est vnr, Féminisme-Power : -100 ATQ à tous les hommes.",
+    "Tu va laisser cette ville tranquille pauvre type !": "Tu vas laisser cette ville tranquille pauvre type !",
+    "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chqe personnage Masculin sur le terrain adverse": "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chaque personnage masculin sur le terrain adverse."
+  },
+  "cp-tim-carson": {
+    "On est une famille, tu as raison Casper ! On s'aiment tous les deux ! Mais c'était le maire ! *J'suis ton fils !*": "On est une famille, tu as raison Casper ! On s'aime tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
+    "Si « Chris-Carson » ou « Casper » sont sur le terrain les PV - de Tim passe à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV.": "Si « Chris-Carson » ou « Casper » sont sur le terrain les PV - de Tim passent à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV."
+  },
+  "cp-carrigan-transformee": {
+    "Je n'ai pas d'oeuvre innachevée": "Je n'ai pas d'oeuvre inachevée",
+    "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuies dans les mains de leur propriétaire.": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuient dans les mains de leur propriétaire."
+  },
+  "cp-crapule": {
+    "Quoi ?! Tu as dis quil en manquait 1 ?! DÉGAGE !": "Quoi ?! Tu as dit qu'il en manquait 1 ?! DÉGAGE !",
+    "C'est moi qui commande ICI et PERSONNE n'échappe a l'entrainement !": "C'est moi qui commande ICI et PERSONNE n'échappe à l'entraînement !",
+    "Vous choissiez 1 carte au hasard dans la main de votre adversaire.": "Vous choisissez 1 carte au hasard dans la main de votre adversaire.",
+    "Prends posséssion de TOUS les fantômes et RAMENES ceux morts. (les places sur le terrain)": "Prend possession de TOUS les fantômes et RAMÈNE ceux morts. (les places sur le terrain)"
+  }
+}

@@ -33,7 +33,7 @@
           ]
         },
         {
-          "name": "J'suis réfugiez politique enculer !",
+          "name": "J'suis réfugiée politique, enculé !",
           "power": {
             "icon": "star",
             "count": 1
@@ -93,13 +93,13 @@
           ]
         },
         {
-          "name": "Mais.. sur quoi as tu marchés ? *Des oeufs pourris!* J'ai omnis les oeufs d'cailles... C'est une catastrophe !",
+          "name": "Mais.. sur quoi as-tu marché ? *Des oeufs pourris!* J'ai omis les oeufs d'cailles... C'est une catastrophe !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Euzebius s'est trompé dans sa formule, TOUTES les cartes de la table voient leur PV/ATQ inversés.",
+          "text": "Euzebius s'est trompé dans sa formule, TOUTES les cartes de la table voient leurs PV/ATQ inversés.",
           "effects": [
             {
               "op": "swapStats",
@@ -108,29 +108,29 @@
           ]
         }
       ],
-      "flavor": "On t'ecmureras vivant toi et ton grimmoire :)",
+      "flavor": "On t'emmurera vivant toi et ton grimoire :)",
       "image": null
     },
     {
       "id": "vi-jacqouille-la-fripouille",
       "set": "les-visiteurs",
-      "name": "Jacqouille la fripouille",
+      "name": "Jacquouille la fripouille",
       "rarity": "rare",
       "category": "character",
-      "role": "soutiens",
+      "role": "soutien",
       "cost": 4,
       "hp": 90,
       "atk": 40,
       "element": "leaf",
       "abilities": [
         {
-          "name": "Pouah ! LUI un Gueux ?! Pouah ! *Nan mais oh! Y m'crache dessus mnt Tu l'vois p'têtr pas ça ?!* PROOT",
+          "name": "Pouah ! LUI un Gueux ?! Pouah ! *Nan mais oh ! Y m'crache dessus maintenant Tu l'vois p'têtr pas ça ?!* PROOT",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "attack",
-          "text": "Jacqouille en fout partout il ne sait pas manger, son crachat inflige -100 PV à 1 carte tous les 2 tours.",
+          "text": "Jacquouille en fout partout, il ne sait pas manger, son crachat inflige -100 PV à 1 carte tous les 2 tours.",
           "effects": [
             {
               "op": "cooldown",
@@ -144,13 +144,13 @@
           ]
         },
         {
-          "name": "Et on lui pelleras le jonc comme au Bahi du Limousin QU'on a pendus un beau matin Qu'on a pendus avec ses tripes ! Ahahahah !",
+          "name": "Et on lui pèlera le jonc comme au bailli du Limousin QU'on a pendu un beau matin Qu'on a pendu avec ses tripes ! Ahahahah !",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "ça ripaille à plein ventre c'est la fête, TOUTES vos cartes gagnent +100 PV.",
+          "text": "Ça ripaille à plein ventre, c'est la fête, TOUTES vos cartes gagnent +100 PV.",
           "effects": [
             {
               "op": "modify",
@@ -160,13 +160,16 @@
           ]
         }
       ],
-      "flavor": "Oh merci messir ! Merci mon bon maître ! Silence maro !",
-      "image": null
+      "flavor": "Oh merci messire ! Merci mon bon maître ! Silence maraud !",
+      "image": null,
+      "aliases": [
+        "Jacqouille la fripouille"
+      ]
     },
     {
       "id": "vi-jacqouille",
       "set": "les-visiteurs",
-      "name": "Jacqouille a.k.a Le gueux",
+      "name": "Jacquouille a.k.a Le gueux",
       "rarity": "common",
       "category": "spell",
       "role": "sort",
@@ -176,13 +179,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Ah la belle batarde ! Cn'est point légitime y faut la mettre au couvant * Silence marau ! *",
+          "name": "Ah la belle bâtarde ! C'n'est point légitime y faut la mettre au couvent * Silence maraud ! *",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "active",
-          "text": "Jacquouille le gueu est surpris de voir la petite fillotte, il peut octroyer la moitié des PV / ATQ d'une carte à celle qu'il souhaite.",
+          "text": "Jacquouille le gueux est surpris de voir la petite fillotte, il peut octroyer la moitié des PV / ATQ d'une carte à celle qu'il souhaite.",
           "effects": [
             {
               "op": "unsupported",
@@ -191,7 +194,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Jacqouille a.k.a Le gueux"
+      ]
     },
     {
       "id": "vi-jacquart",
@@ -206,7 +212,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Non je n'ai pas de POLAA ! Qu'est c'que ca peut nous foutre ?! Vous leur avez demandez des accomptes ?",
+          "name": "Non je n'ai pas de POLAA ! Qu'est-c'que ça peut nous foutre ?! Vous leur avez demandé des acomptes ?",
           "power": {
             "icon": "star",
             "count": 1
@@ -227,7 +233,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Ramène 2 carte de famille « snitch » des 2 cimetières sur votre terrain.",
+          "text": "Ramène 2 cartes de famille « snitch » des 2 cimetières sur votre terrain.",
           "effects": [
             {
               "op": "revive",
@@ -262,7 +268,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Godefroy et Jacquouille voyagent dans le temps. S'ils commètent une erreur fatale, ils peuvent revenir sur leur décision.",
+          "text": "Godefroy et Jacquouille voyagent dans le temps. S'ils commettent une erreur fatale, ils peuvent revenir sur leur décision.",
           "effects": [
             {
               "op": "unsupported",
@@ -277,7 +283,7 @@
             "count": 3
           },
           "kind": "passive",
-          "text": "Pris de rage Godefroy frappe l'adversaire de toutes ses forces, si celui-ci meurt sur le coup; vous pouvez re-attaquer avec « Les visiteurs ».",
+          "text": "Pris de rage, Godefroy frappe l'adversaire de toutes ses forces, si celui-ci meurt sur le coup, vous pouvez réattaquer avec « Les visiteurs ».",
           "effects": [
             {
               "op": "onKill",
@@ -316,13 +322,13 @@
           ]
         },
         {
-          "name": "Au BÛCHET ! Le feu le purifira !",
+          "name": "Au BÛCHER ! Le feu le purifiera !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Sacrifiez 1 de vos cartes présentes sur le terrain et ramenez en 1 de votre cimetière ( celle de votre choix ) avant de la placer dans votre main.",
+          "text": "Sacrifiez 1 de vos cartes présentes sur le terrain et ramenez-en 1 de votre cimetière (celle de votre choix) avant de la placer dans votre main.",
           "effects": [
             {
               "op": "destroy",

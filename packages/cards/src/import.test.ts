@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { importSet, NO_COST_TEXT, slug, tidy, type RawCard, type RawFile, type SetConfig, type SetEncoding } from './import.ts';
+import { importSet, NO_COST_TEXT, slug, tidy, type RawCard, type RawFile, type SetConfig, type SetCorrections, type SetEncoding } from './import.ts';
 import { parseSet } from './parse.ts';
 
 const config: SetConfig = { id: 'die-hard', prefix: 'dh', title: 'Die Hard', year: 1988, family: 'Die Hard', sources: ['die-hard'] };
@@ -107,6 +107,14 @@ describe('import of Root’s paper cards (story 9.1)', () => {
     expect(res.uncertain).toEqual([]);
     expect(res.orphans).toEqual(['dh-nobody']);
   });
+
+  it('applies the spelling fixes, keeps the printed name as an alias and lists the fixes that match nothing', () => {
+    const cards = [file(raw({ name: 'Le traitre', flavor: 'Ca va', abilities: [{ name: 'Aller !', icons: 1, subtitle: null, text: 'Vise "Karl" qui perds 10 PV.' }] }))];
+    const fixes = { 'dh-le-traitre': { 'Le traitre': 'Le traître', 'Ca va': 'Ça va', 'Aller !': 'Allez !', 'Vise « Karl » qui perds 10 PV.': 'Vise « Karl » qui perd 10 PV.', absent: 'x' }, 'dh-nobody': {} };
+    const res = importSet(config, cards, undefined, fixes);
+    expect(res.set.cards[0]).toMatchObject({ id: 'dh-le-traitre', name: 'Le traître', aliases: ['Le traitre'], flavor: 'Ça va', abilities: [{ name: 'Allez !', text: 'Vise « Karl » qui perd 10 PV.' }] });
+    expect(res.unusedCorrections).toEqual(['dh-le-traitre: absent', 'dh-nobody: (no such card)']);
+  });
 });
 
 describe("Root's 420 cards (content/import)", () => {
@@ -118,6 +126,7 @@ describe("Root's 420 cards (content/import)", () => {
       c,
       c.sources.map((s) => json<RawFile>(`import/root/${s}.json`)),
       existsSync(dir(`import/encodings/${c.id}.json`)) ? json<SetEncoding>(`import/encodings/${c.id}.json`) : undefined,
+      existsSync(dir(`import/corrections/${c.id}.json`)) ? json<SetCorrections>(`import/corrections/${c.id}.json`) : undefined,
     ),
   );
 
@@ -128,10 +137,11 @@ describe("Root's 420 cards (content/import)", () => {
     for (const c of configs) expect(['mx', 'hg', 'hs', 'wc'], c.id).not.toContain(c.prefix);
   });
 
-  it('imports 420 valid cards, and no encoding is left without its card', () => {
+  it('imports 420 valid cards, and no encoding or spelling fix is left without its card', () => {
     for (const r of results) expect(() => parseSet(r.set, r.set.id)).not.toThrow();
     expect(results.reduce((n, r) => n + r.set.cards.length, 0)).toBe(420);
     expect(results.flatMap((r) => r.orphans)).toEqual([]);
+    expect(results.flatMap((r) => r.unusedCorrections)).toEqual([]);
   });
 
   it('content/sets holds exactly what the import produces (run `pnpm import:cards` after changing content/import)', () => {

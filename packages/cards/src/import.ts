@@ -6,7 +6,8 @@ import type { Ability, Card, CardSet, Category, Effect, PowerIcon, Rarity, Trigg
  * - `content/import/root/*.json` holds the transcription of the scans, exactly as printed (`RawFile`).
  * - `content/import/sets.json` says which transcription files make which set (`SetConfig`).
  * - `content/import/encodings/<set>.json` holds what a person adds on top: effects, fixed stats, aliases (`SetEncoding`).
- * The CLI (`scripts/import-cards.mjs`) reads the three, calls `importSet` and writes `content/sets/<set>.json`.
+ * - `content/import/corrections/<set>.json` holds the spelling fixes, printed text → corrected text (`SetCorrections`).
+ * The CLI (`scripts/import-cards.mjs`) reads them, calls `importSet` and writes `content/sets/<set>.json`.
  */
 
 export interface RawAbility {
@@ -90,6 +91,12 @@ export interface SetEncoding {
   cards: Record<string, CardEncoding>;
 }
 
+/**
+ * Spelling fixes of a set: card id → printed text (after `tidy`) → corrected text. Applies to the card's name, role,
+ * ability names, rules texts and flavour, on an exact match, so the transcription stays as printed and each fix can be reviewed.
+ */
+export type SetCorrections = Record<string, Record<string, string>>;
+
 export interface ImportNote {
   card: string;
   name: string;
@@ -108,6 +115,8 @@ export interface ImportResult {
   uncertain: ImportNote[];
   /** Encodings that name a card id the set does not have. */
   orphans: string[];
+  /** Spelling fixes whose printed text is nowhere on the card (or whose card does not exist): "card id: text". */
+  unusedCorrections: string[];
   /** Abilities that got their effects from the encoding file, for review. */
   translated: ImportNote[];
   /** Card id → the scan it was transcribed from ("Willow/Airk.jpg"), for the illustration tool (story 9.2). */
@@ -194,13 +203,14 @@ function abilityOf(raw: RawAbility, icon: PowerIcon, category: Category): Abilit
 const isUntranslated = (a: Ability) => a.kind !== 'flavor' && (!a.effects?.length || a.effects.some((e) => e.op === 'unsupported'));
 
 /** Builds one set from its transcription files. `raws` are the files named by `config.sources`, in that order. */
-export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncoding = { cards: {} }): ImportResult {
+export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncoding = { cards: {} }, corrections: SetCorrections = {}): ImportResult {
   const result: ImportResult = {
     set: { id: config.id, title: config.title, year: config.year, family: config.family, source: 'Import des cartes papier de Root (content/import)', cards: [] },
     untranslated: [],
     problems: [],
     uncertain: [],
     orphans: [],
+    unusedCorrections: [],
     translated: [],
     scans: {},
   };
@@ -258,7 +268,7 @@ export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncod
     if (raw.note?.trim()) abilities.push(merge(rule(tidy(raw.note)), enc.note));
     raw.abilities.forEach((a, i) => abilities.push(merge(abilityOf(a, element ?? 'star', category), enc.abilities?.[i])));
     if ((enc.abilities?.length ?? 0) > raw.abilities.length) result.problems.push(note(`encodage de ${enc.abilities!.length} capacités, la carte en a ${raw.abilities.length}`));
-    for (const extra of enc.extra ?? []) abilities.push(extra);
+    for (const extra of enc.extra ?? []) abilities.push({ ...extra });
 
     const card: Card = {
       id,
@@ -278,6 +288,22 @@ export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncod
       ...(enc.choice ? { choice: enc.choice } : {}),
       ...(enc.bodies ? { bodies: enc.bodies } : {}),
     };
+    const unused = new Set(Object.keys(corrections[id] ?? {}));
+    const fix = (text: string): string => {
+      unused.delete(text);
+      return corrections[id]?.[text] ?? text;
+    };
+    const printedName = card.name;
+    card.name = fix(printedName);
+    // the other cards may still quote the name as printed
+    if (card.name !== printedName) card.aliases = [...new Set([...(card.aliases ?? []), printedName])];
+    card.role = fix(card.role);
+    if (card.flavor) card.flavor = fix(card.flavor);
+    for (const a of abilities) {
+      a.name = fix(a.name);
+      a.text = fix(a.text);
+    }
+    for (const text of unused) result.unusedCorrections.push(`${id}: ${text}`);
     result.set.cards.push(card);
 
     for (const a of abilities) {
@@ -286,6 +312,7 @@ export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncod
     }
     if (!enc.checked) for (const u of raw.uncertain ?? []) result.uncertain.push(note(u));
   }
+  for (const id of Object.keys(corrections)) if (!used.has(id)) result.unusedCorrections.push(`${id}: (no such card)`);
   result.orphans = Object.keys(encoding.cards).filter((id) => !used.has(id));
   return result;
 }

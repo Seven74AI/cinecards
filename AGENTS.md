@@ -43,6 +43,10 @@ Private web card duel (pnpm monorepo, TypeScript): `packages/engine` (pure rules
 - **Commits:** end messages with the Co-Authored-By / Claude-Session lines given in the session.
   Never put model names in commits or code.
 
+- **Imported cards:** never edit the generated `content/sets/*.json` of an imported set, nor `content/import/root` (kept as
+  printed). Spelling fixes go in `content/import/corrections/<set>.json`, effects in `content/import/encodings/<set>.json`;
+  then run `pnpm import:cards`.
+
 ## Visual changes (Root, retrospective of epic 13, 2026-11-23)
 - **Mockup first, then Root chooses, then build.** Any change to layout, sizes, timing or effects starts with a mockup
   (before/after when something already exists), Root picks an option, and only then the story is coded.

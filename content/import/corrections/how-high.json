@@ -1,0 +1,24 @@
+{
+  "ho-agent-de-vigilance-biglestein": {
+    "J'vous préviens les amis faut pas jouer aux cons avec moi parce-que ici c'est mon secteur !": "J'vous préviens les amis faut pas jouer aux cons avec moi parce que ici c'est mon secteur !",
+    "Biglestein est à la Rche de tous ce qui se fumes ! Pour chaques cartes ALLIÉS présentes sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaques cartes ADVERSES vous perdez : -30 PV / -30 ATQ.": "Biglestein est à la recherche de tout ce qui se fume ! Pour chaque carte ALLIÉE présente sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaque carte ADVERSE vous perdez : -30 PV / -30 ATQ."
+  },
+  "ho-bufu": {
+    "Cette carte ce joue face CACHEE": "Cette carte se joue face CACHÉE."
+  },
+  "ho-chope-le": {
+    "Cette taffiole de Gémini Cricket avec son costar vert et son balais dans l'cul *Chope le !*": "Cette tafiole de Gémini Cricket avec son costar vert et son balai dans l'cul *Chope le !*",
+    "Vous clashez sévèrement les cartes de votres adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV.": "Vous clashez sévèrement les cartes de votre adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV."
+  },
+  "ho-oh-merde-ma-beuh": {
+    "Où il est ton groupe de merde j'le fou en l'air !": "Où il est ton groupe de merde j'le fous en l'air !",
+    "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé , j'mappel Jamal": "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé, j'm'appelle Jamal",
+    "Vous remplissez votre main (11 cartes max) moitié de votre deck moitié du deck adverse.": "Vous remplissez votre main (11 cartes max) moitié de votre deck, moitié du deck adverse."
+  },
+  "ho-proviseur-adjoint-powell": {
+    "Bagare ! Alcoolisme ! Outrage ! Obscenité ! Bravo messieurs, vous avez gagnez 2 avertissements d'un coup": "Bagarre ! Alcoolisme ! Outrage ! Obscénité ! Bravo messieurs, vous avez gagné 2 avertissements d'un coup",
+    "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaques aux cartes adjaceantes.": "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaquent aux cartes adjacentes.",
+    "YAHAHAAAAAA !!! C'est un tapis du XVIIIeme siècle ! J'y tiens comme à la prunelle de mes yeux « quoi ce vieux tapis là ?! J'connais une meuf elle les faits à 5$ ! »": "YAHAHAAAAAA !!! C'est un tapis du XVIIIème siècle ! J'y tiens comme à la prunelle de mes yeux « quoi ce vieux tapis-là ?! J'connais une meuf elle les fait à 5$ ! »",
+    "Vous ramenez 1 carte de votre cimetière pour moitié de son prix.": "Vous ramenez 1 carte de votre cimetière pour la moitié de son prix."
+  }
+}

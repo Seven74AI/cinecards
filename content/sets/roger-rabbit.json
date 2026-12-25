@@ -18,7 +18,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Écoutes moi gros plein d'viande! Je n'travaille pas pour les Toons ! Pigé",
+          "name": "Écoute-moi gros plein d'viande ! Je n'travaille pas pour les Toons ! Pigé",
           "power": {
             "icon": "eye",
             "count": 1
@@ -39,7 +39,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "Angelo se pose des questions. La bouche pleine d'oeufs il postillone sur TOUTES les cartes du monde de « Roger-Rabbit » leurs infligeant -20 PV.",
+          "text": "Angelo se pose des questions. La bouche pleine d'oeufs il postillonne sur TOUTES les cartes du monde de « Roger-Rabbit » leur infligeant -20 PV.",
           "effects": [
             {
               "op": "damage",
@@ -91,7 +91,7 @@
             "count": 1
           },
           "kind": "active",
-          "text": "Ca chiale sec, cete raclure de Baby fait des caprices de chiottar. Vous pouvez sortir du terrain une carte ayant 70 PV ou moins.",
+          "text": "Ça chiale sec, cette raclure de Baby fait des caprices de chiottard. Vous pouvez sortir du terrain une carte ayant 70 PV ou moins.",
           "effects": [
             {
               "op": "destroy",
@@ -118,7 +118,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "*Benny c'est toi ?* Sors moi d'là roger !",
+          "name": "*Benny c'est toi ?* Sors-moi d'là roger !",
           "power": {
             "icon": "bolt",
             "count": 2
@@ -139,7 +139,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous pouvez placer 1 de vos carte dans Benny le taxi, tant que votre carte est avec Benny elle peut attaquer et gagne +50 ATQ, de plus elle profite des 200 PV de Benny. Lorsque Benny meurt, votre carte passager meurt avec lui. Accident X_X ...",
+          "text": "Vous pouvez placer 1 de vos cartes dans Benny le taxi, tant que votre carte est avec Benny elle peut attaquer et gagne +50 ATQ, de plus elle profite des 200 PV de Benny. Lorsque Benny meurt, votre carte passager meurt avec lui. Accident X_X ...",
           "effects": [
             {
               "op": "unsupported",
@@ -148,13 +148,13 @@
           ]
         }
       ],
-      "flavor": "P'tit Tech-9 avec Kwark :') On as un 10-45 taxi en fuite",
+      "flavor": "P'tit Tech-9 avec Kwark :') On a un 10-45 taxi en fuite",
       "image": null
     },
     {
       "id": "rr-bois-se-verre",
       "set": "roger-rabbit",
-      "name": "Bois se verre",
+      "name": "Bois ce verre",
       "rarity": "common",
       "category": "spell",
       "role": "sort",
@@ -164,13 +164,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Je ne veux pas d'se verre *Il ne veut pas de se verre* Tu veux ! Je veux pas ! Tu veux ! JE veux pas ! Tu veux pas ! JE veux ! Tu veux pas ! Je veux ! Donne écoutes ! Quand je dis je veux , ca veut dire je veux !",
+          "name": "Je ne veux pas d'ce verre *Il ne veut pas de ce verre* Tu veux ! Je veux pas ! Tu veux ! JE veux pas ! Tu veux pas ! JE veux ! Tu veux pas ! Je veux ! Donne, écoute ! Quand je dis je veux, ça veut dire je veux !",
           "power": {
             "icon": "flame",
             "count": 4
           },
           "kind": "active",
-          "text": "Vous forcez la carte adverse avec le plus d'ATQ à infliger ses dégâts aux POINTS DE VIES de votre adversaire.",
+          "text": "Vous forcez la carte adverse avec le plus d'ATQ à infliger ses dégâts aux POINTS DE VIE de votre adversaire.",
           "effects": [
             {
               "op": "unsupported",
@@ -179,7 +179,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Bois se verre"
+      ]
     },
     {
       "id": "rr-droopy",
@@ -187,20 +190,20 @@
       "name": "Droopy",
       "rarity": "common",
       "category": "character",
-      "role": "toons",
+      "role": "toon",
       "cost": 2,
       "hp": 50,
       "atk": 30,
       "element": "star",
       "abilities": [
         {
-          "name": "Tention à la marche.. Mons'ch'ieur Bonne journée.. Mons'ch'ieur",
+          "name": "'Tention à la marche.. Mons'ch'ieur Bonne journée.. Mons'ch'ieur",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Lorsque « Droopy » arrive sur le terain, toutes les cartes adverses sont étourdies pour les 2 prochains tours.",
+          "text": "Lorsque « Droopy » arrive sur le terrain, toutes les cartes adverses sont étourdies pour les 2 prochains tours.",
           "effects": [
             {
               "op": "status",
@@ -230,13 +233,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Vous avez cherché à Walla Walla ? Couca Mounga ? Il parait que Cocomo est très chouette à cette pèriode de l'année",
+          "name": "Vous avez cherché à Walla Walla ? Couca Mounga ? Il paraît que Cocomo est très chouette à cette période de l'année",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Résussite 1 cartes de votre cimetière et jusqu'à 5 de type TOON.",
+          "text": "Ressuscite 1 carte de votre cimetière et jusqu'à 5 de type TOON.",
           "effects": [
             {
               "op": "revive",
@@ -265,13 +268,13 @@
           ]
         },
         {
-          "name": "Eh mon vieux est c'que j'ai l'air d'un sténographe ?!",
+          "name": "Eh mon vieux est-c'que j'ai l'air d'un sténographe ?!",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Boost TOUS les TOONS : +70 PV / +50 ATQ.",
+          "text": "Booste TOUS les TOONS : +70 PV / +50 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -285,13 +288,13 @@
           ]
         },
         {
-          "name": "50$.. Et où est le reste ?! *Quand jaurai finis mon boulot d'filature",
+          "name": "50$.. Et où est le reste ?! *Quand j'aurai fini mon boulot d'filature*",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "Tant que cette carte reste sur le terrain vous volez -20 POINT DE VIE / tour au JOUEUR ADVERSE.",
+          "text": "Tant que cette carte reste sur le terrain vous volez -20 POINTS DE VIE / tour au JOUEUR ADVERSE.",
           "effects": [
             {
               "op": "unsupported",
@@ -321,7 +324,7 @@
             "count": 1
           },
           "kind": "afterAttack",
-          "text": "Après chaque attaque, « Ercka-Maroon » perds : -10 ATQ / -10 PV.",
+          "text": "Après chaque attaque, « Ercka-Maroon » perd : -10 ATQ / -10 PV.",
           "effects": [
             {
               "op": "modify",
@@ -347,7 +350,7 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Toon Ville va être raillée de la carte en quelques minutes !",
+          "name": "Toon Ville va être rayée de la carte en quelques minutes !",
           "power": {
             "icon": "drop",
             "count": 4
@@ -377,13 +380,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "*C'est la.. TREMPETTTTTTTE !* C'est exact ma chère assez de trempette pour rayer Toon-Ville de la surface de la terre ! 20.000L de trempette chauffée et présurisée !",
+          "name": "*C'est la.. TREMPETTTTTTTE !* C'est exact ma chère assez de trempette pour rayer Toon-Ville de la surface de la terre ! 20.000L de trempette chauffée et pressurisée !",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "active",
-          "text": "L'arme du Juge de Mort se déverse sur le terrain, si le Juge est présent (humain ou transformé) il gagne +100 PV. De plus, TOUTES les cartes de type « TOON » meurts ainsi que les terrains « TOON-VILLE ».",
+          "text": "L'arme du Juge de Mort se déverse sur le terrain, si le Juge est présent (humain ou transformé) il gagne +100 PV. De plus, TOUTES les cartes de type « TOON » meurent ainsi que les terrains « TOON-VILLE ».",
           "effects": [
             {
               "op": "modify",
@@ -437,7 +440,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Obliges vos adversaires à vous attaquer.",
+          "text": "Oblige vos adversaires à vous attaquer.",
           "effects": [
             {
               "op": "unsupported",
@@ -446,13 +449,13 @@
           ]
         },
         {
-          "name": "La paRade de Bugs-Bunny, voilà un choix tout à fait loufoque pour une bande d'ivrognes Il est ici !",
+          "name": "La paRade de Bugs-Bunny, voilà un choix tout à fait loufoque pour une bande d'ivrognes. Il est ici !",
           "power": {
             "icon": "bolt",
             "count": 3
           },
           "kind": "onAttacked",
-          "text": "Le Juge cherche le lapin, il utilise de la trempette et blesse TOUS les ennemies qui le touchent : -20 PV/t. De plus « Roger Rabbit » meurt s'il est sur le terrain.",
+          "text": "Le Juge cherche le lapin, il utilise de la trempette et blesse TOUS les ennemis qui le touchent : -20 PV/t. De plus « Roger Rabbit » meurt s'il est sur le terrain.",
           "effects": [
             {
               "op": "status",
@@ -499,7 +502,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Pris de frénésie Le Juge achève ses cibles à la MOINDRES blessures.",
+          "text": "Pris de frénésie, Le Juge achève ses cibles à la MOINDRE blessure.",
           "effects": [
             {
               "op": "cycleLethal",
@@ -549,7 +552,7 @@
           ]
         },
         {
-          "name": "Fais très attention Vaillant, ou on te mets toi et ta lessive à sécher Ah-Ah *Aller venez les mecs on fou l'camp*",
+          "name": "Fais très attention Vaillant, ou on te met toi et ta lessive à sécher Ah-Ah *Allez venez les mecs, on fout l'camp*",
           "power": {
             "icon": "flame",
             "count": 1
@@ -581,7 +584,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Attendez moi Attendez moi !",
+          "name": "Attendez-moi Attendez-moi !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -596,13 +599,13 @@
           ]
         },
         {
-          "name": "Eh m'sieur vous avez pas une voiture ? * une voiture à LosAngeles pourquoi faire ? *",
+          "name": "Eh m'sieur vous avez pas une voiture ? * une voiture à Los Angeles pourquoi faire ? *",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Ramènes des cimetières toutes les cartes de type « véhicule » dans votre main.",
+          "text": "Ramène des cimetières toutes les cartes de type « véhicule » dans votre main.",
           "effects": [
             {
               "op": "unsupported",
@@ -631,7 +634,7 @@
     {
       "id": "rr-t-es-pas-mal-en-pinguoin",
       "set": "roger-rabbit",
-      "name": "T'es pas mal en pinguoin",
+      "name": "T'es pas mal en pingouin",
       "rarity": "common",
       "category": "spell",
       "role": "sort",
@@ -641,13 +644,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "T'as l'mot d'passe ? *Walt Disney m'envois* Petit Malin ! GgnEuh !",
+          "name": "T'as l'mot d'passe ? *Walt Disney m'envoie* Petit Malin ! GgnEuh !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous pouvez re-organiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les vois.",
+          "text": "Vous pouvez réorganiser les 4 prochaines cartes de la pioche SANS que votre adversaire ne les voie.",
           "effects": [
             {
               "op": "unsupported",
@@ -656,7 +659,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "T'es pas mal en pinguoin"
+      ]
     }
   ]
 }

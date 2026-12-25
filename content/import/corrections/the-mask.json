@@ -1,0 +1,34 @@
+{
+  "tm-dorian-humain": {
+    "*Les flics sont venus ce matin.. Ils avaient vrmt envie de fermer le club*": "*Les flics sont venus ce matin.. Ils avaient vraiment envie de fermer le club*",
+    "*cest un truc à me faire rater mon swing à TOUT les coups !": "C'est un truc à me faire rater mon swing à TOUS les coups !",
+    "Dorian à voulu faire le fou mnt il paye les pots cassés : -50 PV mais sous la colère il gagne +70 ATQ.": "Dorian a voulu faire le fou, maintenant il paye les pots cassés : -50 PV, mais sous la colère il gagne +70 ATQ."
+  },
+  "tm-dorian-transforme": {
+    "*vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !": "*Vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
+    "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses bléssées.": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses blessées.",
+    "Explosez moi ça !!!": "Explosez-moi ça !!!",
+    "Dorian éxécute sa cible en 1 coup si elle possède - de 80PV.": "Dorian exécute sa cible en 1 coup si elle possède - de 80 PV.",
+    "Liquidez le !!!": "Liquidez-le !!!",
+    "Si votre cible meurt suite à votre attaque vous pouvez re-attaquer.": "Si votre cible meurt suite à votre attaque vous pouvez réattaquer."
+  },
+  "tm-larbin-de-dorian": {
+    "T'inquiète pas le Docteur s'apprète à opérer": "T'inquiète pas le Docteur s'apprête à opérer",
+    "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox » , en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayants plus de 170 PV.": "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox », en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayant plus de 170 PV."
+  },
+  "tm-masque-de-loki": {
+    "Il sagit en fait du masque de Loki ... Ou alors le Masque du Masque": "Il s'agit en fait du masque de Loki ... Ou alors le Masque du Masque"
+  },
+  "tm-milo": {
+    "Aller cherche le masque Milo !": "Allez cherche le masque Milo !"
+  },
+  "tm-stanley-ipkiss": {
+    "Votre adversaire fait trop de bruit, vous lui coupez les vivres; TOUTES ses cartes perdent : -50 PV.": "Votre adversaire fait trop de bruit, vous lui coupez les vivres ; TOUTES ses cartes perdent : -50 PV.",
+    "*Le CocoBongoClub, tout nouveau tout chaud!*": "*Le CocoBongoClub, tout nouveau tout chaud !*",
+    "Charlie vous invite à sortir ce soir, ca va zooker fort": "Charlie vous invite à sortir ce soir, ça va zouker fort."
+  },
+  "tm-the-mask-transforme": {
+    "Tu tombes bien mon loulou j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fou ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.": "Tu tombes bien mon loulou, j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fous ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.",
+    "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss » , mais , un p'tit peu plus fort : +30 ATQ / +30 PV.": "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss », mais un p'tit peu plus fort : +30 ATQ / +30 PV."
+  }
+}

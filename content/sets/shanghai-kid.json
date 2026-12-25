@@ -24,7 +24,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "Pendant 3 tours les cartes adverses sont ivrent et perdent la moitier de leur PV au 2nd tour après leur entrée.",
+          "text": "Pendant 3 tours les cartes adverses sont ivres et perdent la moitié de leurs PV au 2nd tour après leur entrée.",
           "effects": [
             {
               "op": "watch",
@@ -59,7 +59,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "Si « Roy O'Banon » et « Shangai Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ.",
+          "text": "Si « Roy O'Bannon » et « Shangaï-Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -81,7 +81,7 @@
     {
       "id": "sk-attaque-de-diligeance",
       "set": "shanghai-kid",
-      "name": "Attaque de diligeance",
+      "name": "Attaque de diligence",
       "rarity": "epic",
       "category": "spell",
       "role": "piège",
@@ -97,7 +97,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte se joue face cachée",
+          "text": "Cette carte se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -106,13 +106,13 @@
           ]
         },
         {
-          "name": "*C'est ca l'train ?* ..... Bon d'accord.. On improvises comme d'habitude, on saute dans l'train , on prends l'pognon et on fout l'camp ca vous va ? Aller ! Remuez vous les gars ! WALLACE ! Qu'est c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
+          "name": "*C'est ça l'train ?* ..... Bon d'accord.. On improvise comme d'habitude, on saute dans l'train, on prend l'pognon et on fout l'camp ça vous va ? Allez ! Remuez-vous les gars ! WALLACE ! Qu'est-c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "active",
-          "text": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main ( celle de votre choix OR terrain et sorts ).",
+          "text": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main (celle de votre choix OR terrain et sorts).",
           "effects": [
             {
               "op": "unsupported",
@@ -121,7 +121,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Attaque de diligeance"
+      ]
     },
     {
       "id": "sk-lao-fang",
@@ -136,7 +139,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Pardonnez moi si je n'me prosternne pas *Calvin ! Cet homme est un.. Un traitre*",
+          "name": "Pardonnez-moi si je n'me prosterne pas *Calvin ! Cet homme est un.. Un traître*",
           "power": {
             "icon": "fist",
             "count": 1
@@ -151,7 +154,7 @@
           ]
         },
         {
-          "name": "Nous autres les Chinois Mr.Anderws.. On ne négocies qu'UNE seule FOIS !",
+          "name": "Nous autres les Chinois Mr.Anderws.. On ne négocie qu'UNE seule FOIS !",
           "power": {
             "icon": "fist",
             "count": 1
@@ -172,7 +175,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "« Shangaï-Kid » et « Princesse PeyPey » voit leur stat diminué de 50%.",
+          "text": "« Shangaï-Kid » et « Princesse PeyPey » voient leurs stats diminuées de 50%.",
           "effects": [
             {
               "op": "scale",
@@ -210,7 +213,7 @@
             "count": 3
           },
           "kind": "active",
-          "text": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes,elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangai-Kid » gagnent : +150 PV / +100 ATQ.",
+          "text": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes, elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangaï-Kid » gagnent : +150 PV / +100 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -248,13 +251,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Et je conseil à l'ordUUre qu'est avec toi d'en faire autant !",
+          "name": "Et je conseille à l'ordUUre qu'est avec toi d'en faire autant !",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "passive",
-          "text": "Van Cleef est vénère lorsqu'il inflige des dégâts il blèsse la carte adverse la plus proche de sa cible lui infligeant la moitié de ses dégâts.",
+          "text": "Van Cleef est vénère : lorsqu'il inflige des dégâts, il blesse la carte adverse la plus proche de sa cible, lui infligeant la moitié de ses dégâts.",
           "effects": [
             {
               "op": "unsupported",
@@ -263,7 +266,7 @@
           ]
         },
         {
-          "name": "Mais c'est la Shangai KID !",
+          "name": "Mais c'est la Shangaï KID !",
           "power": {
             "icon": "flame",
             "count": 2
@@ -290,7 +293,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "AU prochain tour vous aurez 3 PIÈCES supplementaires.",
+          "text": "Au prochain tour vous aurez 3 PIÈCES supplémentaires.",
           "effects": [
             {
               "op": "nextIncome",
@@ -307,20 +310,20 @@
       "name": "Princesse PeyPey",
       "rarity": "rare",
       "category": "character",
-      "role": "soutiens",
+      "role": "soutien",
       "cost": 3,
       "hp": 130,
       "atk": 60,
       "element": "bolt",
       "abilities": [
         {
-          "name": "Je vous en prie relevez vous ! Ne vous prosternez pas ! Debout !",
+          "name": "Je vous en prie relevez-vous ! Ne vous prosternez pas ! Debout !",
           "power": {
             "icon": "bolt",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vos adversaires se prosternent et ne peuvent faire d'actions pendant 1 tour.",
+          "text": "Vos adversaires se prosternent et ne peuvent faire d'action pendant 1 tour.",
           "effects": [
             {
               "op": "status",
@@ -331,13 +334,13 @@
           ]
         },
         {
-          "name": "Et que fait-il au juste ? *d'ison que c'est un genre de filentrope, il aide les immigrants chinois à se remettres sur pieds",
+          "name": "Et que fait-il au juste ? *Disons que c'est un genre de philanthrope, il aide les immigrants chinois à se remettre sur pied*",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Ramène 1 carte de votre cimetière et Boost « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ.",
+          "text": "Ramène 1 carte de votre cimetière et booste « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -365,10 +368,11 @@
     {
       "id": "sk-roy-o-bannon",
       "set": "shanghai-kid",
-      "name": "Roy O'bannon",
+      "name": "Roy O'Bannon",
       "aliases": [
         "Roy O'Banon",
-        "Roy"
+        "Roy",
+        "Roy O'bannon"
       ],
       "rarity": "epic",
       "category": "character",
@@ -385,7 +389,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous appellez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.",
+          "text": "Vous appelez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.",
           "effects": [
             {
               "op": "unsupported",
@@ -394,13 +398,13 @@
           ]
         },
         {
-          "name": "Mais regarde ces arbres ! Jhon je n'connais pas le nom dc'es arbres il faut qu'japrenne le nom d'ces arbres",
+          "name": "Mais regarde ces arbres ! John, je n'connais pas le nom d'ces arbres, il faut qu'j'apprenne le nom d'ces arbres",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "Roy veut se cultiver, il invoque la puissance de ses ancêtres copiant les STATS d'une carte de VOTRE cimetière.",
+          "text": "Roy veut se cultiver, il invoque la puissance de ses ancêtres en copiant les STATS d'une carte de VOTRE cimetière.",
           "effects": [
             {
               "op": "unsupported",
@@ -409,13 +413,13 @@
           ]
         },
         {
-          "name": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ca l'train ?*",
+          "name": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ça l'train ?*",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "passive",
-          "text": "Lancé de dés : 1-3 = attaque 2 FOIS/ 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS.",
+          "text": "Lancer de dés : 1-3 = attaque 2 FOIS / 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS.",
           "effects": [
             {
               "op": "unsupported",
@@ -443,13 +447,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "*Regarde cette affiche qu'est c'qu'elle dit ?!* Elle dit qu'sa excite les filles :)",
+          "name": "*Regarde cette affiche qu'est-c'qu'elle dit ?!* Elle dit qu'ça excite les filles :)",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "flavor",
-          "text": "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )"
+          "text": "Et apparemment le Marchal aussi... Chang tire à tout va avec des Chipi Chawa. (Chipi Chawa ?)"
         },
         {
           "name": "Qui a tué mon oncle ?! Qu.. QUI a fait ça ?!",
@@ -458,7 +462,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! ( 1/3 tours, vous infligez le double de vos dégâts )",
+          "text": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! (1/3 tours, vous infligez le double de vos dégâts)",
           "effects": [
             {
               "op": "aura",

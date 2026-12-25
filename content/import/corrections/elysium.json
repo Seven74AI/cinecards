@@ -1,0 +1,83 @@
+{
+  "el-agent-kruger-transforme": {
+    "Agent Krüger ( transformé )": "Agent Krüger (transformé)",
+    "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MNT PUTIN !!!": "TU VEUX JOUER ON VA JOUER !!! T'ES SUR MON TERRAIN MAINTENANT PUTAIN !!!",
+    "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemies vous cibles. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table.": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemis vous ciblent. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table."
+  },
+  "el-agent-kruger": {
+    "Je suis dsl qu'on ai écrasé notre vaisseau sur du gazon :) ....": "Je suis désolé qu'on ait écrasé notre vaisseau sur du gazon :) ....",
+    "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?": "Un agent renvoyé on lui demande PAS DE REPÊCHER DES PUTAINS d'informations confidentielles !! J'peux avoir tout c'que j'veux en échange ?",
+    "Vous repêchez 2 cartes coûtant 8 PO ou + dans les un des CIMETIÈRES.": "Vous repêchez 2 cartes coûtant 8 PO ou + dans l'un des CIMETIÈRES."
+  },
+  "el-agent-de-probation": {
+    "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que, violence, vol de voiture, armes.. Êtes vous sarcastique et/ou injurieux ? *négatif* Accélération du pou détécté, voulez vous un comprimé ? *non merci..* Durée de probation ralongée de 6 mois ! *bien reçus..*": "Arrêtez de parler ! La matrice indique un taux de retour à d'anciens schémas comportementaux tels que violence, vol de voiture, armes.. Êtes-vous sarcastique et/ou injurieux ? *négatif* Accélération du pouls détectée, voulez vous un comprimé ? *non merci..* Durée de probation rallongée de 6 mois ! *bien reçu..*"
+  },
+  "el-contremaitre": {
+    "Contremaitre": "Contremaître",
+    "Dacosta ! Vous êtes en retard , vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retir une demi journée et souvenez vous que vous avez de la chance de travailler ici !": "Dacosta ! Vous êtes en retard, vous avez quoi au bras ? *Nan c'est rien j'peux travailler* Okay mais j'vous retire une demi-journée et souvenez vous que vous avez de la chance de travailler ici !",
+    "Max se fait exploiter, toutes les cartes sur le terrains adverse coutant 3 PO ou moins passent sur votre terrain.": "Max se fait exploiter, toutes les cartes sur le terrain adverse coûtant 3 PO ou moins passent sur votre terrain.",
+    "*La porte est en carafe !* Qu'est c'que vous avez fait ?! Entrez la dedans": "*La porte est en carafe !* Qu'est-c'que vous avez fait ?! Entrez là-dedans"
+  },
+  "el-jhon-carlyle": {
+    "Couvrez vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matèriel médical": "Couvrez-vous la bouche quand vous parlez ne respirez pas comme ça vers moi, est-ce qu'il risque de perdre sa peau ou autre je n'veux pas avoir à remplacer le matériel médical",
+    "Robots je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerai bien voir morts": "Robots, je crois qu'il y a 2.. nan 3 assaillants dehors que j'aimerais bien voir morts",
+    "Lancez de dés : 1-2 - -30 PV adverse / 3-4 - -70 PV / 5-6 - -120 PV.": "Lancer de dés : 1-2 : -30 PV adverse / 3-4 : -70 PV / 5-6 : -120 PV."
+  },
+  "el-kruger-squad": {
+    "Aller viens j'te présente les gars ! *Alors gros dur ca roule ?* La ferme Dréky !": "Allez viens j'te présente les gars ! *Alors gros dur ça roule ?* La ferme Dréky !",
+    "Vous faites la connaissances de la team, réduit TOUTES les cartes adverses au SILENCE au prochain tour.": "Vous faites la connaissance de la team, réduisez TOUTES les cartes adverses au SILENCE au prochain tour.",
+    "On va lâcher les fifilles C'est quoi ca ? *Des cochons patron..* PUTIN TROUVE LE CONNARD !!!": "On va lâcher les fifilles C'est quoi ça ? *Des cochons patron..* PUTAIN TROUVE LE CONNARD !!!"
+  },
+  "el-madame-delacourt": {
+    "Cette carte ce joue face cachée.": "Cette carte se joue face cachée.",
+    "*Madame voulez vous un rafraichissement ?* Commande invalidée !": "*Madame voulez-vous un rafraîchissement ?* Commande invalidée !",
+    "Vol les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez.": "Vole les PV/ATQ de la prochaine carte que pose votre adversaire, vous pouvez les redistribuer comme vous le souhaitez."
+  },
+  "el-max-dacosta-transforme": {
+    "Max DaCosta ( transformé )": "Max DaCosta (transformé)",
+    "J'ai recus une bonne dose j'vais t'dire BWEUAARGGG!! ....": "J'ai reçu une bonne dose j'vais t'dire BWEUAARGGG!! ....",
+    "J'ai tellement de radiation en moi que ca m'étonnerai pas que tu tombe un peu malade": "J'ai tellement de radiation en moi que ça m'étonnerait pas que tu tombes un peu malade"
+  },
+  "el-max-dacosta": {
+    "Charge": "Charge.",
+    "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéisence mineure* AaaAaargh ! *Arrêtez de parler!*": "*y'a quoi dans ce sac ?* De la laque pour cheveux principalement.. Mais nan ! J'vous fais marcher.. *désobéissance mineure* AaaAaargh ! *Arrêtez de parler!*",
+    "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger » , « Krüger Squad » , « Le contremaitre » et « Jhon Carlyle ».": "Vous vous foutez de la gueule des « Robots d'Armadin » leur infligeant le DOUBLE de vos dégâts, même effet sur « Agent Krüger », « Krüger Squad », « Le contremaître » et « Jhon Carlyle »."
+  },
+  "el-miporol": {
+    "Miporol, êxtremement puissant vous permettra de fonctionner normalement jusqu'à votre décés": "Miporol, extrêmement puissant, vous permettra de fonctionner normalement jusqu'à votre décès",
+    "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DETRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours.": "Choisissez 1 carte, DOUBLE ses stats avant qu'elle n'explose et DÉTRUISE toutes les cartes présentes sur son terrain. Si « Max » est sur le terrain il obtient TRIPLE stats, et s'il est dans un cimetière il revient pendant 2 tours."
+  },
+  "el-robot-d-armadin-doc": {
+    "Un des modèle de la chaine de production d'Armadin , numéro : #0000000001. Lors de votre arrivé vous soignez tout vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t.": "Un des modèles de la chaîne de production d'Armadin, numéro : #0000000001. Lors de votre arrivée vous soignez tous vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t."
+  },
+  "el-robot-d-armadin-dore": {
+    "Un des modèle de la chaine de production d'Armadin , numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à ca cible et -20 PV aux cartes adjacentes.": "Un des modèles de la chaîne de production d'Armadin, numéro : #8743dz})*22d. Lorsqu'il meurt, le modèle Doré inflige -50 PV à sa cible et -20 PV aux cartes adjacentes."
+  },
+  "el-robot-d-armadin-noir": {
+    "Y'a quoi dans se sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...": "Y'a quoi dans ce sac ? *De la laque pour cheveux principalement... Nan j'vous faisais marcher :)* rip Max ...",
+    "Un des modèle de la chaine de production d'Armadin , numéro : #4482@!b2.": "Un des modèles de la chaîne de production d'Armadin, numéro : #4482@!b2."
+  },
+  "el-robot-d-armadin-rouge": {
+    "Un des modèle de la chaine de production d'Armadin , numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible.": "Un des modèles de la chaîne de production d'Armadin, numéro : #fz894//fzq$f5. Lorsque vous attaquez vous volez 20 PV à votre cible."
+  },
+  "el-sandro": {
+    "T'inquiètes pas ma pétasse t'auras le droit à une douleur bien sympas Amènes moi la scie à Os sale pute": "T'inquiète pas ma pétasse t'auras le droit à une douleur bien sympa. Amène-moi la scie à os, sale pute",
+    "* MAIS PUTIIIN TU VAS Oùù SAANDROOOOOO ??!!??!!! *": "* MAIS PUTAIIIN TU VAS OÙÙ SAANDROOOOOO ??!!??!!! *",
+    "Vous détalez du terrain lorsquil vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)": "Vous détalez du terrain lorsqu'il vous reste moins de 30 PV pour revenir en pleine forme. (usage unique)",
+    "*Relance le chargement !* NAN J'EN AI RIEN FOUTRE TU M'LACHE MNT !": "*Relance le chargement !* NAN J'EN AI RIEN À FOUTRE, TU M'LÂCHES MAINTENANT !",
+    "Sâle traitre, vous donnez la prochaine carte de votre pioche à votre adversaire.": "Sale traître, vous donnez la prochaine carte de votre pioche à votre adversaire."
+  },
+  "el-spider": {
+    "Lazaro c'est quoi ca on est r'partis ?! *Sayez Spider on est connectés !*": "Lazaro c'est quoi ça on est r'partis ?! *Ça y est Spider on est connectés !*",
+    "Ok Spider on as 3 codes transpondeurs *balance moi ca a l'écran ! Démarrez les navettes ! Attention au départ !*": "Ok Spider on a 3 codes transpondeurs *balance moi ça à l'écran ! Démarrez les navettes ! Attention au départ !*"
+  },
+  "el-terrain-elysium": {
+    "Elysium citadelle des riches et privillégiés": "Elysium citadelle des riches et privilégiés",
+    "« Terrain- Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV/ +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT.": "« Terrain - Elysium » confère à TOUTES vos cartes du monde de : ELYSIUM : +50 PV / +30 ATQ. De plus, si vous possédez 2 terrains Elysium vous pouvez jouer les cartes « Robots D'Armadin » GRATUITEMENT."
+  },
+  "el-p-tite-mousse": {
+    "Vous volez 50 ATQ à chaques adverses sur le terrain pour les redistribuer à 1 carte de votre choix.": "Vous volez 50 ATQ à chaque adversaire sur le terrain pour les redistribuer à 1 carte de votre choix.",
+    "POLITICARS DE MERDES ! JVOUS EMMERDES !": "POLITICARDS DE MERDE ! J'VOUS EMMERDES !",
+    "Fuck MACRON. Corruption 2.0 , pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire.": "Fuck MACRON. Corruption 2.0, pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire."
+  }
+}

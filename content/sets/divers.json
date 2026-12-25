@@ -44,7 +44,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Lancez de dés : 1-3 - Vous piochez le nb de carte indiqué dans la pioche ADVERSE ; 4-6 - Vous piochez le nb de pièces chez votre ADVERSAIRE.",
+          "text": "Lancer de dés : 1-3 : Vous piochez le nombre de carte indiqué dans la pioche ADVERSE ; 4-6 : Vous piochez le nombre de pièces chez votre ADVERSAIRE.",
           "effects": [
             {
               "op": "dice",
@@ -138,7 +138,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "L'expèrience a commencée. « Barris » gagne +40 PV/ alliés BLÉSSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)",
+          "text": "L'expérience a commencé. « Barris » gagne +40 PV/ alliés BLESSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)",
           "effects": [
             {
               "op": "unsupported",
@@ -147,7 +147,7 @@
           ]
         },
         {
-          "name": "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets moi ma musique ! x)",
+          "name": "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets-moi ma musique ! x)",
           "power": {
             "icon": "bolt",
             "count": 1
@@ -180,7 +180,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Bilal va trop vite , il peut attaquer 2 fois.",
+          "text": "Bilal va trop vite, il peut attaquer 2 fois.",
           "effects": [
             {
               "op": "multiAttack",
@@ -189,7 +189,7 @@
           ]
         },
         {
-          "name": "Avec ta touffe de mouton tout l'monde dit qu'ta une tête de con.. Attends !",
+          "name": "Avec ta touffe de mouton tout l'monde dit qu't'as une tête de con.. Attends !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -227,7 +227,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "je borat je kazakstan. Vous echangez une carte de votre terrain avec votre adversaire.",
+          "text": "Je Borat, je Kazakhstan. Vous échangez une carte de votre terrain avec votre adversaire.",
           "effects": [
             {
               "op": "unsupported",
@@ -242,7 +242,7 @@
             "count": 1
           },
           "kind": "flavor",
-          "text": "azaaamaat fidel producteur."
+          "text": "Azaaamaat, fidèle producteur."
         }
       ],
       "image": null
@@ -295,7 +295,7 @@
             "count": 1
           },
           "kind": "active",
-          "text": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN",
+          "text": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN.",
           "effects": [
             {
               "op": "unsupported",
@@ -319,13 +319,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Qu'est c'que c'est ? * C'est PAYNE ! * Tuez le !",
+          "name": "Qu'est-c'que c'est ? * C'est PAYNE ! * Tuez-le !",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "active",
-          "text": "Remets à NEUF la carte « Max-Payne » et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de types « flics ».",
+          "text": "Remet à NEUF la carte « Max-Payne » et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de type « flics ».",
           "effects": [
             {
               "op": "unsupported",
@@ -334,7 +334,7 @@
           ]
         }
       ],
-      "flavor": "Double Inigram",
+      "flavor": "Double Ingram",
       "image": null
     },
     {
@@ -350,7 +350,7 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "BOBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay",
+          "name": "BOBBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay",
           "power": {
             "icon": "drop",
             "count": 1
@@ -381,13 +381,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "TinTin à fait de sacré mélange ce soir et il a perdu Milou, il devra le retrouver à la SPA de gennevilliers Il à croisé le p'tit Jamel dans les transports",
+          "name": "Tintin a fait de sacrés mélanges ce soir et il a perdu Milou, il devra le retrouver à la SPA de Gennevilliers. Il a croisé le p'tit Jamel dans les transports",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endorts TOUTES les cartes adverses présentes et entrantes .",
+          "text": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endort TOUTES les cartes adverses présentes et entrantes.",
           "effects": [
             {
               "op": "unsupported",
@@ -396,7 +396,7 @@
           ]
         }
       ],
-      "flavor": "Monsieur Tintin... Vous allez bien ? Ca va ... ?",
+      "flavor": "Monsieur Tintin... Vous allez bien ? Ça va ... ?",
       "image": null
     },
     {
@@ -412,13 +412,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Nan oublis ! Oublis le Pain !",
+          "name": "Nan, oublie ! Oublie le Pain !",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3t.",
+          "text": "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3 tours.",
           "effects": [
             {
               "op": "status",
@@ -443,10 +443,10 @@
             "count": 2
           },
           "kind": "flavor",
-          "text": "Vous grognez sur les cartes adverses... sans résultats..."
+          "text": "Vous grognez sur les cartes adverses... sans résultat..."
         },
         {
-          "name": "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*",
+          "name": "*Tu lui parles comme à un chien* Eh bah quoi, c'est un chien et alors ? *T'es dégueulasse !*",
           "power": {
             "icon": "drop",
             "count": 1
@@ -497,13 +497,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance batard ?!",
+          "name": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance bâtard ?!",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Choisissez une carte sur le terrain infèrieure à 50 PV : pile, la carte reste / face, la carte sort.",
+          "text": "Choisissez une carte sur le terrain inférieure à 50 PV : pile, la carte reste / face, la carte sort.",
           "effects": [
             {
               "op": "dice",
@@ -526,13 +526,13 @@
           ]
         },
         {
-          "name": "À l'aiiiiiiiiiiide putin !",
+          "name": "À l'aiiiiiiiiiiide putain !",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "active",
-          "text": "Vous permet de jouer uen autre carte pendant ce tour",
+          "text": "Vous permet de jouer une autre carte pendant ce tour.",
           "effects": [
             {
               "op": "unsupported",
@@ -546,10 +546,11 @@
     {
       "id": "dv-eddy-malou",
       "set": "divers",
-      "name": "Eddy-Malou ( aka.le savoir )",
+      "name": "Eddy-Malou (a.k.a le savoir)",
       "aliases": [
         "Eddy",
-        "Eddy-Malou"
+        "Eddy-Malou",
+        "Eddy-Malou ( aka.le savoir )"
       ],
       "rarity": "epic",
       "category": "character",
@@ -566,7 +567,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Eddy peut copier les effets d'1 carte alliée. (1fois)",
+          "text": "Eddy peut copier les effets d'1 carte alliée. (1 fois)",
           "effects": [
             {
               "op": "unsupported",
@@ -581,7 +582,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Eddy choisi 1 carte et INVERSE ses PV / ATQ.",
+          "text": "Eddy choisit 1 carte et INVERSE ses PV / ATQ.",
           "effects": [
             {
               "op": "swapStats",
@@ -596,7 +597,7 @@
             "count": 1
           },
           "kind": "onAttacked",
-          "text": "Eddy peut bloquer 1 attaque adverse. (1fois)",
+          "text": "Eddy peut bloquer 1 attaque adverse. (1 fois)",
           "effects": [
             {
               "op": "limit",
@@ -608,13 +609,13 @@
           ]
         }
       ],
-      "flavor": "A part le végétarien là , le végatalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..",
+      "flavor": "À part le végétarien là, le végétalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..",
       "image": null
     },
     {
       "id": "dv-etienne-le-bolideur",
       "set": "divers",
-      "name": "Etienne le bolideur",
+      "name": "Étienne le bolideur",
       "rarity": "rare",
       "category": "spell",
       "role": "sort",
@@ -624,13 +625,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Ca n'y parait pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici , ca pousse ! Ici vous avez .. les hauts vents , les béqués..",
+          "name": "Ça n'y paraît pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici, ça pousse ! Ici vous avez .. les hauts vents, les béqués..",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "active",
-          "text": "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts , les cartes de type dégât soignent.",
+          "text": "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts, les cartes de type dégât soignent.",
           "effects": [
             {
               "op": "unsupported",
@@ -639,8 +640,11 @@
           ]
         }
       ],
-      "flavor": "Méfiez vous des odeurs niveaux 6.. Un cousin éloigné d'Eddy",
-      "image": null
+      "flavor": "Méfiez-vous des odeurs niveau 6.. Un cousin éloigné d'Eddy",
+      "image": null,
+      "aliases": [
+        "Etienne le bolideur"
+      ]
     },
     {
       "id": "dv-fire-in-the-booth",
@@ -661,7 +665,7 @@
             "count": 3
           },
           "kind": "passive",
-          "text": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédants des points d'ATQ/PV ne peuvent êtres jouées avant 3 tours.",
+          "text": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédant des points d'ATQ/PV ne peuvent être jouées avant 3 tours.",
           "effects": [
             {
               "op": "unsupported",
@@ -688,13 +692,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Le gars j'lai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
+          "name": "Le gars j'l'ai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut re-attaquer 2 fois de suite.",
+          "text": "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut réattaquer 2 fois de suite.",
           "effects": [
             {
               "op": "multiAttack",
@@ -729,13 +733,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "L'oiseau rare ! *Monsieur svp* Laissez moi travailler !",
+          "name": "L'oiseau rare ! *Monsieur svp* Laissez-moi travailler !",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "passive",
-          "text": "Gohou viens de recevoir un mail plutôt hot, une sorte de gazelle, il gagne +10 ATQ pour chaque carte de type « féminin » sur le terrain.",
+          "text": "Gohou vient de recevoir un mail plutôt hot, une sorte de gazelle : il gagne +10 ATQ pour chaque carte de type « féminin » sur le terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -750,7 +754,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous menacez l'adveraire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire.",
+          "text": "Vous menacez l'adversaire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire.",
           "effects": [
             {
               "op": "draw",
@@ -781,7 +785,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».",
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »).",
           "effects": [
             {
               "op": "unsupported",
@@ -805,13 +809,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Je sors du centre d'expérimentation Sidney expliquez lui",
+          "name": "Je sors du centre d'expérimentation, Sidney expliquez-lui",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "passive",
-          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».",
+          "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »).",
           "effects": [
             {
               "op": "unsupported",
@@ -835,13 +839,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "JE VEUX DE L'ORDRE ICI ! J'AI DIS JE VEUX DE L'ORDRE",
+          "name": "JE VEUX DE L'ORDRE ICI ! J'AI DIT JE VEUX DE L'ORDRE",
           "power": {
             "icon": "drop",
             "count": 4
           },
           "kind": "active",
-          "text": "Equilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. ( jets de dés pour choisir 1 carte ) En cas de nombre impair, 1 carte adverse est sortie.",
+          "text": "Équilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. (jets de dés pour choisir 1 carte) En cas de nombre impair, 1 carte adverse est sortie.",
           "effects": [
             {
               "op": "unsupported",
@@ -865,13 +869,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "L'Oeil maléfique du puissant Sauron s'abbât sur la table",
+          "name": "L'Oeil maléfique du puissant Sauron s'abat sur la table",
           "power": {
             "icon": "eye",
             "count": 4
           },
           "kind": "passive",
-          "text": "Tant que l'Oeil de Sauron est présent vous pouvez : Voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effet des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ.",
+          "text": "Tant que l'Oeil de Sauron est présent, vous pouvez voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effets des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ.",
           "effects": [
             {
               "op": "unsupported",
@@ -895,13 +899,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "J'ai goûté la chair des anges déchus.. LOKI ! .. CCTHULU ! .. ERIS ! .. BAPHOMET !",
+          "name": "J'ai goûté la chair des anges déchus.. LOKI ! .. CTHULHU ! .. ERIS ! .. BAPHOMET !",
           "power": {
             "icon": "eye",
             "count": 4
           },
           "kind": "active",
-          "text": "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses pré-requis ( ex : Le masque ou posséder la version humaine de la carte ). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue.",
+          "text": "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses prérequis (ex : Le masque ou posséder la version humaine de la carte). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue.",
           "effects": [
             {
               "op": "unsupported",
@@ -925,13 +929,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Hilarant... J'ai bien crû m'entendres !",
+          "name": "Hilarant... J'ai bien cru m'entendre !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "active",
-          "text": "Mets un coup de pression à TOUS vos adversaires : -30 PV.",
+          "text": "Met un coup de pression à TOUS vos adversaires : -30 PV.",
           "effects": [
             {
               "op": "damage",
@@ -941,13 +945,13 @@
           ]
         },
         {
-          "name": "Tu néttoieras les chiottes jusqu'à c'que tu confonde la merde avec les pommes frites !",
+          "name": "Tu nettoieras les chiottes jusqu'à c'que tu confondes la merde avec les pommes frites !",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous obligez 1 carte adverse à néttoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour.",
+          "text": "Vous obligez 1 carte adverse à nettoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour.",
           "effects": [
             {
               "op": "unsupported",
@@ -1000,13 +1004,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Tu fumes toi ? Y fumes ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*",
+          "name": "Tu fumes toi ? Y fume ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous êtes susrpris de voir votre allié fumer sur le splifl, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.",
+          "text": "Vous êtes surpris de voir votre allié fumer sur le spliff, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.",
           "effects": [
             {
               "op": "modify",
@@ -1018,13 +1022,13 @@
           ]
         },
         {
-          "name": "Hey eh vas-y fait tourner la Beuheur là Papi !",
+          "name": "Hey eh, vas-y, fais tourner la Beuheur là Papi !",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "active",
-          "text": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dés : 1 - 3 = -20 ATQ / 3 - 6 = +20 ATQ à vos cartes.",
+          "text": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dé : 1-3 = -20 ATQ / 3-6 = +20 ATQ à vos cartes.",
           "effects": [
             {
               "op": "schedule",
@@ -1077,13 +1081,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Que voulez vous le plus dans ce jeu ? Et ce nest pas jumanji attention ...",
+          "name": "Que voulez-vous le plus dans ce jeu ? Et ce n'est pas Jumanji attention ...",
           "power": {
             "icon": "bolt",
             "count": 4
           },
           "kind": "active",
-          "text": "A part la victoire, voici ce que ne vous proposons : _ Rempli votrre table des cartes provenants de 50 % votre deck et 50 % du deck adverse. (10 cartes max) _ Vous piochez jusqu'à remplir votre main (10 cartes) et vous obtenez une bourse d'Harvard +60 PO.",
+          "text": "À part la victoire, voici ce que nous vous proposons : _ Remplir votre table de cartes provenant à 50 % de votre deck et à 50 % du deck adverse. (10 cartes max) _ Piocher jusqu'à remplir votre main (10 cartes) et obtenir une bourse d'Harvard +60 PO.",
           "effects": [
             {
               "op": "unsupported",
@@ -1108,13 +1112,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fais moi !* « FERME TA GUEULE ! FTG ! »",
+          "name": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fait moi !* « FERME TA GUEULE ! FTG ! »",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "onAttack",
-          "text": "Vous faites tizer votre cible puis vous lui urinez dessus ( urine 0% bio de la street/sans sulfate ) lui infligeant -30 PV/tours jusqu'à ce que cette carte soit détruite.",
+          "text": "Vous faites tizer votre cible puis vous lui urinez dessus (urine 0% bio de la street/sans sulfate) lui infligeant -30 PV/tour jusqu'à ce que cette carte soit détruite.",
           "effects": [
             {
               "op": "status",
@@ -1140,13 +1144,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ca fumier ?!*",
+          "name": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ça fumier ?!*",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Lancez de dés : 1-2 : Lunettes de soleil, vos ennemies ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjaceantes de votre cible.",
+          "text": "Lancer de dés : 1-2 : Lunettes de soleil, vos ennemis ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjacentes de votre cible.",
           "effects": [
             {
               "op": "unsupported",
@@ -1171,13 +1175,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouda",
+          "name": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouddha",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "TOUTES les cartes de type « commune » attaques la carte à leur droite.",
+          "text": "TOUTES les cartes de type « commune » attaquent la carte à leur droite.",
           "effects": [
             {
               "op": "unsupported",
@@ -1201,13 +1205,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "J'AI DIS TOUS L'MOOONNDE !!!!",
+          "name": "J'AI DIT TOUT L'MOOONNDE !!!!",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Placez autant de cartes sur le terrain que vous le désirez. ( vous ne pouvez pas vous retrouver avec 0 cartes en mains )",
+          "text": "Placez autant de cartes sur le terrain que vous le désirez. (vous ne pouvez pas vous retrouver avec 0 carte en main)",
           "effects": [
             {
               "op": "unsupported",
@@ -1246,7 +1250,7 @@
           ]
         }
       ],
-      "flavor": "Le Roi Charles 13 et 8 onft 16 du royaume de Tacicardi ...",
+      "flavor": "Le Roi Charles 13 et 8 font 16 du royaume de Tacicardi ...",
       "image": null
     },
     {
@@ -1262,7 +1266,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Calmos la picouse ! Barjo-Ville est à nous ! Tire lui dans la gueule pour jamais !",
+          "name": "Calmos la picouse ! Barjo-Ville est à nous ! Tire-lui dans la gueule pour jamais !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -1277,7 +1281,7 @@
           ]
         }
       ],
-      "flavor": "La squad du fond de la rue sa de sa mère",
+      "flavor": "La squad du fond de la rue, sa de sa mère",
       "image": null
     },
     {
@@ -1293,13 +1297,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Ca c'est bien !",
+          "name": "Ça c'est bien !",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Argent comptant ! pendant les 3 prochains tours vole 3 pièces à votre adversaire.",
+          "text": "Argent comptant ! Pendant les 3 prochains tours, volez 3 pièces à votre adversaire.",
           "effects": [
             {
               "op": "schedule",
@@ -1314,13 +1318,13 @@
           ]
         },
         {
-          "name": "Ca c'est pas .. bien !",
+          "name": "Ça c'est pas .. bien !",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "passive",
-          "text": "Pedant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.",
+          "text": "Pendant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.",
           "effects": [
             {
               "op": "unsupported",
@@ -1335,7 +1339,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIE de vos PV à la carte de votre choix.",
+          "text": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIÉ de vos PV à la carte de votre choix.",
           "effects": [
             {
               "op": "chooseOne",
@@ -1416,7 +1420,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Mimi à la dalle et intimmide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leur STATS.",
+          "text": "Mimi a la dalle et intimide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leurs STATS.",
           "effects": [
             {
               "op": "unsupported",
@@ -1431,7 +1435,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Piochez 1 carte OU prennez 5 pièces au joueur adverse.",
+          "text": "Piochez 1 carte OU prenez 5 pièces au joueur adverse.",
           "effects": [
             {
               "op": "chooseOne",
@@ -1463,7 +1467,7 @@
             "count": 1
           },
           "kind": "attack",
-          "text": "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1fois)",
+          "text": "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1 fois)",
           "effects": [
             {
               "op": "oncePerGame"
@@ -1477,7 +1481,7 @@
           ]
         }
       ],
-      "flavor": "Bon-Jour ! « Y dit bonjour ) la télé xD »",
+      "flavor": "Bon-Jour ! « Y dit bonjour à la télé xD »",
       "image": null
     },
     {
@@ -1499,7 +1503,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous êtes tellement idiot que les cartes adverses vous ignores pendant 2 tours.",
+          "text": "Vous êtes tellement idiot que les cartes adverses vous ignorent pendant 2 tours.",
           "effects": [
             {
               "op": "unsupported",
@@ -1577,7 +1581,7 @@
             "count": 1
           },
           "kind": "onAttack",
-          "text": "Bourré vous inversez les PV/ATQ de votre cible quand vous attaquez.",
+          "text": "Bourré, vous inversez les PV/ATQ de votre cible quand vous attaquez.",
           "effects": [
             {
               "op": "swapStats",
@@ -1592,7 +1596,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous faites boire une carte adverse qui obtient votre 2eme effet.",
+          "text": "Vous faites boire une carte adverse qui obtient votre 2ème effet.",
           "effects": [
             {
               "op": "unsupported",
@@ -1617,13 +1621,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "*Mais qui êtes vous Mr.Romano Choukalesku ?* Mon grand mère, monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
+          "name": "*Mais qui êtes-vous Mr.Romano Choukalesku ?* Ma grand-mère, Monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous êtes fou, lancez de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliés.",
+          "text": "Vous êtes fou, lancer de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliées.",
           "effects": [
             {
               "op": "unsupported",
@@ -1638,7 +1642,7 @@
             "count": 1
           },
           "kind": "flavor",
-          "text": "Votre Art se répends sur le eterrain,.. Rien à foutre"
+          "text": "Votre Art se répand sur le terrain... Rien à foutre"
         }
       ],
       "image": null
@@ -1656,13 +1660,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commence à nous gonfler avec ta tambouille ces bananes sentes le rats crevé ! *",
+          "name": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commences à nous gonfler avec ta tambouille ces bananes sentent le rat crevé ! *",
           "power": {
             "icon": "drop",
             "count": 3
           },
           "kind": "active",
-          "text": "Quelle chance vous avez trouvé l'oeuf de Sanka , WoW :o trop bien ! Placez le prêt de votre deck pendant 10 tours, à chaque tour lancez de dés : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire.",
+          "text": "Quelle chance, vous avez trouvé l'oeuf de Sanka, WoW :o trop bien ! Placez-le près de votre deck pendant 10 tours, à chaque tour, lancez un dé : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire.",
           "effects": [
             {
               "op": "schedule",
@@ -1703,13 +1707,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Prière à Boudha",
+          "name": "Prière à Bouddha",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "attack",
-          "text": "Rends 60 PV à TOUTES vos cartes (usage unique)",
+          "text": "Rend 60 PV à TOUTES vos cartes (usage unique)",
           "effects": [
             {
               "op": "oncePerGame"
@@ -1728,7 +1732,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez re-attaquer 2 fois.",
+          "text": "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez réattaquer 2 fois.",
           "effects": [
             {
               "op": "multiAttack",
@@ -1837,13 +1841,13 @@
           ]
         },
         {
-          "name": "WARIYA !! WALLAH MILLION SAHAB !! Bâteau.. Amériquain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en somalie tu mangera.. la chèvre tu vas aimer..",
+          "name": "WARIYA !! WALLAH MILLION SAHAB !! Bateau.. Américain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en Somalie tu mangeras.. la chèvre, tu vas aimer..",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "startOfTurn",
-          "text": "La squad de Muse est détérminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire ne puisse piocher.",
+          "text": "La squad de Muse est déterminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire puisse piocher.",
           "effects": [
             {
               "op": "stealCoins",
@@ -1868,7 +1872,7 @@
           ]
         }
       ],
-      "flavor": "Méfier vous des odeurs Niv.3",
+      "flavor": "Méfiez-vous des odeurs Niv.3",
       "image": null,
       "bodies": 4
     },
@@ -1894,7 +1898,7 @@
             "count": 2
           },
           "kind": "onDamaged",
-          "text": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux ci est convertie en +PV.",
+          "text": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux-ci est convertie en +PV.",
           "effects": [
             {
               "op": "modify",
@@ -1936,7 +1940,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte se joue face cachée",
+          "text": "Cette carte se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -1945,7 +1949,7 @@
           ]
         },
         {
-          "name": "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !",
+          "name": "Je crois queee... c'qui m'a frappé chez Raoul c'est ... son intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pourquoi ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopoulos !",
           "power": {
             "icon": "star",
             "count": 2
@@ -1960,7 +1964,7 @@
           ]
         }
       ],
-      "flavor": "Remettez le dans sa cage !! Nan, épicure !",
+      "flavor": "Remettez-le dans sa cage !! Nan, épicure !",
       "image": null
     },
     {
@@ -1976,7 +1980,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Péter leurs chevilles !!!",
+          "name": "Pétez-leur les chevilles !!!",
           "power": {
             "icon": "eye",
             "count": 2
@@ -1993,7 +1997,7 @@
           ]
         },
         {
-          "name": "Le rüger de Hitler !",
+          "name": "Le Ruger de Hitler !",
           "power": {
             "icon": "eye",
             "count": 1
@@ -2015,7 +2019,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous regardez les 4 prochaines cartes du deck adverse, en choississez 1 puis jetter les 3 autres dans VOTRE cimetière.",
+          "text": "Vous regardez les 4 prochaines cartes du deck adverse, en choisissez 1 puis jetez les 3 autres dans VOTRE cimetière.",
           "effects": [
             {
               "op": "unsupported",
@@ -2039,13 +2043,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Scaaniaaaaa ! Ezat , vas y le frère on monte dans le camion, démarre les orteils",
+          "name": "Scaaniaaaaa ! Ezat, vas-y le frère on monte dans le camion, démarre les orteils",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Rui à démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjaceantes.",
+          "text": "Rui a démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjacentes.",
           "effects": [
             {
               "op": "damage",
@@ -2072,7 +2076,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passez m'voir !!!!!",
+          "name": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passés m'voir !!!!!",
           "power": {
             "icon": "bolt",
             "count": 1
@@ -2091,7 +2095,7 @@
           ]
         },
         {
-          "name": "Ca m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !",
+          "name": "Ça m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !",
           "power": {
             "icon": "bolt",
             "count": 2
@@ -2106,7 +2110,7 @@
           ]
         }
       ],
-      "flavor": "Moi j'nai rien ! Y m'le faut , y faut que j'lattrappe !",
+      "flavor": "Moi j'n'ai rien ! Y m'le faut, y faut que j'l'attrape !",
       "image": null
     },
     {
@@ -2122,7 +2126,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "On a des bells plantes partout ici comme ça ! Aller viens à la grotte chaude, tous l'monde se baigne à poil là bas.. Même MOI ! Aller viens copain x)",
+          "name": "On a des belles plantes partout ici comme ça ! Allez viens à la grotte chaude, tout l'monde se baigne à poil là bas.. Même MOI ! Allez viens copain x)",
           "power": {
             "icon": "eye",
             "count": 2
@@ -2138,7 +2142,7 @@
           ]
         },
         {
-          "name": "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh hp'tite Turk !",
+          "name": "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh p'tite Turk !",
           "power": {
             "icon": "eye",
             "count": 1
@@ -2208,7 +2212,7 @@
           ]
         }
       ],
-      "flavor": "Mr Winslow... C'est moi qu'est fait ca ? Un célèbre sitcom des années 90 oublié ...",
+      "flavor": "Mr Winslow... C'est moi qu'est fait ça ? Une célèbre sitcom des années 90 oubliée ...",
       "image": null
     },
     {
@@ -2230,7 +2234,7 @@
             "count": 2
           },
           "kind": "startOfTurn",
-          "text": "Stew est patient, il peut attendre longtemps, à chaques tour il voit ses PV/ATQ augmenter de +20.",
+          "text": "Stew est patient, il peut attendre longtemps, à chaque tour il voit ses PV/ATQ augmenter de +20.",
           "effects": [
             {
               "op": "modify",
@@ -2241,7 +2245,7 @@
           ]
         },
         {
-          "name": "J'fais passer des auditions bidons à une jeune comedienne juste pour m'la taper dans un p'tit hotel miteux",
+          "name": "J'fais passer des auditions bidons à une jeune comédienne juste pour m'la taper dans un p'tit hôtel miteux",
           "power": {
             "icon": "flame",
             "count": 2
@@ -2283,7 +2287,7 @@
             "count": 2
           },
           "kind": "onAttack",
-          "text": "Super C-13 frappe tellement fort son adversaire qu'il l'étourdi jusqu'au prochain tour. (ne peux se cumuler 2x sur la même carte)",
+          "text": "Super C-13 frappe tellement fort son adversaire qu'il l'étourdit jusqu'au prochain tour. (ne peut se cumuler 2x sur la même carte)",
           "effects": [
             {
               "op": "status",
@@ -2318,7 +2322,7 @@
             "count": 3
           },
           "kind": "onAttack",
-          "text": "Sylvain, le Christ Cosmique, demande aux pèlerains de lumières de détruires la 1ère carte qu'il attaquera.",
+          "text": "Sylvain, le Christ Cosmique, demande aux pèlerins de lumière de détruire la 1ère carte qu'il attaquera.",
           "effects": [
             {
               "op": "limit",
@@ -2340,13 +2344,13 @@
           ]
         },
         {
-          "name": "Serai-ce le bruit d'un vaisseau ? Ahahahahah !",
+          "name": "Serait-ce le bruit d'un vaisseau ? Ahahahahah !",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !"
+          "text": "Sylvain sort sa flûte de Pan et vous embrouille le cerveau, cash !"
         }
       ],
       "image": null
@@ -2370,7 +2374,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "TOUTES les cartes adverses BLÉSSÉES subisent : -100 PV.",
+          "text": "TOUTES les cartes adverses BLESSÉES subissent : -100 PV.",
           "effects": [
             {
               "op": "damage",
@@ -2399,7 +2403,7 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Bon chance...",
+          "name": "Bonne chance...",
           "power": {
             "icon": "flame",
             "count": 2
@@ -2417,7 +2421,7 @@
           ]
         },
         {
-          "name": "écoutez moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai",
+          "name": "Écoutez-moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai",
           "power": {
             "icon": "flame",
             "count": 3
@@ -2462,7 +2466,7 @@
             "count": 3
           },
           "kind": "passive",
-          "text": "Vous avez la charge. Tilk connait bien le terrain, il arrive par derrière et étourdis sa cible pdt 1 tour SANS subir de dégâts. ( utilisable 2 fois )",
+          "text": "Vous avez la charge. Tilk connaît bien le terrain, il arrive par derrière et étourdit sa cible pendant 1 tour SANS subir de dégâts. (utilisable 2 fois)",
           "effects": [
             {
               "op": "haste"
@@ -2508,7 +2512,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Les Tokras vous ont donnez de la bonne echnologie, dans 2 tours vos cartes bénéficierons de : +50 PV/ +50 ATQ.",
+          "text": "Les Tokras vous ont donné de la bonne technologie, dans 2 tours vos cartes bénéficieront de : +50 PV / +50 ATQ.",
           "effects": [
             {
               "op": "schedule",
@@ -2525,7 +2529,7 @@
           ]
         }
       ],
-      "flavor": "Laissez moi rentrer sur Tchoulak...",
+      "flavor": "Laissez-moi rentrer sur Tchoulak...",
       "image": null
     },
     {
@@ -2571,7 +2575,7 @@
           ]
         }
       ],
-      "flavor": "Eccho Eccho Charlie Delra Fox Trot",
+      "flavor": "Echo Echo Charlie Delta Fox Trot",
       "image": null
     },
     {
@@ -2593,7 +2597,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous êtes tellement ridicule que vos attaques rates 1 / 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire.",
+          "text": "Vous êtes tellement ridicule que vos attaques ratent 1 fois sur 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire.",
           "effects": [
             {
               "op": "unsupported",
@@ -2620,13 +2624,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTENDS... AU VALHALA !!!!",
+          "name": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTEND... AU VALHALLA !!!!",
           "power": {
             "icon": "star",
             "count": 3
           },
           "kind": "onPlay",
-          "text": "Vous absorbez la moitié des STATS des cartes de type [bolt icon] présentes sur le terrain.",
+          "text": "Vous absorbez la moitié des STATS des cartes de type éclair présentes sur le terrain.",
           "effects": [
             {
               "op": "absorb",
@@ -2645,7 +2649,7 @@
             "count": 2
           },
           "kind": "onDeath",
-          "text": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leur dégâts à 1 carte.",
+          "text": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leurs dégâts à 1 carte.",
           "effects": [
             {
               "op": "damage",
@@ -2758,7 +2762,7 @@
             "count": 1
           },
           "kind": "attack",
-          "text": "( coûte 2 PO ). Inflige -80 PV à une carte.",
+          "text": "(coûte 2 PO). Inflige -80 PV à une carte.",
           "effects": [
             {
               "op": "cost",
@@ -2778,7 +2782,7 @@
             "count": 1
           },
           "kind": "attack",
-          "text": "( coûte 6 PO ). Inflige -130 PV à une carte.",
+          "text": "(coûte 6 PO). Inflige -130 PV à une carte.",
           "effects": [
             {
               "op": "cost",
@@ -2798,7 +2802,7 @@
             "count": 1
           },
           "kind": "attack",
-          "text": "( coûte 8 PO ). Inflige -90 PV à TOUTE la table adverse.",
+          "text": "(coûte 8 PO). Inflige -90 PV à TOUTE la table adverse.",
           "effects": [
             {
               "op": "cost",
@@ -2818,7 +2822,7 @@
             "count": 1
           },
           "kind": "attack",
-          "text": "( coûte 12 PO, usage unique ). Détruit n'importe quelle carte.",
+          "text": "(coûte 12 PO, usage unique). Détruit n'importe quelle carte.",
           "effects": [
             {
               "op": "cost",
@@ -2849,7 +2853,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek! Alek ?",
+          "name": "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek ! Alek ?",
           "power": {
             "icon": "eye",
             "count": 2
@@ -2870,13 +2874,13 @@
           ]
         },
         {
-          "name": "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverras en enfer Bonjour James !",
+          "name": "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverra en enfer Bonjour James !",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Enlève -40 ATQ et rajoute +100 PV à 1 carte de votre choix.",
+          "text": "Enlève -40 ATQ et ajoute +100 PV à 1 carte de votre choix.",
           "effects": [
             {
               "op": "modify",
@@ -2908,7 +2912,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main; de plus vous pouvez choisir 1 carte cadeau supplémentaire.",
+          "text": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main ; de plus vous pouvez choisir 1 carte cadeau supplémentaire.",
           "effects": [
             {
               "op": "unsupported",

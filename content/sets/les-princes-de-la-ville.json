@@ -18,13 +18,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Cheffe j'ai un panier tout frais cueilli, le jardin donne biiiiien :) Aïe c'est comme noel ombre ! Un beau paquet",
+          "name": "Cheffe j'ai un panier tout frais cueilli, le jardin donne biiiiien :) Aïe c'est comme Noël ombre ! Un beau paquet",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "active",
-          "text": "Pendant les 3 prochains tours vous recevrez 1 PO pour chaques cartes que vous piocherez.",
+          "text": "Pendant les 3 prochains tours vous recevrez 1 PO pour chaque carte que vous piocherez.",
           "effects": [
             {
               "op": "unsupported",
@@ -39,7 +39,7 @@
     {
       "id": "pv-cotelette-pourrie",
       "set": "les-princes-de-la-ville",
-      "name": "Cotelette pourrie",
+      "name": "Côtelette pourrie",
       "rarity": "epic",
       "category": "spell",
       "role": "piège",
@@ -55,7 +55,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte ce joue face cahée et est jouable à nimporte quel moment de la prtie ( usage unique ).",
+          "text": "Cette carte se joue face cachée et est jouable à n'importe quel moment de la partie (usage unique).",
           "effects": [
             {
               "op": "unsupported",
@@ -64,13 +64,13 @@
           ]
         },
         {
-          "name": "Chari pas ya que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",
+          "name": "Chari pas y'a que de la merde sur cet os pourri je veux autre chose, vieille pédale ! * Eh sale con ! *",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "active",
-          "text": "La cantine de St-Quentin est tellement mauvaise que le plateau se colle sur la carte adverse la plus FORTE de la table : - 40 PV/t pendant 5 tours.",
+          "text": "La cantine de St-Quentin est tellement mauvaise que le plateau se colle sur la carte adverse la plus FORTE de la table : -40 PV/t pendant 5 tours.",
           "effects": [
             {
               "op": "status",
@@ -83,7 +83,10 @@
         }
       ],
       "flavor": "Pédale de merde d'enfoiré !",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Cotelette pourrie"
+      ]
     },
     {
       "id": "pv-directeur-adjoint",
@@ -113,13 +116,13 @@
           ]
         },
         {
-          "name": "* Nom de dieu y'en a qui veulent jouer sergent vous allez me fouiller la cuisine à fond ! Je veux les noms ! Les matricules ! Et les fiches de tous le monde !",
+          "name": "* Nom de Dieu y'en a qui veulent jouer sergent vous allez me fouiller la cuisine à fond ! Je veux les noms ! Les matricules ! Et les fiches de tout le monde !",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vos piochez 1 carte dans votre pioche et 1 carte dans la pioche adverse.",
+          "text": "Vous piochez 1 carte dans votre pioche et 1 carte dans la pioche adverse.",
           "effects": [
             {
               "op": "draw",
@@ -186,7 +189,7 @@
     {
       "id": "pv-keuf-du-bario",
       "set": "les-princes-de-la-ville",
-      "name": "Keuf du bario",
+      "name": "Keuf du barrio",
       "rarity": "legendary",
       "category": "spell",
       "role": "sort",
@@ -196,13 +199,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Otez vos lunettes svp .. Vous avez des entécédants ? * Un peu qu'il a des antécédants 17 KO ! On l'appelle le coq noir El Gaillo Negro ! 10 ans chez les gants d'or junior *",
+          "name": "Ôtez vos lunettes svp .. Vous avez des antécédents ? * Un peu qu'il a des antécédents 17 KO ! On l'appelle le coq noir El Gallo Negro ! 10 ans chez les Gants d'or juniors *",
           "power": {
             "icon": "star",
             "count": 3
           },
           "kind": "active",
-          "text": "Corruption ... Votre plafond Max passe à 12 PO , votre adversaire reste lui à 11 PO.",
+          "text": "Corruption ... Votre plafond Max passe à 12 PO, votre adversaire reste lui à 11 PO.",
           "effects": [
             {
               "op": "raiseCap",
@@ -213,12 +216,15 @@
         }
       ],
       "flavor": "Bien cet uppercut :) !",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Keuf du bario"
+      ]
     },
     {
       "id": "pv-le-vendeur-de-clope",
       "set": "les-princes-de-la-ville",
-      "name": "Le vendeur de clope",
+      "name": "Le vendeur de clopes",
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -234,7 +240,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Cigarettes d'espagne pas chere bonen qualité, aller 8euros : votre prochaine carte coûtera 2PO en MOINS.",
+          "text": "Cigarettes d'Espagne pas chères, bonne qualité, allez 8 euros : votre prochaine carte coûtera 2 PO en MOINS.",
           "effects": [
             {
               "op": "discountNext",
@@ -243,7 +249,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Le vendeur de clope"
+      ]
     },
     {
       "id": "pv-rony",
@@ -258,7 +267,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Ca à l'air vrai nan ? vrai ! « Oye nako, tu veux alpaguer un r'fourgueur ? » Oye pendero tu m'rappelle j'déjeune",
+          "name": "Ça a l'air vrai nan ? vrai ! « Oye nako, tu veux alpaguer un r'fourgueur ? » Oye pendero tu m'rappelles, j'déjeune",
           "power": {
             "icon": "star",
             "count": 2
@@ -273,7 +282,7 @@
           ]
         }
       ],
-      "flavor": "C'est un van écolo line vu ? avec 20 kilos d'coc dedans ! Tu passera à la télé l'soir..",
+      "flavor": "C'est un van écolo line vu ? avec 20 kilos d'coc dedans ! Tu passeras à la télé l'soir..",
       "image": null
     }
   ]

@@ -7,6 +7,7 @@
  * Reads   content/import/sets.json            which transcription files make which set
  *         content/import/root/*.json          the scans, transcribed as printed
  *         content/import/encodings/<set>.json effects, fixed stats and aliases added by hand (optional)
+ *         content/import/corrections/<set>.json spelling fixes, printed text → corrected text (optional)
  * Writes  content/sets/<set>.json             one valid set per entry of sets.json
  *         content/import/rapport-import.md    what is playable, what is left to encode, what to check on the scans
  * `--check` writes nothing and fails if a file on disk differs from what the import produces.
@@ -38,7 +39,9 @@ for (const config of configs) {
   const encPath = join(IMPORT, 'encodings', `${config.id}.json`);
   const encoding = existsSync(encPath) ? json(encPath) : undefined;
   encodings.set(config.id, encoding ?? { cards: {} });
-  const result = importSet(config, raws, encoding);
+  const fixPath = join(IMPORT, 'corrections', `${config.id}.json`);
+  const result = importSet(config, raws, encoding, existsSync(fixPath) ? json(fixPath) : undefined);
+  if (result.unusedCorrections.length) throw new Error(`corrections/${config.id}.json: text not found on the card\n  ${result.unusedCorrections.join('\n  ')}`);
   parseSet(result.set, `${config.id}.json`); // throws with the list of schema issues
   outputs.set(join(SETS, `${config.id}.json`), JSON.stringify(result.set, null, 2) + '\n');
   results.push(result);

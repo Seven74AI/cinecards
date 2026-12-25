@@ -1,0 +1,41 @@
+{
+  "ju-alan-parrish": {
+    "La peur ?! Tu ne sais même ce que c'est qu'la peur": "La peur ?! Tu ne sais même pas ce que c'est qu'la peur",
+    "Alan vient du « Jumanji », il est brave; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats.": "Alan vient du « Jumanji », il est brave ; lorsque ses PV tombent à 0 il retourne dans la main de son propriétaire et peut revenir sur le terrain MAIS avec la moitié de ses stats."
+  },
+  "ju-caleb-5-a-m": {
+    "Je crois que Caleb à chaud =)": "Je crois que Caleb a chaud =)",
+    "1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse dieu avoir pitié de lui !": "1748... XVIII ... Sale époque .... CAAALEB !!! IL EN A APRÈS MOIII !!! Puisse Dieu avoir pitié de lui !",
+    "Votre adversaire perds 10 PVJ par cartes présentes dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le « Coffret Jumanji ».": "Votre adversaire perd 10 PVJ par carte présente dans son cimetière. Vous pouvez enfermer jusqu'à 8 cartes max dans le « Coffret Jumanji »."
+  },
+  "ju-coffret-jumanji": {
+    "Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tours jusqu'à ce que le Jeu soit détruit OU qu'elle meurent.": "Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tour jusqu'à ce que le Jeu soit détruit OU qu'elles meurent.",
+    "A chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6.": "À chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6."
+  },
+  "ju-le-keuf-de-jumanji": {
+    "cette carte se joue face cachée": "Cette carte se joue face cachée.",
+    "PRENDS LA ! J'te la laisse !": "PRENDS-LA ! J'te la laisse !",
+    "La dernière carte adverse qui meurt vas dans votre main": "La dernière carte adverse qui meurt va dans votre main."
+  },
+  "ju-les-barjos-singes": {
+    "Ouh Ouh Ouuuuh !!! Arrête toi ! :)": "Ouh Ouh Ouuuuh !!! Arrête-toi ! :)",
+    "Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribue de manière aléatoire, chaque joueur doit retrouver son nombre de carte initiale sur le terrain avant l'utilisation de cette carte.": "Les 2 joueurs mélangent leurs mains avec les cartes de la table et les redistribuent de manière aléatoire, chaque joueur doit retrouver son nombre de cartes initial sur le terrain avant l'utilisation de cette carte."
+  },
+  "ju-peter-judy": {
+    "Laisse le c'est un trouillard, il a peur": "Laisse-le, c'est un trouillard, il a peur",
+    "Boost TOUT les personnages féminins : +50 PV / +50 ATQ.": "Booste TOUS les personnages féminins : +50 PV / +50 ATQ."
+  },
+  "ju-peter-transforme": {
+    "Petite enfoiré de tricheur ....": "Petit enfoiré de tricheur ....",
+    "*POURQUOI T'AS LACHÉ LE JEU PETER ?!!!* Tricheur ! Sale tricheur ! Espèce de GROS TRICHEUR ! T_T ....": "*POURQUOI T'AS LÂCHÉ LE JEU PETER ?!!!* Tricheur ! Sale tricheur ! Espèce de GROS TRICHEUR ! T_T ....",
+    "Vous pouvez TRICHER pendant ce tour, excepté piocher + de 15 cartes dans le deck adverse, inventer ou rajouter des EFFETS à vos cartes, voler des cartes sur le terrain adverse, voler 4 cartes MAX dans la main adverse": "Vous pouvez TRICHER pendant ce tour, excepté piocher + de 15 cartes dans le deck adverse, inventer ou rajouter des EFFETS à vos cartes, voler des cartes sur le terrain adverse, voler 4 cartes MAX dans la main adverse."
+  },
+  "ju-van-pelt": {
+    "Van Pelt est un chasseur peu commun car il s'éjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu. Quand il meurt, sa dernière cible subît ses dégâts au prochain tour.": "Van Pelt est un chasseur peu commun car il séjourne dans le Jumanji. Pro dans son domaine, il vous traquera jusqu'à la fin du jeu. Quand il meurt, sa dernière cible subit ses dégâts au prochain tour.",
+    "Il m'en faudrait 2 douzaines comme celles-ci *ils ont cessés de produire ce modèle depuis 1864* Fichtre !": "Il m'en faudrait 2 douzaines comme celles-ci *ils ont cessé de produire ce modèle depuis 1864* Fichtre !",
+    "Vous venez de faire le plein de munition, si vous ciblez « Allan-Parrish » les dégâts sont doublés.": "Vous venez de faire le plein de munitions, si vous ciblez « Allan-Parrish » les dégâts sont doublés."
+  },
+  "ju-plante-affamee-du-jumanji": {
+    "La plante à faim, elle mange ses cibles en 1 attaque si elles possèdent moins de 50 PV, de plus la plante grossi après chaque cible qu'elle a mangé lui donnat : +40 PV / +20 ATQ. De plus, vous tuez la carte « Peter » en 1 attaque.": "La plante a faim, elle mange ses cibles en 1 attaque si elles possèdent moins de 50 PV, de plus la plante grossit après chaque cible qu'elle a mangé lui donnant : +40 PV / +20 ATQ. De plus, vous tuez la carte « Peter » en 1 attaque."
+  }
+}

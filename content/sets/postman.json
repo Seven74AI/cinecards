@@ -24,7 +24,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous brulez 1 terrain adverse.",
+          "text": "Vous brûlez 1 terrain adverse.",
           "effects": [
             {
               "op": "destroy",
@@ -42,7 +42,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "A l'aide de son M4, Aby vise abilement 2 adversaires, s'ils sont du « 8 » les dégâts sont doublés.",
+          "text": "À l'aide de son M4, Aby vise habilement 2 adversaires, s'ils sont du « 8 » les dégâts sont doublés.",
           "effects": [
             {
               "op": "unsupported",
@@ -88,7 +88,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Si « Postman » est sur le terrain ou dans un cimetière, Bill vois ses STATS triplés *SUPERMULET-2*",
+          "text": "Si « Postman » est sur le terrain ou dans un cimetière, Bill voit ses STATS triplées *SUPERMULET-2*",
           "effects": [
             {
               "op": "if",
@@ -127,13 +127,13 @@
           ]
         },
         {
-          "name": "Non ! Putin d'merde Bill ! C'est affreux, t'as des dents affreuses",
+          "name": "Non ! Putain d'merde Bill ! C'est affreux, t'as des dents affreuses",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "passive",
-          "text": "L'hygiène bucale du pauvre Bill laisse a désirer Les Olnistes ne laisserons pas passer une telle chiotte. Bill gagne dégâts x2 face aux « 8 ».",
+          "text": "L'hygiène buccale du pauvre Bill laisse à désirer. Les Olnistes ne laisseront pas passer une telle chiotte. Bill gagne dégâts x2 face aux « 8 ».",
           "effects": [
             {
               "op": "unsupported",
@@ -162,7 +162,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "*Tu vois l'Colonel Guetti qui suit le général comme son ombre ? Il est le dernier homme à avoir défié notre chef Mais il ne l'a pas tué, d'abord il lui a coupé la langue, ensuite il lui a coupé les couilles ! Et depuis le vieux Guetti passe son temps à le suivre comme un chien ROMPÉ !*",
+          "name": "*Tu vois l'Colonel Guetti qui suit le général comme son ombre ? Il est le dernier homme à avoir défié notre chef. Mais il ne l'a pas tué, d'abord il lui a coupé la langue, ensuite il lui a coupé les couilles ! Et depuis le vieux Guetti passe son temps à le suivre comme un chien ROMPÉ !*",
           "power": {
             "icon": "fist",
             "count": 3
@@ -208,7 +208,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "*Bon ca suffit! Nous on veut pas d'emmerdes* Moi non plus Monsieur",
+          "name": "*Bon, ça suffit ! Nous on veut pas d'emmerdes* Moi non plus Monsieur",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -223,7 +223,7 @@
           ]
         },
         {
-          "name": "C'que Ford a fait été mal ! Vous voulez danser =D ? *veeeeent*",
+          "name": "C'que Ford a fait était mal ! Vous voulez danser =D ? *veeeeent*",
           "power": {
             "icon": "leaf",
             "count": 1
@@ -261,13 +261,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Pourquoi tu dis pas a Shakespear quelle viande c'est ? * Du mmulet * Le rejeton stérile d'un ch'val et d'un âne , Nan mais t'imagine Ca ?! Y'a pas d'palce dans ce nouveau monde pour un batard comme ca !",
+          "name": "Pourquoi tu dis pas à Shakespear quelle viande c'est ? * Du mulet * Le rejeton stérile d'un ch'val et d'un âne, Nan mais t'imagines ça ?! Y'a pas d'place dans ce nouveau monde pour un bâtard comme ça !",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "passive",
-          "text": "Fait disparaitre « Bill » du terrain, enlève la moitié des stats de « Postman », BOOST tout les cartes du « 8 » : +50 ATQ/+50 PV.",
+          "text": "Fait disparaître « Bill » du terrain, enlève la moitié des stats de « Postman », BOOSTE toutes les cartes du « 8 » : +50 ATQ/+50 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -276,7 +276,7 @@
           ]
         }
       ],
-      "flavor": "Méfiez vous des odeurs Niv.2",
+      "flavor": "Méfiez-vous des odeurs Niv.2",
       "image": null
     },
     {
@@ -295,13 +295,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Mon nom de bptême c'est Jhon-Stevens, mais j'lai changé car j'aimerai conduire des voitures",
+          "name": "Mon nom de baptême c'est Jhon-Stevens, mais j'l'ai changé car j'aimerais conduire des voitures",
           "power": {
             "icon": "bolt",
             "count": 2
           },
           "kind": "passive",
-          "text": "Le jeune Ford veut mnt sitribuer le courrier, il devra échapper aux Olnistes. Choisissez 1 carte vous pouvez copier son ATQ ou PV / ou les donner à 1 de vos cartes alliés.",
+          "text": "Le jeune Ford veut maintenant distribuer le courrier, il devra échapper aux Olnistes. Choisissez 1 carte, vous pouvez copier son ATQ ou ses PV, ou les donner à 1 de vos cartes alliées.",
           "effects": [
             {
               "op": "unsupported",
@@ -310,13 +310,13 @@
           ]
         },
         {
-          "name": "Je suis l'facteur, je n'me sauve devant personne ! *Des Olnistes Jhonny ne te montre pas !*",
+          "name": "Je suis l'facteur, je n'me sauve devant personne ! *Des Olnistes Johnny ne te montre pas !*",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Ford veut en découdre avec Béthléem, mais le Sherif Briscot l'en empêche."
+          "text": "Ford veut en découdre avec Béthléem, mais le Shérif Briscot l'en empêche."
         }
       ],
       "image": null
@@ -338,13 +338,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Anibal at Portas .. Anibal est à nos portes ! Acceptable ! *général ?* j'ai dis acceptable capitaine ! Je veux des races pures ..",
+          "name": "Hannibal ad Portas .. Hannibal est à nos portes ! Acceptable ! *général ?* J'ai dit acceptable capitaine ! Je veux des races pures ..",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "passive",
-          "text": "Le général inflige des dégâts à TOUS ses ennemis à chacunes de ses attaques.",
+          "text": "Le général inflige des dégâts à TOUS ses ennemis à chacune de ses attaques.",
           "effects": [
             {
               "op": "unsupported",
@@ -353,7 +353,7 @@
           ]
         },
         {
-          "name": "Et tu sais c'qui nous rendaient grands ? Les « je peux » Et vous aviez le temps pour une pièce ? Je recrute !",
+          "name": "Et tu sais c'qui nous rendait grands ? Les « je peux » Et vous aviez le temps pour une pièce ? Je recrute !",
           "power": {
             "icon": "fist",
             "count": 2
@@ -386,13 +386,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "*Le général l'a pas vu, mais j'suis sûr que t'as un peu d'sang nêgre*",
+          "name": "*Le général l'a pas vu, mais j'suis sûr que t'as un peu d'sang nègre*",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onDamaged",
-          "text": "Pour chaque dégâts subit, cette carte restaure +20 PV à TOUTES vos cartes.",
+          "text": "Pour chaque dégât subi, cette carte restaure +20 PV à TOUTES vos cartes.",
           "effects": [
             {
               "op": "heal",
@@ -402,7 +402,7 @@
           ]
         },
         {
-          "name": "Dis les encore *que j'dise quoi ?* les mots que tu as dis en ville sur les vents qui souffles et tout le reste, dis les encore !",
+          "name": "Dis-les encore *que j'dise quoi ?* les mots que tu as dits en ville sur les vents qui soufflent et tout le reste, dis-les encore !",
           "power": {
             "icon": "fist",
             "count": 1
@@ -411,13 +411,13 @@
           "text": "Réplique seule (aucun effet de jeu)."
         }
       ],
-      "flavor": "Mais soufflez vents, venez nauffrages ! Que nous puissions mourrir sous le harnais du combattant !",
+      "flavor": "Mais soufflez vents, venez naufrages ! Que nous puissions mourir sous le harnais du combattant !",
       "image": null
     },
     {
       "id": "pm-le-traitre",
       "set": "postman",
-      "name": "Le traitre",
+      "name": "Le traître",
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -427,13 +427,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Mon armée ? .. Mon armée .. J'adore comme ça sonne ! J'lai attrapé ! ... X_X",
+          "name": "Mon armée ? .. Mon armée .. J'adore comme ça sonne ! J'l'ai attrapé ! ... X_X",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "Lorsqu'il meurt « Le traitre » donne l'alerte et vous permet de vous emparer de la carte ayant éliminé celle_ci.",
+          "text": "Lorsqu'il meurt « Le traître » donne l'alerte et vous permet de vous emparer de la carte ayant éliminé celle-ci.",
           "effects": [
             {
               "op": "unsupported",
@@ -442,7 +442,7 @@
           ]
         },
         {
-          "name": "Je mourrais plutôt que d'être encore le dernier ! *c'est justement c'quils espèrent* LA FERME TOI AU MOINS TU MANGE !",
+          "name": "Je mourrai plutôt que d'être encore le dernier ! *c'est justement c'qu'ils espèrent* LA FERME TOI AU MOINS TU MANGES !",
           "power": {
             "icon": "eye",
             "count": 1
@@ -452,7 +452,10 @@
         }
       ],
       "flavor": "Vous mangez Bill aka Le Mullet sans verser 1 larme ...",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Le traitre"
+      ]
     },
     {
       "id": "pm-le-vieux-postier",
@@ -467,13 +470,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "*Vous savez monter à cheval ?* Non et j'marche pas très bien non plus *Pk vous êtes là alors ?* Je sais des choses",
+          "name": "*Vous savez monter à cheval ?* Non et j'marche pas très bien non plus *Pourquoi vous êtes là alors ?* Je sais des choses",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Le vieux à du vécu et connait les points faibles de ses ennemies ce qui lui permet 1/2 d'infliger le DOUBLE de ses dégâts.",
+          "text": "Le vieux a du vécu et connaît les points faibles de ses ennemis, ce qui lui permet 1/2 d'infliger le DOUBLE de ses dégâts.",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -483,7 +486,7 @@
           ]
         },
         {
-          "name": "Une taff ? *Non merci et surtout montrez pas ça aux gosses!*",
+          "name": "Une taffe ? *Non merci et surtout montrez pas ça aux gosses !*",
           "power": {
             "icon": "star",
             "count": 1
@@ -504,7 +507,7 @@
     {
       "id": "pm-lieutnant-du-8",
       "set": "postman",
-      "name": "Lieutnant du 8",
+      "name": "Lieutenant du 8",
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -514,13 +517,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Vous pouvez r'garder un film ou dormir; Mais demain vous courerez en uniforme avec le packetage, 20 miles !",
+          "name": "Vous pouvez r'garder un film ou dormir ; mais demain vous courrez en uniforme avec le paquetage, 20 miles !",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vos adversaires sont affaiblis par le packetage, au prochain tour : -30 ATQ.",
+          "text": "Vos adversaires sont affaiblis par le paquetage, au prochain tour : -30 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -531,7 +534,7 @@
           ]
         },
         {
-          "name": "J'tai touché hein , tu saigne ! Tu rêves d'aller à Saint-Rose ?! J'vais t'envoyer à Saint-Rose",
+          "name": "J't'ai touché hein, tu saignes ! Tu rêves d'aller à Saint-Rose ?! J'vais t'envoyer à Saint-Rose",
           "power": {
             "icon": "fist",
             "count": 1
@@ -541,7 +544,10 @@
         }
       ],
       "flavor": "Shakespeeeeeeaaaaaare ! ... Shakespeeaare !",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Lieutnant du 8"
+      ]
     },
     {
       "id": "pm-sort-mardi-mardi-soir",
@@ -562,7 +568,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "TOUS le monde regarde le programme avec anthousiasme. Personnes ne peut attaquer pendant 2 tours.",
+          "text": "TOUT le monde regarde le programme avec enthousiasme. Personne ne peut attaquer pendant 2 tours.",
           "effects": [
             {
               "op": "status",
@@ -632,13 +638,13 @@
           ]
         },
         {
-          "name": "Les grains à travers le sablier sécoulent les jours de notre vie",
+          "name": "Les grains à travers le sablier s'écoulent les jours de notre vie",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "active",
-          "text": "Le temps est compté pour TOUS le monde. Dans 4 tours, TOUTES les cartes sur le terrain subironts -40 PV.",
+          "text": "Le temps est compté pour TOUT le monde. Dans 4 tours, TOUTES les cartes sur le terrain subiront -40 PV.",
           "effects": [
             {
               "op": "schedule",
@@ -705,7 +711,7 @@
           ]
         },
         {
-          "name": "J'invoque la loi 7 des lois du 8 ! Tout hommes peut provoquer le chef en duel Je prends la tête du clan !",
+          "name": "J'invoque la loi 7 des lois du 8 ! Tout homme peut provoquer le chef en duel. Je prends la tête du clan !",
           "power": {
             "icon": "fist",
             "count": 2
@@ -727,7 +733,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Lancé de dés pour CHAQUE dégâts subits (ATQ).",
+          "text": "Lancer de dés pour CHAQUE dégât subi (ATQ).",
           "effects": [
             {
               "op": "unsupported",
@@ -754,13 +760,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Vous allez nous coûter quelque bol de soupe et quelque coeur brisé mais je vaillerai à ce que ca n'aille pas plus loin",
+          "name": "Vous allez nous coûter quelques bols de soupe et quelques coeurs brisés mais je veillerai à ce que ça n'aille pas plus loin",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "passive",
-          "text": "Le Sheriff est vénère et en à marre des scouateurs dans le village, armé de son pompe il peut cibler 2 cibles en même temps.",
+          "text": "Le Sheriff est vénère et en a marre des squatteurs dans le village, armé de son pompe il peut cibler 2 cibles en même temps.",
           "effects": [
             {
               "op": "multiAttack",
@@ -769,13 +775,13 @@
           ]
         },
         {
-          "name": "J'ai dis 1 ! *Une..* Jamais entendu parler de lui 2 ! 3... *Iren Marsh !*",
+          "name": "J'ai dit 1 ! *Une..* Jamais entendu parler de lui 2 ! 3... *Iren Marsh !*",
           "power": {
             "icon": "flame",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Bingo ! tu rentres ! Lancer de dés : 1/3 : piochez le nombre de carte - 4/6 : NADA.",
+          "text": "Bingo ! Tu rentres ! Lancer de dés : 1-3 : piochez le nombre de cartes / 4-6 : NADA.",
           "effects": [
             {
               "op": "dice",
@@ -812,13 +818,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Mieux que d'la térébenthine Bill, mais l'goût est l'même =S Alors ? Tu tdécides ?!",
+          "name": "Mieux que d'la térébenthine Bill, mais l'goût est l'même =S Alors ? Tu t'décides ?!",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "active",
-          "text": "Rends +50 PV à TOUTES vos cartes.",
+          "text": "Rend +50 PV à TOUTES vos cartes.",
           "effects": [
             {
               "op": "heal",
@@ -828,13 +834,13 @@
           ]
         },
         {
-          "name": "C'est c'qui m'plait chez mon bidet C'est l'meilleur !",
+          "name": "C'est c'qui m'plaît chez mon bidet C'est l'meilleur !",
           "power": {
             "icon": "leaf",
             "count": 4
           },
           "kind": "active",
-          "text": "Réssuscite vos 3 dernières cartes détruites ou enlevées du terrain.",
+          "text": "Ressuscite vos 3 dernières cartes détruites ou enlevées du terrain.",
           "effects": [
             {
               "op": "revive",

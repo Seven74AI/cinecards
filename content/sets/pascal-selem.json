@@ -18,13 +18,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Tiens tu m'la cuit ! *J'te la cuit ?!* *Tu crois où ici ?!* A la pizz ! *Comment la pizz ?! Ca va pas OH les gars aidez moi !* Aller vite j'ai faim ! *Quoi ?!* dépèche toi.. *Dépèches toi ?! Fou toi la au cul ta pizza !* J'peux pas y'a du chorizo ca pique *J'te la fais fraiche !* Ok, j'paye pas j'ai pas d'argent",
+          "name": "Tiens, tu m'la cuis ! *J'te la cuis ?!* *Tu crois où ici ?!* A la pizz ! *Comment la pizz ?! Ça va pas OH les gars, aidez-moi !* Allez vite j'ai faim ! *Quoi ?!* dépêche-toi.. *Dépêche-toi ?! Fous-toi-la au cul ta pizza !* J'peux pas y'a du chorizo ça pique *J'te la fais fraîche !* Ok, j'paye pas j'ai pas d'argent",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "passive",
-          "text": "Tant que vous êtes sur le terrain les cartes coûtent moitié prix pour les DEUX JOUEURS, de plus ramènes 2 cartes de type « commune » sur votre terrain.",
+          "text": "Tant que vous êtes sur le terrain les cartes coûtent moitié prix pour les DEUX JOUEURS, de plus ramène 2 cartes de type « commune » sur votre terrain.",
           "effects": [
             {
               "op": "costMod",
@@ -71,13 +71,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Viens pas m'gâcher ma nourriture ! *Tu sais faire la pizza toi ?! Pour QUI tu cause ?! J'ai dis casse toi d'ici !*",
+          "name": "Viens pas m'gâcher ma nourriture ! *Tu sais faire la pizza toi ?! Pour QUI tu causes ?! J'ai dit casse-toi d'ici !*",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Lorsque vous attaquez avec l'une de vos cartes, Pascal se mèle comme une shmet infligeant lui aussi ses dégâts.",
+          "text": "Lorsque vous attaquez avec l'une de vos cartes, Pascal se mêle comme une schmet, infligeant lui aussi ses dégâts.",
           "effects": [
             {
               "op": "unsupported",
@@ -102,13 +102,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Tu.. Tu marches.. Jusqu'à ..... SAINTE CaTherIIInE ! * pour.. pour fourer ?* Danseurws ou danseuwses ?",
+          "name": "Tu.. Tu marches.. Jusqu'à ..... SAINTE CaTherIIInE ! * pour.. pour fourrer ?* Danseurws ou danseuwses ?",
           "power": {
             "icon": "bolt",
             "count": 4
           },
           "kind": "active",
-          "text": "Ce sacré Pascal toujours à faire des blagues, cette fois ci on rigoles pas, les joueurs échangent leur DECK.",
+          "text": "Ce sacré Pascal toujours à faire des blagues, cette fois-ci on rigole pas, les joueurs échangent leur DECK.",
           "effects": [
             {
               "op": "swapDecks"

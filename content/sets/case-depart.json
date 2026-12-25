@@ -18,13 +18,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Mais mon père, si dieu a fait l'homme à son image pourquoi ne pas vivre sur un pied d'égalité ?",
+          "name": "Mais mon père, si Dieu a fait l'homme à son image pourquoi ne pas vivre sur un pied d'égalité ?",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vos cartes copies les PV et l'ATQ de la ou des secondes cartes les plus fortes de la table adverse.",
+          "text": "Vos cartes copient les PV et l'ATQ de la ou des secondes cartes les plus fortes de la table adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -33,7 +33,7 @@
           ]
         },
         {
-          "name": "Mr.Jourdain m'a confié la réparation du pont, alors faites le sèrieusement ! Allez remet toi au travail, Gédéon ! ...",
+          "name": "Mr.Jourdain m'a confié la réparation du pont, alors faites le sérieusement ! Allez, remets-toi au travail, Gédéon ! ...",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -63,7 +63,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Ahahaha.. on a fait un gros trip..:) Mais tais toi !! tu vois pas que c'est des mecs de la bac deguisé en clochard !!",
+          "name": "Ahahaha.. on a fait un gros trip..:) Mais tais-toi !! Tu vois pas que c'est des mecs de la BAC déguisés en clochard !!",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -78,13 +78,13 @@
           ]
         },
         {
-          "name": "LIBERTEEEE !! EGALITEEEEEEE !! NIQUE TA MÈRE !! OOohh..... (bruit du fouet)",
+          "name": "LIBERTEEEE !! ÉGALITEEEEEEE !! NIQUE TA MÈRE !! OOohh..... (bruit du fouet)",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "TOUTES les cartes de type « rare » (bleu) gagnes : +30 PV / + 30 ATQ.",
+          "text": "TOUTES les cartes de type « rare » (bleu) gagnent : +30 PV / +30 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -103,7 +103,7 @@
     {
       "id": "cd-le-tresors-des-grosdesirs",
       "set": "case-depart",
-      "name": "Le trésors des Grosdésirs",
+      "name": "Le trésor des Grosdésirs",
       "rarity": "legendary",
       "category": "spell",
       "role": "sort",
@@ -119,7 +119,7 @@
             "count": 4
           },
           "kind": "active",
-          "text": "Je vais vous transmettre le trésors des Grosdésirs DOUBLE les stats de tout les personnages féminins, de plus place les plafonds des 2 jouers à 12 PO tandis que votre adversaire repasse à 6 PO quand même.",
+          "text": "Je vais vous transmettre le trésor des Grosdésirs : DOUBLE les stats de tous les personnages féminins, de plus place les plafonds des 2 joueurs à 12 PO tandis que votre adversaire repasse à 6 PO quand même.",
           "effects": [
             {
               "op": "unsupported",
@@ -129,7 +129,10 @@
         }
       ],
       "flavor": "Votre père a beaucoup voyagé... ;)",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Le trésors des Grosdésirs"
+      ]
     },
     {
       "id": "cd-mr-henry",
@@ -144,7 +147,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Quand un blanc te parle tu n'lui réponds pas sans qu'il te donne l'autorisation, tu baisse les yeux.. Avec ta grosse bite *pardon?* qu'est c'que j'viens d'te dire , baisse les yeux .. Qu'est c'que tu regarde là ? C'est mon sexe que tu regarde comme ça .. *Mais vous m'avez dis de..*",
+          "name": "Quand un blanc te parle tu n'lui réponds pas sans qu'il te donne l'autorisation, tu baisses les yeux.. Avec ta grosse bite *pardon?* qu'est-c'que j'viens d'te dire, baisse les yeux .. Qu'est-c'que tu regardes là ? C'est mon sexe que tu regardes comme ça .. *Mais vous m'avez dit de..*",
           "power": {
             "icon": "leaf",
             "count": 4
@@ -184,13 +187,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Conduisez le mulâtre aux cuisines et mettez l'autre au champ qu'il travaille le plus vite possible , et trouvez leur des tenues correctes pour remplacer leur acoutrement de sauvage",
+          "name": "Conduisez le mulâtre aux cuisines et mettez l'autre au champ qu'il travaille le plus vite possible, et trouvez-leur des tenues correctes pour remplacer leur accoutrement de sauvage",
           "power": {
             "icon": "leaf",
             "count": 3
           },
           "kind": "onPlay",
-          "text": "Vos plantations vous rapportes beaucoup, benco vous passez à un plafond de 12 PO jusqu'à la FIN de la partie.",
+          "text": "Vos plantations vous rapportent beaucoup, benco vous passez à un plafond de 12 PO jusqu'à la FIN de la partie.",
           "effects": [
             {
               "op": "raiseCap",

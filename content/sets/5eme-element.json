@@ -21,13 +21,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Dis a Aknot que le plan A à foiré on passe au Plan B *Okay !*",
+          "name": "Dis à Aknot que le plan A a foiré on passe au Plan B *Okay !*",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "onDeath",
-          "text": "Lorsque que Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. ( s'il sagit d'un « sort » il s'éxécute aussitôt ! )",
+          "text": "Lorsque Aknot meurt, la prochaine carte de votre pioche ENTRE sur le terrain. (s'il s'agit d'un « sort », il s'exécute aussitôt !)",
           "effects": [
             {
               "op": "playTop"
@@ -35,7 +35,7 @@
           ]
         },
         {
-          "name": "Nous avons risquez nos vies pour vous on avons droit à une petite compensation il me semble ! Blyark !",
+          "name": "Nous avons risqué nos vies pour vous on a droit à une petite compensation il me semble ! Blyark !",
           "power": {
             "icon": "fist",
             "count": 2
@@ -102,7 +102,7 @@
             "count": 4
           },
           "kind": "active",
-          "text": "Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du votre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclus, vous prenez un pôt de vin dans la banque adverse de 1 PO DEFINITIF augmentant votre plafond de +1 PO. ( le joueur adverse retrouve lui son PO au tour suivant mais reste à un plafond de 11 PO )",
+          "text": "Vous regardez la main de votre adversaire, vous regardez les 5 prochaines cartes de son deck ainsi que celles du vôtre, toutes les cartes sur le terrain coûtant 3 PO ou moins sont exclues, vous prenez un pot-de-vin dans la banque adverse de 1 PO DÉFINITIF augmentant votre plafond de +1 PO. (le joueur adverse, lui, retrouve son PO au tour suivant mais reste à un plafond de 11 PO)",
           "effects": [
             {
               "op": "unsupported",
@@ -132,7 +132,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte piège - ce joue face cachée.",
+          "text": "Carte piège - se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -141,7 +141,7 @@
           ]
         },
         {
-          "name": "Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie je pari votre lunch ! Donnez moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo ..",
+          "name": "Vous avez un courrier et vous n'ouvrez pas ? Bonne nouvelle garantie, je parie votre lunch ! Donnez-moi ! ... Vous êtes licencié ! Vraiment navré.. WoOoh-yo-yo ..",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -175,13 +175,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "T'as un.. T'as un chapeau extra * Y vous plait ?!! Uu Uurgh*",
+          "name": "T'as un.. T'as un chapeau extra * Y vous plaît ?!! Uu Uurgh*",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous avez la charge. Korben à un putin d'arsenal chez lui, il donne 1 arme a chacune de vos cartes : +70 ATQ.",
+          "text": "Vous avez la charge. Korben a un putain d'arsenal chez lui, il donne 1 arme à chacune de vos cartes : +70 ATQ.",
           "effects": [
             {
               "op": "haste"
@@ -194,7 +194,7 @@
           ]
         },
         {
-          "name": "J'ai recus une lettre de ma femme pour me dire qu'elle me quittait, et une de mon avocat pour me dire que lui aussi me quittait, avec ma femme",
+          "name": "J'ai reçu une lettre de ma femme pour me dire qu'elle me quittait, et une de mon avocat pour me dire que lui aussi me quittait, avec ma femme",
           "power": {
             "icon": "bolt",
             "count": 2
@@ -210,7 +210,7 @@
           ]
         },
         {
-          "name": "1m85 la peau douce.. doux *Et cette perfection à un nom?* Oui LiLou...",
+          "name": "1m85 la peau douce.. doux *Et cette perfection a un nom?* Oui LiLou...",
           "power": {
             "icon": "bolt",
             "count": 1
@@ -253,13 +253,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Est c'que j'vous déranges ? Je n'suis plus très loin maintenant.. Je veux les pierres ! ...",
+          "name": "Est-c'que j'vous dérange ? Je n'suis plus très loin maintenant.. Je veux les pierres ! ...",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "onPlay",
-          "text": "Le mal approche dangeureusement du terrain et menace de tout faire disparaitre. S'il n'est pas tué au bout de 6 tours, TOUTES la table est balayée. ( terrain compris )",
+          "text": "Le mal approche dangereusement du terrain et menace de tout faire disparaître. S'il n'est pas tué au bout de 6 tours, TOUTE la table est balayée. (terrain compris)",
           "effects": [
             {
               "op": "schedule",
@@ -290,13 +290,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Salut bien dormis ? j'ai fais un cauchemar .. *Bienvenue Mr.Corben il vous reste 5 point sur votre permis, bonne journée Mr.Corben* Ouais on lui diras",
+          "name": "Salut, bien dormi ? J'ai fait un cauchemar .. *Bienvenue Mr.Corben il vous reste 5 points sur votre permis, bonne journée Mr.Corben* Ouais on lui dira",
           "power": {
             "icon": "bolt",
             "count": 4
           },
           "kind": "passive",
-          "text": "Corben est intouchable pendant le tour advesre tant qu'il est dans son Taxi, de plus il peut prendre jusqu'à 2 passagers dans son Taxi jusqu'à ce qu'il soit détruit.",
+          "text": "Corben est intouchable pendant le tour adverse tant qu'il est dans son Taxi, de plus il peut prendre jusqu'à 2 passagers dans son Taxi jusqu'à ce qu'il soit détruit.",
           "effects": [
             {
               "op": "unsupported",
@@ -322,13 +322,13 @@
       "atk": 100,
       "abilities": [
         {
-          "name": "Moi être suprême , moi protéger toi",
+          "name": "Moi être suprême, moi protéger toi",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Mirroir, renvoi les dégâts que votre prochaine carte doit subir.",
+          "text": "Miroir, renvoie les dégâts que votre prochaine carte doit subir.",
           "effects": [
             {
               "op": "unsupported",
@@ -343,7 +343,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Confères un bouclier de 100 PV à TOUTES votre table.",
+          "text": "Confère un bouclier de 100 PV à TOUTE votre table.",
           "effects": [
             {
               "op": "status",
@@ -360,7 +360,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous aller chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main.",
+          "text": "Vous allez chercher la carte « Pierres du 5ème élément » dans votre deck tout en ramenant la carte suivante de celle-ci dans votre main.",
           "effects": [
             {
               "op": "unsupported",
@@ -384,13 +384,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Major Major !!! *quoi ?!* Il n'y a pas assez de place pour 3 là d'dans ! *Mais si vous allez voir!* AaaAahh !",
+          "name": "Major Major !!! *quoi ?!* Il n'y a pas assez de place pour 3 là d'dans ! *Mais si, vous allez voir !* AaaAahh !",
           "power": {
             "icon": "drop",
             "count": 3
           },
           "kind": "active",
-          "text": "Pendant 3 tours, limite le nombre de carte sur le terrain adverse à 3 MAXIMUM.",
+          "text": "Pendant 3 tours, limite le nombre de cartes sur le terrain adverse à 3 MAXIMUM.",
           "effects": [
             {
               "op": "unsupported",
@@ -429,13 +429,13 @@
           ]
         },
         {
-          "name": "Elle a dit « le vent » .. le vent souffle.. Le feu pour le feu l'eau pour l'eau la terre pour la terre aller aller !",
+          "name": "Elle a dit « le vent » .. le vent souffle.. Le feu pour le feu l'eau pour l'eau la terre pour la terre allez allez !",
           "power": {
             "icon": "star",
             "count": 3
           },
           "kind": "passive",
-          "text": "Lorsque Lilou et les pierres sont réunis vous activez les forces du cosmos : détruit la carte « Le Mal » , crée un champ de force sur votre table qui boost vos cartes : +100 ATQ / +150 PV.",
+          "text": "Lorsque Lilou et les pierres sont réunis vous activez les forces du cosmos : détruisent la carte « Le Mal », créent un champ de force sur votre table qui booste vos cartes : +100 ATQ / +150 PV.",
           "effects": [
             {
               "op": "aura",
@@ -517,7 +517,7 @@
           ]
         },
         {
-          "name": "Korben mon ange qu'est s'tu m'a fait là ? .. C'était NaAaze ! Y'avait rien aucune pêche aucune énergie, faut qu'sa Pop Pop Pop ! Faut qu'ce soit GREEN Okay ?! Okay ?",
+          "name": "Korben mon ange qu'est-c'tu m'as fait là ? .. C'était NaAaze ! Y'avait rien aucune pêche aucune énergie, faut qu'ça Pop Pop Pop ! Faut qu'ce soit GREEN Okay ?! Okay ?",
           "power": {
             "icon": "star",
             "count": 1
@@ -544,13 +544,13 @@
       "atk": null,
       "abilities": [
         {
-          "name": "Bienvenue à FLOSTON PARADISE ! Le grand concours Gémini Crockets vous attends",
+          "name": "Bienvenue à FLOSTON PARADISE ! Le grand concours Gémini Croquettes vous attend",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "« Terrain-Floston Paradise » confère à TOUTES vos cartes du monde de : 5ème ELEMENT : charge.",
+          "text": "« Terrain-Floston Paradise » confère à TOUTES vos cartes du monde de : 5ème ÉLÉMENT : charge.",
           "effects": [
             {
               "op": "status",
@@ -640,7 +640,7 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Léger, extrêment maniable adapté aux droitiers comme aux gauchers démontable en 4 pièces indétectable aux rayons X magasin rotatif permettant de tirer 3000 coups d'une puissance de 3 à 300",
+          "name": "Léger, extrêmement maniable adapté aux droitiers comme aux gauchers démontable en 4 pièces indétectable aux rayons X magasin rotatif permettant de tirer 3000 coups d'une puissance de 3 à 300",
           "power": {
             "icon": "bolt",
             "count": 4
@@ -666,13 +666,13 @@
           ]
         },
         {
-          "name": "Lance rockette",
+          "name": "Lance-roquettes",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "active",
-          "text": "inflige -100 PV à 1 carte et -50 PV aux cartes adjacentes.",
+          "text": "Inflige -100 PV à 1 carte et -50 PV aux cartes adjacentes.",
           "effects": [
             {
               "op": "damage",
@@ -689,7 +689,7 @@
             "count": 1
           },
           "kind": "active",
-          "text": "inflige -30 PV/t à 1 carte.(jusqu'à ce qu'elle meurt)",
+          "text": "Inflige -30 PV/t à 1 carte (jusqu'à ce qu'elle meure)",
           "effects": [
             {
               "op": "status",
@@ -700,13 +700,13 @@
           ]
         },
         {
-          "name": "Célèbre lance filet",
+          "name": "Célèbre lance-filet",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "active",
-          "text": "entrave 1 adversaire pendant 2 tours. (il ne peut faire d'action)",
+          "text": "Entrave 1 adversaire pendant 2 tours. (il ne peut faire d'action)",
           "effects": [
             {
               "op": "status",
@@ -717,13 +717,13 @@
           ]
         },
         {
-          "name": "Lance flamme",
+          "name": "Lance-flammes",
           "power": {
             "icon": "bolt",
             "count": 1
           },
           "kind": "active",
-          "text": "-70 PV à TOUT les adversaires.",
+          "text": "-70 PV à TOUS les adversaires.",
           "effects": [
             {
               "op": "damage",
@@ -739,7 +739,7 @@
             "count": 1
           },
           "kind": "active",
-          "text": "gèle la pioche adverse au prochain tour.",
+          "text": "Gèle la pioche adverse au prochain tour.",
           "effects": [
             {
               "op": "lockDraw",
@@ -784,7 +784,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Tant que vous êtes sur le terrain les cartes adverses coûterons le TRIPLE.",
+          "text": "Tant que vous êtes sur le terrain les cartes adverses coûteront le TRIPLE.",
           "effects": [
             {
               "op": "costMod",
@@ -794,7 +794,7 @@
           ]
         },
         {
-          "name": "VOUS SAVEZ COMPTER NAN ?! Regardez bien Aknot regardez.. *slap* 4 pierres, 0 pierres, 0 CONTENNAIRES",
+          "name": "VOUS SAVEZ COMPTER NAN ?! Regardez bien Aknot regardez.. *slap* 4 pierres, 0 pierres, 0 CONTAINERS",
           "power": {
             "icon": "bolt",
             "count": 2

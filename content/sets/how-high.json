@@ -21,13 +21,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "J'vous préviens les amis faut pas jouer aux cons avec moi parce-que ici c'est mon secteur !",
+          "name": "J'vous préviens les amis faut pas jouer aux cons avec moi parce que ici c'est mon secteur !",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Biglestein est à la Rche de tous ce qui se fumes ! Pour chaques cartes ALLIÉS présentes sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaques cartes ADVERSES vous perdez : -30 PV / -30 ATQ.",
+          "text": "Biglestein est à la recherche de tout ce qui se fume ! Pour chaque carte ALLIÉE présente sur le terrain vous gagnez : +30 PV / +30 ATQ ET pour chaque carte ADVERSE vous perdez : -30 PV / -30 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -85,7 +85,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Cette carte ce joue face CACHEE",
+          "text": "Cette carte se joue face CACHÉE.",
           "effects": [
             {
               "op": "unsupported",
@@ -124,13 +124,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Cette taffiole de Gémini Cricket avec son costar vert et son balais dans l'cul *Chope le !*",
+          "name": "Cette tafiole de Gémini Cricket avec son costar vert et son balai dans l'cul *Chope le !*",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous clashez sévèrement les cartes de votres adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV.",
+          "text": "Vous clashez sévèrement les cartes de votre adversaire, celles-ci deviennent vulnérables pendant le tour et passent à 80 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -169,13 +169,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé , j'mappel Jamal",
+          "name": "Rien qu'à l'odeur de ta beuh j'suis d'jà défoncé, j'm'appelle Jamal",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous remplissez votre main (11 cartes max) moitié de votre deck moitié du deck adverse.",
+          "text": "Vous remplissez votre main (11 cartes max) moitié de votre deck, moitié du deck adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -184,7 +184,7 @@
           ]
         }
       ],
-      "flavor": "Où il est ton groupe de merde j'le fou en l'air !",
+      "flavor": "Où il est ton groupe de merde j'le fous en l'air !",
       "image": null
     },
     {
@@ -200,13 +200,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "Bagare ! Alcoolisme ! Outrage ! Obscenité ! Bravo messieurs, vous avez gagnez 2 avertissements d'un coup",
+          "name": "Bagarre ! Alcoolisme ! Outrage ! Obscénité ! Bravo messieurs, vous avez gagné 2 avertissements d'un coup",
           "power": {
             "icon": "drop",
             "count": 2
           },
           "kind": "passive",
-          "text": "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaques aux cartes adjaceantes.",
+          "text": "TOUTES les cartes du terrain ayant moins de 90 d'ATQ s'attaquent aux cartes adjacentes.",
           "effects": [
             {
               "op": "unsupported",
@@ -215,13 +215,13 @@
           ]
         },
         {
-          "name": "YAHAHAAAAAA !!! C'est un tapis du XVIIIeme siècle ! J'y tiens comme à la prunelle de mes yeux « quoi ce vieux tapis là ?! J'connais une meuf elle les faits à 5$ ! »",
+          "name": "YAHAHAAAAAA !!! C'est un tapis du XVIIIème siècle ! J'y tiens comme à la prunelle de mes yeux « quoi ce vieux tapis-là ?! J'connais une meuf elle les fait à 5$ ! »",
           "power": {
             "icon": "drop",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous ramenez 1 carte de votre cimetière pour moitié de son prix.",
+          "text": "Vous ramenez 1 carte de votre cimetière pour la moitié de son prix.",
           "effects": [
             {
               "op": "unsupported",

@@ -1289,3 +1289,7 @@ As a joueur, I want poser des cartes face cachée et répondre à une carte adve
 ### Story 15.12: Règles de tour, cas particuliers et textes à préciser
 As a Root, I want la liste des capacités restantes avec une question précise pour chacune, So that je décide de leur lecture.
 **Acceptance Criteria:** **Given** les capacités qui changent le tour (tour en plus, cases, interdiction de jouer), les cas uniques et les textes trop vagues **When** la story se termine **Then** chacune est soit encodée, soit posée en question à Root dans `a-valider-par-root.md`. (15 + 78 + 36 capacités.)
+
+### Story 15.13: Orthographe des cartes
+As a joueur, I want des cartes sans fautes, So that les textes se lisent bien et que les règles soient claires.
+**Acceptance Criteria:** **Given** les 420 cartes importées **When** l'import tourne **Then** noms, répliques, règles et textes d'ambiance sont corrigés, la transcription reste telle qu'imprimée, aucune règle ne change de sens, et chaque cas douteux est posé en question sur la page de retours. (Demandée par Root le 2026-12-25, faite avant 15.7.)

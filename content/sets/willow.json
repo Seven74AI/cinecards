@@ -18,13 +18,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Ne me l'repproche pas ca t'a sauvé la vie! Une vraie boucherie on s'est fait tailler en pièce",
+          "name": "Ne me l'reproche pas, ça t'a sauvé la vie ! Une vraie boucherie, on s'est fait tailler en pièces",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Après avoir perdu la bataille de Galathorn, Airk est affaiblit pour les 3 PREMIERS TOURS; récupérants +10 ATQ / tour.",
+          "text": "Après avoir perdu la bataille de Galathorn, Airk est affaibli pour les 3 PREMIERS TOURS ; récupérant +10 ATQ / tour.",
           "effects": [
             {
               "op": "schedule",
@@ -42,13 +42,13 @@
           ]
         },
         {
-          "name": "Tu ne sert la cause de personne ! Reste dans ton cercueil POURRIS !",
+          "name": "Tu ne sers la cause de personne ! Reste dans ton cercueil POURRI !",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "onPlay",
-          "text": "Si Airk fait face à « Madmartigan » ou « Général-Khaël », il gagne : +70 PV / +30 ATQ.",
+          "text": "Si Airk fait face à « Madmartigan » ou « Général-Kael », il gagne : +70 PV / +30 ATQ.",
           "effects": [
             {
               "op": "if",
@@ -85,13 +85,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Mais je sais faire des tours de passe passe ! *Des tours ?! Et Sherlyne Drea t'envoie ?! Tu dois apprendre la vraie magie !* COmment je fais ?",
+          "name": "Mais je sais faire des tours de passe-passe ! *Des tours ?! Et Sherlyne Drea t'envoie ?! Tu dois apprendre la vraie magie !* Comment je fais ?",
           "power": {
             "icon": "flame",
             "count": 3
           },
           "kind": "passive",
-          "text": "Cette carte ne fonctionne qu'avec les cartes : « Willow », « Fin Razel » et « Bavmorda ». Vol de vie : 80 PV à chaque attaque. Dégâts doublés contre [eye icon] et [star icon] .",
+          "text": "Cette carte ne fonctionne qu'avec les cartes : « Willow », « Fin Razel » et « Bavmorda ». Vol de vie : 80 PV à chaque attaque. Dégâts doublés contre œil et étoile.",
           "effects": [
             {
               "op": "unsupported",
@@ -118,13 +118,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Willow-Ufgood ?! Candidat ?! Qui l'a séléctionné ? Mais c'est une blague ! MOUHAHAHA",
+          "name": "Willow-Ufgood ?! Candidat ?! Qui l'a sélectionné ? Mais c'est une blague ! MOUHAHAHA",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Burglekutt se moque de TOUS le monde et vole à tous 10 ATQ.",
+          "text": "Burglekutt se moque de TOUT le monde et vole à tous 10 ATQ.",
           "effects": [
             {
               "op": "drain",
@@ -134,13 +134,13 @@
           ]
         },
         {
-          "name": "T'as intérêt à finir tes semailles avant les buines mon gaillard J'aurai cette terre un jour Ufgood et toi tu iras travailler dans les mines !",
+          "name": "T'as intérêt à finir tes semailles avant les buines mon gaillard. J'aurai cette terre un jour Ufgood et toi tu iras travailler dans les mines !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "flavor",
-          "text": "*Le laisse pas t'parler comme ça burglekutt!* Écoutes demi portion ! Penses un peu à ça ! Tu va faire QUOI ?! M'Hahahah !"
+          "text": "*Le laisse pas t'parler comme ça Burglekutt !* Écoute demi-portion ! Pense un peu à ça ! Tu vas faire QUOI ?! M'Hahahah !"
         }
       ],
       "image": null
@@ -167,13 +167,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "On s'connais nous deux ?! C'est à toi que j'ai volé le bébé quand t'étais en train de faire PIPI ! *C'est infesté de Brownies*",
+          "name": "On s'connaît nous deux ?! C'est à toi que j'ai volé le bébé quand t'étais en train de faire PIPI ! *C'est infesté de Brownies*",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Les Brownies sureveillent et protèges Elora. Pour chaque carte adverse du mon de « WILLOW » sur le terrain vous gagnez : +30 PV / +40 ATQ.",
+          "text": "Les Brownies surveillent et protègent Elora. Pour chaque carte adverse du monde de « WILLOW » sur le terrain vous gagnez : +30 PV / +40 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -222,7 +222,7 @@
             "count": 3
           },
           "kind": "active",
-          "text": "Ranon va raconter une histoire à 1 carte sur le terrain, elle sera endormie pour TOUT le reste de la partie SAUF si elle subit des dégâts peu importe leur forme ou source. Lancez de dés : 1-3 : carte de votre terrain. 4-6 : carte du terrain adverse.",
+          "text": "Ranon va raconter une histoire à 1 carte sur le terrain, elle sera endormie pour TOUT le reste de la partie SAUF si elle subit des dégâts peu importe leur forme ou source. Lancer de dés : 1-3 : carte de votre terrain. 4-6 : carte du terrain adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -256,7 +256,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Razel se déchaine, vous infligez -100 PV aux adversaires et les étourdissez pendant 2 tours.",
+          "text": "Razel se déchaîne, vous infligez -100 PV aux adversaires et les étourdissez pendant 2 tours.",
           "effects": [
             {
               "op": "damageEnemies",
@@ -286,13 +286,13 @@
           ]
         },
         {
-          "name": "Nous devons briser le sortillège de Bavmorda la maléfique !",
+          "name": "Nous devons briser le sortilège de Bavmorda la maléfique !",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Fait perdre la moitié de ses stats à Bavmorda, de plus BOOST les « Nelwins » : +50 ATQ / +80 PV.",
+          "text": "Fait perdre la moitié de ses stats à Bavmorda, de plus BOOSTE les « Nellwins » : +50 ATQ / +80 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -335,13 +335,13 @@
           ]
         },
         {
-          "name": "Ma reine, j'ai détruis le château de Galathorn",
+          "name": "Ma reine, j'ai détruit le château de Galathorn",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "passive",
-          "text": "Si Kael est SEUL sur le terrain, il devient alors extrêment dangereux,gagnant : +100 ATQ / ET fait disparaître TOUS les « Nelwins » présent.",
+          "text": "Si Kael est SEUL sur le terrain, il devient alors extrêmement dangereux, gagnant : +100 ATQ / ET fait disparaître TOUS les « Nellwins » présents.",
           "effects": [
             {
               "op": "unsupported",
@@ -368,13 +368,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "OYEZ ! Le Grand-Aldwin va mnt choisir son apprenti,que les candidats s'avancent.",
+          "name": "OYEZ ! Le Grand-Aldwin va maintenant choisir son apprenti, que les candidats s'avancent.",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "passive",
-          "text": "<PASSIF>. Aldwin est dans la place,tous les 4 tours il peut octroyer SOIT +60 PV ou +30 ATQ à la carte de son choix. (Ne peut s'appliquer 2x sur la même carte)",
+          "text": "<PASSIF>. Aldwin est dans la place, tous les 4 tours il peut octroyer SOIT +60 PV ou +30 ATQ à la carte de son choix. (Ne peut s'appliquer 2x sur la même carte)",
           "effects": [
             {
               "op": "unsupported",
@@ -389,7 +389,7 @@
             "count": 1
           },
           "kind": "flavor",
-          "text": "Caca de pigeon sur Burgelkut."
+          "text": "Caca de pigeon sur Burglekutt."
         }
       ],
       "image": null
@@ -419,7 +419,7 @@
             "count": 3
           },
           "kind": "passive",
-          "text": "Lorsqu'une des têtes achèves 1 cible elle la mange lui rendant +70 PV. Si une tête vient à mourir, elle repousse après 4 tours avec le total de ses PV.",
+          "text": "Lorsqu'une des têtes achève 1 cible, elle la mange, lui rendant +70 PV. Si une tête vient à mourir, elle repousse après 4 tours avec le total de ses PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -450,7 +450,7 @@
             "count": 1
           },
           "kind": "active",
-          "text": "Vous volez le lait d'Elora, choisissez 1 carte adverse, vous lui ôtez -50 PV et les distribués.",
+          "text": "Vous volez le lait d'Elora, choisissez 1 carte adverse, vous lui ôtez 50 PV et les distribuez.",
           "effects": [
             {
               "op": "unsupported",
@@ -494,7 +494,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Je sers la cause du Nellwins",
+          "name": "Je sers la cause des Nellwins",
           "power": {
             "icon": "fist",
             "count": 2
@@ -515,7 +515,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Pris de rage « Madmartigan » peut attaquer 3 ennemies tous les 3 tours, de plus si Airk est sur le terrain il gagne +30 ATQ.",
+          "text": "Pris de rage « Madmartigan » peut attaquer 3 ennemis tous les 3 tours, de plus si Airk est sur le terrain il gagne +30 ATQ.",
           "effects": [
             {
               "op": "multiAttack",
@@ -551,7 +551,7 @@
             "count": 1
           },
           "kind": "startOfTurn",
-          "text": "Tous les 2tours « Madmartigan » et un allié de son choix gagnent +30 PV.",
+          "text": "Tous les 2 tours « Madmartigan » et un allié de son choix gagnent +30 PV.",
           "effects": [
             {
               "op": "every",
@@ -590,13 +590,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Il y a une malédiction ici pek ! Tu vois ces gens ?! Ouvre les yeux tout tombe en ruine et ca ne... Des Trolls ... *J'ai horreur des Trolls !*",
+          "name": "Il y a une malédiction ici pek ! Tu vois ces gens ?! Ouvre les yeux, tout tombe en ruine et ça ne... Des Trolls ... *J'ai horreur des Trolls !*",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Si la carte « Troll » se trouve dansune main ou un cimetière elle passe sur votre terrain. Malédiction de Tirasline : dans 7 tours TOUTES les cartes adverses seront détruites et RIEN ne pourras y faire.",
+          "text": "Si la carte « Troll » se trouve dans une main ou un cimetière elle passe sur votre terrain. Malédiction de Tirasline : dans 7 tours TOUTES les cartes adverses seront détruites et RIEN ne pourra y faire.",
           "effects": [
             {
               "op": "unsupported",
@@ -630,22 +630,22 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "*C'est c'que j'ai dis ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
+          "name": "*C'est c'que j'ai dit ! SAPPERSTEIN !* Oui tout à fait euh.. c'est Vrai !",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "flavor",
-          "text": "Enfants de Kata et Willow, Mims & Ranon formes un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ."
+          "text": "Enfants de Kata et Willow, Mims & Ranon forment un duo tout à fait compétent : Mims : 70 PV / 60 ATQ. Ranon : 60 PV / 70 ATQ."
         },
         {
-          "name": "Et les brownies ? Et les dragons Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'jai horreur des trolls*",
+          "name": "Et les brownies ? Et les dragons ? Et les Trolls ? Les Trolls qui t'arrachent la figure *Ranon ! Tu sais bien qu'j'ai horreur des trolls*",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous doublez le lancé de dés de « Nellwins RockBand » en plus d'augmenter vos stats de +50 PAR « Nellwins » présent sur le terrain.",
+          "text": "Vous doublez le lancer de dés de « Nellwins RockBand » en plus d'augmenter vos stats de +50 PAR « Nellwins » présents sur le terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -703,7 +703,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Donne moi à boire Peck ! Ou j'trétrangle , t'as compris ?! De l'eau ! * Ou.. Ouilli !* Dépêche toi ! Donnez moi d'leau misérable Peck ! C'est un daikini on à d'la chances QUOI tu veux lui donner l'bébé ?! Ufgood ! On as les soldats à nos trousses. Mais nous on s'en vas !",
+          "name": "Donne-moi à boire Peck ! Ou j't'étrangle, t'as compris ?! De l'eau ! * Ou.. Ouilli !* Dépêche-toi ! Donnez-moi d'l'eau misérable Peck ! C'est un Daïkini, on a d'la chance QUOI tu veux lui donner l'bébé ?! Ufgood ! On a les soldats à nos trousses. Mais nous on s'en va !",
           "power": {
             "icon": "eye",
             "count": 3
@@ -736,7 +736,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Aidez ma fille à retrouver un minuscule petit enfant qui on ne sait comment arrive à lui filer entre les doigts *Je n'ai pas besoin de lui mère!* Tu f'ra ce que je t'ordonnes !",
+          "name": "Aidez ma fille à retrouver un minuscule petit enfant qui, on ne sait comment arrive à lui filer entre les doigts *Je n'ai pas besoin de lui, mère !* Tu f'ras ce que je t'ordonne !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -757,7 +757,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Exilé cet enfant dans la 13ème nuit ! Vous doublez l'ATQ d'une de vos cartes pour 2 tours avant qu'elle ne se suicide.",
+          "text": "Exilez cet enfant dans la 13ème nuit ! Vous doublez l'ATQ d'une de vos cartes pour 2 tours avant qu'elle ne se suicide.",
           "effects": [
             {
               "op": "scale",
@@ -784,7 +784,7 @@
     {
       "id": "wi-reine-bavmorda-transformee",
       "set": "willow",
-      "name": "Reine-Bavmorda(transformée)",
+      "name": "Reine-Bavmorda (transformée)",
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -846,7 +846,10 @@
         }
       ],
       "flavor": "Vous êtes immunisés contre les expulsions de terrain.",
-      "image": null
+      "image": null,
+      "aliases": [
+        "Reine-Bavmorda(transformée)"
+      ]
     },
     {
       "id": "wi-sorsha",
@@ -861,13 +864,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "*Sorsha il nous faut un bélier !* Coupez cette arbre, vite !",
+          "name": "*Sorsha il nous faut un bélier !* Coupez cet arbre, vite !",
           "power": {
             "icon": "fist",
             "count": 3
           },
           "kind": "passive",
-          "text": "Sorsha perce TOUS les blindage et peut détruire le « Coffre à jouet de Duncan » et le « Fort Knox » en 1 attaque; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV.",
+          "text": "Sorsha perce TOUS les blindages et peut détruire le « Coffre à jouet de Duncan » et le « Fort Knox » en 1 attaque ; de plus elle inflige le double de ses dégâts aux ennemis ayant PLUS de 350 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -876,7 +879,7 @@
           ]
         },
         {
-          "name": "Toi ! Es tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?!",
+          "name": "Toi ! Es-tu la mère de cette enfant ?! Je suis ta lune ?! Ton ciel étoilé ?!",
           "power": {
             "icon": "fist",
             "count": 2
@@ -979,7 +982,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "cette carte se joue face cachée.",
+          "text": "Cette carte se joue face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -994,7 +997,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaques tours et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également.",
+          "text": "La première carte que votre adversaire jouera ayant 150 PV ou plus se retrouvera COLLÉE par le Troll. Le Troll inflige ses dégâts à chaque tour et ne peut subir de dégâts QUE grâce à une carte sort infligeant des dégâts bruts. Si l'hôte de votre Troll meurt, le Troll meurt également.",
           "effects": [
             {
               "op": "unsupported",
@@ -1019,13 +1022,13 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Écoutes demi portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI tu y iras travailler dans les mines !",
+          "name": "Écoute demi-portion ! Tes champs se labourent pas tout seuls, PENSE un peu à ÇA ! J'aurai cette terre un jour Uffgood et TOI t'y iras travailler dans les mines !",
           "power": {
             "icon": "leaf",
             "count": 3
           },
           "kind": "active",
-          "text": "Votre adversaire doit s'occuper des ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours.",
+          "text": "Votre adversaire doit s'occuper de ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours.",
           "effects": [
             {
               "op": "unsupported",
@@ -1049,22 +1052,22 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Vohnkar est le plus valeureux guerrier du village, nous avons besoin de lui icî, Vohnkar un pas en arrière !",
+          "name": "Vohnkar est le plus valeureux guerrier du village, nous avons besoin de lui ici, Vohnkar un pas en arrière !",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Le plus puissant des Nelwins fait son apparition."
+          "text": "Le plus puissant des Nellwins fait son apparition."
         },
         {
-          "name": "Donne m'en une bien mûre,PARFAIT !",
+          "name": "Donne-m'en une bien mûre, PARFAIT !",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "startOfTurn",
-          "text": "Vohnkar fait le plein de vitamines, il veut faire un tête avec Kael. 1/3 tours, il se soigne 30 PV.",
+          "text": "Vohnkar fait le plein de vitamines, il veut faire un tête avec Kael. 1/3 tours, il se soigne de 30 PV.",
           "effects": [
             {
               "op": "every",
@@ -1084,9 +1087,10 @@
     {
       "id": "wi-willow-uffgood",
       "set": "willow",
-      "name": "WIllow-Uffgood",
+      "name": "Willow-Uffgood",
       "aliases": [
-        "Willow"
+        "Willow",
+        "WIllow-Uffgood"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -1097,7 +1101,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Je n'tavertirai pas 2 fois ! Tu vois ce gland ? Je te le lance et tu te change en pierre ! *Ooh j'ai peur arrête !*",
+          "name": "Je n't'avertirai pas 2 fois ! Tu vois ce gland ? Je te le lance et tu te changes en pierre ! *Ooh j'ai peur arrête !*",
           "power": {
             "icon": "fist",
             "count": 2
@@ -1120,7 +1124,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous utilisez la magie de Fin-Razel qui boost TOUS les « Nellwins » : +70 ATQ / +70 PV.",
+          "text": "Vous utilisez la magie de Fin-Razel qui booste TOUS les « Nellwins » : +70 ATQ / +70 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -1129,7 +1133,7 @@
           ]
         },
         {
-          "name": "On s'ra des héros Des héros tu crois ? On va vous couvrir de médailles ! Ouiii des médailles !",
+          "name": "On s'ra des héros Des héros, tu crois ? On va vous couvrir de médailles ! Ouiii des médailles !",
           "power": {
             "icon": "fist",
             "count": 1

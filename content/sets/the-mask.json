@@ -72,7 +72,7 @@
           ]
         },
         {
-          "name": "*Les flics sont venus ce matin.. Ils avaient vrmt envie de fermer le club*",
+          "name": "*Les flics sont venus ce matin.. Ils avaient vraiment envie de fermer le club*",
           "power": {
             "icon": "flame",
             "count": 1
@@ -87,13 +87,13 @@
           ]
         },
         {
-          "name": "*cest un truc à me faire rater mon swing à TOUT les coups !",
+          "name": "C'est un truc à me faire rater mon swing à TOUS les coups !",
           "power": {
             "icon": "flame",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Dorian à voulu faire le fou mnt il paye les pots cassés : -50 PV mais sous la colère il gagne +70 ATQ.",
+          "text": "Dorian a voulu faire le fou, maintenant il paye les pots cassés : -50 PV, mais sous la colère il gagne +70 ATQ.",
           "effects": [
             {
               "op": "damage",
@@ -138,13 +138,13 @@
           ]
         },
         {
-          "name": "*vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
+          "name": "*Vous vous sentez bien patron ?* J'me suis jamais senti aussi bien d'ma vie crétin !",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses bléssées.",
+          "text": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses blessées.",
           "effects": [
             {
               "op": "unsupported",
@@ -153,13 +153,13 @@
           ]
         },
         {
-          "name": "Explosez moi ça !!!",
+          "name": "Explosez-moi ça !!!",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Dorian éxécute sa cible en 1 coup si elle possède - de 80PV.",
+          "text": "Dorian exécute sa cible en 1 coup si elle possède - de 80 PV.",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -171,13 +171,13 @@
           ]
         },
         {
-          "name": "Liquidez le !!!",
+          "name": "Liquidez-le !!!",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "Si votre cible meurt suite à votre attaque vous pouvez re-attaquer.",
+          "text": "Si votre cible meurt suite à votre attaque vous pouvez réattaquer.",
           "effects": [
             {
               "op": "onKill",
@@ -202,13 +202,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "T'inquiète pas le Docteur s'apprète à opérer",
+          "name": "T'inquiète pas le Docteur s'apprête à opérer",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox » , en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayants plus de 170 PV.",
+          "text": "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox », en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayant plus de 170 PV.",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -259,7 +259,7 @@
           ]
         },
         {
-          "name": "Il sagit en fait du masque de Loki ... Ou alors le Masque du Masque",
+          "name": "Il s'agit en fait du masque de Loki ... Ou alors le Masque du Masque",
           "power": {
             "icon": "eye",
             "count": 2
@@ -289,7 +289,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Aller cherche le masque Milo !",
+          "name": "Allez cherche le masque Milo !",
           "power": {
             "icon": "star",
             "count": 2
@@ -371,7 +371,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Votre adversaire fait trop de bruit, vous lui coupez les vivres; TOUTES ses cartes perdent : -50 PV.",
+          "text": "Votre adversaire fait trop de bruit, vous lui coupez les vivres ; TOUTES ses cartes perdent : -50 PV.",
           "effects": [
             {
               "op": "damageEnemies",
@@ -380,13 +380,13 @@
           ]
         },
         {
-          "name": "*Le CocoBongoClub, tout nouveau tout chaud!*",
+          "name": "*Le CocoBongoClub, tout nouveau tout chaud !*",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Charlie vous invite à sortir ce soir, ca va zooker fort"
+          "text": "Charlie vous invite à sortir ce soir, ça va zouker fort."
         }
       ],
       "flavor": "La transformation en carte « The Mask » n'est possible qu'AVEC la carte « Masque de Loki »",
@@ -429,7 +429,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Tu tombes bien mon loulou j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fou ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.",
+          "text": "Tu tombes bien mon loulou, j'ai remonté ma pendule, REGARDE ! Dans 3 secondes j'te fais couiner l'nez et j'te fous ton slobar sur la tête. Le masque est tellement fou et excentrique qu'il peut attaquer 2 cibles en même temps.",
           "effects": [
             {
               "op": "multiAttack",
@@ -444,7 +444,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss » , mais , un p'tit peu plus fort : +30 ATQ / +30 PV.",
+          "text": "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss », mais un p'tit peu plus fort : +30 ATQ / +30 PV.",
           "effects": [
             {
               "op": "unsupported",

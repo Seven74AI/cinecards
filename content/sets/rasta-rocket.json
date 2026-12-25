@@ -24,7 +24,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Ce joue face cachée, retournez la lors de la 1ere utilisation et concervez la jusqu'à utiliser le 2eme effet",
+          "text": "Se joue face cachée, retournez-la lors de la 1ère utilisation et conservez-la jusqu'à utiliser le 2ème effet.",
           "effects": [
             {
               "op": "unsupported",
@@ -33,13 +33,13 @@
           ]
         },
         {
-          "name": "Eh les jamaïcains vous êtes à votre place ici j'vous conseil fisa de retourner d'où vous venez",
+          "name": "Eh les Jamaïcains, vous êtes à votre place ici j'vous conseille fissa de retourner d'où vous venez",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "active",
-          "text": "CONTRE SORT",
+          "text": "CONTRE-SORT",
           "effects": [
             {
               "op": "unsupported",
@@ -48,13 +48,13 @@
           ]
         },
         {
-          "name": "Vient par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. »",
+          "name": "Viens par là toi ! Dis moi c'que tu vois ?! « Je vois ... » Je vois un type FIER ! « Oui.. » Je vois un type FORT ! « Un type Fort ! .. »",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "active",
-          "text": "COURBE SORT",
+          "text": "COURBE-SORT",
           "effects": [
             {
               "op": "unsupported",

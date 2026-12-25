@@ -21,7 +21,7 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Bonjour.. J'mappelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...",
+          "name": "Bonjour.. J'm'appelle Monsieur :') .. Denis ! .. Ouvrez la bouche et dites Aaaaah .. Oh Oh ...",
           "power": {
             "icon": "flame",
             "count": 2
@@ -44,7 +44,7 @@
             "count": 4
           },
           "kind": "passive",
-          "text": "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perds la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but e soigner infliges des dégâts.",
+          "text": "(usage unique). Détergent pour narrines : retire -20 ATQ/t à une carte jusqu'à un minimum de 40. Aspirine en fond d'gorge : choisissez 1 carte, elle perd la moitié de ses STATS pendant 2 tours. Haricots bouillants : inflige -60 PV à 1 carte ainsi que -20 PV pendant 2 tours. Aspi peinture : pendant les 2 prochaines tours les cartes ayant pour but de soigner infligent des dégâts.",
           "effects": [
             {
               "op": "unsupported",
@@ -68,13 +68,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Qu'est c'que tu mange là mon pote .. Mmh ? *Une pomme*",
+          "name": "Qu'est-c'que tu manges là mon pote .. Mmh ? *Une pomme*",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "active",
-          "text": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main.)",
+          "text": "Choisissez 1 carte dans la main de votre adversaire (sans regarder sa main).",
           "effects": [
             {
               "op": "stealFromHand",
@@ -83,13 +83,13 @@
           ]
         },
         {
-          "name": "*Dépêchez vous de manger les bons haricots, Aller, Aller, Aller* GniiIIieeuuUuh !",
+          "name": "*Dépêchez-vous de manger les bons haricots, Allez, Allez, Allez* GniiIIieeuuUuh !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chaud, elle pète partout et gaze le terrain : -30 PV à TOUS.",
+          "text": "Vous forcez 1 carte adverse à manger vos haricots périmés et trop chauds, elle pète partout et gaze le terrain : -30 PV à TOUS.",
           "effects": [
             {
               "op": "damage",
@@ -120,7 +120,7 @@
             "count": 1
           },
           "kind": "afterAttack",
-          "text": "Attaque bégueillante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer.",
+          "text": "Attaque bégayante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer.",
           "effects": [
             {
               "op": "schedule",
@@ -143,7 +143,7 @@
           ]
         }
       ],
-      "flavor": "Comment ca peut grandir un train ?",
+      "flavor": "Comment ça peut grandir un train ?",
       "image": null
     },
     {
@@ -165,7 +165,7 @@
             "count": 1
           },
           "kind": "flavor",
-          "text": "Sayez... Mr.Willson en a marre ! Courrez !"
+          "text": "Ça y est... Mr.Willson en a marre ! Courez !"
         }
       ],
       "image": null

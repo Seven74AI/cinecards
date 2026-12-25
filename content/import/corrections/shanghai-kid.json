@@ -1,0 +1,46 @@
+{
+  "sk-a-la-tienne-john": {
+    "Pendant 3 tours les cartes adverses sont ivrent et perdent la moitier de leur PV au 2nd tour après leur entrée.": "Pendant 3 tours les cartes adverses sont ivres et perdent la moitié de leurs PV au 2nd tour après leur entrée.",
+    "Si « Roy O'Banon » et « Shangai Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ.": "Si « Roy O'Bannon » et « Shangaï-Kid » sont sur le terrain, ils gagnent : +100 PV / +100 ATQ."
+  },
+  "sk-attaque-de-diligeance": {
+    "Attaque de diligeance": "Attaque de diligence",
+    "Cette carte se joue face cachée": "Cette carte se joue face cachée.",
+    "*C'est ca l'train ?* ..... Bon d'accord.. On improvises comme d'habitude, on saute dans l'train , on prends l'pognon et on fout l'camp ca vous va ? Aller ! Remuez vous les gars ! WALLACE ! Qu'est c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !": "*C'est ça l'train ?* ..... Bon d'accord.. On improvise comme d'habitude, on saute dans l'train, on prend l'pognon et on fout l'camp ça vous va ? Allez ! Remuez-vous les gars ! WALLACE ! Qu'est-c'que tu fais ?! *j'improvise !* Nan faux c'est pas comme ça qu'on improvise !",
+    "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main ( celle de votre choix OR terrain et sorts ).": "Vous êtes surpris par le plan de Roy, la prochaine carte que votre adversaire jouera pourra être remplacée par 1 carte de votre main (celle de votre choix OR terrain et sorts)."
+  },
+  "sk-lao-fang": {
+    "Pardonnez moi si je n'me prosternne pas *Calvin ! Cet homme est un.. Un traitre*": "Pardonnez-moi si je n'me prosterne pas *Calvin ! Cet homme est un.. Un traître*",
+    "Nous autres les Chinois Mr.Anderws.. On ne négocies qu'UNE seule FOIS !": "Nous autres les Chinois Mr.Anderws.. On ne négocie qu'UNE seule FOIS !",
+    "« Shangaï-Kid » et « Princesse PeyPey » voit leur stat diminué de 50%.": "« Shangaï-Kid » et « Princesse PeyPey » voient leurs stats diminuées de 50%."
+  },
+  "sk-le-chef-de-tribu": {
+    "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes,elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangai-Kid » gagnent : +150 PV / +100 ATQ.": "Le chef de tribu vous remercie pour avoir sauvé sa seconde fille contre la tribu rivale. En récompense, vous choisissez 1 de vos cartes, elle gagne : +100 PV / +60 ATQ. Également, TOUTES vos cartes du monde de « Shangaï-Kid » gagnent : +150 PV / +100 ATQ."
+  },
+  "sk-marchal-natan-van-cleef": {
+    "Et je conseil à l'ordUUre qu'est avec toi d'en faire autant !": "Et je conseille à l'ordUUre qu'est avec toi d'en faire autant !",
+    "Van Cleef est vénère lorsqu'il inflige des dégâts il blèsse la carte adverse la plus proche de sa cible lui infligeant la moitié de ses dégâts.": "Van Cleef est vénère : lorsqu'il inflige des dégâts, il blesse la carte adverse la plus proche de sa cible, lui infligeant la moitié de ses dégâts.",
+    "Mais c'est la Shangai KID !": "Mais c'est la Shangaï KID !",
+    "AU prochain tour vous aurez 3 PIÈCES supplementaires.": "Au prochain tour vous aurez 3 PIÈCES supplémentaires."
+  },
+  "sk-princesse-peypey": {
+    "soutiens": "soutien",
+    "Je vous en prie relevez vous ! Ne vous prosternez pas ! Debout !": "Je vous en prie relevez-vous ! Ne vous prosternez pas ! Debout !",
+    "Vos adversaires se prosternent et ne peuvent faire d'actions pendant 1 tour.": "Vos adversaires se prosternent et ne peuvent faire d'action pendant 1 tour.",
+    "Et que fait-il au juste ? *d'ison que c'est un genre de filentrope, il aide les immigrants chinois à se remettres sur pieds": "Et que fait-il au juste ? *Disons que c'est un genre de philanthrope, il aide les immigrants chinois à se remettre sur pied*",
+    "Ramène 1 carte de votre cimetière et Boost « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ.": "Ramène 1 carte de votre cimetière et booste « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ."
+  },
+  "sk-roy-o-bannon": {
+    "Roy O'bannon": "Roy O'Bannon",
+    "Vous appellez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.": "Vous appelez à l'aide, vous faites entrer 1 carte sur le terrain ayant 100 PV ou moins. De plus vous avez Charge.",
+    "Mais regarde ces arbres ! Jhon je n'connais pas le nom dc'es arbres il faut qu'japrenne le nom d'ces arbres": "Mais regarde ces arbres ! John, je n'connais pas le nom d'ces arbres, il faut qu'j'apprenne le nom d'ces arbres",
+    "Roy veut se cultiver, il invoque la puissance de ses ancêtres copiant les STATS d'une carte de VOTRE cimetière.": "Roy veut se cultiver, il invoque la puissance de ses ancêtres en copiant les STATS d'une carte de VOTRE cimetière.",
+    "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ca l'train ?*": "J'ai calculé la vitesse du train et celle de nos chevaux *c'est ça l'train ?*",
+    "Lancé de dés : 1-3 = attaque 2 FOIS/ 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS.": "Lancer de dés : 1-3 = attaque 2 FOIS / 1-6 = inflige vos dégâts à vos POINTS DE VIE PERSONNELS."
+  },
+  "sk-shangai-kid": {
+    "*Regarde cette affiche qu'est c'qu'elle dit ?!* Elle dit qu'sa excite les filles :)": "*Regarde cette affiche qu'est-c'qu'elle dit ?!* Elle dit qu'ça excite les filles :)",
+    "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )": "Et apparemment le Marchal aussi... Chang tire à tout va avec des Chipi Chawa. (Chipi Chawa ?)",
+    "Chang Wayne rentre dans une colère sans précédent... BERSERK ! ( 1/3 tours, vous infligez le double de vos dégâts )": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! (1/3 tours, vous infligez le double de vos dégâts)"
+  }
+}

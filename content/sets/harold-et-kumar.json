@@ -22,13 +22,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "OUAIS KUUUMAR !! Ca s'écrit avec 2 n comme mon cul !",
+          "name": "OUAIS KUUUMAR !! Ça s'écrit avec 2 n comme mon cul !",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous doublez les stats des cartes de types flics sur le terrain.",
+          "text": "Vous doublez les stats des cartes de type flics sur le terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -52,13 +52,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Quand est c'que vous allez .. M.M'montrer... Ces Ffoutus dossiers ?!",
+          "name": "Quand est-c'que vous allez .. M.M'montrer... Ces Ffoutus dossiers ?!",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous re-organisez les 5 prochaines cartes de la pioche adverse.",
+          "text": "Vous réorganisez les 5 prochaines cartes de la pioche adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -83,7 +83,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "Ca m'semblais être un bon buisson pour pisser, pk vous pissez d'sus vous ?",
+          "name": "Ça m'semblait être un bon buisson pour pisser, pourquoi vous pissez d'sus vous ?",
           "power": {
             "icon": "leaf",
             "count": 1
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "name": "Ooh vous êtes le roi d'la fôret ? Espèce d'enculeur d'arbres ! Est c'que c'est votre BUISSON SPÉCIALE ?!",
+          "name": "Ooh vous êtes le roi d'la forêt ? Espèce d'enculeur d'arbres ! Est-c'que c'est votre BUISSON SPÉCIAL ?!",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -134,7 +134,7 @@
             "count": 1
           },
           "kind": "onAttacked",
-          "text": "Passif - POISON : vos attaquants subissent -10PV/t , méga pustule sordide.",
+          "text": "Passif - POISON : vos attaquants subissent -10PV/t, méga pustule sordide.",
           "effects": [
             {
               "op": "status",
@@ -145,7 +145,7 @@
           ]
         },
         {
-          "name": "Enchanté cuni j'mappelle Randy mais tout le monde m'appelle face de cul",
+          "name": "Enchanté cuni, j'm'appelle Randy mais tout le monde m'appelle face de cul",
           "power": {
             "icon": "fist",
             "count": 2
@@ -207,7 +207,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "L'intérrogatoire à commencé, choisissez 1 carte adverse sur le terrain elle voit ses PV / ATQ diminués de -10/t. ( jusqu'à 0 )",
+          "text": "L'interrogatoire a commencé, choisissez 1 carte adverse sur le terrain, elle voit ses PV / ATQ diminuer de 10/t. (jusqu'à 0)",
           "effects": [
             {
               "op": "schedule",
@@ -231,7 +231,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Goldstein & Rosenberg volent 5 pièces à votre adversaire lors de leurs arrivée, vous pouvez les utiliser pendant ce tour. Votre adversaire sera privé de 5 pièces au prochain tour.",
+          "text": "Goldstein & Rosenberg volent 5 pièces à votre adversaire lors de leur arrivée, vous pouvez les utiliser pendant ce tour. Votre adversaire sera privé de 5 pièces au prochain tour.",
           "effects": [
             {
               "op": "stealCoins",
@@ -267,7 +267,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Lancez de dés : 1-3 = les STATS de VOS cartes sonts doublés / 4-6 = les STATS de votre ADVERSAIRE sonts doublés.",
+          "text": "Lancer de dés : 1-3 = les STATS de VOS cartes sont doublés / 4-6 = les STATS de votre ADVERSAIRE sont doublés.",
           "effects": [
             {
               "op": "dice",
@@ -301,13 +301,13 @@
           ]
         },
         {
-          "name": "Sur une échelle de 1 à 10, 10 étant le plus Extreme, ca valait au moins 8 !",
+          "name": "Sur une échelle de 1 à 10, 10 étant le plus Extreme, ça valait au moins 8 !",
           "power": {
             "icon": "flame",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Vous jettez 2 dés : si vous obtenez moins de 10 vous piochez 1 carte/10 ou plus JACKPOT vous obtenez +10 PIÈCES au prochain tour.",
+          "text": "Vous jetez 2 dés : si vous obtenez moins de 10 vous piochez 1 carte/10 ou plus JACKPOT vous obtenez +10 PIÈCES au prochain tour.",
           "effects": [
             {
               "op": "dice",
@@ -431,13 +431,13 @@
           ]
         },
         {
-          "name": "C'était quoi ça un Pterodactile ?",
+          "name": "C'était quoi ça un ptérodactyle ?",
           "power": {
             "icon": "flame",
             "count": 1
           },
           "kind": "flavor",
-          "text": "Extrême Cheetos ."
+          "text": "Extrême Cheetos."
         }
       ],
       "image": null
@@ -458,7 +458,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Avez vous vu cette licorne ?! Sa corne éteincellait",
+          "name": "Avez-vous vu cette licorne ?! Sa corne étincelait",
           "power": {
             "icon": "star",
             "count": 2
@@ -475,7 +475,7 @@
           ]
         },
         {
-          "name": "Aurevoir, je t'aime ! J'suis l'meilleur !",
+          "name": "Au revoir, je t'aime ! J'suis l'meilleur !",
           "power": {
             "icon": "star",
             "count": 1
@@ -505,13 +505,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "On as 2 planeurs au 3ème *j'veux juste discuter*",
+          "name": "On a 2 planeurs au 3ème *j'veux juste discuter*",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Envoi toutes les cartes adverses coûtants 3 PO ou moins dans votre cimetière.",
+          "text": "Envoie toutes les cartes adverses coûtant 3 PO ou moins dans votre cimetière.",
           "effects": [
             {
               "op": "unsupported",
@@ -520,13 +520,13 @@
           ]
         },
         {
-          "name": "*Et que j'ty reprennes plus !* Oui promis j'le f'rais plus Agent Palombo « féssée ! »",
+          "name": "*Et que j't'y reprenne plus !* Oui promis j'le f'rais plus Agent Palombo « fessée ! »",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Pendant ce tour vous pouvez jouer gratuitement les cartes coûtants 3 PO ou moins.",
+          "text": "Pendant ce tour vous pouvez jouer gratuitement les cartes coûtant 3 PO ou moins.",
           "effects": [
             {
               "op": "playFree",
@@ -550,7 +550,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "*J'peux avoir une chips ?* Srunch .. NooN !",
+          "name": "*J'peux avoir une chips ?* Scrunch .. NooN !",
           "power": {
             "icon": "eye",
             "count": 2

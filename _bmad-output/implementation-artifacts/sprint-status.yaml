@@ -156,6 +156,7 @@ development_status:
   15-10-transformations-fusions-et-equipement-porte: backlog
   15-11-cartes-face-cachee-pieges-et-contre-sorts: backlog
   15-12-regles-de-tour-cas-particuliers-et-textes-a-preciser: backlog
+  15-13-orthographe-des-cartes: done # demandée par Root le 2026-12-25
   epic-15-retrospective: optional
 action_items:
   - id: "epic-8-retro-item-1-découper-styles-css-par-fonctionnalité-e"
@@ -235,4 +236,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-25-2026 18:00
+last_updated: 12-25-2026 18:30

@@ -1,0 +1,245 @@
+{
+  "dv-anakin": {
+    "Lancez de dés : 1-3 - Vous piochez le nb de carte indiqué dans la pioche ADVERSE ; 4-6 - Vous piochez le nb de pièces chez votre ADVERSAIRE.": "Lancer de dés : 1-3 : Vous piochez le nombre de carte indiqué dans la pioche ADVERSE ; 4-6 : Vous piochez le nombre de pièces chez votre ADVERSAIRE."
+  },
+  "dv-barris": {
+    "L'expèrience a commencée. « Barris » gagne +40 PV/ alliés BLÉSSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)": "L'expérience a commencé. « Barris » gagne +40 PV/ alliés BLESSÉS + vous choisissez 1 carte adverse qui se fera attaquer par une carte de son camp au prochain tour. (celle de votre choix)",
+    "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets moi ma musique ! x)": "Ouaiiis ... Vous sentez c'qu'est en train de s'passer ? Et r'mets-moi ma musique ! x)"
+  },
+  "dv-bilal-sparky": {
+    "Bilal va trop vite , il peut attaquer 2 fois.": "Bilal va trop vite, il peut attaquer 2 fois.",
+    "Avec ta touffe de mouton tout l'monde dit qu'ta une tête de con.. Attends !": "Avec ta touffe de mouton tout l'monde dit qu't'as une tête de con.. Attends !"
+  },
+  "dv-borat": {
+    "je borat je kazakstan. Vous echangez une carte de votre terrain avec votre adversaire.": "Je Borat, je Kazakhstan. Vous échangez une carte de votre terrain avec votre adversaire.",
+    "azaaamaat fidel producteur.": "Azaaamaat, fidèle producteur."
+  },
+  "dv-carte-fusion-niv-1": {
+    "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN."
+  },
+  "dv-c-est-payne": {
+    "Double Inigram": "Double Ingram",
+    "Qu'est c'que c'est ? * C'est PAYNE ! * Tuez le !": "Qu'est-c'que c'est ? * C'est PAYNE ! * Tuez-le !",
+    "Remets à NEUF la carte « Max-Payne » et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de types « flics ».": "Remet à NEUF la carte « Max-Payne » et la ramène des cimetières, de plus lui donne : +50 ATQ/+80 PV. Ingram Mac-10 Ofn -30 PV/-30 ATQ sur TOUTES les cartes de type « flics »."
+  },
+  "dv-cousin-skeeter": {
+    "BOBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay": "BOBBY ! NINA ! ... * BuuuUUuuuUuurp * ... J'suis okay.. J'suis okay"
+  },
+  "dv-des-narcotik": {
+    "Monsieur Tintin... Vous allez bien ? Ca va ... ?": "Monsieur Tintin... Vous allez bien ? Ça va ... ?",
+    "TinTin à fait de sacré mélange ce soir et il a perdu Milou, il devra le retrouver à la SPA de gennevilliers Il à croisé le p'tit Jamel dans les transports": "Tintin a fait de sacrés mélanges ce soir et il a perdu Milou, il devra le retrouver à la SPA de Gennevilliers. Il a croisé le p'tit Jamel dans les transports",
+    "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endorts TOUTES les cartes adverses présentes et entrantes .": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endort TOUTES les cartes adverses présentes et entrantes."
+  },
+  "dv-didier": {
+    "Nan oublis ! Oublis le Pain !": "Nan, oublie ! Oublie le Pain !",
+    "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3t.": "Vous oubliez le pain... TOUTES les cartes sur le terrain perdent -20 PV/t pendant 3 tours.",
+    "Vous grognez sur les cartes adverses... sans résultats...": "Vous grognez sur les cartes adverses... sans résultat...",
+    "*Tu lui parles comme à un chien* Et bah quoi ces un chien et alors ? *T'es dégueulasse !*": "*Tu lui parles comme à un chien* Eh bah quoi, c'est un chien et alors ? *T'es dégueulasse !*"
+  },
+  "dv-eclope-de-cul-de-jatte": {
+    "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance batard ?!": "Est-ce que c'est ton jour de chance ? Alors ? ... C'est ton jour de chance bâtard ?!",
+    "Choisissez une carte sur le terrain infèrieure à 50 PV : pile, la carte reste / face, la carte sort.": "Choisissez une carte sur le terrain inférieure à 50 PV : pile, la carte reste / face, la carte sort.",
+    "À l'aiiiiiiiiiiide putin !": "À l'aiiiiiiiiiiide putain !",
+    "Vous permet de jouer uen autre carte pendant ce tour": "Vous permet de jouer une autre carte pendant ce tour."
+  },
+  "dv-eddy-malou": {
+    "Eddy-Malou ( aka.le savoir )": "Eddy-Malou (a.k.a le savoir)",
+    "A part le végétarien là , le végatalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..": "À part le végétarien là, le végétalisme .. C'est l'héstime du SAVOIR, les gens qui savent beaucoup de choses .. E double D Y trait d'union..",
+    "Eddy peut copier les effets d'1 carte alliée. (1fois)": "Eddy peut copier les effets d'1 carte alliée. (1 fois)",
+    "Eddy choisi 1 carte et INVERSE ses PV / ATQ.": "Eddy choisit 1 carte et INVERSE ses PV / ATQ.",
+    "Eddy peut bloquer 1 attaque adverse. (1fois)": "Eddy peut bloquer 1 attaque adverse. (1 fois)"
+  },
+  "dv-etienne-le-bolideur": {
+    "Etienne le bolideur": "Étienne le bolideur",
+    "Méfiez vous des odeurs niveaux 6.. Un cousin éloigné d'Eddy": "Méfiez-vous des odeurs niveau 6.. Un cousin éloigné d'Eddy",
+    "Ca n'y parait pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici , ca pousse ! Ici vous avez .. les hauts vents , les béqués..": "Ça n'y paraît pas ! Quand vous avez un client qui vous dit je dois être à telle heure ici, ça pousse ! Ici vous avez .. les hauts vents, les béqués..",
+    "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts , les cartes de type dégât soignent.": "Pendant les 3 prochains tours les cartes ayant pour but de soigner infligent des dégâts, les cartes de type dégât soignent."
+  },
+  "dv-fire-in-the-booth": {
+    "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédants des points d'ATQ/PV ne peuvent êtres jouées avant 3 tours.": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédant des points d'ATQ/PV ne peuvent être jouées avant 3 tours."
+  },
+  "dv-francois-l-embrouille": {
+    "Le gars j'lai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !": "Le gars j'l'ai démoli et PAF ! PAF ! TAF ! TAF ! .. Et PAF ! Coup d'boule coup d'boule coup d'boule coup d'boule coup d'boule ! .. Et PAF !",
+    "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut re-attaquer 2 fois de suite.": "François peut attaquer 2 fois. Si la cible meurt pendant le tour, il peut réattaquer 2 fois de suite."
+  },
+  "dv-gohou": {
+    "L'oiseau rare ! *Monsieur svp* Laissez moi travailler !": "L'oiseau rare ! *Monsieur svp* Laissez-moi travailler !",
+    "Gohou viens de recevoir un mail plutôt hot, une sorte de gazelle, il gagne +10 ATQ pour chaque carte de type « féminin » sur le terrain.": "Gohou vient de recevoir un mail plutôt hot, une sorte de gazelle : il gagne +10 ATQ pour chaque carte de type « féminin » sur le terrain.",
+    "Vous menacez l'adveraire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire.": "Vous menacez l'adversaire, Ayah, le cyber va vraiment fermer quoi ! VOUS piocherez la prochaine carte destinée à votre adversaire."
+  },
+  "dv-i-m-a-banana": {
+    "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »)."
+  },
+  "dv-jarod": {
+    "Je sors du centre d'expérimentation Sidney expliquez lui": "Je sors du centre d'expérimentation, Sidney expliquez-lui",
+    "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous concervez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se re-initialise à chaque fois que vous jouez avec « Jarod ».": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »)."
+  },
+  "dv-je-veux-de-l-ordre": {
+    "JE VEUX DE L'ORDRE ICI ! J'AI DIS JE VEUX DE L'ORDRE": "JE VEUX DE L'ORDRE ICI ! J'AI DIT JE VEUX DE L'ORDRE",
+    "Equilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. ( jets de dés pour choisir 1 carte ) En cas de nombre impair, 1 carte adverse est sortie.": "Équilibre la table de jeu en ramenant le nombre de cartes adverses à votre nombre de cartes présentes sur votre terrain. (jets de dés pour choisir 1 carte) En cas de nombre impair, 1 carte adverse est sortie."
+  },
+  "dv-l-oeil-de-sauron": {
+    "L'Oeil maléfique du puissant Sauron s'abbât sur la table": "L'Oeil maléfique du puissant Sauron s'abat sur la table",
+    "Tant que l'Oeil de Sauron est présent vous pouvez : Voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effet des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ.": "Tant que l'Oeil de Sauron est présent, vous pouvez voir 1 carte dans la main de votre adversaire à chaque tour. Les terrains adverses sont neutralisés et retournés face cachée. SUPPRIME les effets des FAMILLES adverses. Les cartes adverses perdent -60 PV / -30 ATQ."
+  },
+  "dv-la-chair-des-anges-dechus": {
+    "J'ai goûté la chair des anges déchus.. LOKI ! .. CCTHULU ! .. ERIS ! .. BAPHOMET !": "J'ai goûté la chair des anges déchus.. LOKI ! .. CTHULHU ! .. ERIS ! .. BAPHOMET !",
+    "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses pré-requis ( ex : Le masque ou posséder la version humaine de la carte ). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue.": "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses prérequis (ex : Le masque ou posséder la version humaine de la carte). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue."
+  },
+  "dv-la-chute-du-faucon-noir": {
+    "Hilarant... J'ai bien crû m'entendres !": "Hilarant... J'ai bien cru m'entendre !",
+    "Mets un coup de pression à TOUS vos adversaires : -30 PV.": "Met un coup de pression à TOUS vos adversaires : -30 PV.",
+    "Tu néttoieras les chiottes jusqu'à c'que tu confonde la merde avec les pommes frites !": "Tu nettoieras les chiottes jusqu'à c'que tu confondes la merde avec les pommes frites !",
+    "Vous obligez 1 carte adverse à néttoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour.": "Vous obligez 1 carte adverse à nettoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour."
+  },
+  "dv-lascars-2": {
+    "Tu fumes toi ? Y fumes ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*": "Tu fumes toi ? Y fume ton p'tit frère ? * Bah ouais j'fume, tu jouais avec ton caca j'fumais déjà*",
+    "Vous êtes susrpris de voir votre allié fumer sur le splifl, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.": "Vous êtes surpris de voir votre allié fumer sur le spliff, ceci octroyant +30 PV / +30 ATQ à 2 de vos cartes.",
+    "Hey eh vas-y fait tourner la Beuheur là Papi !": "Hey eh, vas-y, fais tourner la Beuheur là Papi !",
+    "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dés : 1 - 3 = -20 ATQ / 3 - 6 = +20 ATQ à vos cartes.": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dé : 1-3 = -20 ATQ / 3-6 = +20 ATQ à vos cartes."
+  },
+  "dv-le-b-a-l-l-o-n": {
+    "Que voulez vous le plus dans ce jeu ? Et ce nest pas jumanji attention ...": "Que voulez-vous le plus dans ce jeu ? Et ce n'est pas Jumanji attention ...",
+    "A part la victoire, voici ce que ne vous proposons : _ Rempli votrre table des cartes provenants de 50 % votre deck et 50 % du deck adverse. (10 cartes max) _ Vous piochez jusqu'à remplir votre main (10 cartes) et vous obtenez une bourse d'Harvard +60 PO.": "À part la victoire, voici ce que nous vous proposons : _ Remplir votre table de cartes provenant à 50 % de votre deck et à 50 % du deck adverse. (10 cartes max) _ Piocher jusqu'à remplir votre main (10 cartes) et obtenir une bourse d'Harvard +60 PO."
+  },
+  "dv-le-charclo-en-g-a-v": {
+    "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fais moi !* « FERME TA GUEULE ! FTG ! »": "C'est comme si j'avais pris la mer ! J'ai SOORTIII la GrAand Voile ! Et j'ai glissé ... *Uh uh T_T .. J'ai rien fait moi !* « FERME TA GUEULE ! FTG ! »",
+    "Vous faites tizer votre cible puis vous lui urinez dessus ( urine 0% bio de la street/sans sulfate ) lui infligeant -30 PV/tours jusqu'à ce que cette carte soit détruite.": "Vous faites tizer votre cible puis vous lui urinez dessus (urine 0% bio de la street/sans sulfate) lui infligeant -30 PV/tour jusqu'à ce que cette carte soit détruite."
+  },
+  "dv-le-keuf-de-the-mask": {
+    "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ca fumier ?!*": "Des petites lunettes de soleil, un canard en caoutchouc, un bazooka ? *J'ai un permis pour ça* Madame Kelawet en photo *Margarette ! Où t'as eu ça fumier ?!*",
+    "Lancez de dés : 1-2 : Lunettes de soleil, vos ennemies ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjaceantes de votre cible.": "Lancer de dés : 1-2 : Lunettes de soleil, vos ennemis ont 1 chance sur 2 de vous toucher. (1-3 réussi / 4-6 fail) 3-4 : Le canard, vous absorbez les dégâts à la place d'une de vos cartes. 5-6 : Bazooka, vous infligez la moitié de vos dégâts aux cartes adjacentes de votre cible."
+  },
+  "dv-le-mechant-de-ong-bak": {
+    "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouda": "Ton stupide village... Tu vas travailler pour moi.. Tu vas me rendre ma statue de Bouddha",
+    "TOUTES les cartes de type « commune » attaques la carte à leur droite.": "TOUTES les cartes de type « commune » attaquent la carte à leur droite."
+  },
+  "dv-le-mechant": {
+    "J'AI DIS TOUS L'MOOONNDE !!!!": "J'AI DIT TOUT L'MOOONNDE !!!!",
+    "Placez autant de cartes sur le terrain que vous le désirez. ( vous ne pouvez pas vous retrouver avec 0 cartes en mains )": "Placez autant de cartes sur le terrain que vous le désirez. (vous ne pouvez pas vous retrouver avec 0 carte en main)"
+  },
+  "dv-le-roi-et-l-oiseau": {
+    "Le Roi Charles 13 et 8 onft 16 du royaume de Tacicardi ...": "Le Roi Charles 13 et 8 font 16 du royaume de Tacicardi ..."
+  },
+  "dv-les-barjos-punk": {
+    "La squad du fond de la rue sa de sa mère": "La squad du fond de la rue, sa de sa mère",
+    "Calmos la picouse ! Barjo-Ville est à nous ! Tire lui dans la gueule pour jamais !": "Calmos la picouse ! Barjo-Ville est à nous ! Tire-lui dans la gueule pour jamais !"
+  },
+  "dv-milliardaire-russe": {
+    "Ca c'est bien !": "Ça c'est bien !",
+    "Argent comptant ! pendant les 3 prochains tours vole 3 pièces à votre adversaire.": "Argent comptant ! Pendant les 3 prochains tours, volez 3 pièces à votre adversaire.",
+    "Ca c'est pas .. bien !": "Ça c'est pas .. bien !",
+    "Pedant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.": "Pendant les 3 prochains tours vous pouvez RACHETER vos cartes qui viennent à mourir.",
+    "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIE de vos PV à la carte de votre choix.": "Votre fils va manquer le départ de l'arche, vous devez faire un choix : donner TOUTE votre ATQ OU la MOITIÉ de vos PV à la carte de votre choix."
+  },
+  "dv-mimissiku": {
+    "Bon-Jour ! « Y dit bonjour ) la télé xD »": "Bon-Jour ! « Y dit bonjour à la télé xD »",
+    "Mimi à la dalle et intimmide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leur STATS.": "Mimi a la dalle et intimide les personnages féminins, tribunal dans 2 semaines : les cartes FEMMES perdent la moitié de leurs STATS.",
+    "Piochez 1 carte OU prennez 5 pièces au joueur adverse.": "Piochez 1 carte OU prenez 5 pièces au joueur adverse.",
+    "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1fois)": "Le venin de Maïtika pique : -30 PV/t jusqu'à ce que la carte ciblée soit détruite. (1 fois)"
+  },
+  "dv-mr-bean": {
+    "Vous êtes tellement idiot que les cartes adverses vous ignores pendant 2 tours.": "Vous êtes tellement idiot que les cartes adverses vous ignorent pendant 2 tours."
+  },
+  "dv-mr-kouchnoukof": {
+    "Bourré vous inversez les PV/ATQ de votre cible quand vous attaquez.": "Bourré, vous inversez les PV/ATQ de votre cible quand vous attaquez.",
+    "Vous faites boire une carte adverse qui obtient votre 2eme effet.": "Vous faites boire une carte adverse qui obtient votre 2ème effet."
+  },
+  "dv-mr-romano-choukalesku": {
+    "*Mais qui êtes vous Mr.Romano Choukalesku ?* Mon grand mère, monsieur Stoupalacci il était oune gran visionaaire dans mon pays..": "*Mais qui êtes-vous Mr.Romano Choukalesku ?* Ma grand-mère, Monsieur Stoupalacci il était oune gran visionaaire dans mon pays..",
+    "Vous êtes fou, lancez de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliés.": "Vous êtes fou, lancer de dés, vous visez 1 fois sur 2 vos alliés : 1-3 cartes adverses / 4-6 cartes alliées.",
+    "Votre Art se répends sur le eterrain,.. Rien à foutre": "Votre Art se répand sur le terrain... Rien à foutre"
+  },
+  "dv-oeuf-de-sanka": {
+    "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commence à nous gonfler avec ta tambouille ces bananes sentes le rats crevé ! *": "Eh ! Tu veux embrasser mon oeuf ? * NON ! Tu commences à nous gonfler avec ta tambouille ces bananes sentent le rat crevé ! *",
+    "Quelle chance vous avez trouvé l'oeuf de Sanka , WoW :o trop bien ! Placez le prêt de votre deck pendant 10 tours, à chaque tour lancez de dés : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire.": "Quelle chance, vous avez trouvé l'oeuf de Sanka, WoW :o trop bien ! Placez-le près de votre deck pendant 10 tours, à chaque tour, lancez un dé : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire."
+  },
+  "dv-ong-bak-yin": {
+    "Prière à Boudha": "Prière à Bouddha",
+    "Rends 60 PV à TOUTES vos cartes (usage unique)": "Rend 60 PV à TOUTES vos cartes (usage unique)",
+    "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez re-attaquer 2 fois.": "Vous pouvez attaquer 2 fois, si votre cible meurt, vous pouvez réattaquer 2 fois."
+  },
+  "dv-pirates-somaliens": {
+    "Méfier vous des odeurs Niv.3": "Méfiez-vous des odeurs Niv.3",
+    "WARIYA !! WALLAH MILLION SAHAB !! Bâteau.. Amériquain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en somalie tu mangera.. la chèvre tu vas aimer..": "WARIYA !! WALLAH MILLION SAHAB !! Bateau.. Américain ? Toi, Yankee ?* Euh non moi Irlandais * Irlandais .. Irish ! Quand on sera en Somalie tu mangeras.. la chèvre, tu vas aimer..",
+    "La squad de Muse est détérminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire ne puisse piocher.": "La squad de Muse est déterminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire puisse piocher."
+  },
+  "dv-quinn-mallory": {
+    "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux ci est convertie en +PV.": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux-ci est convertie en +PV."
+  },
+  "dv-raoul-jack-bouillon": {
+    "Remettez le dans sa cage !! Nan, épicure !": "Remettez-le dans sa cage !! Nan, épicure !",
+    "Cette carte se joue face cachée": "Cette carte se joue face cachée.",
+    "Je crois queee... c'qui ma frappé chez Raoul c'est ... sont intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pk ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopuloss !": "Je crois queee... c'qui m'a frappé chez Raoul c'est ... son intelligenceuuh INstinctive.. j'crois queee.. c'est c'qui m'a vraiment Séduiiliiiit J'crois que Raoul est quelqu'un d'assez rare de très précieuuuux .. * Oh ouais sympas.. Ah bon pourquoi ?.. Je vois pas où est le problème.. Oh non t'as pas le droit.. mais moi je veux savoir la fin.. Je regarde les images et c'est beau.. Milou ! Tournesol ! Rastapopoulos !"
+  },
+  "dv-roi-heenok": {
+    "Péter leurs chevilles !!!": "Pétez-leur les chevilles !!!",
+    "Le rüger de Hitler !": "Le Ruger de Hitler !",
+    "Vous regardez les 4 prochaines cartes du deck adverse, en choississez 1 puis jetter les 3 autres dans VOTRE cimetière.": "Vous regardez les 4 prochaines cartes du deck adverse, en choisissez 1 puis jetez les 3 autres dans VOTRE cimetière."
+  },
+  "dv-scania": {
+    "Scaaniaaaaa ! Ezat , vas y le frère on monte dans le camion, démarre les orteils": "Scaaniaaaaa ! Ezat, vas-y le frère on monte dans le camion, démarre les orteils",
+    "Rui à démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjaceantes.": "Rui a démarré la machine, le camion fonce à toute allure sur l'autoroute adverse : -160 PV à la carte ciblée puis -80 PV aux cartes adjacentes."
+  },
+  "dv-schneider": {
+    "Moi j'nai rien ! Y m'le faut , y faut que j'lattrappe !": "Moi j'n'ai rien ! Y m'le faut, y faut que j'l'attrape !",
+    "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passez m'voir !!!!!": "Le FBI ?! WhooOooo ! C'est gentil à vous d'être passés m'voir !!!!!",
+    "Ca m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !": "Ça m'aurait plu d'bavarder avec toi mais je dois prendre un vol ! Ahahah !"
+  },
+  "dv-sheitan": {
+    "On a des bells plantes partout ici comme ça ! Aller viens à la grotte chaude, tous l'monde se baigne à poil là bas.. Même MOI ! Aller viens copain x)": "On a des belles plantes partout ici comme ça ! Allez viens à la grotte chaude, tout l'monde se baigne à poil là bas.. Même MOI ! Allez viens copain x)",
+    "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh hp'tite Turk !": "Ben quoi ! T'as eu peur ?! *Nan..N..- je..monsieur* T'as peur de rien toi ! Ahh p'tite Turk !"
+  },
+  "dv-steve-urkl": {
+    "Mr Winslow... C'est moi qu'est fait ca ? Un célèbre sitcom des années 90 oublié ...": "Mr Winslow... C'est moi qu'est fait ça ? Une célèbre sitcom des années 90 oubliée ..."
+  },
+  "dv-stew": {
+    "Stew est patient, il peut attendre longtemps, à chaques tour il voit ses PV/ATQ augmenter de +20.": "Stew est patient, il peut attendre longtemps, à chaque tour il voit ses PV/ATQ augmenter de +20.",
+    "J'fais passer des auditions bidons à une jeune comedienne juste pour m'la taper dans un p'tit hotel miteux": "J'fais passer des auditions bidons à une jeune comédienne juste pour m'la taper dans un p'tit hôtel miteux"
+  },
+  "dv-super-c-13": {
+    "Super C-13 frappe tellement fort son adversaire qu'il l'étourdi jusqu'au prochain tour. (ne peux se cumuler 2x sur la même carte)": "Super C-13 frappe tellement fort son adversaire qu'il l'étourdit jusqu'au prochain tour. (ne peut se cumuler 2x sur la même carte)"
+  },
+  "dv-sylvain-durriffe": {
+    "Sylvain, le Christ Cosmique, demande aux pèlerains de lumières de détruires la 1ère carte qu'il attaquera.": "Sylvain, le Christ Cosmique, demande aux pèlerins de lumière de détruire la 1ère carte qu'il attaquera.",
+    "Serai-ce le bruit d'un vaisseau ? Ahahahahah !": "Serait-ce le bruit d'un vaisseau ? Ahahahahah !",
+    "Sylvain sort sa flûtte de Pan et vous embrouille le cerveau , cash !": "Sylvain sort sa flûte de Pan et vous embrouille le cerveau, cash !"
+  },
+  "dv-tabasco": {
+    "TOUTES les cartes adverses BLÉSSÉES subisent : -100 PV.": "TOUTES les cartes adverses BLESSÉES subissent : -100 PV."
+  },
+  "dv-taken": {
+    "Bon chance...": "Bonne chance...",
+    "écoutez moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai": "Écoutez-moi, j'ai acquis de nombreuses compétences au cours d'une longue très longue carrière, je vous traquerai je vous trouverai et je vous tuerai"
+  },
+  "dv-tilk": {
+    "Laissez moi rentrer sur Tchoulak...": "Laissez-moi rentrer sur Tchoulak...",
+    "Vous avez la charge. Tilk connait bien le terrain, il arrive par derrière et étourdis sa cible pdt 1 tour SANS subir de dégâts. ( utilisable 2 fois )": "Vous avez la charge. Tilk connaît bien le terrain, il arrive par derrière et étourdit sa cible pendant 1 tour SANS subir de dégâts. (utilisable 2 fois)",
+    "Les Tokras vous ont donnez de la bonne echnologie, dans 2 tours vos cartes bénéficierons de : +50 PV/ +50 ATQ.": "Les Tokras vous ont donné de la bonne technologie, dans 2 tours vos cartes bénéficieront de : +50 PV / +50 ATQ."
+  },
+  "dv-u-s-s-alabama": {
+    "Eccho Eccho Charlie Delra Fox Trot": "Echo Echo Charlie Delta Fox Trot"
+  },
+  "dv-vladimir": {
+    "Vous êtes tellement ridicule que vos attaques rates 1 / 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire.": "Vous êtes tellement ridicule que vos attaques ratent 1 fois sur 2. En revanche, si vous faites face à la carte « Les Fouines » vous les faites MOURIR de rire."
+  },
+  "dv-warboys-squad": {
+    "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTENDS... AU VALHALA !!!!": "IMMORTAL JOE !! IMMORTAAAAAL ! ON M'ATTEND... AU VALHALLA !!!!",
+    "Vous absorbez la moitié des STATS des cartes de type [bolt icon] présentes sur le terrain.": "Vous absorbez la moitié des STATS des cartes de type éclair présentes sur le terrain.",
+    "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leur dégâts à 1 carte.": "Lorsqu'ils meurent, les WarBoys infligent le DOUBLE de leurs dégâts à 1 carte."
+  },
+  "dv-yojimbo": {
+    "( coûte 2 PO ). Inflige -80 PV à une carte.": "(coûte 2 PO). Inflige -80 PV à une carte.",
+    "( coûte 6 PO ). Inflige -130 PV à une carte.": "(coûte 6 PO). Inflige -130 PV à une carte.",
+    "( coûte 8 PO ). Inflige -90 PV à TOUTE la table adverse.": "(coûte 8 PO). Inflige -90 PV à TOUTE la table adverse.",
+    "( coûte 12 PO, usage unique ). Détruit n'importe quelle carte.": "(coûte 12 PO, usage unique). Détruit n'importe quelle carte."
+  },
+  "dv-ytp-006": {
+    "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek! Alek ?": "Ferme la porte Alek le vent souffle ! Alek ? Le vent souffle ! Alek ! Alek ?",
+    "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverras en enfer Bonjour James !": "J'ai toujours été l'meilleur ! Pour l'Angleterre James ! Finis l'travail ! On s'reverra en enfer Bonjour James !",
+    "Enlève -40 ATQ et rajoute +100 PV à 1 carte de votre choix.": "Enlève -40 ATQ et ajoute +100 PV à 1 carte de votre choix."
+  },
+  "dv-ytp-bite-parker": {
+    "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main; de plus vous pouvez choisir 1 carte cadeau supplémentaire.": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main ; de plus vous pouvez choisir 1 carte cadeau supplémentaire."
+  }
+}

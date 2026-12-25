@@ -21,7 +21,7 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "*Est c'que c'est un vrai ?* AFFIRMATIF",
+          "name": "*Est-c'que c'est un vrai ?* AFFIRMATIF",
           "power": {
             "icon": "flame",
             "count": 2
@@ -36,7 +36,7 @@
           ]
         },
         {
-          "name": "Négatoire ! Tas de lopettes libérales et pleunicheuses ! Ma bombe a un défaut de mécanisme",
+          "name": "Négatoire ! Tas de lopettes libérales et pleurnicheuses ! Ma bombe a un défaut de mécanisme",
           "power": {
             "icon": "flame",
             "count": 2
@@ -66,13 +66,13 @@
       "element": "bolt",
       "abilities": [
         {
-          "name": "Eh r'gardez les mecs ! C'est Chris Carson le déjanté. *Y parait qu'il élève les araignées* « Oh ouais ? J'pari qu'il les manges ! »",
+          "name": "Eh, r'gardez les mecs ! C'est Chris Carson le déjanté. *Y paraît qu'il élève les araignées* « Oh ouais ? J'parie qu'il les mange ! »",
           "power": {
             "icon": "bolt",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "La squad en as après Bastien, s'il est sur le terrain il perds ses effets.",
+          "text": "La squad en a après Bastien, s'il est sur le terrain il perd ses effets.",
           "effects": [
             {
               "op": "status",
@@ -119,13 +119,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Est ce que vous avez de la glace HagënDas ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !",
+          "name": "Est-ce que vous avez de la glace Häagen-Dazs ? Vous n'avez pas d'vaches dans votre coin ? Jours, possible Semaines, possible Mois, non Années, vous oubliez ! *Vous oubliez!* Dibs le chèque et le bouquet !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournes dans votre main.",
+          "text": "Huissier, notaire, comptable, Casper passe à la caisse. Il n'y a pas assez d'argent même .. TOUTES vos cartes sur le terrain coûtant moins que « Carrigan » retournent dans votre main.",
           "effects": [
             {
               "op": "returnToHand",
@@ -155,13 +155,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "mon tresor... ya aps de tresor calla boka casper.",
+          "name": "Mon trésor... Y'a pas de trésor calla boka casper.",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "Lorsque que Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours.",
+          "text": "Lorsque Casper arrive sur le terrain il meurt. Mais il peut hanter le terrain pendant 10 tours.",
           "effects": [
             {
               "op": "unsupported",
@@ -170,7 +170,7 @@
           ]
         },
         {
-          "name": "et ca je connais ca .teuf teuf",
+          "name": "Et ça je connais ça. Teuf teuf",
           "power": {
             "icon": "eye",
             "count": 1
@@ -209,7 +209,7 @@
             "count": 1
           },
           "kind": "onAttack",
-          "text": "Chris est vnr et veut casser des gueules ! À chaques attaques, Chris gagne : +30 ATQ.",
+          "text": "Chris est vnr et veut casser des gueules ! À chaque attaque, Chris gagne : +30 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -219,13 +219,13 @@
           ]
         },
         {
-          "name": "Les banshee ! Elles font pleins d'bruits et personnes ne peut les entendres, elles sont seules vous savez ... Il lui avait craché de la bile !",
+          "name": "Les banshees ! Elles font plein d'bruits et personne ne peut les entendre, elles sont seules vous savez ... Il lui avait craché de la bile !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pour 1 tour",
+          "text": "Tous les 2 tours, Chris peut se réfugier dans la demeure Applegate et devient invulnérable pendant 1 tour.",
           "effects": [
             {
               "op": "cycleInsensible",
@@ -249,7 +249,7 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "Boucanier et PUtin d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez Le ! Mais retirez Le !*",
+          "name": "Boucanier et PUtain d'or, Whipstaff détient un trésor *Un trésor ? DIBS ! Espèce d'idiot, retirez-Le ! Mais retirez-Le !*",
           "power": {
             "icon": "flame",
             "count": 3
@@ -282,7 +282,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Votre..térapeuthe. T'façon vous pouvez faire ce que vous voulez c'est votre séance.",
+          "name": "Votre..thérapeute. D'toute façon vous pouvez faire ce que vous voulez c'est votre séance.",
           "power": {
             "icon": "star",
             "count": 1
@@ -297,13 +297,13 @@
           ]
         },
         {
-          "name": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridges !",
+          "name": "Je vais te tuer.. toi, ta maman et toutes ses copines de bridge !",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leur dégât contre les cartes de type « rare ». ( cadre bleu )",
+          "text": "Tant que vous êtes sur le terrain, TOUTES vos cartes infligent le DOUBLE de leurs dégâts contre les cartes de type « rare ». (cadre bleu)",
           "effects": [
             {
               "op": "attackBonusVs",
@@ -341,7 +341,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Et où habitez vous ? * Dans l'espace *",
+          "name": "Et où habitez-vous ? * Dans l'espace *",
           "power": {
             "icon": "eye",
             "count": 2
@@ -371,13 +371,13 @@
       "atk": 0,
       "abilities": [
         {
-          "name": "Patrimoine de la ville de Dipstown , avant c'était l'ancienne mairie",
+          "name": "Patrimoine de la ville de Dipstown, avant c'était l'ancienne mairie",
           "power": {
             "icon": "star",
             "count": 4
           },
           "kind": "passive",
-          "text": "Tant que la demeure Applegate est sur le terrain le passif de TOUT les fantômes devient permanent; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour.",
+          "text": "Tant que la demeure Applegate est sur le terrain le passif de TOUS les fantômes devient permanent ; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour.",
           "effects": [
             {
               "op": "unsupported",
@@ -401,13 +401,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Où est c'que j'me trouve ? * C'est simple petit brouillard trop près d'moi ! * OuaaahwWw !!!",
+          "name": "Où est-c'que j'me trouve ? * C'est simple, petit brouillard trop près d'moi ! * OuaaahwWw !!!",
           "power": {
             "icon": "eye",
             "count": 3
           },
           "kind": "active",
-          "text": "Ramènes TOUT les fantômes des 2 cimetières sur votre terrain.",
+          "text": "Ramène TOUS les fantômes des 2 cimetières sur votre terrain.",
           "effects": [
             {
               "op": "unsupported",
@@ -437,7 +437,7 @@
             "count": 4
           },
           "kind": "attack",
-          "text": "Le Lazar vous permets de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. ( ne fonctionne pas avec les sorts )",
+          "text": "Le Lazar vous permet de ressusciter la DERNIÈRE carte de votre cimetière tous les 3 tours. (ne fonctionne pas avec les sorts)",
           "effects": [
             {
               "op": "cooldown",
@@ -468,13 +468,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Ca sera noté sur ton BullEtiN ScolairE",
+          "name": "Ça sera noté sur ton BullEtiN ScolairE",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "active",
-          "text": "Le proviseur vous à attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2.",
+          "text": "Le proviseur vous a attrapé, vous échangez votre main avec celle de votre adversaire CEPENDANT vous devez lui en laisser 2.",
           "effects": [
             {
               "op": "unsupported",
@@ -506,13 +506,13 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Eh ! Ce sol était tellement sal qu'on aurait pu manger dessus ! * mais on as d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
+          "name": "Eh ! Ce sol était tellement sale qu'on aurait pu manger dessus ! * mais on a d'la compagnie :')* Et bien il n'est de bonne compagnie qui ne se quitte !",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire.",
+          "text": "Renvoie 1 carte blessée dans la main de son propriétaire.",
           "effects": [
             {
               "op": "returnToHand",
@@ -540,13 +540,13 @@
           ]
         },
         {
-          "name": "Trio fantômatique",
+          "name": "Trio fantomatique",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "passive",
-          "text": "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLES leurs STATS.",
+          "text": "Si vous possédez 3 cartes de type fantôme sur le terrain elles DOUBLENT leurs STATS.",
           "effects": [
             {
               "op": "unsupported",
@@ -577,7 +577,7 @@
             "count": 3
           },
           "kind": "active",
-          "text": "Lancez de dés : 1-3 - DOUBLE dégâts contre les fantômes. 4-6 - DOUBLE l'ATQ des fantômes.",
+          "text": "Lancer de dés : 1-3 : DOUBLE dégâts contre les fantômes. 4-6 : DOUBLE l'ATQ des fantômes.",
           "effects": [
             {
               "op": "unsupported",
@@ -604,13 +604,13 @@
       "element": "drop",
       "abilities": [
         {
-          "name": "MILITANTS ?! Mais il sagit de notre patrimoine !! Quelle fripouille , quelle fouine ! Ecoute moi gaillard, tu n'as pas encore entendu parlé de Sheila Fistergraff !!!!!!!",
+          "name": "MILITANTS ?! Mais il s'agit de notre patrimoine !! Quelle fripouille, quelle fouine ! Écoute-moi gaillard, tu n'as pas encore entendu parler de Sheila Fistergraff !!!!!!!",
           "power": {
             "icon": "drop",
             "count": 2
           },
           "kind": "passive",
-          "text": "Sheila est vnr, Féminisme-Power : -100 ATQ à tout les Hommes.",
+          "text": "Sheila est vnr, Féminisme-Power : -100 ATQ à tous les hommes.",
           "effects": [
             {
               "op": "unsupported",
@@ -619,13 +619,13 @@
           ]
         },
         {
-          "name": "Tu va laisser cette ville tranquille pauvre type !",
+          "name": "Tu vas laisser cette ville tranquille pauvre type !",
           "power": {
             "icon": "drop",
             "count": 3
           },
           "kind": "passive",
-          "text": "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chqe personnage Masculin sur le terrain adverse",
+          "text": "Tant que Sheila est sur le terrain vous piochez 1 carte supplémentaire pour chaque personnage masculin sur le terrain adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -652,13 +652,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "On est une famille, tu as raison Casper ! On s'aiment tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
+          "name": "On est une famille, tu as raison Casper ! On s'aime tous les deux ! Mais c'était le maire ! *J'suis ton fils !*",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Si « Chris-Carson » ou « Casper » sont sur le terrain les PV - de Tim passe à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV.",
+          "text": "Si « Chris-Carson » ou « Casper » sont sur le terrain les PV - de Tim passent à +. De plus, Tim & Chris gagnent : +20 ATQ / +40 PV.",
           "effects": [
             {
               "op": "unsupported",
@@ -727,13 +727,13 @@
           ]
         },
         {
-          "name": "Je n'ai pas d'oeuvre innachevée",
+          "name": "Je n'ai pas d'oeuvre inachevée",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuies dans les mains de leur propriétaire.",
+          "text": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuient dans les mains de leur propriétaire.",
           "effects": [
             {
               "op": "unsupported",
@@ -771,7 +771,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Quoi ?! Tu as dis quil en manquait 1 ?! DÉGAGE !",
+          "name": "Quoi ?! Tu as dit qu'il en manquait 1 ?! DÉGAGE !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -785,13 +785,13 @@
           ]
         },
         {
-          "name": "C'est moi qui commande ICI et PERSONNE n'échappe a l'entrainement !",
+          "name": "C'est moi qui commande ICI et PERSONNE n'échappe à l'entraînement !",
           "power": {
             "icon": "eye",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Vous choissiez 1 carte au hasard dans la main de votre adversaire.",
+          "text": "Vous choisissez 1 carte au hasard dans la main de votre adversaire.",
           "effects": [
             {
               "op": "stealFromHand",
@@ -806,7 +806,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Prends posséssion de TOUS les fantômes et RAMENES ceux morts. (les places sur le terrain)",
+          "text": "Prend possession de TOUS les fantômes et RAMÈNE ceux morts. (les places sur le terrain)",
           "effects": [
             {
               "op": "unsupported",

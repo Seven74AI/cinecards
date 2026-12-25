@@ -30,10 +30,10 @@
             "count": 1
           },
           "kind": "flavor",
-          "text": "Gloria est sous traitement ca va pas fort"
+          "text": "Gloria est sous traitement, ça va pas fort."
         },
         {
-          "name": "Y'a tellement d'poisson dans lac ! Etiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'quil était",
+          "name": "Y'a tellement d'poissons dans l'lac ! Étiquetiquetiquetiqueti et le poi-sson Vapeur ? .. Le grand Ross Thomson n'est plus c'qu'il était",
           "power": {
             "icon": "leaf",
             "count": 2
@@ -50,14 +50,14 @@
           ]
         }
       ],
-      "flavor": "De lamentable campeur.. Dis bonjour Gigi ! Vieux cleps !",
+      "flavor": "De lamentables campeurs.. Dis bonjour Gigi ! Vieux cleps !",
       "image": null,
       "bodies": 2
     },
     {
       "id": "cg-ferme-la",
       "set": "cheri-j-ai-retreci-les-gosses",
-      "name": "Ferme là",
+      "name": "Ferme-la",
       "rarity": "common",
       "category": "spell",
       "role": "sort",
@@ -67,7 +67,7 @@
       "element": "eye",
       "abilities": [
         {
-          "name": "Oh toi ca va hein, retourne sur ta planète et ferme là !",
+          "name": "Oh toi, ça va hein, retourne sur ta planète et ferme-la !",
           "power": {
             "icon": "eye",
             "count": 2
@@ -83,7 +83,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Ferme là"
+      ]
     },
     {
       "id": "cg-kwark",
@@ -131,7 +134,7 @@
       "element": "leaf",
       "abilities": [
         {
-          "name": "*Un tremblement d'teeeeeerre !* NON pire que ca! ... C'EST LA TONDEUSE !",
+          "name": "*Un tremblement d'teeeeeerre !* NON pire que ça ! ... C'EST LA TONDEUSE !",
           "power": {
             "icon": "leaf",
             "count": 4
@@ -171,7 +174,7 @@
             "count": 3
           },
           "kind": "active",
-          "text": "Equipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaire au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meurt; le Lazer est détruit si son porteur meurt)",
+          "text": "Équipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaires au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meure ; le Lazer est détruit si son porteur meurt)",
           "effects": [
             {
               "op": "unsupported",
@@ -201,7 +204,7 @@
             "count": 2
           },
           "kind": "active",
-          "text": "Rends +80 PV à TOUTES vos cartes. (bléssées ou non)",
+          "text": "Rend +80 PV à TOUTES vos cartes. (blessées ou non)",
           "effects": [
             {
               "op": "modify",
@@ -216,7 +219,7 @@
     {
       "id": "cg-les-banstein",
       "set": "cheri-j-ai-retreci-les-gosses",
-      "name": "Les banstein",
+      "name": "Les Banstein",
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -232,13 +235,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez vous de là !*",
+          "name": "Monsieur Zalinski, nous sommes les Banstein *ne marchez pas sur la pelouse ! Enlevez-vous de là !*",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancez de dés : 1/3 = lancez nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse.",
+          "text": "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancer de dés : 1/3 = lancer nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse.",
           "effects": [
             {
               "op": "unsupported",
@@ -248,7 +251,10 @@
         }
       ],
       "image": null,
-      "bodies": 2
+      "bodies": 2,
+      "aliases": [
+        "Les banstein"
+      ]
     },
     {
       "id": "cg-nicky-extreme-abeille",
@@ -284,7 +290,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Elles ont beau êtres faibles, les misérables cartes communes peuvent êtres efficaces en nombres, pour chacunes d'entres elles sur TOUT le terrain : +10 ATQ/PV.",
+          "text": "Elles ont beau être faibles, les misérables cartes communes peuvent être efficaces en nombre, pour chacune d'entre elles sur TOUT le terrain : +10 ATQ/PV.",
           "effects": [
             {
               "op": "modify",
@@ -327,7 +333,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j'tespionnais pas tu sais ! ..",
+          "name": "Alors.. tu aimes danser ? :) *Tu m'as vu hein ?!* Nan Nan j't'espionnais pas tu sais ! ..",
           "power": {
             "icon": "star",
             "count": 2
@@ -388,7 +394,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Renvoi 1 carte bléssée dans la main de son propriétaire.",
+          "text": "Renvoie 1 carte blessée dans la main de son propriétaire.",
           "effects": [
             {
               "op": "returnToHand",
@@ -400,7 +406,7 @@
           ]
         }
       ],
-      "flavor": "Tu sais y'a s'poisson qui tends les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*",
+      "flavor": "Tu sais y'a c'poisson qui tend les bras *PshPshPshh* La pêche c'est pas ton truc .. Les poids ! C'est pas ton truc ! C'est quoi ton truc à toi ?! *Bah euh.. j'sais pas ! Mais j'vais y réfléchir Okay ?*",
       "image": null
     },
     {
@@ -440,7 +446,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrai adverse il passe dans votre main.",
+          "text": "Si la carte « Le Lazer » se trouve dans un cimetière ou sur le terrain adverse, il passe dans votre main.",
           "effects": [
             {
               "op": "fetch",
@@ -461,7 +467,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Vous venez de vous faire rabaisser, vous bosstez TOUTES les cartes du monde de « Chérie j'ai rétréci les gosses » : STATS x2.",
+          "text": "Vous venez de vous faire rabaisser, vous boostez TOUTES les cartes du monde de « Chérie, j'ai rétréci les gosses » : STATS x2.",
           "effects": [
             {
               "op": "scale",

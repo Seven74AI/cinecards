@@ -28,7 +28,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Vous hypnotisez la carte de votre choix pendant 1 tour. ( usage unique )",
+          "text": "Vous hypnotisez la carte de votre choix pendant 1 tour. (usage unique)",
           "effects": [
             {
               "op": "unsupported",
@@ -37,7 +37,7 @@
           ]
         },
         {
-          "name": "Read my slips , i'm gonna living room your boys in the hood",
+          "name": "Read my slips, i'm gonna living room your boys in the hood",
           "power": {
             "icon": "fist",
             "count": 2
@@ -70,13 +70,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Y'a écrit quoi là ? *Salle d'attente* ET BAH VOILA ! Y'A PAS ECRIT SALLE OU TU GUEULE TA RACE !",
+          "name": "Y'a écrit quoi là ? *Salle d'attente* ET BAH VOILÀ ! Y'A PAS ÉCRIT SALLE OÙ TU GUEULES TA RACE !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Empêche pendant 2 tours une carte adverse ayant 90 PV ou moins de faire d'actions.",
+          "text": "Empêche pendant 2 tours une carte adverse ayant 90 PV ou moins de faire des actions.",
           "effects": [
             {
               "op": "status",
@@ -123,13 +123,13 @@
       "element": "flame",
       "abilities": [
         {
-          "name": "On m'demande souvent combien font 6x7 , FACILE avec mon Agent Strauss ! 42 !",
+          "name": "On m'demande souvent combien font 6x7, FACILE avec mon Agent Strauss ! 42 !",
           "power": {
             "icon": "flame",
             "count": 2
           },
           "kind": "passive",
-          "text": "Déjà si le porteur est de famille « casse-couilles » il voit ses stats TRIPLÉS.",
+          "text": "Déjà, si le porteur est de famille « casse-couilles » il voit ses stats TRIPLÉS.",
           "effects": [
             {
               "op": "unsupported",
@@ -138,7 +138,7 @@
           ]
         },
         {
-          "name": "L'Agent Strauss , Huh ! Pour les grands... et les petits !",
+          "name": "L'Agent Strauss, Huh ! Pour les grands... et les petits !",
           "power": {
             "icon": "flame",
             "count": 2
@@ -168,7 +168,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "T'es pas comme ce p'tit prétencieux.. Il a fait du mal a ma fille.. Y voulait la quitter ! Alors moi j'ai PAS AIMÉ ! T'inquiètes pas fils, t'es pas pianniste C'est l'humour ca ! T'es un marrant toi C'est bien j'aime bien, il a arrêté l'piano depuis Mais... on jettes on jettes ;)",
+          "name": "T'es pas comme ce p'tit prétentieux.. Il a fait du mal à ma fille.. Y voulait la quitter ! Alors moi j'ai PAS AIMÉ ! T'inquiète pas fils, t'es pas pianiste C'est l'humour ça ! T'es un marrant toi C'est bien j'aime bien, il a arrêté l'piano depuis Mais... on jette on jette ;)",
           "power": {
             "icon": "star",
             "count": 1
@@ -213,7 +213,7 @@
           ]
         }
       ],
-      "flavor": "Ca sent un peu comme chez ta mère * NAAN J'ARRÊTE PAS !*",
+      "flavor": "Ça sent un peu comme chez ta mère * NAAN J'ARRÊTE PAS !*",
       "image": null
     },
     {
@@ -235,7 +235,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "TOUTES les cartes adverses de types communes passes sur votre table.",
+          "text": "TOUTES les cartes adverses de type « commune » passent sur votre table.",
           "effects": [
             {
               "op": "unsupported",
@@ -259,7 +259,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Tu m'connais pas ! J'suis caillra moi j'vais t'foncer ! T'es qui toi ?! Attention j'vais t'niquer hein ! Je suis inattaquable ! Il a acheté le Napoléon sur la neige Bel éhpèbe aux yeux de braises",
+          "name": "Tu m'connais pas ! J'suis caillra moi j'vais t'foncer ! T'es qui toi ?! Attention j'vais t'niquer hein ! Je suis inattaquable ! Il a acheté le Napoléon sur la neige Bel éphèbe aux yeux de braises",
           "power": {
             "icon": "star",
             "count": 1
@@ -274,7 +274,7 @@
           ]
         }
       ],
-      "flavor": "Alors comme ca Sabri vous êtes de la jaquette :) ?",
+      "flavor": "Alors comme ça Sabri vous êtes de la jaquette :) ?",
       "image": null
     },
     {
@@ -312,7 +312,7 @@
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Sabri casse les couilles et vient gratter pour quelques pièces, votre adversaire n'auras que 5 pièces au prochain tour; de plus Sabri vole +30 ATQ / +30 PV à 1 carte de type COMMUNE.",
+          "text": "Sabri casse les couilles et vient gratter pour quelques pièces, votre adversaire n'aura que 5 pièces au prochain tour ; de plus Sabri vole +30 ATQ / +30 PV à 1 carte de type COMMUNE.",
           "effects": [
             {
               "op": "nextIncome",
@@ -349,7 +349,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "J'suis chauffeur je promène le patron *il est où ton car ?* Non mais tu t'rapproche *J'me rapr.* Mais t'arrête de m'embrouiller toi ! T'arrête de m'embrouiller ! J'tai mis sous la protection tu m'as pas ramené 1 client tu m'prends vraiment trop pour un cave toi ! *Pas un une cave* Mais t'es vraiment trop con toi !",
+          "name": "J'suis chauffeur je promène le patron *il est où ton car ?* Non mais tu t'rapproches *J'me rapr.* Mais t'arrête de m'embrouiller toi ! T'arrête de m'embrouiller ! J't'ai mis sous la protection tu m'as pas ramené 1 client tu m'prends vraiment trop pour un cave toi ! *Pas un cave* Mais t'es vraiment trop con toi !",
           "power": {
             "icon": "fist",
             "count": 2
@@ -374,7 +374,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Tous n'aurons pas votre regard .. de Braise Sabri ! ... Oh.. Oh le bel éphèbe !! :o",
+          "name": "Tous n'auront pas votre regard .. de Braise Sabri ! ... Oh.. Oh le bel éphèbe !! :o",
           "power": {
             "icon": "star",
             "count": 1

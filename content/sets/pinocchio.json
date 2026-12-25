@@ -30,7 +30,7 @@
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Votre adversaire vous écoutes et plantes 5 de ses pièces, il en est privé au prochain tour Au second tour, elle vont dans votre banque.",
+          "text": "Votre adversaire vous écoute et plante 5 de ses pièces, il en est privé au prochain tour. Au second tour, elles vont dans votre banque.",
           "effects": [
             {
               "op": "nextIncome",
@@ -71,13 +71,13 @@
           ]
         },
         {
-          "name": "Pinocchio, tu ne dois pas sortir le soir Non.. Tu es un pantin !",
+          "name": "Pinocchio, tu ne dois pas sortir le soir. Non.. Tu es un pantin !",
           "power": {
             "icon": "leaf",
             "count": 1
           },
           "kind": "onPlay",
-          "text": "Pinocchio est privé de sortie et de déssert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ.",
+          "text": "Pinocchio est privé de sortie et de dessert ! Et de Wifi et de téléphone ! « Pinocchio » gagne : +60 PV / +40 ATQ.",
           "effects": [
             {
               "op": "modify",
@@ -118,7 +118,7 @@
             "count": 2
           },
           "kind": "passive",
-          "text": "Prends le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)",
+          "text": "Prend le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)",
           "effects": [
             {
               "op": "unsupported",
@@ -127,13 +127,13 @@
           ]
         },
         {
-          "name": "Vendez moi votre atelier Jépeto Pressons !",
+          "name": "Vendez-moi votre atelier Jépeto Pressons !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Lorenzini soudoye vos alliés qui ont moins de charisme que lui : +20 ATQ à chacuns.",
+          "text": "Lorenzini soudoie vos alliés qui ont moins de charisme que lui : +20 ATQ à chacun.",
           "effects": [
             {
               "op": "unsupported",
@@ -187,13 +187,13 @@
           ]
         },
         {
-          "name": "Lorenzi est un monstre",
+          "name": "Lorenzini est un monstre",
           "power": {
             "icon": "eye",
             "count": 1
           },
           "kind": "passive",
-          "text": "Une saloperie de cachalot, avec son corps de 52,78 tonnes il inflige 100 de dégâts à TOUTES les cartes 2/t. ( le tirage se fait au dés )",
+          "text": "Une saloperie de cachalot, avec son corps de 52,78 tonnes, il inflige 100 de dégâts à TOUTES les cartes 2/t. (le tirage se fait aux dés)",
           "effects": [
             {
               "op": "unsupported",
@@ -223,7 +223,7 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Grâce à Gépéto vous pouvez mentir sans retenu et schoisir de placer (ou non) votre prochaine carte sur le terrain face cachée.",
+          "text": "Grâce à Gépéto vous pouvez mentir sans retenue et choisir de placer (ou non) votre prochaine carte sur le terrain face cachée.",
           "effects": [
             {
               "op": "unsupported",
@@ -232,13 +232,13 @@
           ]
         },
         {
-          "name": "Fiche lui la paix tête de bois",
+          "name": "Fiche-lui la paix, tête de bois",
           "power": {
             "icon": "leaf",
             "count": 2
           },
           "kind": "passive",
-          "text": "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent",
+          "text": "D'un bon crochet Pinocchio étourdit sa cible jusqu'au prochain tour ; de plus si « Lorenzini » est sur le terrain il perd -60 PV. (transformé ou humain) effet permanent",
           "effects": [
             {
               "op": "unsupported",

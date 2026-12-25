@@ -41,7 +41,7 @@
           ]
         },
         {
-          "name": "Même si on quittais le ghetto on serait toujours des esclaves quelque part dans nos coeurs... *MESSAGE !*",
+          "name": "Même si on quittait le ghetto on serait toujours des esclaves quelque part dans nos coeurs... *MESSAGE !*",
           "power": {
             "icon": "fist",
             "count": 3
@@ -72,7 +72,7 @@
     {
       "id": "sm-co-detenu-fou",
       "set": "spoof-movie",
-      "name": "Co-détenu fou",
+      "name": "Codétenu fou",
       "rarity": "epic",
       "category": "spell",
       "role": "sort",
@@ -97,13 +97,16 @@
           ]
         }
       ],
-      "flavor": "Je vais te dire quelque chose.. si tu frappe un homme.. avec le temps ses blessures guerirons.. Comme le grand MoHAMED ALI ! Vol comme le papillon et PIQUE comme une abeille ! A la claire fontaine ... 32658 OOPS c'est trop tard mon bacon sent le lard .... AUSECOUR !!!",
-      "image": null
+      "flavor": "Je vais te dire quelque chose.. si tu frappes un homme.. avec le temps ses blessures guériront.. Comme le grand MoHAMED ALI ! Vole comme le papillon et PIQUE comme une abeille ! À la claire fontaine ... 32658 OOPS c'est trop tard mon bacon sent le lard .... AU SECOURS !!!",
+      "image": null,
+      "aliases": [
+        "Co-détenu fou"
+      ]
     },
     {
       "id": "sm-cure-dent",
       "set": "spoof-movie",
-      "name": "Cure dent",
+      "name": "Cure-dent",
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -113,7 +116,7 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "File moi une lame man ! File moi une lame ! PUTIN PLUS BAS ! Plus baaas .. Putin j'lui éclate l'os à c'con ! Ahah ! Combien y faut mettre ? « 5 $ mec ! » J'les ai les 5 ... Quoi ? Elle est pas bonne ma tune ? Man tu sais combien de savonette j'peux avoir ? Combien d'barres chocolaté ? Donne les cartes négros ! DONE DONE DONE !!!! Comment tu vas p\"tite pute ?! P* !!!",
+          "name": "File-moi une lame man ! File-moi une lame ! PUTAIN PLUS BAS ! Plus baaas .. Putain j'lui éclate l'os à c'con ! Ahah ! Combien y faut mettre ? « 5 $ mec ! » J'les ai les 5 ... Quoi ? Elle est pas bonne ma tune ? Man tu sais combien de savonnettes j'peux avoir ? Combien d'barres chocolatées ? Donne les cartes négros ! DONNE DONNE DONNE !!!! Comment tu vas p'tite pute ?! P* !!!",
           "power": {
             "icon": "fist",
             "count": 2
@@ -129,7 +132,10 @@
           ]
         }
       ],
-      "image": null
+      "image": null,
+      "aliases": [
+        "Cure dent"
+      ]
     },
     {
       "id": "sm-le-daron-a-cendare",
@@ -144,13 +150,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Eh les gars d'géova j'vous ai dis que j'voulais pas vous voir ! Eh wazza Man ! *Yo wazza Pa! T'as vachement grandit* Eh Eh ! Pose ton cul sur l'plastique, tu va m'ranger toutes ces petites voitures machbox, tu vas m'retrouver toutes ces foutus cartouches séga et tu vas faire mes devoirs puisse que t'es si balèze comme mec et si tu ramène une seule de ces grosse pétasse ici j'te jure que j'me la tape en premier",
+          "name": "Eh les gars d'Jéhovah j'vous ai dit que j'voulais pas vous voir ! Eh wazza Man ! *Yo wazza Pa! T'as vachement grandi* Eh Eh ! Pose ton cul sur l'plastique, tu vas m'ranger toutes ces petites voitures Matchbox, tu vas m'retrouver toutes ces foutues cartouches Sega et tu vas faire mes devoirs puisque t'es si balèze comme mec et si tu ramènes une seule de ces grosses pétasses ici, j'te jure que j'me la tape en premier",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "flavor",
-          "text": "Vous êtes les Daron à Cendare"
+          "text": "Vous êtes le daron à Cendare."
         }
       ],
       "image": null
@@ -168,13 +174,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Espèce de N* ! J'vous hais ! Vous PUEZ ! Je hais votre peau noir ! Je hais la couleur noir ! Je hais les touches noires sur le piano ! Je hais les lèvres de Woopy Goldberg ! Je hais la nuque de Forest Witeker AH ! Et par dessus tout, je hais ce N* de Wesley Snipes ! DÉGAGE !!!!",
+          "name": "Espèce de N* ! J'vous hais ! Vous PUEZ ! Je hais votre peau noire ! Je hais la couleur noire ! Je hais les touches noires sur le piano ! Je hais les lèvres de Woopy Goldberg ! Je hais la nuque de Forest Witeker AH ! Et par-dessus tout, je hais ce N* de Wesley Snipes ! DÉGAGE !!!!",
           "power": {
             "icon": "star",
             "count": 2
           },
           "kind": "passive",
-          "text": "Les cartes de type noires perdent 50 PV/ 50 ATQ et leurs effets.",
+          "text": "Les cartes de type noires perdent 50 PV / 50 ATQ et leurs effets.",
           "effects": [
             {
               "op": "unsupported",
@@ -205,7 +211,7 @@
             "count": 3
           },
           "kind": "passive",
-          "text": "Le nettoyeur connait son travail, il ne laisse pas de traces, si « Guns&Liquor » est sur le terrain il vole les EFFETS et STATS de la carte avant de la détruire; de plus si « Cendar » ou « Lock-Dog » sont sur le terrain ils perdent la MOITIE de leur STATS.",
+          "text": "Le nettoyeur connaît son travail, il ne laisse pas de traces, si « Guns&Liquor » est sur le terrain il vole les EFFETS et STATS de la carte avant de la détruire ; de plus si « Cendare » ou « Lock-Dog » sont sur le terrain ils perdent la MOITIÉ de leurs STATS.",
           "effects": [
             {
               "op": "unsupported",
@@ -219,9 +225,10 @@
     {
       "id": "sm-lock-dog-le-cauchemar-de-l-amerique",
       "set": "spoof-movie",
-      "name": "Lock-Dog « le cauchemar de l'amérique »",
+      "name": "Lock-Dog « le cauchemar de l'Amérique »",
       "aliases": [
-        "Lock-Dog"
+        "Lock-Dog",
+        "Lock-Dog « le cauchemar de l'amérique »"
       ],
       "rarity": "epic",
       "category": "character",
@@ -232,13 +239,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Ca va être Hiroshima et Negrozaki !",
+          "name": "Ça va être Hiroshima et Negrozaki !",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Quand vous jouez Lock-Dog, TOUTES les cartes sur le terrain subbissent -30 PV.",
+          "text": "Quand vous jouez Lock-Dog, TOUTES les cartes sur le terrain subissent -30 PV.",
           "effects": [
             {
               "op": "damage",
@@ -248,7 +255,7 @@
           ]
         },
         {
-          "name": "T'es jamais aller à centrale ? Taille ? 1.87 poulette Sex ? Ouaiiis Negrooo",
+          "name": "T'es jamais allé à centrale ? Taille ? 1.87 poulette Sexe ? Ouaiiis Negrooo",
           "power": {
             "icon": "fist",
             "count": 1
@@ -264,7 +271,7 @@
           ]
         },
         {
-          "name": "Vas y grand mère bouge ton cul d'la avant que j'fume ta carcasse !",
+          "name": "Vas-y grand-mère, bouge ton cul d'là avant que j'fume ta carcasse !",
           "power": {
             "icon": "fist",
             "count": 1
@@ -288,13 +295,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Bonjour je suis votre instructeur, mettez votre ceinture, réglez votre rétroviseur et allons y.. Tournez à droite là .. Puis tournez à gauche.. Arrêtez vous là.. Attendez ici DÉMARRE CONNARD ALLER DÉPÊCHE TOI ROULE !!!!",
+          "name": "Bonjour je suis votre instructeur, mettez votre ceinture, réglez votre rétroviseur et allons-y.. Tournez à droite là .. Puis tournez à gauche.. Arrêtez-vous là.. Attendez ici DÉMARRE CONNARD ALLEZ DÉPÊCHE-TOI ROULE !!!!",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Au prochain tour toutes les cartes adverses couterons 2 PO de plus.",
+          "text": "Au prochain tour toutes les cartes adverses coûteront 2 PO de plus.",
           "effects": [
             {
               "op": "costChange",
@@ -320,7 +327,7 @@
       "element": "star",
       "abilities": [
         {
-          "name": "Ouais c'est ca les gars ! Faites le transpirer ! Belle éxécution ca vaut bien un 8 !",
+          "name": "Ouais c'est ça les gars ! Faites-le transpirer ! Belle exécution, ça vaut bien un 8 !",
           "power": {
             "icon": "star",
             "count": 2
@@ -335,7 +342,7 @@
           ]
         },
         {
-          "name": "Le docteur a dit que j'marcherai plus jamais T_T !!! *NoooOoon !! .. Lâche MOI BOUFON ! T'as jamais marché !* Ah ouais c'est vrai :D !",
+          "name": "Le docteur a dit que j'marcherai plus jamais T_T !!! *NoooOoon !! .. Lâche-MOI BOUFFON ! T'as jamais marché !* Ah ouais c'est vrai :D !",
           "power": {
             "icon": "star",
             "count": 2
@@ -371,13 +378,13 @@
       "element": "star",
       "abilities": [
         {
-          "name": "*Eh eh ! Madame la bridé.. OH J'te Parle !* Vous aimez pas vous achetez pas !",
+          "name": "*Eh eh ! Madame la bridée.. OH J'te Parle !* Vous aimez pas, vous achetez pas !",
           "power": {
             "icon": "star",
             "count": 1
           },
           "kind": "passive",
-          "text": "Votre aclool est mauvais, au prochain tour l'adversaire avec le plus d'ATQ fera un lancé de dés.",
+          "text": "Votre alcool est mauvais, au prochain tour l'adversaire avec le plus d'ATQ fera un lancer de dés.",
           "effects": [
             {
               "op": "unsupported",
@@ -386,7 +393,7 @@
           ]
         },
         {
-          "name": "*Soda 5$ ! Donne moi argent donne moi argent tout de suite ! Chemise !*",
+          "name": "*Soda 5$ ! Donne-moi argent, donne-moi argent tout de suite ! Chemise !*",
           "power": {
             "icon": "star",
             "count": 2
@@ -402,7 +409,7 @@
           ]
         }
       ],
-      "flavor": "Ze pleint sincèrement votre mère ...",
+      "flavor": "Ze plains sincèrement votre mère ...",
       "image": null,
       "bodies": 2
     },
@@ -419,13 +426,13 @@
       "element": "fist",
       "abilities": [
         {
-          "name": "Ce que le seigneur.. veut qu'vous fassiez.. que vous vous montrez générEuuUux envers son église OoH",
+          "name": "Ce que le seigneur.. veut qu'vous fassiez.. que vous vous montriez générEuuUux envers son église OoH",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Votre plafond passe à 12 pièces pdt 2 tours.",
+          "text": "Votre plafond passe à 12 pièces pendant 2 tours.",
           "effects": [
             {
               "op": "raiseCap",
@@ -436,13 +443,13 @@
           ]
         },
         {
-          "name": "Comment s'fait il que le pasteur roule dans une belle voiture Han ! N'dites rien ! J'ai dis... n'Diiilites rieeen OoOh",
+          "name": "Comment s'fait-il que le pasteur roule dans une belle voiture Han ! N'dites rien ! J'ai dit... n'Diiilites rieeen OoOh",
           "power": {
             "icon": "fist",
             "count": 2
           },
           "kind": "onPlay",
-          "text": "Réduit 1 carte au silence pdt 1 tour.",
+          "text": "Réduit 1 carte au silence pendant 1 tour.",
           "effects": [
             {
               "op": "status",
@@ -453,13 +460,13 @@
           ]
         },
         {
-          "name": "Fais passer la quête dans l'allée droite Dans l'allée droite je t'ai dis Négro !",
+          "name": "Fais passer la quête dans l'allée droite. Dans l'allée droite je t'ai dit Négro !",
           "power": {
             "icon": "fist",
             "count": 1
           },
           "kind": "passive",
-          "text": "Les 2 cartes à l'extrémité droite de la table s'affrontes.",
+          "text": "Les 2 cartes à l'extrémité droite de la table s'affrontent.",
           "effects": [
             {
               "op": "unsupported",

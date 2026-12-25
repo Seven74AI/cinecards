@@ -80,6 +80,18 @@ export function isLive(g: G, e: Eff, iid: string): boolean {
   if (e.firstTurns !== undefined && g.s.players[inst(g, iid).owner].turnNumber - inst(g, iid).playedOnTurn > e.firstTurns) return false;
   return !e.if || holds(g, e.if, inst(g, iid).owner, iid);
 }
+/** Out of the opponent's reach (story 15.8): it cannot be attacked, nor chosen by an effect unless the status says so. */
+export function untouchable(g: G, iid: string, by: 'attack' | 'target'): boolean {
+  return inst(g, iid).statuses.some((s) => s.kind === 'untouchable' && (by === 'attack' || !s.attackOnly)) || passives(g, iid, 'untouchable').some((e) => isLive(g, e, iid));
+}
+/** The characters of `player` that may be attacked, and those of them that must be attacked first (`taunt`, story 15.8). */
+export function attackable(g: G, player: PlayerId): { all: BoardEntry[]; taunting: BoardEntry[] } {
+  const all = characters(g, player).filter((b) => !untouchable(g, b.iid, 'attack'));
+  return { all, taunting: all.filter((b) => passives(g, b.iid, 'taunt').some((e) => isLive(g, e, b.iid))) };
+}
+/** Are this player's attacks and abilities blocked this turn? (story 15.8) */
+export const actionsLocked = (g: G, player: PlayerId): boolean => (g.s.players[player].noActionUntil ?? 0) >= g.s.players[player].turnNumber;
+
 // silence check without recursion through immuneTo -> passives
 function isSilencedRaw(g: G, iid: string): boolean {
   if (!inst(g, iid).statuses.some((s) => s.kind === 'silence')) return false;

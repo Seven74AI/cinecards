@@ -153,12 +153,13 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Pendant les 2 prochains tours TOUTES les cartes de type « soins » enlèvent des PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "healRule",
+              "mode": "invert",
+              "turns": 2
             }
           ]
         }
@@ -187,8 +188,9 @@
           "text": "Gwen vous transmet son savoir et vous permet d'attaquer les points d'ATQ et non les PV de vos ennemis (ne s'applique que sur 1 carte de votre choix).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "hitsAtk"
             }
           ]
         },
@@ -475,12 +477,21 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "Pendant 2 tours vous pouvez piocher 1 carte supplémentaire pour 3 PO.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cooldown",
+              "every": 1,
+              "firstTurns": 1
+            },
+            {
+              "op": "cost",
+              "coins": 3
+            },
+            {
+              "op": "draw",
+              "count": 1
             }
           ]
         },
@@ -494,8 +505,10 @@
           "text": "Tant que le Prince Morgan est sur le terrain votre adversaire ne peut jouer de SORTS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockPlay",
+              "categories": [
+                "spell"
+              ]
             }
           ]
         }
@@ -569,8 +582,8 @@
           "text": "Grand froussard, Sapperstein prend peur et devient impossible à cibler pendant 2 tours dès son arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "untouchable",
+              "firstTurns": 1
             }
           ]
         },
@@ -584,8 +597,13 @@
           "text": "Sapperstein a tellement peur qu'il ne peut pas attaquer si vous ne possédez pas d'autre carte sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cannotAttack",
+              "if": {
+                "count": {
+                  "who": "otherAllies",
+                  "max": 0
+                }
+              }
             }
           ]
         }

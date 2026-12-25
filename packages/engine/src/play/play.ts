@@ -1,5 +1,5 @@
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { cardOf, inst, passives, playCost, stats, type G } from '../ctx.ts';
+import { board, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
 
@@ -20,6 +20,17 @@ function slotKindFor(category: string): SlotKind | 'resolved' {
 
 export { entryEffects };
 
+/** A lock or a limit set by the opponent, or by a card on their table (story 15.8). */
+export function playBlocked(g: G, player: PlayerId, iid: string): RuleError | null {
+  const p = g.s.players[player];
+  const { category } = cardOf(g, iid);
+  const hits = (list?: string[]) => !list || list.includes(category);
+  if (p.playLocks?.some((l) => l.until >= p.turnNumber && hits(l.categories))) return { code: 'PLAY_LOCKED' };
+  if (board(g).some((b) => b.player !== player && passives(g, b.iid, 'lockPlay').some((e) => hits(e.categories)))) return { code: 'PLAY_LOCKED' };
+  if (category === 'character' && p.boardLimit && p.boardLimit.until >= p.turnNumber && characters(g, player).length >= p.boardLimit.max) return { code: 'BOARD_LIMIT', params: { max: p.boardLimit.max } };
+  return null;
+}
+
 export function playCard(g: G, player: PlayerId, iid: string, slot: number | undefined, targets: Target[], option: number | undefined): ApplyResult {
   const { s: state, ev: events } = g;
   const p = state.players[player];
@@ -27,6 +38,8 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   if (handIdx < 0) return err('CARD_NOT_IN_HAND');
   const card = cardOf(g, iid);
   const cost = playCost(g, player, iid);
+  const locked = playBlocked(g, player, iid);
+  if (locked) return { ok: false, error: locked };
   if (cost > p.coins) return err('NOT_ENOUGH_COINS', { cost, coins: p.coins });
   if (card.category === 'terrain' && p.noTerrainUntil >= p.turnNumber) return err('TERRAIN_LOCKED');
 

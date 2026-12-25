@@ -12,8 +12,8 @@
     },
     "ya-l-arbre-de-yamakasi": {
       "abilities": [
-        null,
-        { "kind": "flavor" }
+        {"kind": "passive", "effects": [{"op": "taunt"}]},
+        {"kind": "flavor"}
       ]
     },
     "ya-le-chef-du-gign": {

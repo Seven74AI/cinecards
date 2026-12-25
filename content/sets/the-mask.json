@@ -62,12 +62,14 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous endormez la carte adverse avec le plus d'ATQ pour 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "highestAtkEnemy",
+              "status": "asleep",
+              "turns": 2
             }
           ]
         },

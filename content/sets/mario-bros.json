@@ -27,8 +27,8 @@
           "text": "Ces petits reptiles grillés vous rendent : 200 POINTS DE VIE JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "healPlayer",
+              "amount": 200
             }
           ]
         }
@@ -159,8 +159,84 @@
           "text": "Équipez le collier sur 1 carte de votre choix. Sur une carte ALLIÉE: +1 PIÈCE/tour et +50 PV/tour. OU sur une carte ADVERSE: -1 PIÈCE/tour et -50 PV/tour. De plus, si « Daisy » porte le collier l'effet est QUINTUPLÉ X5 !!!",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Sur une de mes cartes",
+                "Sur Daisy (effet ×5)",
+                "Sur une carte adverse"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "schedule",
+                    "target": "chosenAlly",
+                    "filter": {
+                      "notIds": [
+                        "mb-princesse-daisy"
+                      ]
+                    },
+                    "in": 1,
+                    "times": 99,
+                    "effects": [
+                      {
+                        "op": "modify",
+                        "target": "previous",
+                        "hp": 50
+                      },
+                      {
+                        "op": "coinBonus",
+                        "amount": 1,
+                        "keep": true
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "op": "schedule",
+                    "target": "chosenAlly",
+                    "filter": {
+                      "ids": [
+                        "mb-princesse-daisy"
+                      ]
+                    },
+                    "in": 1,
+                    "times": 99,
+                    "effects": [
+                      {
+                        "op": "modify",
+                        "target": "previous",
+                        "hp": 250
+                      },
+                      {
+                        "op": "coinBonus",
+                        "amount": 5,
+                        "keep": true
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "op": "schedule",
+                    "target": "chosenEnemy",
+                    "in": 1,
+                    "times": 99,
+                    "effects": [
+                      {
+                        "op": "damage",
+                        "target": "previous",
+                        "amount": 50
+                      },
+                      {
+                        "op": "nextIncome",
+                        "who": "opponent",
+                        "lose": 1
+                      }
+                    ]
+                  }
+                ]
+              ]
             }
           ]
         }
@@ -215,12 +291,16 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Face à tant de sympathie, votre adversaire ne peut attaquer 2 de vos cartes pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "untouchable",
+              "attackOnly": true,
+              "count": 2,
+              "turns": 3
             }
           ]
         },
@@ -234,8 +314,8 @@
           "text": "À chaque attaque, vous forcez votre cible à chanter avec vous, dérobant ses PV perdus.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lifesteal",
+              "pct": 100
             }
           ]
         }

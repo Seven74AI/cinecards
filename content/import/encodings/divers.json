@@ -1,6 +1,21 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-le-roi-et-l-oiseau": {
+      "abilities": [
+        {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 2}, {"op": "status", "target": "allEnemies", "status": "asleep", "turns": 1}]}
+      ]
+    },
+    "dv-des-narcotik": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "status", "target": "allEnemies", "status": "asleep", "turns": 3}, {"op": "watch", "on": "onEnemyPlayed", "turns": 3, "filter": {"category": "character"}, "effects": [{"op": "status", "target": "event", "status": "asleep", "turns": 2}]}]}
+      ]
+    },
+    "dv-fire-in-the-booth": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "all", "status": "stunned", "turns": 2}, {"op": "lockPlay", "who": "both", "categories": ["character"], "turns": 3}]}
+      ]
+    },
     "dv-vladimir": {
       "abilities": [
         {"kind": "passive", "effects": [{"op": "miss", "oneIn": 2}], "also": [{"kind": "onPlay", "effects": [{"op": "destroy", "target": "allEnemies", "filter": {"ids": ["rr-les-fouines"]}}]}, {"kind": "onEnemyPlayed", "effects": [{"op": "destroy", "target": "event"}], "filter": {"ids": ["rr-les-fouines"]}}]}
@@ -12,7 +27,13 @@
       ]
     },
     "dv-lascars": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "stealFromHand" }] }] },
-    "dv-mr-bean": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "raiseCap", "amount": 2, "who": "both" }] }, { "kind": "onPlay", "effects": [{ "op": "lookAtHand" }] }] },
+    "dv-mr-bean": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "untouchable", "firstTurns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "raiseCap", "amount": 2, "who": "both"}]},
+        {"kind": "onPlay", "effects": [{"op": "lookAtHand"}]}
+      ]
+    },
     "dv-u-s-s-alabama": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "chooseOne", "labels": ["Échanger les mains", "Ne rien faire"], "options": [[{ "op": "swapHands" }], [{ "op": "none" }]] }] }

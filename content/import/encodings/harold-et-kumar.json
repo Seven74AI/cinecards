@@ -1,6 +1,11 @@
 {
   "notACard": ["casse-couilles"],
   "cards": {
+    "hk-chef-de-la-police-chipster": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "healRule", "mode": "none", "who": "enemies", "turns": 3}]}
+      ]
+    },
     "hk-bitcher": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "reorder", "who": "opponentPile", "look": 5}]}

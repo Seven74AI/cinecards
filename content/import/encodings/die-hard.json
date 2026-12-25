@@ -4,6 +4,11 @@
     "Y a énormément de gens ici on a pas l'intention de fuir"
   ],
   "cards": {
+    "dh-j-suis-dans-votre-camp": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "hitOwnPlayer", "target": "allEnemies"}]}
+      ]
+    },
     "dh-charlie": {
       "checked": true,
       "abilities": [

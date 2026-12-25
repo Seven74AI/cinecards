@@ -1,6 +1,11 @@
 {
   "notACard": ["épique", "héros", "Willy", "Willie"],
   "cards": {
+    "ij-wa-sa-leee": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "damage", "target": "allEnemies", "amount": 200}, {"op": "damagePlayer", "amount": 200}]}
+      ]
+    },
     "ij-le-repas-maudit": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "destroy", "target": "allEnemies", "filter": {"ids": ["ij-dr-jones", "ij-demi-lune"]}}, {"op": "schedule", "target": "allEnemies", "times": 99, "effects": [{"op": "damage", "target": "previous", "amount": 60, "floor": 50}]}]}
@@ -27,10 +32,11 @@
     },
     "ij-dr-jones": {
       "aliases": ["Indiana-Jones", "Indiana Jones", "Indy"],
+      "note": {"kind": "passive", "effects": [{"op": "taunt"}]},
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "summonFrom", "ids": ["ij-demi-lune"], "zones": ["anyHand", "anyGraveyard", "enemyBoard"] }, { "op": "modify", "target": "allAllies", "atk": { "n": 20, "per": { "zone": "enemyHand" } } }] },
-        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 9999 }, { "op": "lookAndPick", "from": "graveyard", "pick": 2 }] },
-        { "kind": "startOfTurn", "effects": [{ "op": "when", "cond": { "playerHpBelow": 300 } }, { "op": "draw", "count": 1 }] }
+        {"kind": "onPlay", "effects": [{"op": "summonFrom", "ids": ["ij-demi-lune"], "zones": ["anyHand", "anyGraveyard", "enemyBoard"]}, {"op": "modify", "target": "allAllies", "atk": {"n": 20, "per": {"zone": "enemyHand"}}}]},
+        {"kind": "onPlay", "effects": [{"op": "heal", "target": "allAllies", "amount": 9999}, {"op": "lookAndPick", "from": "graveyard", "pick": 2}]},
+        {"kind": "startOfTurn", "effects": [{"op": "when", "cond": {"playerHpBelow": 300}}, {"op": "draw", "count": 1}]}
       ]
     },
     "ij-molaham": {

@@ -1,5 +1,16 @@
 {
   "cards": {
+    "sm-co-detenu-fou": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "healRule", "mode": "invert", "turns": 6}]}
+      ]
+    },
+    "sm-pate-folle": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 1, "while": "onBoard", "effects": [{"op": "if", "cond": {"minCoins": 8}, "effects": [{"op": "coinBonus", "amount": {"coins": 1}}]}]}]},
+        {"kind": "passive", "effects": [{"op": "splash", "who": "player"}]}
+      ]
+    },
     "sm-cendare": {
       "aliases": ["Cendar"],
       "abilities": [

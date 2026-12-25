@@ -173,8 +173,8 @@
           "text": "Vous forcez la carte adverse avec le plus d'ATQ à infliger ses dégâts aux POINTS DE VIE de votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "hitOwnPlayer",
+              "target": "highestAtkEnemy"
             }
           ]
         }
@@ -293,12 +293,16 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Tant que cette carte reste sur le terrain vous volez -20 POINTS DE VIE / tour au JOUEUR ADVERSE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damagePlayer",
+              "amount": 20
+            },
+            {
+              "op": "healPlayer",
+              "amount": 20
             }
           ]
         }
@@ -443,8 +447,7 @@
           "text": "Oblige vos adversaires à vous attaquer.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
             }
           ]
         },

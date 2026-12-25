@@ -225,8 +225,31 @@
           "text": "Ranon va raconter une histoire à 1 carte sur le terrain, elle sera endormie pour TOUT le reste de la partie SAUF si elle subit des dégâts peu importe leur forme ou source. Lancer de dés : 1-3 : carte de votre terrain. 4-6 : carte du terrain adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 3,
+                  "effects": [
+                    {
+                      "op": "status",
+                      "target": "chosenAlly",
+                      "status": "asleep"
+                    }
+                  ]
+                },
+                {
+                  "min": 4,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "status",
+                      "target": "chosenEnemy",
+                      "status": "asleep"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -646,8 +669,25 @@
           "text": "Si la carte « Troll » se trouve dans une main ou un cimetière elle passe sur votre terrain. Malédiction de Tirasline : dans 7 tours TOUTES les cartes adverses seront détruites et RIEN ne pourra y faire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "summonFrom",
+              "ids": [
+                "wi-troll"
+              ],
+              "zones": [
+                "anyHand",
+                "anyGraveyard"
+              ]
+            },
+            {
+              "op": "schedule",
+              "in": 7,
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "allEnemyBoard",
+                  "force": true
+                }
+              ]
             }
           ]
         }
@@ -1094,8 +1134,12 @@
           "text": "Votre adversaire doit s'occuper de ses plantations, il ne peut faire d'action et poser de cartes sur le terrain pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockPlay",
+              "turns": 2
+            },
+            {
+              "op": "lockActions",
+              "turns": 2
             }
           ]
         }

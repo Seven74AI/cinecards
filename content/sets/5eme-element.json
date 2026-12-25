@@ -404,8 +404,9 @@
           "text": "Pendant 3 tours, limite le nombre de cartes sur le terrain adverse à 3 MAXIMUM.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "limitBoard",
+              "max": 3,
+              "turns": 3
             }
           ]
         }

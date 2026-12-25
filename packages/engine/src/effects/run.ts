@@ -5,11 +5,11 @@ import { ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
 import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
 import { drawAndTell, pileOf } from '../turn/turn.ts';
-import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
+import { checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, processDeaths, resetInstance, summon, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
 
-const NEGATIVE: Status['kind'][] = ['silence', 'poison', 'stunned'];
+const NEGATIVE: Status['kind'][] = ['silence', 'poison', 'stunned', 'asleep'];
 const other = (p: PlayerId): PlayerId => (p === 0 ? 1 : 0);
 
 /** Executes a list of effects in order (story 3.1), honouring the 50-effect chain cap. */
@@ -93,14 +93,62 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     }
 
     case 'discardHand': {
-      const p = g.s.players[ctx.player];
-      ctx.last = p.hand.splice(0);
-      for (const iid of ctx.last) {
-        p.graveyard.push(iid);
-        g.ev.push({ type: 'cardDiscarded', player: ctx.player, iid });
+      // `who: "both"`: the two hands; `filter`: only these cards (story 15.8)
+      ctx.last = [];
+      for (const who of e.who === 'both' ? [ctx.player, other(ctx.player)] : [ctx.player]) {
+        const p = g.s.players[who];
+        const gone = p.hand.filter((iid) => cardMatches(cardOf(g, iid), e.filter));
+        p.hand = p.hand.filter((iid) => !gone.includes(iid));
+        for (const iid of gone) {
+          p.graveyard.push(iid);
+          g.ev.push({ type: 'cardDiscarded', player: who, iid });
+        }
+        ctx.last.push(...gone);
       }
       return;
     }
+
+    // --- story 15.8
+    case 'damagePlayer':
+      damagePlayer(g, e.who === 'me' ? ctx.player : other(ctx.player), num(g, e.amount, ctx));
+      checkWinner(g);
+      return;
+
+    case 'healPlayer':
+      healPlayer(g, e.who === 'opponent' ? other(ctx.player) : ctx.player, num(g, e.amount, ctx));
+      return;
+
+    case 'hitOwnPlayer':
+      // each target deals its ATK to its own player
+      for (const t of resolveTargets(g, e, ctx)) {
+        const where = onBoard(g, t);
+        if (where) damagePlayer(g, where.player, stats(g, t).atk);
+      }
+      checkWinner(g);
+      return;
+
+    case 'healRule':
+      // for `turns` turns, cards (`who: "enemies"`: the opponent's only) are not healed (`none`) or are hurt by healing (`invert`)
+      (g.s.healRules ??= []).push({ mode: e.mode, ...(e.who === 'enemies' ? { side: other(ctx.player) } : {}), owner: ctx.player, until: g.s.players[ctx.player].turnNumber + (e.turns ?? 1) });
+      return;
+
+    case 'lockPlay':
+    case 'lockActions':
+    case 'limitBoard': {
+      // during the next `turns` turns of `who` ("opponent" by default, "me" or "both"; my current turn counts)
+      for (const who of e.who === 'both' ? [ctx.player, other(ctx.player)] : [e.who === 'me' ? ctx.player : other(ctx.player)]) {
+        const p = g.s.players[who];
+        const until = p.turnNumber + (e.turns ?? 1) - (who === g.s.active ? 1 : 0);
+        if (e.op === 'lockPlay') (p.playLocks = (p.playLocks ?? []).filter((l) => l.until >= p.turnNumber)).push({ ...(e.categories ? { categories: e.categories } : {}), until });
+        else if (e.op === 'lockActions') p.noActionUntil = Math.max(p.noActionUntil ?? 0, until);
+        else p.boardLimit = { max: e.max, until };
+      }
+      return;
+    }
+
+    case 'extraTurn':
+      g.s.players[ctx.player].extraTurns = (g.s.players[ctx.player].extraTurns ?? 0) + 1;
+      return;
 
     case 'regrow': {
       // a dead body of the source comes back with all its PV
@@ -248,11 +296,12 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'heal':
       for (const t of resolveTargets(g, e, ctx)) heal(g, t, num(g, e.amount, ctx, t));
+      processDeaths(g); // healing may hurt (story 15.8)
       return;
 
     case 'status':
       for (const t of resolveTargets(g, e, ctx)) {
-        const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
+        const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.attackOnly ? { attackOnly: true as const } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
         inst(g, t).statuses.push(st);
         g.ev.push({ type: 'statusApplied', target: t, status: st.kind, ...(e.turns !== undefined ? { turns: e.turns } : {}) });
       }
@@ -728,13 +777,14 @@ const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? 
  * `{ n, per: { zone } }` n for each card of a zone (hand, enemyHand, graveyard, enemyGraveyard, anyGraveyard);
  * `{ roll: n }` n times the die rolled earlier in the ability;
  * `{ eventPct }` a percentage of the damage that woke the ability; `{ previous: n }` n for each card of the previous effect;
- * `{ eventCost: n }` n times the printed cost of the card of the event (story 15.7);
+ * `{ eventCost: n }` n times the printed cost of the card of the event (story 15.7); `{ coins: n }` n times my coins (15.8);
  * `{ pct, stat, of }` a percentage of the current `atk` or `hp` of `self` or of the `target` being affected.
  */
 export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (typeof v === 'number') return v;
   if (!v || typeof v !== 'object') return 0;
-  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number };
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number; coins?: number };
+  if (x.coins !== undefined) return x.coins * g.s.players[ctx.player].coins;
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
   if (x.eventPct !== undefined) return roundDamage(((ctx.amount ?? 0) * x.eventPct) / 100);
   if (x.eventCost !== undefined) return ctx.event && g.s.instances[ctx.event] ? x.eventCost * (cardOf(g, ctx.event).cost ?? 0) : 0;

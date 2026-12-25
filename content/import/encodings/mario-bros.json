@@ -3,6 +3,17 @@
     "charge"
   ],
   "cards": {
+    "mb-dino-dog": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "healPlayer", "amount": 200}]}
+      ]
+    },
+    "mb-le-musicien-humain": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "chosenAlly", "status": "untouchable", "attackOnly": true, "count": 2, "turns": 3}]},
+        {"kind": "passive", "effects": [{"op": "lifesteal", "pct": 100}]}
+      ]
+    },
     "mb-iggy": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "setStats", "target": "all", "filter": {"ids": ["mb-mario-luigi"]}, "hp": 40}]},
@@ -54,7 +65,10 @@
       ]
     },
     "mb-le-collier-de-daisy": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "chooseOne", "labels": ["Sur une de mes cartes", "Sur Daisy (effet ×5)", "Sur une carte adverse"], "options": [[{"op": "schedule", "target": "chosenAlly", "filter": {"notIds": ["mb-princesse-daisy"]}, "in": 1, "times": 99, "effects": [{"op": "modify", "target": "previous", "hp": 50}, {"op": "coinBonus", "amount": 1, "keep": true}]}], [{"op": "schedule", "target": "chosenAlly", "filter": {"ids": ["mb-princesse-daisy"]}, "in": 1, "times": 99, "effects": [{"op": "modify", "target": "previous", "hp": 250}, {"op": "coinBonus", "amount": 5, "keep": true}]}], [{"op": "schedule", "target": "chosenEnemy", "in": 1, "times": 99, "effects": [{"op": "damage", "target": "previous", "amount": 50}, {"op": "nextIncome", "who": "opponent", "lose": 1}]}]]}]}
+      ]
     },
     "mb-le-musicien-transforme": {
       "checked": true

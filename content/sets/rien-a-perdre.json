@@ -257,8 +257,24 @@
           "text": "Provoque les adversaires sur le terrain, les forçant à vous attaquer : +20 ATQ/adversaire provoqué.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": {
+                    "n": 20,
+                    "per": {
+                      "who": "enemies"
+                    }
+                  }
+                }
+              ]
             }
           ]
         },

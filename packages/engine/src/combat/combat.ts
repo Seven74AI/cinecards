@@ -1,8 +1,9 @@
 import { RULES } from '../rules.ts';
+import { roundDamage } from '../state/compute-stats.ts';
 import { randomInt } from '../rng.ts';
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
-import { board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, type G } from '../ctx.ts';
-import { checkWinner, damage, damagePlayer, processDeaths } from '../effects/core.ts';
+import { actionsLocked, attackable, board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, untouchable, type G } from '../ctx.ts';
+import { checkWinner, damage, damagePlayer, heal, processDeaths } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import type { EffectCtx } from '../effects/targets.ts';
 import { emit, fireNow, settle } from '../effects/triggers.ts';
@@ -34,21 +35,31 @@ export function canAttack(g: G, iid: string): RuleError | null {
   const loc = onBoard(g, iid);
   if (!loc || loc.kind !== 'characters') return { code: 'NOT_ON_BOARD' };
   const i = inst(g, iid);
+  if (actionsLocked(g, loc.player)) return { code: 'ACTIONS_LOCKED' };
   if (hasStatus(g, iid, 'stunned')) return { code: 'STUNNED' };
+  if (hasStatus(g, iid, 'asleep')) return { code: 'ASLEEP' };
+  if (passives(g, iid, 'cannotAttack').some((e) => isLive(g, e, iid))) return { code: 'CANNOT_ATTACK' };
   if (i.playedOnTurn >= g.s.players[loc.player].turnNumber && !hasHaste(g, iid)) return { code: 'SUMMONING_SICK' };
   if (i.attacksUsed >= attacksAllowed(g, iid)) return { code: 'NO_ATTACK_LEFT' };
   return null;
 }
 
-function validateTarget(g: G, attacker: string, player: PlayerId, target: Target): RuleError | null {
+/** Why this target cannot be attacked, or null. Cards out of reach no longer protect their player (story 15.8). */
+export function validateTarget(g: G, attacker: string, player: PlayerId, target: Target): RuleError | null {
   const foe = other(player);
+  const { all, taunting } = attackable(g, foe);
+  const precision = hasStatus(g, attacker, 'precision');
+  const taunted: RuleError | null = taunting.length && !precision ? { code: 'TAUNTED', params: { name: cardOf(g, taunting[0]!.iid).name } } : null;
   if (target.kind === 'player') {
     if (target.player !== foe) return { code: 'INVALID_TARGET' };
-    if (characters(g, foe).length > 0 && !hasStatus(g, attacker, 'precision')) return { code: 'TARGET_PROTECTED' };
+    if (taunted) return taunted;
+    if (all.length > 0 && !precision) return { code: 'TARGET_PROTECTED' };
     return null;
   }
   const tloc = onBoard(g, target.iid);
   if (!tloc || tloc.kind !== 'characters' || tloc.player !== foe) return { code: 'INVALID_TARGET' };
+  if (untouchable(g, target.iid, 'attack')) return { code: 'UNTOUCHABLE', params: { name: cardOf(g, target.iid).name } };
+  if (taunted && !taunting.some((b) => b.iid === target.iid)) return taunted;
   return null;
 }
 
@@ -66,6 +77,21 @@ function dodges(g: G, attacker: string, defender: string): boolean {
   if (!label) return false;
   g.ev.push({ type: 'attackCancelled', attacker, label });
   return true;
+}
+
+/** The ally that takes the hit in place of the attacked card, once per turn (`guard`, story 15.8), or that card. */
+function guardOf(g: G, iid: string): string {
+  const player = onBoard(g, iid)?.player;
+  if (player === undefined || passives(g, iid, 'guard').some((e) => isLive(g, e, iid))) return iid;
+  const key = `${g.s.active}:${g.s.players[g.s.active].turnNumber}`;
+  for (const b of characters(g, player)) {
+    const e = b.iid === iid || inst(g, b.iid).guardedOn === key ? undefined : passives(g, b.iid, 'guard').find((x) => isLive(g, x, b.iid));
+    if (!e) continue;
+    inst(g, b.iid).guardedOn = key;
+    g.ev.push({ type: 'abilityUsed', iid: b.iid, ability: e._index, name: e._ability.name, player });
+    return b.iid;
+  }
+  return iid;
 }
 
 /** Resolves one strike (used by normal attacks and counter-attacks). */
@@ -100,6 +126,7 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     g.ev.push({ type: 'attackCancelled', attacker, label: miss._ability.name });
     return;
   }
+  if (finalTarget.kind === 'card') finalTarget = { kind: 'card', iid: guardOf(g, finalTarget.iid) };
   if (finalTarget.kind === 'card') a.lastTarget = finalTarget.iid;
 
   // onAttack abilities (story 11.4) resolve inside the strike
@@ -153,10 +180,24 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     passives(g, attacker, 'noRetaliation').some((e) => (e.alternate ? (a.attackCount ?? 1) % 2 === 1 : true) && isLive(g, e, attacker));
   const retaliation = ranged ? 0 : stats(g, defender).atk;
 
-  damage(g, defender, atk, { source: attacker, fromAttack: true, sourcePlayer: player, ignoreEffects, pierce: passives(g, attacker, 'pierce').length > 0 });
+  if (hasStatus(g, attacker, 'hitsAtk')) {
+    // "attaquer les points d'ATQ et non les PV" (story 15.8)
+    const lost = Math.min(roundDamage(atk), stats(g, defender).atk);
+    const label = 'Attaque sur l’ATQ';
+    inst(g, defender).modifiers.push({ source: attacker, label, atk: -lost, hp: 0 });
+    g.ev.push({ type: 'modified', target: defender, atk: -lost, hp: 0, label });
+  } else {
+    const dealt = damage(g, defender, atk, { source: attacker, fromAttack: true, sourcePlayer: player, ignoreEffects, pierce: passives(g, attacker, 'pierce').length > 0 });
+    // the attacker is healed by a share of what it dealt (story 15.8)
+    for (const e of passives(g, attacker, 'lifesteal')) if (dealt > 0) heal(g, attacker, roundDamage((dealt * (e.pct ?? 100)) / 100));
+  }
   if (retaliation > 0 && onBoard(g, attacker)) damage(g, attacker, retaliation, { source: defender, fromAttack: true, sourcePlayer: dloc.player, retaliation: true });
   // a share of the hit on the other cards of that side, or on the nearest one (story 15.7)
   for (const e of passives(g, attacker, 'splash')) {
+    if (e.who === 'player') {
+      damagePlayer(g, dloc.player, (atk * (e.pct ?? 100)) / 100);
+      continue;
+    }
     const others = characters(g, dloc.player).filter((b) => b.iid !== defender && b.iid !== attacker).sort((x, y) => Math.abs(x.slot - dloc.slot) - Math.abs(y.slot - dloc.slot));
     for (const b of e.who === 'others' ? others : others.slice(0, 1)) damage(g, b.iid, (atk * (e.pct ?? 100)) / 100, { source: attacker, fromAttack: false, sourcePlayer: player });
   }
@@ -196,7 +237,9 @@ export function attack(g: G, player: PlayerId, attacker: string, target: Target)
 /** Counter-attack during the opponent's turn (reaction window). */
 export function counterAttack(g: G, player: PlayerId, iid: string, target: Target | undefined): RuleError | null {
   const foe = other(player);
-  const t: Target = target ?? (characters(g, foe)[0] ? { kind: 'card', iid: characters(g, foe)[0]!.iid } : { kind: 'player', player: foe });
+  const { all, taunting } = attackable(g, foe);
+  const first = taunting[0] ?? all[0];
+  const t: Target = target ?? (first ? { kind: 'card', iid: first.iid } : { kind: 'player', player: foe });
   const bad = validateTarget(g, iid, player, t);
   if (bad) return bad;
   strike(g, player, iid, t);

@@ -91,8 +91,9 @@
           "text": "Vieux bacon pourri et périmé, même les asticots n'en veulent pas ! Trop tard, pendant les 6 prochains tours tout ce qui a pour but de SOIGNER une carte lui infligera des DÉGÂTS à la place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "healRule",
+              "mode": "invert",
+              "turns": 6
             }
           ]
         }
@@ -332,12 +333,29 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si Pate Folle est présent au prochain tour et que vous possédez 8 PO ou + en banque vous gagnez le DOUBLE de PO.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "if",
+                  "cond": {
+                    "minCoins": 8
+                  },
+                  "effects": [
+                    {
+                      "op": "coinBonus",
+                      "amount": {
+                        "coins": 1
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -351,8 +369,8 @@
           "text": "Attaque bélier, vous infligez vos dégâts aux PVJ à chaque attaque également.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "splash",
+              "who": "player"
             }
           ]
         }

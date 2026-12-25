@@ -560,8 +560,10 @@
           "text": "TOUTES les cartes adverses sont privées de SOINS pendant 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "healRule",
+              "mode": "none",
+              "who": "enemies",
+              "turns": 3
             }
           ]
         }

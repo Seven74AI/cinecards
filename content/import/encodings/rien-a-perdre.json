@@ -36,11 +36,8 @@
     },
     "rp-rig": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [
-          { "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 },
-          { "op": "modify", "target": "self", "hp": { "n": 20, "per": { "who": "enemies" } } }
-        ] }
+        {"kind": "passive", "effects": [{"op": "taunt"}], "also": [{"kind": "onPlay", "effects": [{"op": "modify", "target": "self", "atk": {"n": 20, "per": {"who": "enemies"}}}]}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allEnemies", "status": "stunned", "turns": 1}, {"op": "modify", "target": "self", "hp": {"n": 20, "per": {"who": "enemies"}}}]}
       ]
     },
     "rp-terrens": {

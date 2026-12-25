@@ -1,5 +1,5 @@
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
-import { cardOf, inst, isSilenced, onBoard, type Eff, type G } from '../ctx.ts';
+import { actionsLocked, cardOf, inst, isSilenced, onBoard, type Eff, type G } from '../ctx.ts';
 import { counterAttack, canAttack } from '../combat/combat.ts';
 import { enqueueUse, queueOf, settle } from '../effects/triggers.ts';
 import { detach, summon } from '../effects/core.ts';
@@ -20,6 +20,7 @@ export function abilityBlocked(g: G, player: PlayerId, iid: string, index: numbe
   if (!where || where.player !== player) return { code: 'NOT_ON_BOARD' };
   const ab = cardOf(g, iid).abilities[index];
   if (!ab || !(USABLE_KINDS as readonly string[]).includes(ab.kind)) return { code: 'NO_SUCH_ABILITY' };
+  if (actionsLocked(g, player)) return { code: 'ACTIONS_LOCKED' };
   if (isSilenced(g, iid)) return { code: 'SILENCED' };
   const effects = (ab.effects ?? []) as Eff[];
   const i = inst(g, iid);
@@ -32,6 +33,8 @@ export function abilityBlocked(g: G, player: PlayerId, iid: string, index: numbe
   if (price > g.s.players[player].coins) return { code: 'NOT_ENOUGH_COINS', params: { cost: price, coins: g.s.players[player].coins } };
   const cooldown = effects.find((e) => e.op === 'cooldown');
   if (cooldown) {
+    // `firstTurns`: only until N turns after the one it arrived on (story 15.8)
+    if (cooldown.firstTurns !== undefined && g.s.players[player].turnNumber - i.playedOnTurn > cooldown.firstTurns) return { code: 'ABILITY_USED' };
     const last = i.abilityTurns?.[index];
     if (last !== undefined && g.s.players[player].turnNumber - last < (cooldown.every ?? 2)) return { code: 'ABILITY_USED' };
     return null;

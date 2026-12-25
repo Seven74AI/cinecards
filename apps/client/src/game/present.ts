@@ -85,7 +85,7 @@ export function shownView(catalog: Catalog, before: GameState, after: GameState,
       if (held.has(e.iid)) dying.add(e.iid);
       else remove(e.iid);
     }
-    else if (e.type === 'playerDamaged') heroHp = e.player === 0 ? [e.hp, heroHp[1]] : [heroHp[0], e.hp];
+    else if (e.type === 'playerDamaged' || e.type === 'playerHealed') heroHp = e.player === 0 ? [e.hp, heroHp[1]] : [heroHp[0], e.hp];
   }
 
   const instances = { ...after.instances };

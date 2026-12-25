@@ -22,9 +22,9 @@
     },
     "sk-lao-fang": {
       "abilities": [
-        { "kind": "passive", "effects": [{ "op": "noRetaliation", "every": 3 }] },
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["sk-shangai-kid", "sk-princesse-peypey"] }, "atkPct": -50, "hpPct": -50 }] }
+        {"kind": "passive", "effects": [{"op": "noRetaliation", "every": 3}]},
+        {"kind": "passive", "effects": [{"op": "untouchable", "every": 3}]},
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "all", "filter": {"ids": ["sk-shangai-kid", "sk-princesse-peypey"]}, "atkPct": -50, "hpPct": -50}]}
       ]
     },
     "sk-a-la-tienne-john": {

@@ -11,6 +11,9 @@ const STATUS_FR: Record<string, string> = {
   precision: 'vise juste',
   spellImmune: 'intouchable par les sorts',
   dodge: 'esquive',
+  asleep: 'endormi',
+  untouchable: 'hors d’atteinte',
+  hitsAtk: 'attaque les points d’ATQ',
 };
 
 /** "de Tim", "d’Epok", "du maître des clés", "des Sentinelles", "de la …". */
@@ -105,6 +108,8 @@ export function describeEvent(e: GameEvent, catalog: Catalog, state: GameState, 
       return `${card(e.iid)} est détruit.`;
     case 'playerDamaged':
       return `${who(e.player)} perd ${e.amount} PV (${e.hp} restants).`;
+    case 'playerHealed':
+      return `${who(e.player)} regagne ${e.amount} PV (${e.hp}).`;
     case 'turnEnded':
       return null;
     case 'conceded':

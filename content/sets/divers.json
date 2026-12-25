@@ -390,8 +390,26 @@
           "text": "Diffuse du gaz sur le terrain adverse pendant 3 tours qui endort TOUTES les cartes adverses présentes et entrantes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "asleep",
+              "turns": 3
+            },
+            {
+              "op": "watch",
+              "on": "onEnemyPlayed",
+              "turns": 3,
+              "filter": {
+                "category": "character"
+              },
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "asleep",
+                  "turns": 2
+                }
+              ]
             }
           ]
         }
@@ -664,12 +682,22 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous gueulez tellement fort que vous secouez TOUTES les cartes du jeu : _ sur le terrain : TOUTES les cartes sont étourdies pendant 2 tours. _ dans les mains : TOUTES les cartes possédant des points d'ATQ/PV ne peuvent être jouées avant 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "all",
+              "status": "stunned",
+              "turns": 2
+            },
+            {
+              "op": "lockPlay",
+              "who": "both",
+              "categories": [
+                "character"
+              ],
+              "turns": 3
             }
           ]
         }
@@ -1244,12 +1272,18 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Tous les 2 tours vous endormez TOUTES les cartes adverses pendant 1 tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 2
+            },
+            {
+              "op": "status",
+              "target": "allEnemies",
+              "status": "asleep",
+              "turns": 1
             }
           ]
         }
@@ -1549,8 +1583,8 @@
           "text": "Vous êtes tellement idiot que les cartes adverses vous ignorent pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "untouchable",
+              "firstTurns": 1
             }
           ]
         },

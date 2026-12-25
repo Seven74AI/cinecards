@@ -315,8 +315,7 @@
           "text": "Voici l'escargot le plus rapide de tout Fantasia, tellement rapide qu'il vous permet de REJOUER un tour complet. (vous piochez 1 carte et retrouvez votre nombre de PO + 1 sauf si vous êtes déjà au maximum de 11 PO)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "extraTurn"
             }
           ]
         }
@@ -479,8 +478,22 @@
           "text": "Le néant ENGLOUTIT TOUT ce qui traîne (Mains et Terrain compris) SAUF son fidèle chien de serviteur « Mork » qui ignore cette carte.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "discardHand",
+              "who": "both",
+              "filter": {
+                "notIds": [
+                  "hf-mork"
+                ]
+              }
+            },
+            {
+              "op": "destroy",
+              "target": "allBoard",
+              "filter": {
+                "notIds": [
+                  "hf-mork"
+                ]
+              }
             }
           ]
         }
@@ -629,8 +642,8 @@
           "text": "Tous les 3 tours, les dégâts que vous subissez sont convertis en POINTS DE VIE JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "convertDamage",
+              "every": 3
             }
           ]
         },
@@ -644,8 +657,8 @@
           "text": "Plus de nourriture, tous les 3 tours vous encaissez les dégâts qu'une de vos cartes est censée subir.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "guard",
+              "every": 3
             }
           ]
         }
@@ -841,8 +854,16 @@
           "text": "La première carte adverse qui attaque au début des 3 prochains tours vous rend 50 POINTS DE VIE JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyAttack",
+              "perTurn": 1,
+              "turns": 3,
+              "effects": [
+                {
+                  "op": "healPlayer",
+                  "amount": 50
+                }
+              ]
             }
           ]
         }

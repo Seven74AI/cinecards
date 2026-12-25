@@ -112,8 +112,7 @@
           "text": "Vous forcez les cartes adverses à vous cibler.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
             }
           ]
         },

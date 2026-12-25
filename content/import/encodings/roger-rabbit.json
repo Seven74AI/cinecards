@@ -1,6 +1,11 @@
 {
   "notACard": ["Roger-Rabbit", "Roger Rabbit", "toon", "TOON", "transformées", "véhicule"],
   "cards": {
+    "rr-bois-se-verre": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "hitOwnPlayer", "target": "highestAtkEnemy"}]}
+      ]
+    },
     "rr-t-es-pas-mal-en-pinguoin": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "reorder", "look": 4}]}
@@ -27,9 +32,9 @@
     "rr-eddie-vaillant": {
       "aliases": ["Vaillant", "Eddie"],
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "revive", "count": 1, "from": "graveyard", "to": "board", "order": "chosen" }], "also": [{ "kind": "onPlay", "effects": [{ "op": "revive", "count": 5, "from": "graveyard", "to": "board", "order": "chosen", "filter": { "role": "toon" } }] }] },
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "all", "filter": { "role": "toon" }, "atk": 50, "hp": 70 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "revive", "count": 1, "from": "graveyard", "to": "board", "order": "chosen"}], "also": [{"kind": "onPlay", "effects": [{"op": "revive", "count": 5, "from": "graveyard", "to": "board", "order": "chosen", "filter": {"role": "toon"}}]}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "all", "filter": {"role": "toon"}, "atk": 50, "hp": 70}]},
+        {"kind": "startOfTurn", "effects": [{"op": "damagePlayer", "amount": 20}, {"op": "healPlayer", "amount": 20}]}
       ]
     },
     "rr-la-trempette": {
@@ -44,7 +49,13 @@
         }
       ]
     },
-    "rr-le-juge-de-mort-humain": { "aliases": ["Le Juge", "Juge de Mort"], "abilities": [null, { "kind": "onAttacked", "effects": [{ "op": "status", "target": "attacker", "status": "poison", "amount": 20 }] }] },
+    "rr-le-juge-de-mort-humain": {
+      "aliases": ["Le Juge", "Juge de Mort"],
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "taunt"}]},
+        {"kind": "onAttacked", "effects": [{"op": "status", "target": "attacker", "status": "poison", "amount": 20}]}
+      ]
+    },
     "rr-le-juge-de-mort-transforme": { "abilities": [{ "kind": "passive", "effects": [{ "op": "cycleLethal", "every": 1 }] }] },
     "rr-ercka-maroon": { "abilities": [{ "kind": "afterAttack", "effects": [{ "op": "modify", "target": "self", "atk": -10, "hp": -10 }] }] },
     "rr-les-fouines": {

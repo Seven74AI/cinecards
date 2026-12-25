@@ -67,6 +67,9 @@ export const STATUS_ICON: Record<string, { icon: string; label: string; color: s
   precision: { icon: 'eye', label: 'Précision', color: '#4FD1C5' },
   spellImmune: { icon: 'spell', label: 'Intouchable par les sorts', color: '#FFB0A0' },
   dodge: { icon: 'eye', label: 'Esquive', color: '#7FE0A8' },
+  asleep: { icon: 'stun', label: 'Endormi', color: '#9DB7FF' },
+  untouchable: { icon: 'immune', label: 'Hors d’atteinte', color: '#4FD1C5' },
+  hitsAtk: { icon: 'sword', label: 'Attaque l’ATQ', color: '#FFB86B' },
 };
 
 /** The same icon as an SVG string, for effects drawn outside React (epic 12). */

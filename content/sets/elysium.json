@@ -140,12 +140,16 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire est en probation, à la fin de votre tour il devra passer le sien.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "lockPlay",
+              "turns": 1
+            },
+            {
+              "op": "lockActions",
+              "turns": 1
             }
           ]
         }
@@ -662,8 +666,7 @@
           "text": "PROVOCATION.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
             }
           ]
         },

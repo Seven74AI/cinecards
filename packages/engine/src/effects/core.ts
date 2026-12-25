@@ -13,6 +13,7 @@ export function resetInstance(g: G, iid: string): void {
   delete i.attackedCount;
   delete i.lastTarget;
   delete i.replay;
+  delete i.guardedOn;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
 
@@ -90,6 +91,8 @@ export interface DamageOpts {
   retaliation?: boolean;
   ignoreEffects?: boolean;
   pierce?: boolean;
+  /** Story 15.8: does not wake a sleeping card (poison). */
+  quiet?: boolean;
 }
 
 /** Full damage pipeline (GDD order): insensible → lethal → reductions → rounding → shield → hp. */
@@ -125,6 +128,12 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
     }
   }
   amount = roundDamage(amount);
+  // "les dégâts que vous subissez sont convertis en points de vie joueur" (story 15.8)
+  if (amount > 0 && where && passives(g, target, 'convertDamage').some((e) => isLive(g, e, target))) {
+    g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount: 0, absorbed: amount });
+    healPlayer(g, where.player, amount);
+    return 0;
+  }
   let absorbed = 0;
   for (const st of t.statuses) {
     if (st.kind === 'shield' && (st.amount ?? 0) > 0 && amount > 0 && !opts.pierce) {
@@ -135,6 +144,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
     }
   }
   t.statuses = t.statuses.filter((s) => s.kind !== 'shield' || (s.amount ?? 0) > 0);
+  if (amount > 0 && !opts.quiet) t.statuses = t.statuses.filter((s) => s.kind !== 'asleep');
   if (t.bodyDamage) {
     const idx = stats(g, target).bodies!.findIndex((b) => b.alive);
     if (idx >= 0) {
@@ -156,6 +166,14 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
 
 export function heal(g: G, target: string, amount: number): void {
   const t = inst(g, target);
+  // healing that is blocked, or that hurts (story 15.8)
+  const side = onBoard(g, target)?.player;
+  const rules = (g.s.healRules ?? []).filter((r) => g.s.players[r.owner].turnNumber < r.until && (r.side === undefined || r.side === side));
+  if (rules.some((r) => r.mode === 'none')) return;
+  if (rules.length && side !== undefined) {
+    damage(g, target, amount, { source: null, fromAttack: false, sourcePlayer: side });
+    return;
+  }
   if (t.bodyDamage) t.bodyDamage = t.bodyDamage.map((d, i) => (t.deadBodies?.[i] ? d : Math.max(0, d - amount)));
   else t.damage = Math.max(0, t.damage - amount);
   g.ev.push({ type: 'healed', target, amount });
@@ -255,6 +273,15 @@ export function checkWinner(g: G): void {
   g.s.pending = null;
   g.s.winner = dead[0] && dead[1] ? 'draw' : dead[0] ? 1 : 0;
   g.ev.push({ type: 'gameOver', winner: g.s.winner });
+}
+
+/** Gives PV back to a player, never above the starting total (story 15.8). */
+export function healPlayer(g: G, player: PlayerId, amount: number): void {
+  const p = g.s.players[player];
+  const gain = Math.min(roundDamage(amount), RULES.PLAYER_HP - p.hp);
+  if (gain <= 0 || p.hp <= 0) return;
+  p.hp += gain;
+  g.ev.push({ type: 'playerHealed', player, amount: gain, hp: p.hp });
 }
 
 export function damagePlayer(g: G, player: PlayerId, amount: number): void {

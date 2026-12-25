@@ -223,8 +223,7 @@
           "text": "PROVOCATION",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
             }
           ]
         },
@@ -667,8 +666,13 @@
           "text": "Vous tirez sur tout ce qui bouge : -200 PV aux cartes adverses et -200 PV JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "amount": 200
+            },
+            {
+              "op": "damagePlayer",
+              "amount": 200
             }
           ]
         }

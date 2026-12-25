@@ -392,12 +392,15 @@ card X dies" (except an `aura`, which lasts exactly while its source is on the t
 | `precision` | — | May attack the enemy player even if it has characters, and its strikes cause no riposte. Removed after the card's next normal attack, or when `turns` runs out. |
 | `spellImmune` | — | Enemy spell / equipment effects cannot target or select it. |
 | `dodge` | — | Avoids whole attacks (no damage, no riposte): the next `times` ones, or one in `oneIn` (the 2nd, the 4th…). |
+| `asleep` | — | Cannot attack. Damage wakes it, poison excepted. It keeps its abilities and ripostes. |
+| `untouchable` | — | As the passive of §7.2c; with `attackOnly: true` effects can still choose it. |
+| `hitsAtk` | — | Its attacks lower the target's ATK instead of its PV. |
 | `extraAttack` | number of extra attacks | Use the `extraAttack` op instead. |
 
 `while: "onBoard"` on the `status` op: the status ends when the card that gave it leaves the table (story 15.7).
 
 Statuses stack (no deduplication). Any other status name is stored and does nothing.
-"Negative" for `cleanse`: `silence`, `poison`, `stunned`.
+"Negative" for `cleanse`: `silence`, `poison`, `stunned`, `asleep`.
 
 ### 4.3 Stats, damage and rounding
 
@@ -877,6 +880,24 @@ No parameter. Destroys the striking card. Only in `onAttack` / `onAttacked` (els
 Also: amount `{ "eventCost": 1 }` (printed cost of the card of the event); target `rightmost` (the last character of each side);
 in `onDeath`, target `defender` = the last card it attacked; filter `untouched: true` (this source has not changed its stats yet).
 
+### Story 15.8
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `damagePlayer` | `who` (`opponent` default, `me`), `amount` | The player loses PV; may end the game |
+| `healPlayer` | `who` (`me` default, `opponent`), `amount` | Never above the starting 700 PV |
+| `hitOwnPlayer` | `target` | Each target deals its ATK to its own player |
+| `healRule` | `mode: "none"` or `"invert"`, `who: "enemies"`, `turns` | Cards are not healed / healing hurts them, for N turns of the controller (the current one counts) |
+| `lockPlay` | `who` (`opponent` default, `me`, `both`), `categories`, `turns` | Those cards cannot be played (none listed: no card) |
+| `lockActions` | `who`, `turns` | No attack and no ability used |
+| `limitBoard` | `who`, `max`, `turns` | No character played while it has `max` or more; those in play stay |
+| `extraTurn` | — | The controller plays another whole turn after this one |
+| `discardHand` | `who: "both"`, `filter` | Both hands; only these cards |
+
+Also: amount `{ "coins": 1 }` (the controller's coins); target `allEnemyBoard` (like `allBoard`, enemy side), both take `filter`
+and `force: true` (no protection holds); `cooldown.firstTurns` (usable until N turns after the arrival turn);
+`splash` `who: "player"` (the hit also reaches the attacked card's player).
+
 ---
 
 ## 6. Ops — passive and reaction only
@@ -1086,6 +1107,20 @@ player-used ability with `cooldown` is an acceptable reading.
 | `surviveDeath` | `sacrifice: true` | Another of its player's characters (least ATK) dies instead; nothing when it is alone |
 | `onAttack` | `allyTargetOn: [4, 6]` | On these results the hit goes to another card of its own side |
 
+### 7.2c Passive ops of story 15.8
+
+All read `every`, `firstTurns` and `if` like the others.
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `taunt` | — | Enemies must attack it (or another taunting card) first; `precision` ignores it |
+| `untouchable` | — | Neither attacked nor chosen by an enemy effect (area effects still hit). It no longer protects its player |
+| `cannotAttack` | — | Cannot attack while it applies |
+| `guard` | — | Takes the first hit of the turn aimed at another of its player's characters |
+| `convertDamage` | — | The damage it would take becomes PV for its player |
+| `lifesteal` | `pct` | Healed by a share of the damage its attacks deal |
+| `lockPlay` | `categories` | The opponent cannot play these cards while it is on the table |
+
 ### 7.3 Multi-body cards
 
 ```json
@@ -1273,9 +1308,8 @@ acceptable reading only if Root agrees (it changes the rule).
 
 | Mechanic | Status | Close |
 |---|---|---|
-| Damage or healing to a **player** by an effect; any effect on player HP | Missing (players only lose HP to attacks) | — |
-| "Cannot be attacked", taunt / forced attack target, attack restrictions by target | Missing | `insensible` status; `onAttacked` + `cancelAttack`; `stunned` on the attackers |
-| Redirecting an attack or damage to another card | Missing | Passive `onAttack.randomTargetOn` (random, on the attacker's own card) |
+| Attack restrictions by target ("cannot attack X") | Missing | `cannotAttack` (any target) |
+| Redirecting damage back to the attacker, or to a chosen card | Missing | Passives `guard`, `onAttack.randomTargetOn` |
 | Face-down cards, hidden information, traps | Missing | — |
 | Counter-spells, cancelling a card or an effect, responding to a play | Missing: `reaction` only does `counterAttack`, `cancelDeath`, `returnOnDeath` | `immuneTo: ["spells"]`, `spellImmuneAfterPlay`, statuses `spellImmune` / `immune`; `onEnemyPlayed` reacts after the fact |
 | Taking control of an enemy card (chosen, random, temporary) | Missing | `summonFrom` with `zones: ["enemyBoard"]`, for a card named by id, permanent |
@@ -1298,6 +1332,5 @@ acceptable reading only if Root agrees (it changes the rule).
 | "Every N turns" automatic effects other than ATK doubling, insensibility, lethal strikes | Missing | `cooldown` on a player-used ability; `startOfTurn` every turn |
 | Always-lethal attacks; ignoring shields; unpreventable or unreducible damage | Missing | `cycleLethal`; `destroy` (never prevented) |
 | Per-card damage reduction or vulnerability, flat reduction ("−20 dégâts reçus") | Missing: `damageTaken` is a multiplier by side and set | `shield`, `insensible` |
-| Extra turns, skipping a turn, changing hand size or slots, moving a card to another slot | Missing | `stunned` on all enemies (no attacks for a turn), `lockTerrain` |
-| Preventing the play of cards other than terrains (no spells, no characters) | Missing | `lockTerrain` |
+| Changing hand size or slots, moving a card to another slot | Missing | — |
 | A `chooseOne` nested in a die branch or in another effect | Missing (top level only; more than two options need `labels`) | — |

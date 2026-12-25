@@ -4,9 +4,9 @@
 import type { Catalog, GameState, PlayerId, RuleError, Target } from './types.ts';
 import { auraModifiers, playCost, cardOf, characters, cycleActive, newG, stats, turnsUntilCycle, type Eff } from './ctx.ts';
 import { computeStats as baseStats, type ComputedStats } from './state/compute-stats.ts';
-import { attacksAllowed as allowed, canAttack as can } from './combat/combat.ts';
+import { attacksAllowed as allowed, canAttack as can, validateTarget } from './combat/combat.ts';
 import { abilityBlocked } from './play/abilities.ts';
-import { entryEffects } from './play/play.ts';
+import { entryEffects, playBlocked as blocked } from './play/play.ts';
 import { targetRequests } from './effects/targets.ts';
 
 /** Current stats including auras, with every modifier source (architecture P2). */
@@ -30,6 +30,9 @@ export function cycleCountdown(catalog: Catalog, state: GameState, iid: string):
 }
 export const isCycleActive = (catalog: Catalog, state: GameState, iid: string, every: number): boolean => cycleActive(newG(catalog, state), iid, every);
 
+/** Why this card of the hand cannot be played now, whatever its cost (locks and limits of story 15.8), or null. */
+export const playBlocked = (catalog: Catalog, state: GameState, player: PlayerId, iid: string): RuleError | null => blocked(newG(catalog, state), player, iid);
+
 /** Targets the player must choose to play a card from hand (option = choice index). */
 export function playTargets(catalog: Catalog, state: GameState, player: PlayerId, iid: string, option?: number) {
   const g = newG(catalog, state);
@@ -50,11 +53,8 @@ export function attackTargets(catalog: Catalog, state: GameState, iid: string): 
   const g = newG(catalog, state);
   const me = state.instances[iid]!.owner;
   const foe: PlayerId = me === 0 ? 1 : 0;
-  const foes = characters(g, foe);
-  const precision = state.instances[iid]!.statuses.some((s) => s.kind === 'precision');
-  const out: Target[] = foes.map((b) => ({ kind: 'card', iid: b.iid }));
-  if (foes.length === 0 || precision) out.push({ kind: 'player', player: foe });
-  return out;
+  const all: Target[] = [...characters(g, foe).map((b): Target => ({ kind: 'card', iid: b.iid })), { kind: 'player', player: foe }];
+  return all.filter((t) => !validateTarget(g, iid, me, t));
 }
 
 export { stats as statsInContext };

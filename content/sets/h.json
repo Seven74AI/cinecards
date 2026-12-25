@@ -207,8 +207,26 @@
           "text": "Vous infligez -70 PV à 1 carte de votre choix OU aux PV JOUEUR.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "−70 PV à une carte",
+                "−70 PV au joueur adverse"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "damage",
+                    "target": "chosen",
+                    "amount": 70
+                  }
+                ],
+                [
+                  {
+                    "op": "damagePlayer",
+                    "amount": 70
+                  }
+                ]
+              ]
             }
           ]
         }

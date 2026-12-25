@@ -118,8 +118,7 @@
           "text": "PROVOCATION",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "taunt"
             }
           ]
         },

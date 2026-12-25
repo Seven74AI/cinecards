@@ -6,8 +6,9 @@
       ]
     },
     "pv-directeur-adjoint": {
+      "note": {"kind": "passive", "effects": [{"op": "taunt"}]},
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1 }, { "op": "draw", "count": 1, "who": "opponentPile" }] }
+        {"kind": "onPlay", "effects": [{"op": "draw", "count": 1}, {"op": "draw", "count": 1, "who": "opponentPile"}]}
       ]
     },
     "pv-jeronimo": {

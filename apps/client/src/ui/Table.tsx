@@ -4,6 +4,7 @@ import {
   attackTargets,
   canAttack,
   costToPlay,
+  playBlocked,
   computeStats,
   cycleCountdown,
   RULES,
@@ -408,6 +409,10 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       return;
     }
     if (mode.k === 'attack' && mode.targets.some((t) => t.kind === 'card' && t.iid === iid)) {
+      return send({ type: 'attack', player: me, attacker: mode.iid, target: { kind: 'card', iid } });
+    }
+    // story 15.8: an enemy that cannot be attacked now: the refusal says why
+    if (mode.k === 'attack' && inst.owner !== me && state.players[inst.owner].characters.includes(iid)) {
       return send({ type: 'attack', player: me, attacker: mode.iid, target: { kind: 'card', iid } });
     }
     // story 13.9: a modified badge shows the lines to that stat's sources (the card opens when there is none to draw)
@@ -822,7 +827,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
   const affordable = (iid: string) => {
     const inst = state.instances[iid];
     const card = inst ? catalog.get(inst.cardId) : undefined;
-    return !!card && costToPlay(catalog, state, me, iid) <= state.players[me].coins;
+    return !!card && !playBlocked(catalog, state, me, iid) && costToPlay(catalog, state, me, iid) <= state.players[me].coins;
   };
   const hand = sortHand(state.players[me].hand, affordable);
   const foeHand = state.players[foe].hand.length;
@@ -999,7 +1004,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       {pending && pending.player === me && pending.kind === 'reaction' && handoffFor === null ? (
         <ReactionModal
           options={pending.options.map((o) => ({ ...o, name: nameOf(o.iid), ability: o.ability, abilityName: catalog.get(state.instances[o.iid]!.cardId)!.abilities[o.ability]!.name }))}
-          targets={attackTargetsFor(state, foe)}
+          targets={attackTargets(catalog, state, pending.options[0]!.iid)}
           nameOf={(t) => (t.kind === 'player' ? names[t.player] : nameOf(t.iid))}
           secondsLeft={snap.reactionEndsAt ? Math.max(0, Math.ceil((snap.reactionEndsAt - now) / 1000)) : null}
           onReact={(iid, ability, target) => send({ type: 'react', player: me, iid, ability, target })}
@@ -1097,11 +1102,6 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       ) : null}
     </div>
   );
-}
-
-function attackTargetsFor(state: GameState, foe: PlayerId): Target[] {
-  const chars = state.players[foe].characters.filter((x): x is string => !!x);
-  return chars.length ? chars.map((iid) => ({ kind: 'card', iid })) : [{ kind: 'player', player: foe }];
 }
 
 function MiniArt({ card }: { card: Card }) {

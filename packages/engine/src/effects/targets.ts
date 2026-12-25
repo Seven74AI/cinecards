@@ -1,6 +1,6 @@
 import { randomInt } from '../rng.ts';
 import type { PlayerId, Target } from '../types.ts';
-import { board, cardMatches, cardOf, onBoard, characters, hasStatus, immuneTo, inst, matches, stats, type BoardEntry, type Eff, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, onBoard, characters, hasStatus, immuneTo, inst, matches, stats, untouchable, type BoardEntry, type Eff, type G } from '../ctx.ts';
 
 /** Who controls an effect, and what the player chose when declaring it. */
 export interface EffectCtx {
@@ -51,7 +51,8 @@ export function candidates(g: G, spec: string, ctx: Pick<EffectCtx, 'player' | '
         : spec === 'chosenEnemy' || spec === 'allEnemies' || spec === 'randomEnemy' || spec === 'highestAtkEnemy' || spec === 'chosenEnemyCard' || spec === 'strongestEnemy' || spec === 'weakestEnemy'
           ? 'enemies'
           : 'any';
-  return pool.filter((b) => matches(g, ctx.player, ctx.source, b, who, filter) && affectable(g, ctx, b));
+  const picks = spec.startsWith('chosen');
+  return pool.filter((b) => matches(g, ctx.player, ctx.source, b, who, filter) && affectable(g, ctx, b) && !(picks && b.player !== ctx.player && untouchable(g, b.iid, 'target')));
 }
 
 /** Resolves a target spec into instance ids, consuming chosen targets from the context. */
@@ -83,7 +84,8 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
   }
   const pool = candidates(g, spec, ctx, e.filter);
   if (spec === 'all' || spec === 'allAllies' || spec === 'allEnemies' || spec === 'otherAllies') return pool.map((b) => b.iid);
-  if (spec === 'allBoard') return board(g).filter((b) => affectable(g, ctx, b)).map((b) => b.iid);
+  // every card of the table(s), terrains and equipment included; `force`: no protection holds (story 15.8)
+  if (spec === 'allBoard' || spec === 'allEnemyBoard') return board(g).filter((b) => (e.force || affectable(g, ctx, b)) && matches(g, ctx.player, ctx.source, b, spec === 'allBoard' ? 'all' : 'enemies', e.filter)).map((b) => b.iid);
   if (spec === 'randomEnemy' || spec === 'randomAlly' || spec === 'random') return pool.length ? [pool[randomInt(g.s, pool.length)]!.iid] : [];
   // "la carte la plus forte / la plus faible" (story 15.4): by current ATK, or by remaining PV with `by: "hp"`;
   // `count` takes the N first, `rank: 2` starts at the second; ties keep table order

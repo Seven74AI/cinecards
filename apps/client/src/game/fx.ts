@@ -117,6 +117,10 @@ export function planBeats(events: GameEvent[], catalog: Catalog, opts: BeatOptio
         b.gap = TIMING.death;
         alert(b, index);
         break;
+      case 'playerHealed':
+        b.sound = 'heal';
+        b.gap = TIMING.heroDamage;
+        break;
       case 'playerDamaged':
         b.sound = 'heroHit';
         b.gap = TIMING.heroDamage;

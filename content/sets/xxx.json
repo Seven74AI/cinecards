@@ -87,8 +87,16 @@
           "text": "Yorgi a envoyé son arme de destruction massive, vos roquettes endorment les cartes ADVERSES pendant 3 tours et les empoisonnent jusqu'à ce qu'elles meurent : -50 PV/t.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allEnemies",
+              "status": "asleep",
+              "turns": 3
+            },
+            {
+              "op": "status",
+              "target": "allEnemies",
+              "status": "poison",
+              "amount": 50
             }
           ]
         }

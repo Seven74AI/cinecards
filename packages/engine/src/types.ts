@@ -15,11 +15,13 @@ export interface Modifier {
 }
 
 export interface Status {
-  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste' | 'dodge';
+  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste' | 'dodge' | 'asleep' | 'untouchable' | 'hitsAtk';
   amount?: number; // shield points / poison damage
   /** `dodge` (story 15.7): attacks still avoided, or one attack avoided in N. */
   times?: number;
   oneIn?: number;
+  /** `untouchable` (story 15.8): cannot be attacked, but can still be chosen by effects. */
+  attackOnly?: true;
   /** Ends when its source leaves the table (story 15.7). */
   bound?: true;
   turnsLeft?: number; // undefined = permanent
@@ -38,6 +40,8 @@ export interface CardInstance {
   attackedCount?: number;
   /** Story 15.7: the last card it attacked. */
   lastTarget?: string;
+  /** Story 15.8: the turn it last took a hit in place of an ally (`guard`). */
+  guardedOn?: string;
   /** Story 15.7: how it comes back from the hand: a share of its cost, a change of its printed stats (percent). */
   replay?: { costPct?: number; statsPct?: number };
   modifiers: Modifier[];
@@ -79,6 +83,12 @@ export interface PlayerState {
   noTerrainUntil: number; // cannot play terrains while turnNumber <= this
   /** Story 15.2: no card is drawn at the start of the turn while turnNumber <= this. Absent in older states. */
   noDrawUntil?: number;
+  /** Story 15.8, all optional, while turnNumber <= until: kinds of cards it cannot play (none listed = any card),
+   * most characters it may have when playing one, turns without attacks or abilities; then extra turns to come. */
+  playLocks?: { categories?: string[]; until: number }[];
+  boardLimit?: { max: number; until: number };
+  noActionUntil?: number;
+  extraTurns?: number;
   usedOncePerGame: string[]; // "iid:ability" keys
 }
 
@@ -189,6 +199,8 @@ export interface GameState {
   queue?: QueuedAbility[];
   /** Delayed, repeated and watching effects (story 15.6). Absent when there is none. */
   ongoing?: OngoingEffect[];
+  /** Story 15.8: cards are not healed any more, or healing hurts them, while `owner`'s turnNumber < until (`side`: that player's cards only). */
+  healRules?: { mode: 'none' | 'invert'; side?: PlayerId; owner: PlayerId; until: number }[];
   /** The active player ended the turn; it passes once the end-of-turn triggers are resolved. */
   endingTurn?: boolean;
 }
@@ -222,6 +234,7 @@ export type GameEvent =
   | { type: 'damageDealt'; source: string; target: string; amount: number; absorbed: number }
   | { type: 'cardDestroyed'; iid: string; owner: PlayerId }
   | { type: 'playerDamaged'; player: PlayerId; amount: number; hp: number }
+  | { type: 'playerHealed'; player: PlayerId; amount: number; hp: number }
   | { type: 'turnEnded'; player: PlayerId }
   | { type: 'conceded'; player: PlayerId }
   | { type: 'gameOver'; winner: PlayerId | 'draw' }
@@ -266,6 +279,13 @@ export type ErrorCode =
   | 'ABILITY_USED'
   | 'SILENCED'
   | 'STUNNED'
+  | 'ASLEEP'
+  | 'CANNOT_ATTACK'
+  | 'TAUNTED'
+  | 'UNTOUCHABLE'
+  | 'ACTIONS_LOCKED'
+  | 'PLAY_LOCKED'
+  | 'BOARD_LIMIT'
   | 'PENDING_DECISION'
   | 'NOTHING_PENDING'
   | 'INVALID_CHOICE'

@@ -1,6 +1,11 @@
 {
   "notACard": ["sort"],
   "cards": {
+    "ce-major-frigo": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "limitBoard", "max": 3, "turns": 3}]}
+      ]
+    },
     "ce-aziz-lumiere": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "watch", "target": "chosenAlly", "on": "onAllyAttack", "effects": [{"op": "heal", "target": "allAllies", "amount": 70}]}]}

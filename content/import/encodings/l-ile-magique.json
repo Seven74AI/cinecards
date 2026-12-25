@@ -1,6 +1,18 @@
 {
   "notACard": ["soins", "Y t'faut combien ?"],
   "cards": {
+    "im-prince-morgan": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "cooldown", "every": 1, "firstTurns": 1}, {"op": "cost", "coins": 3}, {"op": "draw", "count": 1}]},
+        {"kind": "passive", "effects": [{"op": "lockPlay", "categories": ["spell"]}]}
+      ]
+    },
+    "im-sapperstein": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "untouchable", "firstTurns": 1}]},
+        {"kind": "passive", "effects": [{"op": "cannotAttack", "if": {"count": {"who": "otherAllies", "max": 0}}}]}
+      ]
+    },
     "im-beusasse-magique": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "status", "target": "chosenAlly", "status": "dodge", "times": 1}, {"op": "status", "target": "chosenEnemy", "status": "silence"}, {"op": "status", "target": "chosenEnemy", "status": "stunned", "turns": 1}]}
@@ -8,18 +20,14 @@
     },
     "im-l-equipage-de-madjack": {
       "abilities": [
-        null,
-        { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "silence" }] }
+        {"kind": "active", "effects": [{"op": "status", "target": "chosenAlly", "status": "hitsAtk"}]},
+        {"kind": "active", "effects": [{"op": "status", "target": "chosenEnemy", "status": "silence"}]}
       ]
     },
     "im-dumas": {
       "abilities": [
-        {
-          "kind": "passive",
-          "effects": [{ "op": "haste" }],
-          "also": [{ "kind": "onAttack", "effects": [{ "op": "limit", "times": 1 }, { "op": "status", "target": "defender", "status": "stunned", "turns": 2 }] }]
-        },
-        null
+        {"kind": "passive", "effects": [{"op": "haste"}], "also": [{"kind": "onAttack", "effects": [{"op": "limit", "times": 1}, {"op": "status", "target": "defender", "status": "stunned", "turns": 2}]}]},
+        {"kind": "onPlay", "effects": [{"op": "healRule", "mode": "invert", "turns": 2}]}
       ]
     },
     "im-geant-de-pierre": {

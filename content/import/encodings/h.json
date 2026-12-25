@@ -4,6 +4,11 @@
     "commune"
   ],
   "cards": {
+    "hh-le-repondeur-de-jf": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "chooseOne", "labels": ["−70 PV à une carte", "−70 PV au joueur adverse"], "options": [[{"op": "damage", "target": "chosen", "amount": 70}], [{"op": "damagePlayer", "amount": 70}]]}]}
+      ]
+    },
     "hh-aime-cesair-v1": {
       "aliases": [
         "Aimé Césair",

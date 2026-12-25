@@ -275,7 +275,7 @@ function effectTargets(events: GameEvent[], from: number): string[] {
   for (let i = from + 1; i < events.length; i++) {
     const e = events[i]!;
     if (e.type === 'abilityUsed' || e.type === 'attackDeclared' || e.type === 'turnEnded') break;
-    const at = e.type === 'damageDealt' || e.type === 'statusApplied' || e.type === 'modified' || e.type === 'healed' ? e.target : e.type === 'playerDamaged' ? `hero:${e.player}` : null;
+    const at = e.type === 'damageDealt' || e.type === 'statusApplied' || e.type === 'modified' || e.type === 'healed' ? e.target : e.type === 'playerDamaged' || e.type === 'playerHealed' ? `hero:${e.player}` : null;
     if (at && !out.includes(at)) out.push(at);
   }
   return out;
@@ -1260,6 +1260,14 @@ export function direct(cue: Cue) {
       splat(tgt, e.amount, r, riposte);
       recoil(tgt, elOf(e.source), r, riposte ? 0.7 : 1);
       shake(riposte ? e.amount * 0.6 : e.amount, r);
+      break;
+    }
+    case 'playerHealed': {
+      const face = portraitEl(e.player);
+      if (!face) break;
+      const c = center(face);
+      tint(face, 'heal', r, 500);
+      floatText(c.x + 30, c.y, `+${e.amount}`, '#7fe0a8', Math.min(40, 20 + e.amount / 8), r, 'heal');
       break;
     }
     case 'playerDamaged': {

@@ -1,6 +1,27 @@
 {
   "notACard": ["L'Impératrice"],
   "cards": {
+    "hf-le-neant": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "discardHand", "who": "both", "filter": {"notIds": ["hf-mork"]}}, {"op": "destroy", "target": "allBoard", "filter": {"notIds": ["hf-mork"]}}]}
+      ]
+    },
+    "hf-mangeur-de-pierre": {
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "convertDamage", "every": 3}]},
+        {"kind": "passive", "effects": [{"op": "guard", "every": 3}]}
+      ]
+    },
+    "hf-les-sphynx-bleus": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "watch", "on": "onEnemyAttack", "perTurn": 1, "turns": 3, "effects": [{"op": "healPlayer", "amount": 50}]}]}
+      ]
+    },
+    "hf-escargot-de-course": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "extraTurn"}]}
+      ]
+    },
     "hf-le-controle-de-maths": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "lookAtHand"}], "also": [{"kind": "active", "effects": [{"op": "lookAndPick", "who": "opponentPile", "look": 6, "pick": 1}]}]}

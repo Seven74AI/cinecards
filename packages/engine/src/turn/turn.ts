@@ -101,7 +101,7 @@ export function startTurn(g: G, player: PlayerId): void {
   // poison ticks, then start-of-turn passives of this player's cards
   for (const iid of p.characters) {
     if (!iid) continue;
-    for (const st of state.instances[iid]!.statuses) if (st.kind === 'poison') damage(g, iid, st.amount ?? 20, { source: st.source, fromAttack: false, sourcePlayer: other(player) });
+    for (const st of state.instances[iid]!.statuses) if (st.kind === 'poison') damage(g, iid, st.amount ?? 20, { source: st.source, fromAttack: false, sourcePlayer: other(player), quiet: true });
   }
   for (const b of board(g).filter((x) => x.player === player)) doubleAtkOnCycle(g, b.iid);
   for (const b of board(g).filter((x) => x.player === player)) {
@@ -160,7 +160,10 @@ export function finishEndTurn(g: G): void {
   if (p.capBonus) p.capBonus = p.capBonus.filter((c) => c.until === undefined || c.until > p.turnNumber);
   p.coinCap = coinCap(g, player);
   events.push({ type: 'turnEnded', player });
-  startTurn(g, other(player));
+  // "rejouer un tour complet" (story 15.8)
+  const again = (p.extraTurns ?? 0) > 0;
+  if (again) p.extraTurns! -= 1;
+  startTurn(g, again ? player : other(player));
 }
 
 function tickTimers(i: CardInstance): void {

@@ -599,8 +599,8 @@
           "text": "OBLIGE TOUTES les cartes adverses à s'attaquer aux POINTS DE VIE de votre adversaire directement !",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "hitOwnPlayer",
+              "target": "allEnemies"
             }
           ]
         }

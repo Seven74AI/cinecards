@@ -4,9 +4,9 @@
     "tm-dorian-humain": {
       "aliases": ["Dorian"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "lockDraw", "turns": 1 }] },
-        { "kind": "onPlay", "effects": [{ "op": "damage", "target": "self", "amount": 50 }, { "op": "modify", "target": "self", "atk": 70 }] }
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "highestAtkEnemy", "status": "asleep", "turns": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "lockDraw", "turns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "self", "amount": 50}, {"op": "modify", "target": "self", "atk": 70}]}
       ]
     },
     "tm-dorian-transforme": {

@@ -1,6 +1,11 @@
 {
   "notACard": ["Robots d'Armadin", "Robots D'Armadin", "BLAME"],
   "cards": {
+    "el-agent-de-probation": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "lockPlay", "turns": 1}, {"op": "lockActions", "turns": 1}]}
+      ]
+    },
     "el-agent-kruger": {
       "aliases": ["Krüger"],
       "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
@@ -66,7 +71,10 @@
       ]
     },
     "el-robot-d-armadin-noir": {
-      "abilities": [{ "kind": "flavor" }]
+      "note": {"kind": "passive", "effects": [{"op": "taunt"}]},
+      "abilities": [
+        {"kind": "flavor"}
+      ]
     },
     "el-terrain-elysium": {
       "aliases": ["Terrain- Elysium"]

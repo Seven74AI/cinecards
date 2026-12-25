@@ -183,8 +183,28 @@
           "text": "Vous avez la charge. 1/2 tours Nick inflige la moitié de ses dégâts aux cartes adjaceantes de sa cible.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAttack",
+              "effects": [
+                {
+                  "op": "every",
+                  "turns": 2
+                },
+                {
+                  "op": "damage",
+                  "target": "defender",
+                  "amount": 0,
+                  "adjacent": {
+                    "pct": 50,
+                    "stat": "atk",
+                    "of": "self"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -194,12 +214,18 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Humiliation TOTALE, tous les 2 tours, Nick attaques les POINTS DE VIE adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 2
+            },
+            {
+              "op": "status",
+              "target": "self",
+              "status": "precision",
+              "turns": 1
             }
           ]
         }
@@ -331,8 +357,20 @@
           "text": "Zippy est le bonhomme biscuit de la marque HaydiHo, après chaques actions il sèmme des pépites pour ses alliés qui récupèrent +30 PV PAR cations de Zippy. Zippy peut attaquer 2x.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
+            }
+          ],
+          "also": [
+            {
+              "kind": "afterAttack",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "otherAllies",
+                  "amount": 30
+                }
+              ]
             }
           ]
         }

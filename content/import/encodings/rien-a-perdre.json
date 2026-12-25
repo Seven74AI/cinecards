@@ -12,7 +12,19 @@
         { "kind": "passive", "effects": [{ "op": "haste" }] }
       ]
     },
-    "rp-nick-beam": { "aliases": ["Nick"] },
+    "rp-nick-beam": {
+      "aliases": ["Nick"],
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "haste" }],
+          "also": [{ "kind": "onAttack", "effects": [{ "op": "every", "turns": 2 }, { "op": "damage", "target": "defender", "amount": 0, "adjacent": { "pct": 50, "stat": "atk", "of": "self" } }] }] },
+        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 2 }, { "op": "status", "target": "self", "status": "precision", "turns": 1 }] }
+      ]
+    },
+    "rp-zippy": {
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }], "also": [{ "kind": "afterAttack", "effects": [{ "op": "heal", "target": "otherAllies", "amount": 30 }] }] }
+      ]
+    },
     "rp-charly": {
       "abilities": [
         null,

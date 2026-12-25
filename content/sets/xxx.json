@@ -117,8 +117,20 @@
           "text": "Vous avez charge et 1 attaque supplémentaire lors de votre arrivée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "extraAttack",
+                  "target": "self",
+                  "count": 1,
+                  "turns": 1
+                }
+              ]
             }
           ]
         },
@@ -241,8 +253,16 @@
           "text": "Au prochain tour, vos cartes coûtent moitié PRIX Cadeau Papa !",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "effects": [
+                {
+                  "op": "costChange",
+                  "who": "me",
+                  "multiplier": 0.5,
+                  "turns": 1
+                }
+              ]
             }
           ]
         }

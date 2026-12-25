@@ -7,9 +7,25 @@
         { "kind": "active", "effects": [{ "op": "status", "target": "chosenEnemy", "status": "silence" }] }
       ]
     },
+    "im-dumas": {
+      "abilities": [
+        {
+          "kind": "passive",
+          "effects": [{ "op": "haste" }],
+          "also": [{ "kind": "onAttack", "effects": [{ "op": "limit", "times": 1 }, { "op": "status", "target": "defender", "status": "stunned", "turns": 2 }] }]
+        },
+        null
+      ]
+    },
+    "im-geant-de-pierre": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 3, "while": "onBoard", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }] },
+        null
+      ]
+    },
     "im-lacritia": {
       "abilities": [
-        null,
+        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 3 }, { "op": "heal", "target": "allAllies", "amount": 60 }] },
         { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [
           { "min": 1, "max": 1, "effects": [{ "op": "draw", "count": 1 }] },
           { "min": 2, "max": 2, "effects": [{ "op": "draw", "count": 2 }] },

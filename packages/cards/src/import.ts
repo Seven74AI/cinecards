@@ -55,6 +55,8 @@ export interface AbilityEncoding {
   text?: string;
   filter?: TriggerFilter;
   effects?: Effect[];
+  /** Other rules of the same printed ability, each with its own trigger. */
+  also?: Ability['also'];
 }
 
 /** What an encoder may set on a card. `abilities[i]` encodes the i-th printed ability of the transcription (`null` = leave as imported). */

@@ -22,22 +22,29 @@
     },
     "sk-lao-fang": {
       "abilities": [
-        null,
+        { "kind": "passive", "effects": [{ "op": "noRetaliation", "every": 3 }] },
         null,
         { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["sk-shangai-kid", "sk-princesse-peypey"] }, "atkPct": -50, "hpPct": -50 }] }
       ]
     },
     "sk-a-la-tienne-john": {
       "abilities": [
-        null,
+        { "kind": "active", "effects": [{ "op": "watch", "on": "onEnemyPlayed", "filter": { "category": "character" }, "who": "opponent", "turns": 4, "effects": [{ "op": "schedule", "target": "event", "who": "opponent", "in": 2, "effects": [{ "op": "scale", "target": "previous", "hpPct": -50 }] }] }] },
         { "kind": "active", "effects": [{ "op": "modify", "target": "all", "filter": { "ids": ["sk-roy-o-bannon", "sk-shangai-kid"] }, "atk": 100, "hp": 100 }] }
       ]
     },
     "sk-roy-o-bannon": { "aliases": ["Roy O'Banon", "Roy"] },
-    "sk-shangai-kid": { "aliases": ["Shangai Kid", "Shangaï Kid"] },
+    "sk-shangai-kid": {
+      "aliases": ["Shangai Kid", "Shangaï Kid"],
+      "abilities": [
+        { "kind": "flavor" },
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "self", "atkPct": 100, "every": 3 }] }
+      ]
+    },
     "sk-princesse-peypey": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] }
+        { "kind": "onPlay", "effects": [{ "op": "status", "target": "allEnemies", "status": "stunned", "turns": 1 }] },
+        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "ids": ["sk-shangai-kid", "sk-roy-o-bannon"] }, "atk": 50, "hp": 70 }, { "op": "revive", "count": 1, "order": "chosen" }] }
       ]
     }
   }

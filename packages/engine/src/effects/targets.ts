@@ -1,6 +1,6 @@
 import { randomInt } from '../rng.ts';
 import type { PlayerId, Target } from '../types.ts';
-import { board, cardOf, characters, hasStatus, immuneTo, inst, matches, stats, type BoardEntry, type Eff, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, onBoard, characters, hasStatus, immuneTo, inst, matches, stats, type BoardEntry, type Eff, type G } from '../ctx.ts';
 
 /** Who controls an effect, and what the player chose when declaring it. */
 export interface EffectCtx {
@@ -16,6 +16,11 @@ export interface EffectCtx {
   attacker?: string;
   defender?: string;
   cancelAttack?: boolean;
+  /** The card and the amount of the event that woke the ability (story 15.6). */
+  event?: string;
+  amount?: number;
+  /** How many cards the previous effect selected (`{ previous: n }`). */
+  previousCount?: number;
   /** The last die rolled in this ability (story 15.3), for amounts written `{ roll: n }`. */
   roll?: number;
   /** Targets chosen at trigger time, per effect (story 11.4); consumed one list per resolution. */
@@ -59,6 +64,13 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
   const spec: string = e.target ?? 'self';
   const count: number = e.count ?? 1;
   if (spec === 'self') return [ctx.source];
+  // the card of the event: the one played, dead, attacking… (story 15.6); it may be in a graveyard (`take`)
+  if (spec === 'event') {
+    const iid = ctx.event;
+    // only `take` reaches a card that has left the table
+    if (!iid || !g.s.instances[iid] || (e.op !== 'take' && !onBoard(g, iid)) || !cardMatches(cardOf(g, iid), e.filter, cardOf(g, ctx.source))) return [];
+    return [iid];
+  }
   // the other card of the fight; an effect `filter` restricts it (story 15.4: "si la cible a 70 PV ou moins")
   if (spec === 'attacker' || spec === 'defender') {
     const iid = spec === 'attacker' ? ctx.attacker : ctx.defender;
@@ -144,6 +156,8 @@ export function targetRequests(g: G, effects: Eff[], ctx: Pick<EffectCtx, 'playe
         continue;
       }
       if (e.target && (CHOSEN_SPECS as readonly string[]).includes(e.target)) req(e.target, e, e.count ?? 1);
+      // scheduled / watched effects ask when they resolve, not now (story 15.6)
+      if (e.op === 'schedule' || e.op === 'watch') continue;
       if (Array.isArray(e.effects)) walk(e.effects);
       if (Array.isArray(e.branches)) for (const br of e.branches) walk(br.effects ?? []);
       if (e.op === 'chooseOne' && Array.isArray(e.options) && ctx.option !== undefined) walk(e.options[Math.min(ctx.option, e.options.length - 1)] ?? []);

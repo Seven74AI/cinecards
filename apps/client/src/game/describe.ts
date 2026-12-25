@@ -42,6 +42,18 @@ export function triggerPhrase(trigger: TriggerKind | undefined, name: string): s
       return `${name} est attaqué`;
     case 'onKill':
       return `${name} détruit une carte`;
+    case 'onAllyDeath':
+      return `${name}, quand une carte de son camp meurt`;
+    case 'onEnemyDeath':
+      return `${name}, quand une carte adverse meurt`;
+    case 'onDamaged':
+      return `${name} subit des dégâts`;
+    case 'afterAttack':
+      return `${name}, après son attaque`;
+    case 'onAllyAttack':
+      return `${name}, quand une carte de son camp attaque`;
+    case 'onEnemyAttack':
+      return `${name}, quand une carte adverse attaque`;
     case 'attack':
       return `Attaque ${deName(name)}`;
     case 'reaction':

@@ -568,8 +568,18 @@
           "text": "Vous êtes protégé par les sphynx. Pendant 3 tours, la PREMiÈRE carte adverse qui attaque au début de chaques tours perds -50 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyAttack",
+              "who": "opponent",
+              "turns": 4,
+              "perTurn": 1,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "event",
+                  "amount": 50
+                }
+              ]
             }
           ]
         }
@@ -643,8 +653,20 @@
           "text": "Traqueur hors-pairs, Mork peut attaquer 2 fois et est immunisé aux effets des cartes adverses. De plus, si la carte « Le Néant » est jouée, Mork ne peut être éjectée d'une main ou du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "self",
+                  "status": "immune"
+                }
+              ]
             }
           ]
         },

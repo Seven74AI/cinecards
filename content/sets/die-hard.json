@@ -81,8 +81,54 @@
           "text": "Le môme est vnr, vous pouvez choisir 1 carte; elle perds ses effets et se retrouve à 60 PV mais conserve son ATQ. SI celle-ci meurt pendant le tour, vous pouvez piocher 2 cartes au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosen",
+              "status": "silence"
+            },
+            {
+              "op": "setStats",
+              "target": "previous",
+              "hp": 60
+            },
+            {
+              "op": "watch",
+              "on": "onEnemyDeath",
+              "target": "previous",
+              "who": "opponent",
+              "turns": 1,
+              "times": 1,
+              "effects": [
+                {
+                  "op": "schedule",
+                  "in": 1,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "watch",
+              "on": "onAllyDeath",
+              "target": "previous",
+              "who": "opponent",
+              "turns": 1,
+              "times": 1,
+              "effects": [
+                {
+                  "op": "schedule",
+                  "in": 1,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 2
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -107,12 +153,20 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Charlie » n'est pas tué avant 3 tours, il gagne +40 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": 40
+                }
+              ]
             }
           ]
         },
@@ -122,12 +176,19 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Charlie » n'est pas tué avant 6 tours, il fera sauter la bombe sur le terrainn, détruisant TOUTES les cartes présentes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 6,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "allBoard"
+                }
+              ]
             }
           ]
         }
@@ -563,8 +624,14 @@
           "text": "Si « Le frère de Karl » se trouve dans un des cimetières, « Karl » DOUBLE son ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atkPct": 100,
+              "if": {
+                "inGraveyard": [
+                  "dh-le-frere-de-karl"
+                ]
+              }
             }
           ]
         },
@@ -578,8 +645,21 @@
           "text": "Karl rentre dans une colère noire... BERSERK (1/3 tours vous infligez le DOUBLE de vos dégâts).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atkPct": 100,
+              "every": 3
+            },
+            {
+              "op": "aura",
+              "who": "self",
+              "atkPct": 100,
+              "every": 3,
+              "if": {
+                "inGraveyard": [
+                  "dh-le-frere-de-karl"
+                ]
+              }
             }
           ]
         },
@@ -630,8 +710,15 @@
           "text": "« Y a énormément de gens ici on a pas l'intention de fuir ». Dans 2 tours TOUTES les cartes adverses subironts -200 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 2,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "allEnemies",
+                  "amount": 200
+                }
+              ]
             }
           ]
         }
@@ -768,8 +855,9 @@
           "text": "Vous vous déchaînez et pouvez attaquer 2 cibles en même temps tout les 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2,
+              "every": 2
             }
           ]
         }
@@ -919,8 +1007,18 @@
           "text": "Choisissez 1 carte adverse, si elle meurt pendant ce tour elle emportera avec elle 1 autre carte de votre choix sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyDeath",
+              "target": "chosenEnemy",
+              "who": "opponent",
+              "turns": 1,
+              "times": 1,
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "chosenCard"
+                }
+              ]
             }
           ]
         }
@@ -1067,12 +1165,22 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Simon pose une énigme à une carte adverse BLÉSSÉE et vous permet de piocher 1 carte supplémentaire/tour jusqu'à ce que cette carte meurt.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "target": "chosenEnemy",
+              "filter": {
+                "wounded": true
+              },
+              "times": 99,
+              "effects": [
+                {
+                  "op": "draw",
+                  "count": 1
+                }
+              ]
             }
           ]
         }
@@ -1101,8 +1209,20 @@
           "text": "Targo est une machine à tuer, il peut attaquer 2x et se voie octroyer +30 ATQ après avoir subis des dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2
+            }
+          ],
+          "also": [
+            {
+              "kind": "onDamaged",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": 30
+                }
+              ]
             }
           ]
         },

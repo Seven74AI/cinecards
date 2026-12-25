@@ -46,12 +46,23 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onAllyDeath",
           "text": "Vous piochez 1 carte pour chacune de vos cartes qui vient à mourir ou être sortie du terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "draw",
+              "count": 1
+            }
+          ],
+          "also": [
+            {
+              "kind": "onDeath",
+              "effects": [
+                {
+                  "op": "draw",
+                  "count": 1
+                }
+              ]
             }
           ]
         }

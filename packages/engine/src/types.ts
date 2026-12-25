@@ -15,7 +15,7 @@ export interface Modifier {
 }
 
 export interface Status {
-  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune';
+  kind: 'silence' | 'poison' | 'shield' | 'immune' | 'insensible' | 'stunned' | 'extraAttack' | 'precision' | 'spellImmune' | 'haste';
   amount?: number; // shield points / poison damage
   turnsLeft?: number; // undefined = permanent
   source: string;
@@ -35,6 +35,8 @@ export interface CardInstance {
   attackCount?: number; // total attacks since it entered the table (alternating abilities)
   survivals?: number; // times a "survive death" passive was used
   reactedOn?: string; // key of the opponent turn during which it last reacted
+  /** Story 15.6: times a triggered ability with a `limit` resolved (`turn`: the turn of the last one). */
+  fired?: Record<number, { n: number; turn: string }>;
   abilityTurns?: Record<number, number>; // ability index -> owner turn it was last used (cooldowns)
 }
 
@@ -78,6 +80,12 @@ export type TriggerKind =
   | 'onAttack'
   | 'onAttacked'
   | 'onKill'
+  | 'onAllyDeath'
+  | 'onEnemyDeath'
+  | 'onDamaged'
+  | 'afterAttack'
+  | 'onAllyAttack'
+  | 'onEnemyAttack'
   | 'attack'
   | 'active'
   | 'choice'
@@ -103,6 +111,44 @@ export interface QueuedAbility {
   /** Targets chosen at trigger time, one list per request. */
   picks?: string[][];
   fromSpell?: boolean;
+  /** Story 15.6. Effects to run instead of the ability's own (`also` rules, scheduled and watched effects). */
+  effects?: Record<string, unknown>[];
+  /** Resolves wherever its source is now (scheduled or watched effect, whose own conditions were checked). */
+  detached?: boolean;
+  /** Cards chosen when the effect was scheduled: `previous` in its effects. */
+  last?: string[];
+  /** The card, the attacked card and the amount of the event that woke it: targets `event` / `defender`, `{ eventPct }`. */
+  event?: string;
+  defender?: string;
+  amount?: number;
+}
+
+/** Story 15.6: an effect that waits for a turn (`schedule`) or for an event (`watch`). */
+export interface OngoingEffect {
+  source: string;
+  ability: number;
+  player: PlayerId;
+  label: string;
+  /** Set by a spell or an equipment: spell immunity still protects against it. */
+  fromSpell?: boolean;
+  effects: Record<string, unknown>[];
+  /** Cards it is about, with the turn they arrived on (a card that left and came back no longer counts). */
+  targets?: { iid: string; since: number }[];
+  /** The source must stay on the table: the turn it arrived on. */
+  since?: number;
+  /** Whose turn starts count. */
+  clock: PlayerId;
+  /** `schedule`: turn starts left before it resolves, then every `every` turns, `times` times in all. */
+  wait?: number;
+  every?: number;
+  times?: number;
+  /** `watch`: the event kind, its filter, how many more times it may resolve (in all / per turn) and the turns left. */
+  on?: TriggerKind;
+  filter?: Record<string, unknown>;
+  left?: number;
+  perTurn?: number;
+  firedOn?: { turn: string; n: number };
+  turns?: number;
 }
 
 export type Pending =
@@ -126,6 +172,8 @@ export interface GameState {
   pending: Pending | null;
   /** Triggered abilities waiting to resolve (story 11.4). Absent in states from older engines. */
   queue?: QueuedAbility[];
+  /** Delayed, repeated and watching effects (story 15.6). Absent when there is none. */
+  ongoing?: OngoingEffect[];
   /** The active player ended the turn; it passes once the end-of-turn triggers are resolved. */
   endingTurn?: boolean;
 }

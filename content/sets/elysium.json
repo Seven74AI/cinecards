@@ -562,12 +562,28 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Un des modèle de la chaine de production d'Armadin , numéro : #0000000001. Lors de votre arrivé vous soignez tout vos alliés de 40 PV, de plus vous soignez 1 carte de 20 PV/t.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "otherAllies",
+              "amount": 40
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "chosenAlly",
+                  "filter": {
+                    "wounded": true
+                  },
+                  "amount": 20
+                }
+              ]
             }
           ]
         }

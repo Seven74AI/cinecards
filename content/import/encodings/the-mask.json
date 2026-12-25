@@ -30,6 +30,16 @@
         null
       ]
     },
+    "tm-charlie": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 3, "while": "onBoard", "effects": [{ "op": "playTop" }] }] }
+      ]
+    },
+    "tm-larbin-de-dorian": {
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["ma-coffre-a-jouets-de-duncan"] }, "atk": 9999 }, { "op": "attackBonusVs", "filter": { "minHp": 171 }, "multiplier": 2 }] }
+      ]
+    },
     "tm-milo": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["tm-masque-de-loki"], "zones": ["deck"] }] },

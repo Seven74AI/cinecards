@@ -206,12 +206,21 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "L'intérrogatoire à commencé, choisissez 1 carte adverse sur le terrain elle voit ses PV / ATQ diminués de -10/t. ( jusqu'à 0 )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "times": 99,
+              "target": "chosenEnemy",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "previous",
+                  "atk": -10,
+                  "hp": -10
+                }
+              ]
             }
           ]
         },
@@ -221,12 +230,17 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Goldstein & Rosenberg volent 5 pièces à votre adversaire lors de leurs arrivée, vous pouvez les utiliser pendant ce tour. Votre adversaire sera privé de 5 pièces au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealCoins",
+              "amount": 5
+            },
+            {
+              "op": "nextIncome",
+              "who": "opponent",
+              "lose": 5
             }
           ]
         }
@@ -292,12 +306,127 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous jettez 2 dés : si vous obtenez moins de 10 vous piochez 1 carte/10 ou plus JACKPOT vous obtenez +10 PIÈCES au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 3,
+                  "effects": [
+                    {
+                      "op": "dice",
+                      "branches": [
+                        {
+                          "min": 1,
+                          "max": 6,
+                          "effects": [
+                            {
+                              "op": "draw",
+                              "count": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "min": 4,
+                  "max": 4,
+                  "effects": [
+                    {
+                      "op": "dice",
+                      "branches": [
+                        {
+                          "min": 1,
+                          "max": 5,
+                          "effects": [
+                            {
+                              "op": "draw",
+                              "count": 1
+                            }
+                          ]
+                        },
+                        {
+                          "min": 6,
+                          "max": 6,
+                          "effects": [
+                            {
+                              "op": "nextIncome",
+                              "add": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "min": 5,
+                  "max": 5,
+                  "effects": [
+                    {
+                      "op": "dice",
+                      "branches": [
+                        {
+                          "min": 1,
+                          "max": 4,
+                          "effects": [
+                            {
+                              "op": "draw",
+                              "count": 1
+                            }
+                          ]
+                        },
+                        {
+                          "min": 5,
+                          "max": 6,
+                          "effects": [
+                            {
+                              "op": "nextIncome",
+                              "add": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "min": 6,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "dice",
+                      "branches": [
+                        {
+                          "min": 1,
+                          "max": 3,
+                          "effects": [
+                            {
+                              "op": "draw",
+                              "count": 1
+                            }
+                          ]
+                        },
+                        {
+                          "min": 4,
+                          "max": 6,
+                          "effects": [
+                            {
+                              "op": "nextIncome",
+                              "add": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },

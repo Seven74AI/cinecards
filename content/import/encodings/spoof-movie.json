@@ -4,7 +4,7 @@
       "aliases": ["Cendar"],
       "abilities": [
         { "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "filter": { "maxHp": 119 }, "status": "stunned", "turns": 1 }] },
-        null
+        { "kind": "onAllyDeath", "effects": [{ "op": "draw", "count": 1 }], "also": [{ "kind": "onDeath", "effects": [{ "op": "draw", "count": 1 }] }] }
       ]
     },
     "sm-moniteur-auto-ecole": {

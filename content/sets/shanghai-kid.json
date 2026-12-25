@@ -27,8 +27,28 @@
           "text": "Pendant 3 tours les cartes adverses sont ivrent et perdent la moitier de leur PV au 2nd tour après leur entrée.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyPlayed",
+              "filter": {
+                "category": "character"
+              },
+              "who": "opponent",
+              "turns": 4,
+              "effects": [
+                {
+                  "op": "schedule",
+                  "target": "event",
+                  "who": "opponent",
+                  "in": 2,
+                  "effects": [
+                    {
+                      "op": "scale",
+                      "target": "previous",
+                      "hpPct": -50
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -125,8 +145,8 @@
           "text": "1/3 vos attaques IGNORENT les points d'ATQ de votre cible.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "noRetaliation",
+              "every": 3
             }
           ]
         },
@@ -316,12 +336,25 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Ramène 1 carte de votre cimetière et Boost « Shangaï-Kid » & « Roy O'bannon » : +70 PV / +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "sk-shangai-kid",
+                  "sk-roy-o-bannon"
+                ]
+              },
+              "atk": 50,
+              "hp": 70
+            },
+            {
+              "op": "revive",
+              "count": 1,
+              "order": "chosen"
             }
           ]
         }
@@ -415,14 +448,8 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
-          "text": "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Et apparement le Marchal aussi... Chang tir à tout vas avec des Chipi Chawa. ( Chipi Chawa ? )"
         },
         {
           "name": "Qui a tué mon oncle ?! Qu.. QUI a fait ça ?!",
@@ -434,8 +461,10 @@
           "text": "Chang Wayne rentre dans une colère sans précédent... BERSERK ! ( 1/3 tours, vous infligez le double de vos dégâts )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atkPct": 100,
+              "every": 3
             }
           ]
         }

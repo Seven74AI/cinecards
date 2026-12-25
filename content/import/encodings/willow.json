@@ -35,7 +35,20 @@
       "abilities": [
         null,
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["wi-madmartigan"] }, "status": "silence" }, { "op": "scale", "target": "all", "filter": { "ids": ["wi-madmartigan"] }, "atkPct": -50, "hpPct": -50 }] },
-        null
+        {
+          "kind": "onDeath",
+          "effects": [
+            { "op": "when", "cond": { "count": { "who": "allies", "min": 1 } } },
+            {
+              "op": "chooseOne",
+              "labels": ["Sacrifier 1 de mes cartes et reprendre Sorsha en main", "Ne rien faire"],
+              "options": [
+                [{ "op": "destroy", "target": "chosenAlly", "exactly": true }, { "op": "revive", "to": "hand", "filter": { "ids": ["wi-sorsha"] } }],
+                [{ "op": "none" }]
+              ]
+            }
+          ]
+        }
       ]
     },
     "wi-fin-razel": {
@@ -47,14 +60,27 @@
       ]
     },
     "wi-airk": {
+      "atk": 40,
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 1, "times": 3, "while": "onBoard", "effects": [{ "op": "modify", "target": "self", "atk": 10 }] }] },
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "enemyOnBoard": ["wi-madmartigan", "wi-general-kael"] }, "effects": [{ "op": "modify", "target": "self", "hp": 70, "atk": 30 }] }] }
+      ]
+    },
+    "wi-madmartigan": {
       "abilities": [
         null,
-        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "enemyOnBoard": ["wi-madmartigan", "wi-general-kael"] }, "effects": [{ "op": "modify", "target": "self", "hp": 70, "atk": 30 }] }] }
+        {
+          "kind": "passive",
+          "effects": [{ "op": "multiAttack", "count": 3, "every": 3 }],
+          "also": [{ "kind": "onPlay", "effects": [{ "op": "when", "cond": { "onBoard": ["wi-airk"] } }, { "op": "modify", "target": "self", "atk": 30 }] }]
+        },
+        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 2 }, { "op": "modify", "target": "self", "hp": 30 }, { "op": "modify", "target": "chosenAlly", "filter": { "notIds": ["wi-madmartigan"] }, "hp": 30 }] }
       ]
     },
     "wi-reine-bavmorda-transformee": {
       "abilities": [
-        null,
+        { "kind": "onAttack", "effects": [{ "op": "damage", "target": "defender", "amount": 0, "adjacent": { "pct": 50, "stat": "atk", "of": "self" } }] },
         { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenEnemyCard" }] }
       ]
     },
@@ -85,10 +111,14 @@
       "aliases": ["Nellwins RockBand"]
     },
     "wi-reine-bavmorda-normale": {
-      "aliases": ["Bavmorda"]
+      "aliases": ["Bavmorda"],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosenAlly", "atkPct": 100, "turns": 2 }, { "op": "schedule", "target": "previous", "in": 2, "effects": [{ "op": "destroy", "target": "previous" }] }] }
+      ]
     },
     "wi-vohnkar": {
-      "abilities": [{ "kind": "flavor" }, null]
+      "abilities": [{ "kind": "flavor" }, { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 3 }, { "op": "heal", "target": "self", "amount": 30 }] }]
     },
     "wi-willow-uffgood": {
       "aliases": ["Willow"],

@@ -286,12 +286,18 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Si vous êtes en dessous de 300 PVJ vous piochez 2 cartes par tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "when",
+              "cond": {
+                "playerHpBelow": 300
+              }
+            },
+            {
+              "op": "draw",
+              "count": 1
             }
           ]
         }
@@ -316,12 +322,13 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "afterAttack",
           "text": "Après chaque attaque vous gagnez +20 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": 20
             }
           ]
         },
@@ -331,12 +338,13 @@
             "icon": "flame",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onDamaged",
           "text": "Pour chaque dégâts subit vous gagnez +30 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "hp": 30
             }
           ]
         },
@@ -708,8 +716,15 @@
           "text": "Pendant les 5 prochains tours vous piocherez 2 cartes au lieu d'une.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "times": 5,
+              "effects": [
+                {
+                  "op": "draw",
+                  "count": 1
+                }
+              ]
             }
           ]
         }

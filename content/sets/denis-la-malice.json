@@ -119,12 +119,26 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "afterAttack",
           "text": "Attaque bégueillante : vous infligez la moitié de vos dégâts PENDANT le tour de votre adversaire à la dernière carte que vous venez d'attaquer.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "who": "opponent",
+              "in": 1,
+              "while": "onBoard",
+              "target": "defender",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "previous",
+                  "amount": {
+                    "pct": 50,
+                    "stat": "atk",
+                    "of": "self"
+                  }
+                }
+              ]
             }
           ]
         }

@@ -72,7 +72,11 @@
       "aliases": ["Terrain- Elysium"]
     },
     "el-robot-d-armadin-doc": {
-      "note": { "kind": "flavor" }
+      "note": { "kind": "flavor" },
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "heal", "target": "otherAllies", "amount": 40 }],
+          "also": [{ "kind": "startOfTurn", "effects": [{ "op": "heal", "target": "chosenAlly", "filter": { "wounded": true }, "amount": 20 }] }] }
+      ]
     },
     "el-robot-d-armadin-rouge": {
       "note": { "kind": "flavor" },

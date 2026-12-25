@@ -27,14 +27,18 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onEnemyPlayed",
           "text": "Buzz n'est pas content, TOUTES cartes adverses rentrants sur le terrain subîts -50 PV TANT que Buzz est sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "event",
+              "amount": 50
             }
-          ]
+          ],
+          "filter": {
+            "category": "character"
+          }
         },
         {
           "name": "Ah ! C'est sûrement le père Marley...",
@@ -42,12 +46,24 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Le père Marley » est présent sur le terrain ou dans une main ou déjà mort, Buzz obtient le DOUBLE de ses stats.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "anywhere": [
+                  "ma-marley"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "scale",
+                  "target": "self",
+                  "atkPct": 100,
+                  "hpPct": 100
+                }
+              ]
             }
           ]
         }
@@ -109,12 +125,20 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Fuller à grand soif et il a de plus en plus de mal à se retenir; s'il n'est pas tué au prochain tours il infligera -80 PV aux cartes adverses en leur urinant dessus.. (Tu parles d'une attaque)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "allEnemies",
+                  "amount": 80
+                }
+              ]
             }
           ]
         }
@@ -478,12 +502,28 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "Fatigué de votre famille,vous craquez ! Vous pouvez brûler jusqu'à 4 cartes alliées et gagner : +80 ATQ / +80 PV pour CHAQUES cartes sorties. (quand vous le souhaitez)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "chosenAllyCard",
+              "count": 4,
+              "filter": {
+                "notIds": [
+                  "ma-kevin-mccallister"
+                ]
+              }
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "previous": 80
+              },
+              "hp": {
+                "previous": 80
+              }
             }
           ]
         },
@@ -650,12 +690,19 @@
             "icon": "drop",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Après son arrivée pendant 2tours, si des cartes adverses viennent à mourir elles vont dans voter main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "watch",
+              "on": "onEnemyDeath",
+              "turns": 2,
+              "effects": [
+                {
+                  "op": "take",
+                  "target": "event"
+                }
+              ]
             }
           ]
         }
@@ -841,14 +888,26 @@
             "icon": "drop",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onEnemyDeath",
           "text": "Vous volez les points d'ATQ d'1 carte adverse avant qu'elle ne quitte le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "limit",
+              "times": 1
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "pct": 100,
+                "stat": "atk",
+                "of": "event"
+              }
             }
-          ]
+          ],
+          "filter": {
+            "category": "character"
+          }
         }
       ],
       "image": null
@@ -871,12 +930,55 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Snakes ne sait pas qu'il va se faire buter, choisissez 1 carte sur le terrain elle gagne : +100 Pv / +150 ATQ pendant 2 tours avant d'être détruite au début du 3ème tour. De plus si « Johny le Mafieu » se trouve sur le terrain ou dans une main vous gagnez +3 PIÈCES au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosen",
+              "atk": 150,
+              "hp": 100
+            },
+            {
+              "op": "schedule",
+              "target": "previous",
+              "in": 2,
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "previous"
+                }
+              ]
+            },
+            {
+              "op": "if",
+              "cond": {
+                "onBoard": [
+                  "ma-johny-le-mafieu"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "nextIncome",
+                  "add": 3
+                }
+              ],
+              "else": [
+                {
+                  "op": "if",
+                  "cond": {
+                    "inHand": [
+                      "ma-johny-le-mafieu"
+                    ]
+                  },
+                  "effects": [
+                    {
+                      "op": "nextIncome",
+                      "add": 3
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }

@@ -11,7 +11,9 @@
     "dv-anakin": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "role": "commune" }, "atk": 50, "hp": 100 }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [
+          { "min": 1, "max": 1, "effects": [{ "op": "draw", "count": 1, "who": "opponentPile" }] }, { "min": 2, "max": 2, "effects": [{ "op": "draw", "count": 2, "who": "opponentPile" }] }, { "min": 3, "max": 3, "effects": [{ "op": "draw", "count": 3, "who": "opponentPile" }] }, { "min": 4, "max": 4, "effects": [{ "op": "stealCoins", "amount": 4 }] }, { "min": 5, "max": 5, "effects": [{ "op": "stealCoins", "amount": 5 }] }, { "min": 6, "max": 6, "effects": [{ "op": "stealCoins", "amount": 6 }] }
+        ] }] }
       ]
     },
     "dv-barris": { "abilities": [null, { "kind": "flavor" }] },
@@ -37,7 +39,7 @@
     "dv-eclope-de-cul-de-jatte": {
       "abilities": [{ "kind": "active", "effects": [{ "op": "dice", "branches": [{ "min": 4, "max": 6, "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 49 } }] }] }] }, null]
     },
-    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"], "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "swapStats", "target": "chosen" }] }, null] },
+    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"], "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "swapStats", "target": "chosen" }] }, { "kind": "onAttacked", "effects": [{ "op": "limit", "times": 1 }, { "op": "cancelAttack" }] }] },
     "dv-francois-l-embrouille": {
       "aliases": ["François"],
       "atk": 30,
@@ -53,7 +55,7 @@
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "poison", "amount": 30 }] }]
     },
     "dv-lascars-2": {
-      "abilities": [{ "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "count": 2, "atk": 30, "hp": 30 }] }, null]
+      "abilities": [{ "kind": "active", "effects": [{ "op": "modify", "target": "chosenAlly", "count": 2, "atk": 30, "hp": 30 }] }, { "kind": "active", "effects": [{ "op": "schedule", "times": 6, "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 3, "effects": [{ "op": "modify", "target": "allAllies", "atk": -20 }] }, { "min": 4, "max": 6, "effects": [{ "op": "modify", "target": "allAllies", "atk": 20 }] }] }] }] }]
     },
     "dv-mimissiku": {
       "aliases": ["Mimi"],
@@ -64,7 +66,7 @@
       ]
     },
     "dv-milliardaire-russe": {
-      "abilities": [null, null, { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Donner toute mon ATQ", "Donner la moitié de mes PV"], "options": [
+      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "schedule", "times": 3, "effects": [{ "op": "stealCoins", "amount": 3 }] }] }, null, { "kind": "onPlay", "effects": [{ "op": "chooseOne", "labels": ["Donner toute mon ATQ", "Donner la moitié de mes PV"], "options": [
         [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "atk": { "pct": 100, "stat": "atk", "of": "self" } }, { "op": "setStats", "target": "self", "atk": 0 }],
         [{ "op": "modify", "target": "chosen", "filter": { "notIds": ["dv-milliardaire-russe"] }, "hp": { "pct": 50, "stat": "hp", "of": "self" } }, { "op": "scale", "target": "self", "hpPct": -50 }]
       ] }] }]
@@ -78,7 +80,7 @@
       "abilities": [
         { "kind": "attack", "effects": [{ "op": "oncePerGame" }, { "op": "heal", "target": "allAllies", "amount": 60 }] },
         { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }, { "op": "onKill", "effects": [{ "op": "extraAttack", "target": "self", "count": 2, "turns": 1 }] }] },
-        null
+        { "kind": "onAllyDeath", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }
       ]
     },
     "dv-paysan": {
@@ -88,9 +90,13 @@
     "dv-pirates-somaliens": {
       "hp": [70, 70, 70, 70], "atk": [40, 40, 40, 40], "bodies": 4,
       "checked": true,
-      "note": { "kind": "passive", "effects": [{ "op": "haste" }] }
+      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "abilities": [
+        { "kind": "startOfTurn", "effects": [{ "op": "stealCoins", "amount": 3 }, { "op": "draw", "count": 1, "who": "opponentPile" }],
+          "also": [{ "kind": "endOfTurn", "effects": [{ "op": "lockDraw", "turns": 1 }] }] }
+      ]
     },
-    "dv-quinn-mallory": { "aliases": ["Quinn"], "abilities": [null, { "kind": "flavor" }] },
+    "dv-quinn-mallory": { "aliases": ["Quinn"], "abilities": [{ "kind": "onDamaged", "effects": [{ "op": "modify", "target": "self", "hp": { "eventPct": 50 } }] }, { "kind": "flavor" }] },
     "dv-scania": {
       "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "chosenEnemy", "amount": 160, "adjacent": 80 }] }]
     },
@@ -106,7 +112,7 @@
     "dv-super-c-13": {
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "stunned", "turns": 1 }] }]
     },
-    "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [null, { "kind": "flavor" }] },
+    "dv-sylvain-durriffe": { "aliases": ["Sylvain"], "abilities": [{ "kind": "onAttack", "effects": [{ "op": "limit", "times": 1 }, { "op": "when", "cond": { "count": { "who": "enemies", "min": 1 } } }, { "op": "destroy", "target": "defender" }] }, { "kind": "flavor" }] },
     "dv-tabasco": { "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "filter": { "wounded": true }, "amount": 100 }] }] },
     "dv-warboys-squad": { "aliases": ["WarBoys"], "abilities": [{ "kind": "onPlay", "effects": [{ "op": "absorb", "target": "all", "filter": { "element": "bolt" }, "pct": 50 }] }, { "kind": "onDeath", "effects": [{ "op": "damage", "target": "chosen", "amount": { "pct": 200, "stat": "atk", "of": "self" } }] }] },
     "dv-who-killed-captain-alex": {
@@ -117,7 +123,17 @@
         ] }] }
       ]
     },
-    "dv-taken": { "abilities": [{ "kind": "passive", "effects": [{ "op": "attackBonusVs", "multiplier": 2, "if": { "selfHpBelowPct": 50 } }] }, null] },
+    "dv-taken": { "abilities": [{ "kind": "passive", "effects": [{ "op": "attackBonusVs", "multiplier": 2, "if": { "selfHpBelowPct": 50 } }] }, { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 3, "while": "onBoard", "target": "chosenEnemy", "count": 3, "effects": [{ "op": "destroy", "target": "previous" }] }] }] },
+    "dv-tilk": {
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "haste" }],
+          "also": [{ "kind": "onAttack", "effects": [{ "op": "limit", "times": 2 }, { "op": "when", "cond": { "count": { "who": "enemies", "min": 1 } } }, { "op": "status", "target": "self", "status": "precision", "turns": 1 }, { "op": "status", "target": "defender", "status": "stunned", "turns": 1 }] }] },
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 2, "effects": [{ "op": "modify", "target": "allAllies", "atk": 50, "hp": 50 }] }] }
+      ]
+    },
+    "dv-oeuf-de-sanka": {
+      "abilities": [{ "kind": "active", "effects": [{ "op": "schedule", "times": 10, "effects": [{ "op": "dice", "branches": [{ "min": 4, "max": 6, "effects": [{ "op": "draw", "count": 1 }] }] }] }] }]
+    },
     "dv-yojimbo": {
       "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
       "abilities": [

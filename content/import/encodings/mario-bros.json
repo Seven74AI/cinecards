@@ -53,6 +53,11 @@
         }
       ]
     },
+    "mb-la-vieille": {
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "haste" }], "also": [{ "kind": "afterAttack", "effects": [{ "op": "modify", "target": "self", "atk": 20 }] }] }
+      ]
+    },
     "mb-le-chef-des-keufs": {
       "abilities": [
         {
@@ -190,7 +195,7 @@
             }
           ]
         },
-        null,
+        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 3 }, { "op": "heal", "target": "self", "amount": 70 }] },
         { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["mb-princesse-daisy", "mb-le-collier-de-daisy"], "zones": ["anyGraveyard", "enemyBoard"] }] }
       ]
     },

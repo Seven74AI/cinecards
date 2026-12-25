@@ -258,12 +258,19 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le mal approche dangeureusement du terrain et menace de tout faire disparaitre. S'il n'est pas tué au bout de 6 tours, TOUTES la table est balayée. ( terrain compris )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 6,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "allBoard"
+                }
+              ]
             }
           ]
         }
@@ -431,8 +438,48 @@
           "text": "Lorsque Lilou et les pierres sont réunis vous activez les forces du cosmos : détruit la carte « Le Mal » , crée un champ de force sur votre table qui boost vos cartes : +100 ATQ / +150 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "allies",
+              "atk": 100,
+              "hp": 150,
+              "if": {
+                "allyOnBoard": "ce-lilou"
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "when",
+                  "cond": {
+                    "allyOnBoard": "ce-lilou"
+                  }
+                },
+                {
+                  "op": "destroyWhere",
+                  "ids": [
+                    "ce-le-mal"
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "onAllyPlayed",
+              "filter": {
+                "ids": [
+                  "ce-lilou"
+                ]
+              },
+              "effects": [
+                {
+                  "op": "destroyWhere",
+                  "ids": [
+                    "ce-le-mal"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -502,12 +549,32 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "« Terrain-Floston Paradise » confère à TOUTES vos cartes du monde de : 5ème ELEMENT : charge.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allAllies",
+              "filter": {
+                "set": "5eme-element"
+              },
+              "status": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAllyPlayed",
+              "filter": {
+                "set": "5eme-element",
+                "category": "character"
+              },
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "haste"
+                }
+              ]
             }
           ]
         }
@@ -732,12 +799,18 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Dans 2 tours vous piocherez 4 cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 2,
+              "effects": [
+                {
+                  "op": "draw",
+                  "count": 4
+                }
+              ]
             }
           ]
         }

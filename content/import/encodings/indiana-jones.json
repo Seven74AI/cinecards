@@ -25,7 +25,7 @@
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "summonFrom", "ids": ["ij-demi-lune"], "zones": ["anyHand", "anyGraveyard", "enemyBoard"] }, { "op": "modify", "target": "allAllies", "atk": { "n": 20, "per": { "zone": "enemyHand" } } }] },
         { "kind": "onPlay", "effects": [{ "op": "heal", "target": "allAllies", "amount": 9999 }, { "op": "lookAndPick", "from": "graveyard", "pick": 2 }] },
-        null
+        { "kind": "startOfTurn", "effects": [{ "op": "when", "cond": { "playerHpBelow": 300 } }, { "op": "draw", "count": 1 }] }
       ]
     },
     "ij-molaham": {
@@ -39,10 +39,15 @@
         { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 40 }] }
       ]
     },
+    "ij-chef-du-village-pauvre": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "schedule", "in": 1, "times": 5, "effects": [{ "op": "draw", "count": 1 }] }] }
+      ]
+    },
     "ij-la-brute": {
       "abilities": [
-        null,
-        null,
+        { "kind": "afterAttack", "effects": [{ "op": "modify", "target": "self", "atk": 20 }] },
+        { "kind": "onDamaged", "effects": [{ "op": "modify", "target": "self", "hp": 30 }] },
         { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "ids": ["ij-dr-jones", "ij-demi-lune"] }, "multiplier": 2 }] }
       ]
     },

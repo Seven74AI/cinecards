@@ -5,7 +5,31 @@
   ],
   "cards": {
     "dh-charlie": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 3, "while": "onBoard", "effects": [{ "op": "modify", "target": "self", "atk": 40 }] }] },
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 6, "while": "onBoard", "effects": [{ "op": "destroy", "target": "allBoard" }] }] }
+      ]
+    },
+    "dh-cassez-vous-bande-de-ripoux": {
+      "abilities": [
+        { "kind": "active", "effects": [
+          { "op": "status", "target": "chosen", "status": "silence" },
+          { "op": "setStats", "target": "previous", "hp": 60 },
+          { "op": "watch", "on": "onEnemyDeath", "target": "previous", "who": "opponent", "turns": 1, "times": 1, "effects": [{ "op": "schedule", "in": 1, "effects": [{ "op": "draw", "count": 2 }] }] },
+          { "op": "watch", "on": "onAllyDeath", "target": "previous", "who": "opponent", "turns": 1, "times": 1, "effects": [{ "op": "schedule", "in": 1, "effects": [{ "op": "draw", "count": 2 }] }] }
+        ] }
+      ]
+    },
+    "dh-la-cabine-telephonique": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "schedule", "in": 2, "effects": [{ "op": "damage", "target": "allEnemies", "amount": 200 }] }] }
+      ]
+    },
+    "dh-mr-takagi-va-partir": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "watch", "on": "onEnemyDeath", "target": "chosenEnemy", "who": "opponent", "turns": 1, "times": 1, "effects": [{ "op": "destroy", "target": "chosenCard" }] }] }
+      ]
     },
     "dh-hans-gruber": {
       "aliases": [
@@ -41,11 +65,19 @@
     "dh-simon-peter-gruber": {
       "aliases": [
         "Simon"
+      ],
+      "abilities": [
+        null,
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "target": "chosenEnemy", "filter": { "wounded": true }, "times": 99, "effects": [{ "op": "draw", "count": 1 }] }] }
       ]
     },
     "dh-le-samaritain": {
       "aliases": [
         "Zeus"
+      ],
+      "abilities": [
+        null,
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2, "every": 2 }] }
       ]
     },
     "dh-inspecteur-walter-cobb": {
@@ -191,7 +223,7 @@
     },
     "dh-targo": {
       "abilities": [
-        null,
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }], "also": [{ "kind": "onDamaged", "effects": [{ "op": "modify", "target": "self", "atk": 30 }] }] },
         {
           "kind": "flavor"
         }
@@ -226,8 +258,8 @@
     },
     "dh-karl": {
       "abilities": [
-        null,
-        null,
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "self", "atkPct": 100, "if": { "inGraveyard": ["dh-le-frere-de-karl"] } }] },
+        { "kind": "passive", "effects": [{ "op": "aura", "who": "self", "atkPct": 100, "every": 3 }, { "op": "aura", "who": "self", "atkPct": 100, "every": 3, "if": { "inGraveyard": ["dh-le-frere-de-karl"] } }] },
         { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "status": "poison", "amount": 50 }] }
       ]
     },

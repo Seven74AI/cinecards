@@ -112,8 +112,19 @@
           "text": "Vous pouvez charger et vous gagnez +20 ATQ après chaques attaques.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "afterAttack",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": 20
+                }
+              ]
             }
           ]
         }
@@ -826,12 +837,17 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Vous récupérez 70 PV / 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 3
+            },
+            {
+              "op": "heal",
+              "target": "self",
+              "amount": 70
             }
           ]
         },

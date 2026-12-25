@@ -1,7 +1,7 @@
 import { RULES } from '../rules.ts';
 import { randomInt } from '../rng.ts';
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
-import { board, holds, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, type G } from '../ctx.ts';
+import { board, isLive, cardOf, characters, cycleActive, hasStatus, inst, matches, onBoard, passives, stats, type G } from '../ctx.ts';
 import { checkWinner, damage, damagePlayer, processDeaths } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import type { EffectCtx } from '../effects/targets.ts';
@@ -14,7 +14,7 @@ const other = (p: PlayerId): PlayerId => (p === 0 ? 1 : 0);
 export function attacksAllowed(g: G, iid: string): number {
   const st = stats(g, iid);
   let n: number = st.bodies ? st.bodies.filter((b) => b.alive).length : RULES.ATTACKS_PER_TURN;
-  for (const e of passives(g, iid, 'multiAttack')) n = Math.max(n, e.count ?? 1);
+  for (const e of passives(g, iid, 'multiAttack')) if (isLive(g, e, iid)) n = Math.max(n, e.count ?? 1);
   for (const s of inst(g, iid).statuses) if (s.kind === 'extraAttack') n += s.amount ?? 1;
   return n;
 }
@@ -26,6 +26,7 @@ function hasHaste(g: G, iid: string): { selfDamage: number } | null {
     if (e.ifAlly && !characters(g, owner).some((b) => cardOf(g, b.iid).id === e.ifAlly)) continue;
     return { selfDamage: e.selfDamage ?? 0 };
   }
+  if (hasStatus(g, iid, 'haste')) return { selfDamage: 0 };
   return null;
 }
 
@@ -80,6 +81,7 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
 
   if (finalTarget.kind === 'player') {
     damagePlayer(g, finalTarget.player, atk);
+    emit(g, { type: 'attacked', attacker, player });
     checkWinner(g);
     return;
   }
@@ -108,14 +110,14 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
   const bonuses = [
     ...passives(g, attacker, 'attackBonusVs').filter((e) => e.who !== 'allies').map((e) => ({ e, src: attacker })),
     ...board(g).filter((b) => b.player === player).flatMap((b) => passives(g, b.iid, 'attackBonusVs').filter((e) => e.who === 'allies').map((e) => ({ e, src: b.iid }))),
-  ].filter(({ e, src }) => matches(g, player, src, dloc, 'enemies', e.filter) && (!e.alternate || (a.attackCount ?? 1) % 2 === 0) && holds(g, e.if, player, src));
+  ].filter(({ e, src }) => matches(g, player, src, dloc, 'enemies', e.filter) && (!e.alternate || (a.attackCount ?? 1) % 2 === 0) && isLive(g, e, src));
   for (const { e } of bonuses) atk += e.atk ?? 0;
   // "dégâts doublés contre…" (story 15.3): applied after the flat bonuses
   for (const { e } of bonuses) if (e.multiplier !== undefined) atk *= e.multiplier;
 
   const ranged =
     hasStatus(g, attacker, 'precision') ||
-    passives(g, attacker, 'noRetaliation').some((e) => (e.alternate ? (a.attackCount ?? 1) % 2 === 1 : true));
+    passives(g, attacker, 'noRetaliation').some((e) => (e.alternate ? (a.attackCount ?? 1) % 2 === 1 : true) && isLive(g, e, attacker));
   const retaliation = ranged ? 0 : stats(g, defender).atk;
 
   damage(g, defender, atk, { source: attacker, fromAttack: true, sourcePlayer: player });
@@ -132,8 +134,9 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
       if (e.reattack) a.attacksUsed = Math.max(0, a.attacksUsed - 1);
       if (e.effects) runEffects(g, e.effects, { source: attacker, player, targets: [], fromSpell: false, label: e._ability.name });
     }
-    emit(g, { type: 'killed', attacker, player });
+    emit(g, { type: 'killed', attacker, player, victim: defender });
   }
+  emit(g, { type: 'attacked', attacker, player, defender });
   checkWinner(g);
 }
 

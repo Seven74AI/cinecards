@@ -22,6 +22,8 @@ export function redactState(state: GameState, viewer: PlayerId): GameState {
   s.players[0].deck = hide(s.players[0].deck);
   s.players[1].deck = hide(s.players[1].deck);
   if (s.pending?.kind === 'pick' && s.pending.player !== viewer) s.pending = { ...s.pending, options: s.pending.options.map(() => HIDDEN) };
+  // story 15.6: a scheduled effect must not tell where a card that went back to a hand or a pile is
+  for (const o of s.ongoing ?? []) if (o.targets) o.targets = o.targets.filter((t) => s.instances[t.iid]);
   s.rng = 0;
   s.seed = 0;
   return s;

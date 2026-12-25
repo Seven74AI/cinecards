@@ -43,12 +43,76 @@
             "icon": "drop",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lancez de dés : 1-3 - Vous piochez le nb de carte indiqué dans la pioche ADVERSE ; 4-6 - Vous piochez le nb de pièces chez votre ADVERSAIRE.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "dice",
+              "branches": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 1,
+                      "who": "opponentPile"
+                    }
+                  ]
+                },
+                {
+                  "min": 2,
+                  "max": 2,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 2,
+                      "who": "opponentPile"
+                    }
+                  ]
+                },
+                {
+                  "min": 3,
+                  "max": 3,
+                  "effects": [
+                    {
+                      "op": "draw",
+                      "count": 3,
+                      "who": "opponentPile"
+                    }
+                  ]
+                },
+                {
+                  "min": 4,
+                  "max": 4,
+                  "effects": [
+                    {
+                      "op": "stealCoins",
+                      "amount": 4
+                    }
+                  ]
+                },
+                {
+                  "min": 5,
+                  "max": 5,
+                  "effects": [
+                    {
+                      "op": "stealCoins",
+                      "amount": 5
+                    }
+                  ]
+                },
+                {
+                  "min": 6,
+                  "max": 6,
+                  "effects": [
+                    {
+                      "op": "stealCoins",
+                      "amount": 6
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -531,12 +595,15 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAttacked",
           "text": "Eddy peut bloquer 1 attaque adverse. (1fois)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "limit",
+              "times": 1
+            },
+            {
+              "op": "cancelAttack"
             }
           ]
         }
@@ -960,8 +1027,37 @@
           "text": "Vous êtes obligé de faire tourner le oinj pendant 6 tours, à chaque tour utilisez le dés : 1 - 3 = -20 ATQ / 3 - 6 = +20 ATQ à vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "times": 6,
+              "effects": [
+                {
+                  "op": "dice",
+                  "branches": [
+                    {
+                      "min": 1,
+                      "max": 3,
+                      "effects": [
+                        {
+                          "op": "modify",
+                          "target": "allAllies",
+                          "atk": -20
+                        }
+                      ]
+                    },
+                    {
+                      "min": 4,
+                      "max": 6,
+                      "effects": [
+                        {
+                          "op": "modify",
+                          "target": "allAllies",
+                          "atk": 20
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1202,12 +1298,18 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Argent comptant ! pendant les 3 prochains tours vole 3 pièces à votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "times": 3,
+              "effects": [
+                {
+                  "op": "stealCoins",
+                  "amount": 3
+                }
+              ]
             }
           ]
         },
@@ -1563,8 +1665,25 @@
           "text": "Quelle chance vous avez trouvé l'oeuf de Sanka , WoW :o trop bien ! Placez le prêt de votre deck pendant 10 tours, à chaque tour lancez de dés : 1-3 : RIEN 4-6 : vous piochez 1 carte supplémentaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "times": 10,
+              "effects": [
+                {
+                  "op": "dice",
+                  "branches": [
+                    {
+                      "min": 4,
+                      "max": 6,
+                      "effects": [
+                        {
+                          "op": "draw",
+                          "count": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1634,12 +1753,14 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onAllyDeath",
           "text": "Amlet est mort .... Pour chaque carte de votre terrain qui vient à mourir vous gagnez : +20 ATQ / +20 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": 20,
+              "hp": 20
             }
           ]
         }
@@ -1721,12 +1842,28 @@
             "icon": "fist",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "La squad de Muse est détérminée et n'a rien à perdre : vous pillez la banque adverse de 3 PO/t tant que vous êtes sur le terrain et vous pillez la pioche adverse en piochant dedans SANS que votre adversaire ne puisse piocher.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealCoins",
+              "amount": 3
+            },
+            {
+              "op": "draw",
+              "count": 1,
+              "who": "opponentPile"
+            }
+          ],
+          "also": [
+            {
+              "kind": "endOfTurn",
+              "effects": [
+                {
+                  "op": "lockDraw",
+                  "turns": 1
+                }
+              ]
             }
           ]
         }
@@ -1756,12 +1893,15 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDamaged",
           "text": "Quinn voyage à travers le temps et peut anticiper les attaques. Lorsqu'il subit des dégâts, la moitié du TOTAL de ceux ci est convertie en +PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "hp": {
+                "eventPct": 50
+              }
             }
           ]
         },
@@ -2177,12 +2317,25 @@
             "icon": "bolt",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "Sylvain, le Christ Cosmique, demande aux pèlerains de lumières de détruires la 1ère carte qu'il attaquera.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "limit",
+              "times": 1
+            },
+            {
+              "op": "when",
+              "cond": {
+                "count": {
+                  "who": "enemies",
+                  "min": 1
+                }
+              }
+            },
+            {
+              "op": "destroy",
+              "target": "defender"
             }
           ]
         },
@@ -2269,12 +2422,21 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous ciblez 3 cartes adverses qui seront tuées dans 3 tours TANT que vous êtes sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "target": "chosenEnemy",
+              "count": 3,
+              "effects": [
+                {
+                  "op": "destroy",
+                  "target": "previous"
+                }
+              ]
             }
           ]
         }
@@ -2303,8 +2465,39 @@
           "text": "Vous avez la charge. Tilk connait bien le terrain, il arrive par derrière et étourdis sa cible pdt 1 tour SANS subir de dégâts. ( utilisable 2 fois )",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAttack",
+              "effects": [
+                {
+                  "op": "limit",
+                  "times": 2
+                },
+                {
+                  "op": "when",
+                  "cond": {
+                    "count": {
+                      "who": "enemies",
+                      "min": 1
+                    }
+                  }
+                },
+                {
+                  "op": "status",
+                  "target": "self",
+                  "status": "precision",
+                  "turns": 1
+                },
+                {
+                  "op": "status",
+                  "target": "defender",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
             }
           ]
         },
@@ -2314,12 +2507,20 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les Tokras vous ont donnez de la bonne echnologie, dans 2 tours vos cartes bénéficierons de : +50 PV/ +50 ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 2,
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "allAllies",
+                  "atk": 50,
+                  "hp": 50
+                }
+              ]
             }
           ]
         }

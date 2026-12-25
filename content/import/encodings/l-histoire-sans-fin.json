@@ -53,9 +53,14 @@
         null
       ]
     },
+    "hf-les-sphynx": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "watch", "on": "onEnemyAttack", "who": "opponent", "turns": 4, "perTurn": 1, "effects": [{ "op": "damage", "target": "event", "amount": 50 }] }] }
+      ]
+    },
     "hf-mork": {
       "abilities": [
-        null,
+        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }], "also": [{ "kind": "onPlay", "effects": [{ "op": "status", "target": "self", "status": "immune" }] }] },
         { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "set": "l-histoire-sans-fin" }, "hpPct": -50 }] }
       ]
     },

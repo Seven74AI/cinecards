@@ -1,6 +1,6 @@
 import type { Ability, Card } from '@cinecards/cards';
 import type { Catalog, CardInstance, GameEvent, GameState, Modifier, PlayerId, SlotKind, Status } from './types.ts';
-import { computeStats, type ComputedStats } from './state/compute-stats.ts';
+import { computeStats, roundDamage, type ComputedStats } from './state/compute-stats.ts';
 import { SLOT_KINDS } from './state/helpers.ts';
 
 /** Mutable working context for one action: catalog, the cloned state, emitted events. */
@@ -59,10 +59,24 @@ export function passives(g: G, iid: string, op: string): (Eff & { _ability: Abil
   const card = cardOf(g, iid);
   const out: (Eff & { _ability: Ability; _index: number })[] = [];
   card.abilities.forEach((ab, index) => {
-    if (ab.kind !== 'passive') return;
-    for (const e of (ab.effects ?? []) as Eff[]) if (e.op === op) out.push({ ...e, _ability: ab, _index: index });
+    for (const part of rulesOf(ab)) {
+      if (part.kind !== 'passive') continue;
+      for (const e of part.effects) if (e.op === op) out.push({ ...e, _ability: ab, _index: index });
+    }
   });
   return out;
+}
+
+/** The rules of a printed ability: its own, then those of `also` (story 15.6). */
+export function rulesOf(ab: Ability): { kind: string; filter?: Ability['filter']; effects: Eff[]; extra: boolean }[] {
+  const own = { kind: ab.kind, filter: ab.filter, effects: (ab.effects ?? []) as Eff[], extra: false };
+  return ab.also?.length ? [own, ...ab.also.map((r) => ({ kind: r.kind, filter: r.filter, effects: r.effects as Eff[], extra: true }))] : [own];
+}
+
+/** Is a conditional passive on now? `every: N` = one of its controller's turns in N; `if` = a condition (see `holds`). */
+export function isLive(g: G, e: Eff, iid: string): boolean {
+  if (e.every !== undefined && !cycleActive(g, iid, e.every)) return false;
+  return !e.if || holds(g, e.if, inst(g, iid).owner, iid);
 }
 // silence check without recursion through immuneTo -> passives
 function isSilencedRaw(g: G, iid: string): boolean {
@@ -102,6 +116,8 @@ export function matches(g: G, srcOwner: PlayerId, srcIid: string, target: BoardE
  * `allyOnBoard` / `enemyOnBoard` / `onBoard`: one of these card ids is on that table (any zone);
  * `allOnBoard`: every listed id is on a table; `inGraveyard`: one of the ids is in a graveyard;
  * `selfHpBelow` (PV) / `selfHpBelowPct` (% of max PV): the source's remaining PV is under it;
+ * `inHand`: one of the ids is in a hand; `anywhere`: on a table, in a hand or in a graveyard;
+ * `playerHpBelow`: the controller's own PV; `minCoins`: the controller's coins; `not`: the reverse of a condition;
  * `count`: `{ who, filter, min, max }` number of matching characters on the table.
  */
 export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: string): boolean {
@@ -115,10 +131,17 @@ export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: str
   if (cond.inGraveyard && !listOf(cond.inGraveyard).some((id) => g.s.players.some((p) => p.graveyard.some((iid) => g.s.instances[iid]!.cardId === id)))) return false;
   if (cond.selfHpBelow !== undefined || cond.selfHpBelowPct !== undefined) {
     if (!onBoard(g, source)) return false;
-    const st = stats(g, source);
+    const st = inAura ? computeStats(g.catalog, g.s, source) : stats(g, source);
     if (cond.selfHpBelow !== undefined && st.hp >= cond.selfHpBelow) return false;
     if (cond.selfHpBelowPct !== undefined && st.hp * 100 >= st.maxHp * cond.selfHpBelowPct) return false;
   }
+  const inHand = (ids: unknown) => listOf(ids).some((id) => g.s.players.some((p) => p.hand.some((iid) => g.s.instances[iid]?.cardId === id)));
+  if (cond.inHand && !inHand(cond.inHand)) return false;
+  // "sur le terrain, dans une main ou déjà mort"
+  if (cond.anywhere && !here(cond.anywhere) && !inHand(cond.anywhere) && !holds(g, { op: 'if', inGraveyard: cond.anywhere }, player, source)) return false;
+  if (cond.playerHpBelow !== undefined && g.s.players[player].hp >= cond.playerHpBelow) return false;
+  if (cond.minCoins !== undefined && g.s.players[player].coins < cond.minCoins) return false;
+  if (cond.not && holds(g, cond.not, player, source)) return false;
   if (cond.count) {
     const n = characters(g).filter((b) => matches(g, player, source, b, cond.count.who ?? 'all', cond.count.filter)).length;
     if (n < (cond.count.min ?? 0) || n > (cond.count.max ?? Infinity)) return false;
@@ -168,7 +191,16 @@ export function auraModifiers(g: G, iid: string): Modifier[] {
         const base = computeStats(g.catalog, g.s, iid);
         if (base.hp >= cond.selfHpBelow) continue;
       }
-      out.push({ source: src.iid, label: a._ability.name, atk: a.atk ?? 0, hp: a.hp ?? 0 });
+      // the other conditions (story 15.6) and "un tour sur N", read without auras so that auras never loop
+      const { allyOnBoard: _a, enemyOnBoard: _e, selfHpBelow: _h, ...rest } = (cond ?? {}) as Record<string, unknown>;
+      inAura = true;
+      const on = isLive(g, { op: 'aura', every: a.every, ...(Object.keys(rest).length ? { if: rest } : {}) } as Eff, src.iid);
+      inAura = false;
+      if (!on) continue;
+      // `atkPct` / `hpPct`: a share of the card's stats without auras (100 = doubled while the aura is on)
+      const base = a.atkPct || a.hpPct ? computeStats(g.catalog, g.s, iid) : null;
+      const share = (v: number, pct: number) => Math.sign(pct) * roundDamage((v * Math.abs(pct)) / 100);
+      out.push({ source: src.iid, label: a._ability.name, atk: (a.atk ?? 0) + (base ? share(base.atk, a.atkPct ?? 0) : 0), hp: (a.hp ?? 0) + (base ? share(base.maxHp, a.hpPct ?? 0) : 0) });
     }
   }
   return out;

@@ -2,7 +2,7 @@ import { RULES } from '../rules.ts';
 import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { ownPiles } from '../state/helpers.ts';
-import type { PlayerId, Status } from '../types.ts';
+import type { OngoingEffect, PlayerId, Status } from '../types.ts';
 import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
 import { drawCard, pileOf } from '../turn/turn.ts';
 import { damage, destroy, detach, heal, processDeaths, resetInstance, summon, toHand } from './core.ts';
@@ -22,6 +22,7 @@ export function runEffects(g: G, effects: Eff[], ctx: EffectCtx): void {
       g.ev.push({ type: 'chainLimitReached' });
       return;
     }
+    ctx.previousCount = ctx.last?.length ?? 0; // read before this effect resolves its own targets
     runOne(g, e, ctx);
   }
 }
@@ -32,11 +33,41 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'none':
     case 'cooldown':
     case 'oncePerGame':
+    case 'every':
+    case 'limit':
+    case 'when':
       return; // markers read by the ability rules
 
     case 'if':
       // `cond` (see `holds`): runs `effects` when it holds, `else` otherwise; read when the effect resolves
       runEffects(g, (holds(g, e.cond, ctx.player, ctx.source) ? e.effects : e.else) ?? [], ctx);
+      return;
+
+    // --- delayed, repeated and watching effects (story 15.6)
+    case 'schedule':
+    case 'watch': {
+      const kept = e.target ? resolveTargets(g, e, ctx) : undefined;
+      if (kept && !kept.length) return; // it is about chosen cards and none was chosen
+      const item: OngoingEffect = {
+        source: ctx.source,
+        ability: Math.max(0, cardOf(g, ctx.source).abilities.findIndex((a) => a.name === label)),
+        player: ctx.player,
+        label,
+        ...(ctx.fromSpell ? { fromSpell: true } : {}),
+        effects: e.effects ?? [],
+        clock: e.who === 'opponent' ? other(ctx.player) : ctx.player,
+        ...(kept ? { targets: kept.map((iid) => ({ iid, since: inst(g, iid).playedOnTurn })) } : {}),
+        ...(e.while === 'onBoard' ? { since: inst(g, ctx.source).playedOnTurn } : {}),
+      };
+      if (e.op === 'schedule') Object.assign(item, { wait: e.in ?? 1, every: e.every ?? 1, times: e.times ?? 1 });
+      else Object.assign(item, { on: e.on, ...(e.filter ? { filter: e.filter } : {}), ...(e.times ? { left: e.times } : {}), ...(e.perTurn ? { perTurn: e.perTurn } : {}), ...(e.turns !== undefined ? { turns: e.turns } : {}) });
+      (g.s.ongoing ??= []).push(item);
+      return;
+    }
+
+    case 'take':
+      // the target cards go to my hand, wherever they are (with `target: "event"`: the card that just died)
+      for (const t of resolveTargets(g, e, ctx)) take(g, t, ctx.player);
       return;
 
     case 'chooseOne': {
@@ -121,7 +152,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
           const where = onBoard(g, t);
           if (where) for (const d of [-1, 1]) {
             const n = g.s.players[where.player].characters[where.slot + d];
-            if (n) damage(g, n, e.adjacent, { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
+            if (n) damage(g, n, num(g, e.adjacent, ctx, n), { source: ctx.source, fromAttack: false, sourcePlayer: ctx.player });
           }
         }
       }
@@ -171,7 +202,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const who = e.who === 'opponentPile' ? ctx.player : ctx.player;
       const p = g.s.players[who];
       if (e.from === 'graveyard') {
-        const limit = Math.min(e.count ?? RULES.MAX_HAND, RULES.MAX_HAND - p.hand.length);
+        const limit = Math.min(e.count === undefined ? RULES.MAX_HAND : num(g, e.count, ctx), RULES.MAX_HAND - p.hand.length);
         for (let k = 0; k < limit && p.graveyard.length > 0; k++) {
           const iid = p.graveyard.pop()!;
           p.hand.push(iid);
@@ -182,7 +213,8 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       if (e.who === 'opponentPile' && ownPiles(g.s.mode)) {
         // "deck ADVERSE": draw from the opponent's pile
         const pile = g.s.players[other(ctx.player)].deck;
-        for (let k = 0; k < (e.count ?? 1) && pile.length > 0; k++) {
+        const n = e.count === undefined ? 1 : num(g, e.count, ctx);
+        for (let k = 0; k < n && pile.length > 0; k++) {
           const iid = pile.shift()!;
           inst(g, iid).owner = ctx.player;
           if (p.hand.length >= RULES.MAX_HAND) p.graveyard.push(iid);
@@ -597,15 +629,18 @@ const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? 
  * `{ n, per: { who, filter } }` n for each matching character on the table (`who`: allies, otherAllies, enemies, all);
  * `{ n, per: { zone } }` n for each card of a zone (hand, enemyHand, graveyard, enemyGraveyard, anyGraveyard);
  * `{ roll: n }` n times the die rolled earlier in the ability;
+ * `{ eventPct }` a percentage of the damage that woke the ability; `{ previous: n }` n for each card of the previous effect;
  * `{ pct, stat, of }` a percentage of the current `atk` or `hp` of `self` or of the `target` being affected.
  */
 export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (typeof v === 'number') return v;
   if (!v || typeof v !== 'object') return 0;
-  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' };
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' };
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
+  if (x.eventPct !== undefined) return roundDamage(((ctx.amount ?? 0) * x.eventPct) / 100);
+  if (x.previous !== undefined) return x.previous * (ctx.previousCount ?? 0);
   if (x.pct !== undefined) {
-    const iid = x.of === 'target' ? target : ctx.source;
+    const iid = x.of === 'target' ? target : x.of === 'event' ? ctx.event : ctx.source;
     // a source that has just died still counts, with its printed stats ("à sa mort, inflige le double de son ATQ")
     if (!iid || !g.s.instances[iid] || (x.of === 'target' && !onBoard(g, iid))) return 0;
     return roundDamage((stats(g, iid)[x.stat ?? 'atk'] * x.pct) / 100);

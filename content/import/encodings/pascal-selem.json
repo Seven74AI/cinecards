@@ -3,6 +3,11 @@
     "commune"
   ],
   "cards": {
+    "ps-pascal-selem-pizza": {
+      "abilities": [
+        { "kind": "passive", "effects": [{ "op": "costMod", "who": "allies", "multiplier": 0.5 }, { "op": "costMod", "who": "enemies", "multiplier": 0.5 }], "also": [{ "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "graveyard", "to": "board", "order": "chosen", "filter": { "role": "commune" } }] }] }
+      ]
+    },
     "ps-sainte-catherine": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "swapDecks" }] }

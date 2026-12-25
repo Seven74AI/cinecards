@@ -3,6 +3,11 @@
     "snitch"
   ],
   "cards": {
+    "vi-postier-des-visiteurs": {
+      "abilities": [
+        { "kind": "active", "effects": [{ "op": "schedule", "in": 1, "times": 5, "effects": [{ "op": "draw", "count": 1 }] }] }
+      ]
+    },
     "vi-jacquart": {
       "abilities": [
         null,

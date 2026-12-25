@@ -23,12 +23,18 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Charlie » n'est pas tué dans 3 tours vous jouerez gratuitement la prochaine carte de votre deck.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "playTop"
+                }
+              ]
             }
           ]
         }
@@ -205,8 +211,20 @@
           "text": "Vos attaques peuvent détruire : « Le coffre à jouet de Duncan » - « Fort Knox » , en 1 attaque. De plus, vous infligez le double de vos dégâts aux cartes ayants plus de 170 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackBonusVs",
+              "filter": {
+                "ids": [
+                  "ma-coffre-a-jouets-de-duncan"
+                ]
+              },
+              "atk": 9999
+            },
+            {
+              "op": "attackBonusVs",
+              "filter": {
+                "minHp": 171
+              },
+              "multiplier": 2
             }
           ]
         }

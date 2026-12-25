@@ -96,7 +96,7 @@ line). There is no "once per chain" guard per ability.
 
 ## 2. Ability kinds
 
-15 kinds: 13 triggers plus `passive` and `flavor`.
+21 kinds: 19 triggers plus `passive` and `flavor`.
 
 | Kind | French label | Fires | Who chooses targets, when |
 |---|---|---|---|
@@ -112,6 +112,10 @@ line). There is no "once per chain" guard per ability.
 | `onAttack` | Quand il attaque | Inside each strike this character makes, before damage | **No chosen targets possible** |
 | `onAttacked` | Quand il est attaqué | Inside each enemy strike on this character, before damage | **No chosen targets possible** |
 | `onKill` | Quand il détruit une carte | Its strike destroyed the defender | Controller |
+| `onAllyDeath` / `onEnemyDeath` | Quand une de vos cartes / une carte adverse meurt | Another card of that side is destroyed (any zone). `filter` reads the dead card; target `event` = the dead card | Controller |
+| `onDamaged` | Quand il subit des dégâts | After each damage of 1 or more on this character (strike, riposte, effect, poison), if it survives. `{ "eventPct": 50 }` = half of that damage; target `event` = the card that dealt it | Controller |
+| `afterAttack` | Après chaque attaque | After the damage of each strike this character makes, if it is still there. Target `defender` = the card attacked | Controller |
+| `onAllyAttack` / `onEnemyAttack` | Quand une autre de vos cartes / une carte adverse attaque | After the strike of another ally / of an enemy. `filter` reads the attacker; targets `event` = the attacker, `defender` = the card attacked | Controller |
 | `reaction` | Réaction | Three special ops only (§2.6) | Counter-attack target only |
 | `passive` | Passif | Continuous while on the table and not silenced | — |
 | `flavor` | Ambiance | Never. No `effects` needed | — |
@@ -186,8 +190,7 @@ It resolves after the played card's own arrival effects.
   "effects": [ { "op": "modify", "target": "self", "atk": 10 } ] }
 ```
 
-(No card in the sets uses these two kinds yet; the form above is the one covered by `triggers.test.ts`.)
-The played card itself cannot be targeted as such (there is no "the played card" target).
+Target `event` is the played card (story 15.6). The filter accepts every printed key of §3.2, on all kinds that have an event card.
 
 ### 2.4 `onDeath`
 
@@ -204,6 +207,39 @@ if the card was silenced. The card is already in the graveyard when the effects 
 - `onAttacked`: fires only for strikes by enemy characters (not for effect damage). Context targets: `attacker`, `defender` (itself). `cancelAttack` cancels all damage of the strike, both ways; the attacker's attack stays spent. If either card leaves the table, the strike stops.
 - In `onAttack` / `onAttacked`: no prompt exists, so `chosen*` targets select nothing, `chooseOne` takes option 0; do not use `lookAndPick`. Dice are fine.
 - `onKill`: this character's strike (attack or counter-attack) sent the defender to the graveyard and the attacker is still on the table. Not for kills by effects or attack abilities, not for kills by its riposte, not if the victim was saved (`surviveDeath`, `cancelDeath`, `returnOnDeath`).
+
+### 2.5b Limits, several rules in one ability, delayed effects (story 15.6)
+
+Markers for **triggered** kinds (written first in the ability; no prompt is shown when they refuse):
+
+| Marker | Meaning |
+|---|---|
+| `{ "op": "every", "turns": 3 }` | "tous les 3 tours", "1/3 tours": only on the 3rd, 6th… turn after the card arrived |
+| `{ "op": "limit", "times": 1 }` | "usage unique", "la première fois": N times while the card stays on the table; with `"per": "turn"`, N times per turn |
+| `{ "op": "when", "cond": {…} }` | fires only when the condition holds (same keys as `if`) |
+
+`also`: one printed ability that holds several rules with different triggers. The encoding entry takes
+`"also": [ { "kind": …, "filter": …, "effects": […] } ]` next to its own `kind` / `effects`. Do not put `chooseOne` in `also`.
+```json
+"text": "Vous avez la charge et étourdissez votre cible 2 tours (usage unique).",
+"kind": "passive", "effects": [ { "op": "haste" } ],
+"also": [ { "kind": "onAttack", "effects": [ { "op": "limit", "times": 1 }, { "op": "status", "target": "defender", "status": "stunned", "turns": 2 } ] } ]
+```
+
+`schedule`: `in` (1), `times` (1), `every` (1), `who` (`me` default, `opponent`), `while`, `target` (optional), `effects`.
+The effects resolve at the start of the `in`-th next turn of `who`, after the draw, then every `every` turns, `times`
+times in all. "Dans 2 tours" = `in: 2`; "pendant les 5 prochains tours, à chaque tour" = `times: 5`; "jusqu'à sa mort" =
+`target` + `times: 99`. `"while": "onBoard"` cancels it when the source leaves the table or is silenced ("s'il n'est pas
+tué avant 3 tours"). With `target`, the cards are chosen now and are `"previous"` in the **first** effect inside; it ends
+when they have all left the table. Chosen targets written inside `effects` are asked when it resolves. Works from spells.
+
+`watch`: `on` (`onAllyDeath`, `onEnemyDeath`, `onAllyAttack`, `onEnemyAttack`, `onAllyPlayed`, `onEnemyPlayed`), `filter`,
+`turns` (it ends at the start of the `turns`-th next turn of `who`; omit = for good), `who` (whose turns count), `times` (N in all), `perTurn`,
+`while`, `target` (only events about these cards), `effects` (targets `event`, `defender`). A rule that outlives its
+spell: "pendant 3 tours, la première carte adverse qui attaque perd 50 PV" = `on: "onEnemyAttack", who: "opponent",
+turns: 4, perTurn: 1` (the opponent's 3 next turns; the start of the 4th ends it). "Pendant ce tour" = `who: "opponent", turns: 1`.
+
+`take`: the target cards go to the controller's hand from wherever they are ("la carte morte va dans votre main" = `target: "event"`).
 
 ### 2.6 `reaction`
 
@@ -250,6 +286,7 @@ Targets are always **cards on the table**. A player, a hand, a deck or a graveya
 |---|---|---|
 | `self` (default) | the card carrying the ability | — (no protection check) |
 | `attacker` / `defender` | the striking / struck card; only inside `onAttack` / `onAttacked` (and passive `onAttacked` effects); empty elsewhere | — (no protection check) |
+| `event` | the card of the event that woke the ability (played, dead, attacking…); empty elsewhere | — (no protection check) |
 | `previous` | the cards selected by the previous targeting effect of the same ability (`self` counts) | — |
 | `all` | every character, both sides | characters |
 | `allAllies` | every character of the controller (source included) | characters |
@@ -659,6 +696,9 @@ effect resolves:
 | `{ "n": 20, "per": { "who": "otherAllies", "filter": {…} } }` | 20 for each matching **character** on the table. `who`: `allies`, `otherAllies`, `enemies`, `all` (default); `filter` as in §3.2 |
 | `{ "n": 1, "per": { "zone": "enemyHand" } }` | n for each card of a zone: `hand`, `enemyHand`, `graveyard`, `enemyGraveyard`, `anyGraveyard` |
 | `{ "roll": 10 }` | 10 × the die rolled by the `dice` op earlier in the same ability (inside its branches too) |
+| `{ "pct": 100, "stat": "atk", "of": "event" }` | same for the event card (its printed stats once it is dead) |
+| `{ "eventPct": 50 }` | that percentage of the damage that woke an `onDamaged` ability |
+| `{ "previous": 80 }` | 80 for each card selected by the previous effect ("brûlez jusqu'à 4 cartes, +80 par carte") |
 | `{ "pct": 50, "stat": "hp", "of": "target" }` | a percentage of the current `atk` or `hp` of `self` (the source) or of the `target` being affected, rounded down to tens |
 
 The value is computed once, when the effect resolves; it does not follow later changes (not for an `aura`). In an `onDeath`
@@ -681,7 +721,14 @@ otherwise. Chosen targets of both branches are asked beforehand, like the branch
 | `selfHpBelow` / `selfHpBelowPct` | the source's remaining PV is under that value / that percentage of its max PV |
 | `count` | `{ "who", "filter", "min", "max" }`: the number of matching characters on the table is in range ("si vous avez 3 cartes ou plus") |
 
-All given keys must hold. The same object is accepted as `if` on `attackBonusVs`.
+| `inHand` / `anywhere` | one of the ids is in a hand / on a table, in a hand or in a graveyard |
+| `playerHpBelow` / `minCoins` | the controller's own PV are under it / it has at least that many coins |
+| `not` | the condition inside does not hold |
+
+All given keys must hold. The same object is accepted as `if` on the passives `attackBonusVs`, `multiAttack`,
+`noRetaliation`, `damageTaken` and `aura`. These five also take `"every": 3` ("1/3 tours": on during one of the controller's
+turns in 3). `aura` also takes `atkPct` / `hpPct` (share of the card's stats without auras: `100` = doubled while it is on).
+`damage.adjacent` accepts a computed number; status `haste` gives the charge to a card (`status` op).
 ```json
 "text": "Si Mork est sur le terrain, il perd 100 PV ; sinon piochez 1 carte.",
 "effects": [ { "op": "if", "cond": { "onBoard": ["hf-mork"] }, "effects": [ { "op": "damage", "target": "all", "filter": { "ids": ["hf-mork"] }, "amount": 100 } ], "else": [ { "op": "draw" } ] } ]

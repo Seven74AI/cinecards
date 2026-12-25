@@ -283,12 +283,30 @@
             "icon": "leaf",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Elles ont beau êtres faibles, les misérables cartes communes peuvent êtres efficaces en nombres, pour chacunes d'entres elles sur TOUT le terrain : +10 ATQ/PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "n": 10,
+                "per": {
+                  "who": "all",
+                  "filter": {
+                    "role": "commune"
+                  }
+                }
+              },
+              "hp": {
+                "n": 10,
+                "per": {
+                  "who": "all",
+                  "filter": {
+                    "role": "commune"
+                  }
+                }
+              }
             }
           ]
         }
@@ -345,12 +363,21 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous êtes troublé par votre adversaire, « Rossel » gagne +20 ATQ / +20 PV au prochain tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": 20,
+                  "hp": 20
+                }
+              ]
             }
           ]
         },

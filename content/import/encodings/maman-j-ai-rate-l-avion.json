@@ -7,6 +7,10 @@
       "aliases": [
         "Buzz",
         "Buzz-McCallister"
+      ],
+      "abilities": [
+        { "kind": "onEnemyPlayed", "filter": { "category": "character" }, "effects": [{ "op": "damage", "target": "event", "amount": 50 }] },
+        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "anywhere": ["ma-marley"] }, "effects": [{ "op": "scale", "target": "self", "atkPct": 100, "hpPct": 100 }] }] }
       ]
     },
     "ma-coffre-a-jouets-de-duncan": {
@@ -20,7 +24,10 @@
       "aliases": [
         "Fuller-McCallister"
       ],
-      "checked": true
+      "checked": true,
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 1, "while": "onBoard", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 80 }] }] }
+      ]
     },
     "ma-gus-polinski": {
       "checked": true,
@@ -84,7 +91,7 @@
       ],
       "checked": true,
       "abilities": [
-        null,
+        { "kind": "active", "effects": [{ "op": "destroy", "target": "chosenAllyCard", "count": 4, "filter": { "notIds": ["ma-kevin-mccallister"] } }, { "op": "modify", "target": "self", "atk": { "previous": 80 }, "hp": { "previous": 80 } }] },
         { "kind": "onPlay", "effects": [{ "op": "drain", "target": "all", "filter": { "ids": ["ma-buzz-mccallister"] }, "atkPct": 100 }, { "op": "status", "target": "all", "filter": { "ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"] }, "status": "silence" }] }
       ]
     },
@@ -132,7 +139,7 @@
       ],
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["ma-jeff-mccallister", "ma-kevin-mccallister"] }, "hpPct": -50 }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "watch", "on": "onEnemyDeath", "turns": 2, "effects": [{ "op": "take", "target": "event" }] }] }
       ]
     },
     "ma-marley": {
@@ -156,6 +163,17 @@
     "ma-marvin": {
       "checked": true
     },
+    "ma-snakes": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [
+          { "op": "modify", "target": "chosen", "atk": 150, "hp": 100 },
+          { "op": "schedule", "target": "previous", "in": 2, "effects": [{ "op": "destroy", "target": "previous" }] },
+          { "op": "if", "cond": { "onBoard": ["ma-johny-le-mafieu"] }, "effects": [{ "op": "nextIncome", "add": 3 }], "else": [
+            { "op": "if", "cond": { "inHand": ["ma-johny-le-mafieu"] }, "effects": [{ "op": "nextIncome", "add": 3 }] }
+          ] }
+        ] }
+      ]
+    },
     "ma-mitch-murphy": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "setStats", "target": "allEnemies", "atk": 0, "turns": 2 }] },
@@ -175,7 +193,7 @@
       "checked": true,
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "setStats", "target": "chosenEnemy", "filter": { "minHp": 201 }, "hp": 200, "atk": 100 }] },
-        null
+        { "kind": "onEnemyDeath", "filter": { "category": "character" }, "effects": [{ "op": "limit", "times": 1 }, { "op": "modify", "target": "self", "atk": { "pct": 100, "stat": "atk", "of": "event" } }] }
       ]
     },
     "ma-jeff-mccallister": {

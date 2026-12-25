@@ -171,8 +171,24 @@
           "text": "Si « Le Général-Bethléem » est sur le terrain, Colonel-Guetti gagne +50 ATQ et perd -50 PV. De plus, si « The Postman » est sur le terrain, C.Guetti peut attaquer 2x.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "aura",
+              "who": "self",
+              "atk": 50,
+              "hp": -50,
+              "if": {
+                "onBoard": [
+                  "pm-general-bethleem"
+                ]
+              }
+            },
+            {
+              "op": "multiAttack",
+              "count": 2,
+              "if": {
+                "onBoard": [
+                  "pm-shakespear"
+                ]
+              }
             }
           ]
         }
@@ -346,8 +362,11 @@
           "text": "Lorsque le général passe sous les 130 PV il peut attaquer x2 fois.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "multiAttack",
+              "count": 2,
+              "if": {
+                "selfHpBelow": 130
+              }
             }
           ]
         }
@@ -372,12 +391,13 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDamaged",
           "text": "Pour chaque dégâts subit, cette carte restaure +20 PV à TOUTES vos cartes.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 20
             }
           ]
         },
@@ -545,8 +565,69 @@
           "text": "TOUS le monde regarde le programme avec anthousiasme. Personnes ne peut attaquer pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allAllies",
+              "status": "stunned",
+              "turns": 1
+            },
+            {
+              "op": "schedule",
+              "in": 1,
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "allAllies",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
+            },
+            {
+              "op": "schedule",
+              "who": "opponent",
+              "in": 1,
+              "times": 2,
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "allEnemies",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
+            },
+            {
+              "op": "watch",
+              "on": "onAllyPlayed",
+              "filter": {
+                "category": "character"
+              },
+              "turns": 2,
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
+            },
+            {
+              "op": "watch",
+              "on": "onEnemyPlayed",
+              "filter": {
+                "category": "character"
+              },
+              "who": "opponent",
+              "turns": 3,
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
             }
           ]
         },
@@ -560,8 +641,15 @@
           "text": "Le temps est compté pour TOUS le monde. Dans 4 tours, TOUTES les cartes sur le terrain subironts -40 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 4,
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "all",
+                  "amount": 40
+                }
+              ]
             }
           ]
         }

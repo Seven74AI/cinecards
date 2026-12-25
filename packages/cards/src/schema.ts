@@ -10,6 +10,7 @@ export const PowerIconSchema = z.enum(['bolt', 'star', 'fist', 'eye', 'leaf', 'f
  * trigger still loads; the engine's support check (`unsupportedReason`) then refuses it until it is implemented.
  * - attack: used instead of the character's normal attack, once per turn (same eligibility, haste included)
  * - onPlay / onDeath / onAllyPlayed / onEnemyPlayed / startOfTurn / endOfTurn / onAttack / onAttacked / onKill: triggered effects
+ * - onAllyDeath / onEnemyDeath / onDamaged / afterAttack / onAllyAttack / onEnemyAttack: triggered effects (story 15.6)
  * - active: legacy activated ability (spells: the spell's effect; characters: once per placement, or `cooldown` / `oncePerGame`)
  */
 export const AbilityKindSchema = z.enum([
@@ -25,6 +26,12 @@ export const AbilityKindSchema = z.enum([
   'onAttack',
   'onAttacked',
   'onKill',
+  'onAllyDeath',
+  'onEnemyDeath',
+  'onDamaged',
+  'afterAttack',
+  'onAllyAttack',
+  'onEnemyAttack',
   'reaction',
   'choice',
   'flavor',
@@ -33,7 +40,8 @@ export const AbilityKindSchema = z.enum([
 /** Which played cards wake an onAllyPlayed / onEnemyPlayed ability. */
 export const TriggerFilterSchema = z
   .object({ set: z.string(), category: z.string(), role: z.string(), ids: z.array(z.string()) })
-  .partial();
+  .partial()
+  .passthrough();
 
 /** Machine-readable effect. The op vocabulary is defined by the engine's effect DSL (epic 3). */
 export const EffectSchema = z.object({ op: z.string().min(1) }).passthrough();
@@ -46,6 +54,10 @@ export const AbilitySchema = z.object({
   /** onAllyPlayed / onEnemyPlayed only: restricts the played cards that trigger it. */
   filter: TriggerFilterSchema.optional(),
   effects: z.array(EffectSchema).optional(),
+  /** Story 15.6: other rules of the same printed ability, each with its own trigger ("vous avez la charge et… à l'arrivée"). */
+  also: z
+    .array(z.object({ kind: z.union([AbilityKindSchema, z.string().min(1)]), filter: TriggerFilterSchema.optional(), effects: z.array(EffectSchema) }))
+    .optional(),
 });
 
 const statSchema = z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()).min(1)]).nullable();

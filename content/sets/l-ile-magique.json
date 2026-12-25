@@ -113,8 +113,24 @@
           "text": "Vous avez charge. Vous étourdissez votre cible pdt 2 tours ( usage unique ).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "haste"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAttack",
+              "effects": [
+                {
+                  "op": "limit",
+                  "times": 1
+                },
+                {
+                  "op": "status",
+                  "target": "defender",
+                  "status": "stunned",
+                  "turns": 2
+                }
+              ]
             }
           ]
         },
@@ -200,12 +216,21 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos yeux ce sont allumés, le golem est activé, vous étourdissez TOUS les adversaire au début du 4ème tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "allEnemies",
+                  "status": "stunned",
+                  "turns": 1
+                }
+              ]
             }
           ]
         },
@@ -245,12 +270,17 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Votre cuisine est bonne, tous les 3 tours, vous restaurez +60 PV à VOS cartes sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "every",
+              "turns": 3
+            },
+            {
+              "op": "heal",
+              "target": "allAllies",
+              "amount": 60
             }
           ]
         },

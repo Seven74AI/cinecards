@@ -4,6 +4,14 @@
     "ju-alan-parrish": {
       "aliases": ["Allan-Parrish", "Alan", "Allan"]
     },
+    "ju-plante-affamee-du-jumanji": {
+      "abilities": [
+        { "kind": "onAttack", "effects": [
+          { "op": "destroy", "target": "defender", "filter": { "maxHp": 49 } }, { "op": "modify", "target": "self", "atk": { "previous": 20 }, "hp": { "previous": 40 } },
+          { "op": "destroy", "target": "defender", "filter": { "ids": ["ju-peter-judy", "ju-peter-transforme"] } }, { "op": "modify", "target": "self", "atk": { "previous": 20 }, "hp": { "previous": 40 } }
+        ] }
+      ]
+    },
     "ju-van-pelt": {
       "abilities": [
         null,

@@ -2,11 +2,19 @@
   "notACard": ["casse-couilles"],
   "cards": {
     "hk-agent-p-p-pa-palombo": { "aliases": ["Agent Palombo", "Palombo"] },
-    "hk-goldstein-rosenberg": { "hp": [80, 80], "atk": [30, 30], "bodies": 2, "checked": true },
+    "hk-goldstein-rosenberg": { "hp": [80, 80], "atk": [30, 30], "bodies": 2, "checked": true, "abilities": [
+      { "kind": "onPlay", "effects": [{ "op": "schedule", "times": 99, "target": "chosenEnemy", "effects": [{ "op": "modify", "target": "previous", "atk": -10, "hp": -10 }] }] },
+      { "kind": "onPlay", "effects": [{ "op": "stealCoins", "amount": 5 }, { "op": "nextIncome", "who": "opponent", "lose": 5 }] }
+    ] },
     "hk-la-extreme-squad": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 3, "effects": [{ "op": "scale", "target": "allAllies", "atkPct": 100, "hpPct": 100 }] }, { "min": 4, "max": 6, "effects": [{ "op": "scale", "target": "allEnemies", "atkPct": 100, "hpPct": 100 }] }] }] },
-        null,
+        { "kind": "onPlay", "effects": [{ "op": "dice", "branches": [
+          { "min": 1, "max": 3, "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 6, "effects": [{ "op": "draw", "count": 1 }] }] }] },
+          { "min": 4, "max": 4, "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 5, "effects": [{ "op": "draw", "count": 1 }] }, { "min": 6, "max": 6, "effects": [{ "op": "nextIncome", "add": 10 }] }] }] },
+          { "min": 5, "max": 5, "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 4, "effects": [{ "op": "draw", "count": 1 }] }, { "min": 5, "max": 6, "effects": [{ "op": "nextIncome", "add": 10 }] }] }] },
+          { "min": 6, "max": 6, "effects": [{ "op": "dice", "branches": [{ "min": 1, "max": 3, "effects": [{ "op": "draw", "count": 1 }] }, { "min": 4, "max": 6, "effects": [{ "op": "nextIncome", "add": 10 }] }] }] }
+        ] }] },
         { "kind": "flavor" }
       ]
     },

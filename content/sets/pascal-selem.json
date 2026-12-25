@@ -27,8 +27,31 @@
           "text": "Tant que vous êtes sur le terrain les cartes coûtent moitié prix pour les DEUX JOUEURS, de plus ramènes 2 cartes de type « commune » sur votre terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "costMod",
+              "who": "allies",
+              "multiplier": 0.5
+            },
+            {
+              "op": "costMod",
+              "who": "enemies",
+              "multiplier": 0.5
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "revive",
+                  "count": 2,
+                  "from": "graveyard",
+                  "to": "board",
+                  "order": "chosen",
+                  "filter": {
+                    "role": "commune"
+                  }
+                }
+              ]
             }
           ]
         }

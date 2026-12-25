@@ -1,12 +1,13 @@
 import type { Card } from '@cinecards/cards';
 import type { Catalog } from './types.ts';
+import { rulesOf } from './ctx.ts';
 import { isKnownKind } from './effects/triggers.ts';
 
 /** Ops the engine knows how to execute or query. Anything else marks a card as unsupported (AR6). */
 export const KNOWN_OPS = new Set([
   'none', 'cooldown', 'oncePerGame', 'chooseOne', 'modify', 'damage', 'damageEnemies', 'heal', 'status', 'cleanse', 'reset', 'draw',
   'lookAndPick', 'returnToHand', 'summonFrom', 'destroyWhere', 'destroy', 'dice', 'copyStats', 'absorb', 'absorbAllyAtk', 'coinBonus',
-  'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'if', 'cost', 'stealCoins', 'setCoins', 'nextIncome', 'raiseCap', 'costChange', 'discountNext', 'scale', 'setStats', 'swapStats', 'drain', 'playFree', 'duel', 'lockTerrain', 'lockDraw', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
+  'discardRandom', 'enemiesHitAdjacent', 'stealFromHand', 'lookAtHand', 'swapHands', 'swapDecks', 'fetch', 'revive', 'giveTop', 'playTop', 'if', 'every', 'limit', 'when', 'schedule', 'watch', 'take', 'cost', 'stealCoins', 'setCoins', 'nextIncome', 'raiseCap', 'costChange', 'discountNext', 'scale', 'setStats', 'swapStats', 'drain', 'playFree', 'duel', 'lockTerrain', 'lockDraw', 'extraAttack', 'cancelAttack', 'returnSelf', 'destroyAttacker',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',
@@ -16,10 +17,12 @@ export const KNOWN_OPS = new Set([
 /** Why a card cannot be played by the engine yet, or null if fully supported. */
 export function unsupportedReason(card: Card): string | null {
   for (const ab of card.abilities) {
+    const unknown = rulesOf(ab).find((r) => !isKnownKind(r.kind));
+    if (unknown) return `ability "${ab.name}" uses unknown trigger "${unknown.kind}"`;
     if (!isKnownKind(ab.kind)) return `ability "${ab.name}" uses unknown trigger "${ab.kind}"`;
     if (ab.kind === 'flavor') continue;
     if (!ab.effects || ab.effects.length === 0) return `ability "${ab.name}" has no effects`;
-    const stack = [...ab.effects] as { op: string; [k: string]: unknown }[];
+    const stack = rulesOf(ab).flatMap((r) => r.effects) as { op: string; [k: string]: unknown }[];
     while (stack.length) {
       const e = stack.pop()!;
       if (e.op === 'unsupported') return `ability "${ab.name}" is marked unsupported`;

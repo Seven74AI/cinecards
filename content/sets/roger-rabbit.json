@@ -235,12 +235,32 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Résussite 1 cartes de votre cimetière et jusqu'à 5 de type TOON.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "revive",
+              "count": 1,
+              "from": "graveyard",
+              "to": "board",
+              "order": "chosen"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onPlay",
+              "effects": [
+                {
+                  "op": "revive",
+                  "count": 5,
+                  "from": "graveyard",
+                  "to": "board",
+                  "order": "chosen",
+                  "filter": {
+                    "role": "toon"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -300,12 +320,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "afterAttack",
           "text": "Après chaque attaque, « Ercka-Maroon » perds : -10 ATQ / -10 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "self",
+              "atk": -10,
+              "hp": -10
             }
           ]
         }
@@ -429,12 +451,14 @@
             "icon": "bolt",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onAttacked",
           "text": "Le Juge cherche le lapin, il utilise de la trempette et blesse TOUS les ennemies qui le touchent : -20 PV/t. De plus « Roger Rabbit » meurt s'il est sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "attacker",
+              "status": "poison",
+              "amount": 20
             }
           ]
         }
@@ -478,8 +502,8 @@
           "text": "Pris de frénésie Le Juge achève ses cibles à la MOINDRES blessures.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "cycleLethal",
+              "every": 1
             }
           ]
         }

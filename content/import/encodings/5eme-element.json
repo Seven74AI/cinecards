@@ -5,6 +5,23 @@
       "aliases": ["Aknot"],
       "abilities": [{ "kind": "onDeath", "effects": [{ "op": "playTop" }] }, null]
     },
+    "ce-le-mal": {
+      "abilities": [
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 6, "while": "onBoard", "effects": [{ "op": "destroy", "target": "allBoard" }] }] }
+      ]
+    },
+    "ce-pierres-du-5eme-element": {
+      "abilities": [
+        {
+          "kind": "passive",
+          "effects": [{ "op": "aura", "who": "allies", "atk": 100, "hp": 150, "if": { "allyOnBoard": "ce-lilou" } }],
+          "also": [
+            { "kind": "onPlay", "effects": [{ "op": "when", "cond": { "allyOnBoard": "ce-lilou" } }, { "op": "destroyWhere", "ids": ["ce-le-mal"] }] },
+            { "kind": "onAllyPlayed", "filter": { "ids": ["ce-lilou"] }, "effects": [{ "op": "destroyWhere", "ids": ["ce-le-mal"] }] }
+          ]
+        }
+      ]
+    },
     "ce-korben-dallas": {
       "aliases": ["Korben", "Corben"],
       "abilities": [
@@ -27,7 +44,16 @@
         { "kind": "flavor" }
       ]
     },
-    "ce-terrain-floston-paradise": { "aliases": ["Terrain-Floston Paradise", "Floston Paradise"] },
+    "ce-terrain-floston-paradise": {
+      "aliases": ["Terrain-Floston Paradise", "Floston Paradise"],
+      "abilities": [
+        {
+          "kind": "onPlay",
+          "effects": [{ "op": "status", "target": "allAllies", "filter": { "set": "5eme-element" }, "status": "haste" }],
+          "also": [{ "kind": "onAllyPlayed", "filter": { "set": "5eme-element", "category": "character" }, "effects": [{ "op": "status", "target": "event", "status": "haste" }] }]
+        }
+      ]
+    },
     "ce-vito-cornelius": {
       "abilities": [
         { "kind": "startOfTurn", "effects": [{ "op": "cleanse", "target": "chosen" }] },
@@ -49,7 +75,7 @@
       "abilities": [
         null,
         { "kind": "passive", "effects": [{ "op": "costMod", "who": "enemies", "multiplier": 3 }] },
-        null
+        { "kind": "onPlay", "effects": [{ "op": "schedule", "in": 2, "effects": [{ "op": "draw", "count": 4 }] }] }
       ]
     }
   }

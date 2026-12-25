@@ -14,6 +14,11 @@
         { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 30 }] }
       ]
     },
+    "dm-mickey": {
+      "abilities": [
+        { "kind": "afterAttack", "effects": [{ "op": "schedule", "who": "opponent", "in": 1, "while": "onBoard", "target": "defender", "effects": [{ "op": "damage", "target": "previous", "amount": { "pct": 50, "stat": "atk", "of": "self" } }] }] }
+      ]
+    },
     "dm-mr-willson": {
       "abilities": [
         { "kind": "flavor" }

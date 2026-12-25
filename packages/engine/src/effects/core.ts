@@ -1,13 +1,13 @@
 import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import type { PlayerId } from '../types.ts';
-import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, onBoard, passives, stats, type G } from '../ctx.ts';
+import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, stats, type G } from '../ctx.ts';
 import { emit } from './triggers.ts';
 
 /** Clears a card's in-play state when it leaves the table. */
 export function resetInstance(g: G, iid: string): void {
   const i = inst(g, iid);
-  Object.assign(i, { damage: 0, modifiers: [], statuses: [], usedAbilities: [], playedOnTurn: 0, attacksUsed: 0, attackCount: 0, survivals: 0, abilityTurns: {} });
+  Object.assign(i, { damage: 0, modifiers: [], statuses: [], usedAbilities: [], playedOnTurn: 0, attacksUsed: 0, attackCount: 0, survivals: 0, abilityTurns: {}, fired: {} });
   delete i.reactedOn;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
@@ -84,6 +84,7 @@ export interface DamageOpts {
 
 /** Full damage pipeline (GDD order): insensible → lethal → reductions → rounding → shield → hp. */
 export function damage(g: G, target: string, raw: number, opts: DamageOpts): number {
+  if (!onBoard(g, target)) return 0; // the played or attacking card of an event may have left meanwhile
   const t = inst(g, target);
   const insensible =
     t.owner !== opts.sourcePlayer &&
@@ -105,6 +106,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
         const sameSide = src.player === where.player;
         if ((who === 'allies' && !sameSide) || (who === 'enemies' && sameSide)) continue;
         if (!cardMatches(cardOf(g, target), e.filter, cardOf(g, src.iid))) continue;
+        if (!isLive(g, e, src.iid)) continue;
         amount *= e.multiplier ?? 1;
       }
     }
@@ -127,6 +129,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
     t.damage += amount;
   }
   g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount, absorbed });
+  if (amount > 0 && where) emit(g, { type: 'damaged', iid: target, player: where.player, amount, ...(opts.source ? { by: opts.source } : {}) });
   return amount;
 }
 
@@ -196,7 +199,7 @@ export function destroy(g: G, iid: string): void {
   const silenced = hasStatus(g, iid, 'silence');
   toGraveyard(g, iid);
   g.ev.push({ type: 'cardDestroyed', iid, owner });
-  if (!silenced) emit(g, { type: 'died', iid, owner });
+  emit(g, { type: 'died', iid, owner, silenced });
 }
 
 /** Sends every character at 0 hp to the graveyard, unless something prevents it. Repeats until stable. */

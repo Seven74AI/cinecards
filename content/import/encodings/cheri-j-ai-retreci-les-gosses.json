@@ -34,7 +34,8 @@
       "hp": [20, 20], "atk": [10, 10], "bodies": 2,
       "checked": true
     },
-    "cg-rossel": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] }] },
+    "cg-nicky-extreme-abeille": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "modify", "target": "self", "atk": { "n": 10, "per": { "who": "all", "filter": { "role": "commune" } } }, "hp": { "n": 10, "per": { "who": "all", "filter": { "role": "commune" } } } }] }] },
+    "cg-rossel": { "abilities": [{ "kind": "onPlay", "effects": [{ "op": "schedule", "in": 1, "while": "onBoard", "effects": [{ "op": "modify", "target": "self", "atk": 20, "hp": 20 }] }] }, { "kind": "onPlay", "effects": [{ "op": "returnToHand", "target": "chosen", "filter": { "wounded": true } }] }] },
     "cg-zalinski": {
       "aliases": ["Mr.Zalinski"],
       "abilities": [

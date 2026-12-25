@@ -390,12 +390,45 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onAttack",
           "text": "La plante à faim, elle mange ses cibles en 1 attaque si elles possèdent moins de 50 PV, de plus la plante grossi après chaque cible qu'elle a mangé lui donnat : +40 PV / +20 ATQ. De plus, vous tuez la carte « Peter » en 1 attaque.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "defender",
+              "filter": {
+                "maxHp": 49
+              }
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "previous": 20
+              },
+              "hp": {
+                "previous": 40
+              }
+            },
+            {
+              "op": "destroy",
+              "target": "defender",
+              "filter": {
+                "ids": [
+                  "ju-peter-judy",
+                  "ju-peter-transforme"
+                ]
+              }
+            },
+            {
+              "op": "modify",
+              "target": "self",
+              "atk": {
+                "previous": 20
+              },
+              "hp": {
+                "previous": 40
+              }
             }
           ]
         }

@@ -27,8 +27,8 @@
           "text": "Choisissez une carte adverse sur le terrain, elle passe de votre côté.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy"
             }
           ]
         },
@@ -109,6 +109,9 @@
       "id": "rr-benny",
       "set": "roger-rabbit",
       "name": "Benny a.k.a vieux taco",
+      "tags": [
+        "vehicule"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "toon",
@@ -188,6 +191,9 @@
       "id": "rr-droopy",
       "set": "roger-rabbit",
       "name": "Droopy",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "toon",
@@ -223,6 +229,9 @@
       "aliases": [
         "Vaillant",
         "Eddie"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "epic",
       "category": "character",
@@ -313,6 +322,9 @@
       "id": "rr-ercka-maroon",
       "set": "roger-rabbit",
       "name": "Ercka-Maroon",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -429,6 +441,9 @@
         "Le Juge",
         "Juge de Mort"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "traqueur",
@@ -475,6 +490,9 @@
       "id": "rr-le-juge-de-mort-transforme",
       "set": "roger-rabbit",
       "name": "Le Juge de mort (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "toon/boss",

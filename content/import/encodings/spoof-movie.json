@@ -1,5 +1,10 @@
 {
   "cards": {
+    "sm-le-nettoyeur": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "copyEffects", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}}, {"op": "drain", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}, "atkPct": 100, "hpPct": 100}, {"op": "destroy", "target": "all", "filter": {"ids": ["sm-guns-liquor"]}}, {"op": "scale", "target": "all", "filter": {"ids": ["sm-cendare", "sm-lock-dog-le-cauchemar-de-l-amerique"]}, "atkPct": -50, "hpPct": -50}]}
+      ]
+    },
     "sm-co-detenu-fou": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "healRule", "mode": "invert", "turns": 6}]}

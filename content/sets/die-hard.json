@@ -142,6 +142,9 @@
       "id": "dh-charlie",
       "set": "die-hard",
       "name": "Charlie",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "commune",
@@ -202,6 +205,10 @@
       "id": "dh-connie",
       "set": "die-hard",
       "name": "Connie",
+      "tags": [
+        "feminin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien",
@@ -285,6 +292,9 @@
       "aliases": [
         "Hans"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -330,6 +340,9 @@
       "id": "dh-harlem-squad",
       "set": "die-hard",
       "name": "Harlem-Squad",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad",
@@ -374,6 +387,9 @@
       "aliases": [
         "Ellis"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -410,6 +426,10 @@
       "aliases": [
         "Walter"
       ],
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -445,12 +465,21 @@
             "icon": "fist",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Walter pète un câble contre Charlie, si celui-ci est sur le terrain il lui vole ses effets.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyEffects",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-charlie"
+                ]
+              }
+            },
+            {
+              "op": "loseEffects",
+              "target": "previous"
             }
           ]
         },
@@ -612,6 +641,9 @@
       "id": "dh-karl",
       "set": "die-hard",
       "name": "Karl",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "guerrier",
@@ -735,6 +767,10 @@
       "id": "dh-lambert",
       "set": "die-hard",
       "name": "Lambert",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -771,6 +807,9 @@
       "id": "dh-le-frere-de-karl",
       "set": "die-hard",
       "name": "Le frère de Karl",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -828,6 +867,9 @@
       "aliases": [
         "Zeus"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -842,12 +884,29 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Zeus provoque « Simon », s'il est sur le terrain il perd 1 de ses effets + la moitié de ses PV/ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-simon-peter-gruber"
+                ]
+              },
+              "choose": true
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "dh-simon-peter-gruber"
+                ]
+              },
+              "atkPct": -50,
+              "hpPct": -50
             }
           ]
         },
@@ -929,6 +988,10 @@
         "John-McClane",
         "John-McClaine",
         "McClane"
+      ],
+      "tags": [
+        "masculin",
+        "flic"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -1086,6 +1149,10 @@
       "aliases": [
         "Powell"
       ],
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -1144,6 +1211,9 @@
       "name": "Simon-Peter-Gruber",
       "aliases": [
         "Simon"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -1223,6 +1293,9 @@
       "id": "dh-targo",
       "set": "die-hard",
       "name": "Targo",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "guerrier",
@@ -1274,6 +1347,9 @@
       "id": "dh-theo",
       "set": "die-hard",
       "name": "Théo",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",

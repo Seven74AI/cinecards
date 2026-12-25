@@ -7,6 +7,7 @@
   "cards": [
     {
       "id": "mx-keymaker",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Le maître des clés",
       "rarity": "rare",
@@ -38,6 +39,7 @@
     },
     {
       "id": "mx-epok",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Epok",
       "rarity": "common",
@@ -138,6 +140,7 @@
     },
     {
       "id": "mx-dozer",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Dozer",
       "rarity": "rare",
@@ -349,6 +352,7 @@
     },
     {
       "id": "mx-switch",
+      "tags": ["feminin"],
       "set": "matrix",
       "name": "Switch",
       "rarity": "rare",
@@ -396,6 +400,7 @@
     },
     {
       "id": "mx-angel",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "L'ange sans ailes",
       "rarity": "epic",
@@ -534,6 +539,7 @@
     },
     {
       "id": "mx-iffune",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Capitaine Iffune",
       "aliases": ["Iffune"],
@@ -599,6 +605,7 @@
     },
     {
       "id": "mx-tank",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Tank",
       "rarity": "common",
@@ -639,6 +646,7 @@
     },
     {
       "id": "mx-smith",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Smith a.k.a The Virus",
       "aliases": ["Smith"],
@@ -702,6 +710,7 @@
     },
     {
       "id": "mx-mouse",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Le Mulo",
       "aliases": ["Mulo"],
@@ -756,6 +765,7 @@
     },
     {
       "id": "mx-trinity",
+      "tags": ["feminin"],
       "set": "matrix",
       "name": "Trinity",
       "rarity": "epic",
@@ -826,6 +836,7 @@
     },
     {
       "id": "mx-neo",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Néo a.k.a L'élu",
       "aliases": ["Néo"],
@@ -909,6 +920,7 @@
     },
     {
       "id": "mx-cypher",
+      "tags": ["masculin"],
       "set": "matrix",
       "name": "Cypher",
       "rarity": "rare",

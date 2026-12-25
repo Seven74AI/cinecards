@@ -13,6 +13,9 @@
         "Buzz",
         "Buzz-McCallister"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -111,6 +114,9 @@
       "aliases": [
         "Fuller-McCallister"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -149,6 +155,9 @@
       "id": "ma-gus-polinski",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Gus-Polinski",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "commune",
@@ -207,6 +216,9 @@
       "id": "ma-harry",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Harry a.k.a les casseurs Flowters",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "traqueur",
@@ -255,12 +267,58 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lors de son arrivée, vous pouvez placer Harry sur le terrain adverse, ce qui inflige -40 PV tant qu'il reste sur le terrain adverse. « Harry » ne peut retourner sur son terrain que s'il reçoit des dégâts.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Rester de ton côté",
+                "Aller sur le terrain adverse"
+              ],
+              "options": [
+                [],
+                [
+                  {
+                    "op": "sendOver"
+                  }
+                ]
+              ]
+            }
+          ],
+          "also": [
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "aura",
+                  "who": "otherAllies",
+                  "hp": -40,
+                  "if": {
+                    "lent": true
+                  }
+                },
+                {
+                  "op": "cannotAttack",
+                  "if": {
+                    "lent": true
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "onDamaged",
+              "effects": [
+                {
+                  "op": "when",
+                  "cond": {
+                    "lent": true
+                  }
+                },
+                {
+                  "op": "goHome"
+                }
+              ]
             }
           ]
         }
@@ -301,6 +359,9 @@
       "id": "ma-jeff-mccallister",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Jeff-McCallister",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -378,6 +439,9 @@
       "aliases": [
         "Johny"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -409,6 +473,9 @@
       "id": "ma-kate-mccallister",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Kate-McCallister",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -473,8 +540,23 @@
           "text": "La caissière est suspicieuse et vous pose pas mal de questions. Votre adversaire vous montre sa main dans laquelle vous pouvez choisir jusqu'à 3 cartes pour les ÉCHANGER avec 3 autres de votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "from": "enemyHand",
+              "count": 3
+            },
+            {
+              "op": "take",
+              "target": "previous"
+            },
+            {
+              "op": "pickCards",
+              "count": "previous",
+              "exactly": true,
+              "except": "previous"
+            },
+            {
+              "op": "give",
+              "target": "previous"
             }
           ]
         }
@@ -487,6 +569,9 @@
       "name": "Kévin-McCallister",
       "aliases": [
         "Kévin"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -566,6 +651,9 @@
       "id": "ma-le-livreur-de-pizza",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Le livreur de pizza",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -654,6 +742,9 @@
       "aliases": [
         "Linnie"
       ],
+      "tags": [
+        "feminin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -717,6 +808,9 @@
         "Le père Marley",
         "Père Marley"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -763,6 +857,9 @@
       "id": "ma-marvin",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Marvin a.k.a Les casseurs Flowters",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "traqueur",
@@ -781,8 +878,9 @@
           "text": "Vous volez au secours d'une carte alliée qui est en train de subir des dégâts. S'ils sont supérieurs à 80, ils sont renvoyés sur l'attaquant. (usage unique)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "guard",
+              "once": true,
+              "reflectAbove": 80
             }
           ]
         },
@@ -792,12 +890,34 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous et « Harry » en avez après Kévin : s'il est sur le terrain, il vous inflige le DOUBLE de ses dégâts MAIS vous le privez de ses EFFETS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "ma-kevin-mccallister"
+                ]
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "damageTaken",
+                  "who": "self",
+                  "multiplier": 2,
+                  "from": {
+                    "ids": [
+                      "ma-kevin-mccallister"
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
@@ -808,6 +928,9 @@
       "id": "ma-mitch-murphy",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Mitch Murphy",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -856,6 +979,9 @@
       "id": "ma-oncle-franck",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Oncle Franck",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -918,6 +1044,9 @@
       "id": "ma-snakes",
       "set": "maman-j-ai-rate-l-avion",
       "name": "Snakes",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",

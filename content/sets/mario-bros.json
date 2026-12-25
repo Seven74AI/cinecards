@@ -39,6 +39,9 @@
       "id": "mb-iggy",
       "set": "mario-bros",
       "name": "Iggy",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -100,6 +103,9 @@
       "id": "mb-la-vieille",
       "set": "mario-bros",
       "name": "La vieille",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -247,6 +253,10 @@
       "id": "mb-le-chef-des-keufs",
       "set": "mario-bros",
       "name": "Le chef des keufs",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -277,6 +287,9 @@
       "id": "mb-le-musicien-humain",
       "set": "mario-bros",
       "name": "Le musicien (humain)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -326,6 +339,9 @@
       "id": "mb-le-musicien-transforme",
       "set": "mario-bros",
       "name": "Le musicien (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien",
@@ -424,6 +440,9 @@
         "Frères Mario",
         "Mario&Luigi",
         "Luigi & Mario"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -584,6 +603,9 @@
       "aliases": [
         "Daisy"
       ],
+      "tags": [
+        "feminin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -598,12 +620,41 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si la carte « Collier de Daisy » se trouve dans une main, 1 cimetière ou sur une carte, il s'équipe directement sur le cou de Daisy. Tu vas pas porter ce collier toute TA vie quand même !",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "anywhere": "mb-le-collier-de-daisy"
+              },
+              "effects": [
+                {
+                  "op": "discardCards",
+                  "target": "named",
+                  "ids": [
+                    "mb-le-collier-de-daisy"
+                  ]
+                },
+                {
+                  "op": "schedule",
+                  "target": "self",
+                  "times": 99,
+                  "in": 1,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "previous",
+                      "hp": 250
+                    },
+                    {
+                      "op": "coinBonus",
+                      "amount": 5,
+                      "keep": true
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -613,12 +664,18 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Votre adversaire doit abandonner 1 carte de sa main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "who": "opponent",
+              "count": 1,
+              "exactly": true
+            },
+            {
+              "op": "discardCards",
+              "target": "previous"
             }
           ]
         },
@@ -628,12 +685,18 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Ramène les couples existants dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fetch",
+              "ids": [
+                "mb-mario-luigi"
+              ],
+              "zones": [
+                "deck",
+                "anyGraveyard"
+              ]
             }
           ]
         }
@@ -646,6 +709,9 @@
       "name": "Roi-Koopa",
       "aliases": [
         "Koopa"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -722,6 +788,9 @@
       "id": "mb-spike",
       "set": "mario-bros",
       "name": "Spike",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "traqueur",
@@ -871,8 +940,22 @@
           "text": "Mario a sorti l'artillerie lourde, si vous êtes face à « Koopa » celui-ci perd l'un de ses effets (celui de votre choix) ET vous infligez -50 PV pendant 3 tours à TOUTES les cartes adverses.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "allEnemies",
+              "filter": {
+                "ids": [
+                  "mb-roi-koopa",
+                  "mb-roi-koopa-transforme"
+                ]
+              },
+              "choose": true
+            },
+            {
+              "op": "status",
+              "target": "allEnemies",
+              "status": "poison",
+              "amount": 50,
+              "turns": 3
             }
           ]
         }
@@ -883,6 +966,9 @@
       "id": "mb-la-grosse-berta",
       "set": "mario-bros",
       "name": "La grosse berta",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -966,6 +1052,9 @@
       "id": "mb-les-deux-gars-du-fond",
       "set": "mario-bros",
       "name": "Les deux gars du fond",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -980,12 +1069,24 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez échanger jusqu'à 2 cartes de votre terrain avec celles de votre adversaire. Désolé.. Lorsque vous mourez, vous infligez : -90 PV à la carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapSides",
+              "count": 2
+            }
+          ],
+          "also": [
+            {
+              "kind": "onDeath",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "chosen",
+                  "amount": 90
+                }
+              ]
             }
           ]
         }
@@ -996,6 +1097,9 @@
       "id": "mb-roi-koopa-transforme",
       "set": "mario-bros",
       "name": "Roi Koopa (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",

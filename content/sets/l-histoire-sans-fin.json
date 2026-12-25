@@ -9,6 +9,9 @@
       "id": "hf-atreyu",
       "set": "l-histoire-sans-fin",
       "name": "Atreyu",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "héros",
@@ -78,6 +81,9 @@
       "id": "hf-bastiens-patrol",
       "set": "l-histoire-sans-fin",
       "name": "Bastiens Patrol",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad",
@@ -113,14 +119,36 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onRevived",
           "text": "Beau travail, on s'tire ! Si Bastien ressuscite une carte, vous la placez dans votre main ou sur votre terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Sur ta table",
+                "Dans ta main"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "control",
+                    "target": "event"
+                  }
+                ],
+                [
+                  {
+                    "op": "take",
+                    "target": "event"
+                  }
+                ]
+              ]
             }
-          ]
+          ],
+          "filter": {
+            "ids": [
+              "hf-bastien"
+            ]
+          }
         }
       ],
       "image": null
@@ -175,6 +203,9 @@
       "id": "hf-bastien",
       "set": "l-histoire-sans-fin",
       "name": "Bastien",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "héros",
@@ -235,6 +266,10 @@
       "aliases": [
         "Engywok",
         "Urgl"
+      ],
+      "tags": [
+        "feminin",
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -505,6 +540,9 @@
       "id": "hf-le-prefet",
       "set": "l-histoire-sans-fin",
       "name": "Le préfet",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",

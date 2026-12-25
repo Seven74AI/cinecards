@@ -9,6 +9,9 @@
       "id": "cd-gaspard",
       "set": "case-depart",
       "name": "Gaspard",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -23,12 +26,16 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vos cartes copient les PV et l'ATQ de la ou des secondes cartes les plus fortes de la table adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyStats",
+              "target": "allAllies",
+              "model": {
+                "target": "strongestEnemy",
+                "rank": 2
+              }
             }
           ]
         },
@@ -38,12 +45,16 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Force 1 carte adverse ayant 90 PV ou moins à passer sur votre terrain pendant 1 tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy",
+              "filter": {
+                "maxHp": 90
+              },
+              "turns": 1
             }
           ]
         }
@@ -54,6 +65,9 @@
       "id": "cd-gedeon",
       "set": "case-depart",
       "name": "Gédéon",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -139,6 +153,9 @@
       "id": "cd-mr-henry",
       "set": "case-depart",
       "name": "Mr.Henry",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -178,6 +195,9 @@
       "name": "Mr Jourdain",
       "aliases": [
         "Mr.Jourdain"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "epic",
       "category": "character",

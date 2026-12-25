@@ -5,6 +5,7 @@
   "cards": [
     {
       "id": "hs-topper",
+      "tags": ["masculin"],
       "name": "Topper Harley",
       "aliases": ["Topper"],
       "rarity": "legendary",
@@ -58,6 +59,7 @@
     },
     {
       "id": "hs-ramada",
+      "tags": ["feminin"],
       "name": "Ramada Thompson",
       "aliases": ["Ramada"],
       "rarity": "epic",
@@ -97,6 +99,7 @@
     },
     {
       "id": "hs-kent",
+      "tags": ["masculin"],
       "name": "Kent Gregory",
       "rarity": "rare",
       "category": "character",
@@ -130,6 +133,7 @@
     },
     {
       "id": "hs-benson",
+      "tags": ["masculin"],
       "name": "Amiral Benson",
       "aliases": ["Benson"],
       "rarity": "rare",
@@ -171,6 +175,7 @@
     },
     {
       "id": "hs-washout",
+      "tags": ["masculin"],
       "name": "Wash Out",
       "rarity": "common",
       "category": "character",
@@ -204,6 +209,7 @@
     },
     {
       "id": "hs-dead-meat",
+      "tags": ["masculin"],
       "name": "Dead Meat",
       "rarity": "common",
       "category": "character",
@@ -234,6 +240,7 @@
     },
     {
       "id": "hs-wingman",
+      "tags": ["masculin"],
       "name": "Le Commandant de l'escadrille",
       "rarity": "common",
       "category": "character",

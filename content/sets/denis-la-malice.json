@@ -12,6 +12,9 @@
       "aliases": [
         "Denis"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros/casse-couilles",
@@ -105,6 +108,9 @@
       "id": "dm-mickey",
       "set": "denis-la-malice",
       "name": "Mickey",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -150,6 +156,9 @@
       "id": "dm-mr-willson",
       "set": "denis-la-malice",
       "name": "Mr.Willson",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",

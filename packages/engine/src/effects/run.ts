@@ -3,9 +3,10 @@ import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import { ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
-import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, stats, type Eff, type G } from '../ctx.ts';
+import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, rulesOf, stats, type Eff, type G } from '../ctx.ts';
 import { drawAndTell, pileOf } from '../turn/turn.ts';
-import { checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, processDeaths, resetInstance, summon, toHand } from './core.ts';
+import { emit, queueOf } from './triggers.ts';
+import { changeSide, checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, homeOf, processDeaths, resetInstance, summon, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
 
@@ -14,7 +15,7 @@ const other = (p: PlayerId): PlayerId => (p === 0 ? 1 : 0);
 
 /** Executes a list of effects in order (story 3.1), honouring the 50-effect chain cap. */
 export function runEffects(g: G, effects: Eff[], ctx: EffectCtx): void {
-  for (const e of effects) {
+  for (const [at, e] of effects.entries()) {
     if (g.chainStopped || g.s.phase === 'finished' || g.s.pending?.kind === 'pick') return;
     g.chain += 1;
     if (g.chain > RULES.CHAIN_LIMIT) {
@@ -24,6 +25,12 @@ export function runEffects(g: G, effects: Eff[], ctx: EffectCtx): void {
     }
     ctx.previousCount = ctx.last?.length ?? 0; // read before this effect resolves its own targets
     runOne(g, e, ctx);
+    // the effects written after a `pickCards` wait for the answer (story 15.9)
+    const p = g.s.pending as { kind?: string; then?: { effects?: unknown[] } } | null;
+    if (e.op === 'pickCards' && p?.kind === 'pick' && p.then) {
+      p.then.effects = [...(p.then.effects ?? []), ...effects.slice(at + 1)];
+      return;
+    }
   }
 }
 
@@ -415,7 +422,7 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     case 'copyStats': {
       if (e.model) {
         // the targets take the stats of another card of the table: the marked one, or a target spec such as "weakest"
-        const model = e.model === 'marked' ? ctx.marked : resolveTargets(g, { op: 'copyStats', target: e.model }, { ...ctx })[0];
+        const model = e.model === 'marked' ? ctx.marked : resolveTargets(g, { op: 'copyStats', ...(typeof e.model === 'object' ? e.model : { target: e.model }) }, { ...ctx })[0];
         if (!model || !onBoard(g, model)) return;
         const src = stats(g, model);
         for (const t of resolveTargets(g, e, ctx)) {
@@ -617,10 +624,15 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
     // --- hands, piles and graveyards (story 15.2)
     case 'stealFromHand': {
       const foe = other(ctx.player);
+      ctx.last = [];
       for (let k = 0; k < (e.count ?? 1); k++) {
         const hand = g.s.players[foe].hand;
         if (hand.length === 0) return;
-        take(g, hand[randomInt(g.s, hand.length)]!, ctx.player);
+        // `order: "strongest"`: the one with the most printed ATK (story 15.9)
+        const best = [...hand].sort((a, b) => printedAtk(cardOf(g, b)) - printedAtk(cardOf(g, a)))[0]!;
+        const iid = e.order === 'strongest' ? best : hand[randomInt(g.s, hand.length)]!;
+        ctx.last.push(iid);
+        take(g, iid, ctx.player);
       }
       return;
     }
@@ -637,7 +649,11 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'swapHands': {
       const [a, b] = g.s.players;
-      [a.hand, b.hand] = [b.hand, a.hand];
+      // `keep: "previous"`: the cards just chosen stay where they are (story 15.9)
+      const stay = new Set(e.keep === 'previous' ? (ctx.last ?? []) : []);
+      const goes = (h: string[]) => h.filter((x) => !stay.has(x));
+      const stays = (h: string[]) => h.filter((x) => stay.has(x));
+      [a.hand, b.hand] = [[...stays(a.hand), ...goes(b.hand)], [...stays(b.hand), ...goes(a.hand)]];
       for (const p of [0, 1] as PlayerId[]) for (const iid of g.s.players[p].hand) inst(g, iid).owner = p;
       g.ev.push({ type: 'handsSwapped', player: ctx.player });
       return;
@@ -687,8 +703,9 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       const left = [...pool];
       while (picked.length < count && left.length) picked.push(...left.splice(e.order === 'random' ? randomInt(g.s, left.length) : left.length - 1, 1));
       for (const iid of picked) {
-        if (toBoard) summon(g, iid, ctx.player, 'graveyard');
-        else take(g, iid, ctx.player);
+        if (toBoard) {
+          if (summon(g, iid, ctx.player, 'graveyard')) emit(g, { type: 'revived', iid, by: ctx.source });
+        } else take(g, iid, ctx.player);
       }
       return;
     }
@@ -719,6 +736,125 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       return;
     }
 
+    // --- story 15.9: control, borrowed abilities, the opponent's choices
+    case 'control':
+      // the target characters come to my side, for good or for `turns` of my turns, as long as there is room
+      for (const t of resolveTargets(g, e, ctx)) if (onBoard(g, t) && stats(g, t).hp > 0) changeSide(g, t, ctx.player, { ...(e.turns ? { turns: e.turns } : {}) });
+      return;
+
+    case 'sendOver':
+      // the source goes and stands on the opponent's side; `goHome` brings it back
+      changeSide(g, ctx.source, other(inst(g, ctx.source).owner), { lent: true });
+      return;
+
+    case 'goHome':
+      if (inst(g, ctx.source).control) changeSide(g, ctx.source, inst(g, ctx.source).control!.home);
+      return;
+
+    case 'swapSides': {
+      // up to `count` of my characters trade places with as many of the opponent's
+      const mine = resolveTargets(g, { op: 'pick', target: 'chosenAlly', count: e.count }, ctx, e);
+      const theirs = resolveTargets(g, { op: 'pick', target: 'chosenEnemy', count: e.count }, ctx, e);
+      for (let k = 0; k < Math.min(mine.length, theirs.length); k++) {
+        const [a, b] = [onBoard(g, mine[k]!), onBoard(g, theirs[k]!)];
+        if (!a || !b) continue;
+        for (const [who, to] of [[a, b], [b, a]] as const) {
+          g.s.players[to.player].characters[to.slot] = who.iid;
+          const i = inst(g, who.iid);
+          Object.assign(i, { owner: to.player, attacksUsed: 0, playedOnTurn: g.s.players[to.player].turnNumber });
+          delete i.control;
+          g.ev.push({ type: 'summoned', iid: who.iid, player: to.player, from: 'enemyBoard' });
+        }
+      }
+      return;
+    }
+
+    case 'loseEffects':
+      // each target loses all its abilities, `count` of them drawn at random, or the one I chose (`choose`)
+      for (const t of resolveTargets(g, e, ctx)) {
+        const left = activeAbilities(g, t);
+        const gone = e.choose ? left.slice(ctx.option ?? 0, (ctx.option ?? 0) + 1) : e.count === undefined ? left : Array.from({ length: Math.min(e.count, left.length) }, () => left.splice(randomInt(g.s, left.length), 1)[0]!);
+        if (!gone.length) continue;
+        g.ev.push({ type: 'abilitiesLost', target: t, names: gone.map((k) => cardOf(g, t).abilities[k]!.name) });
+        inst(g, t).lost = [...(inst(g, t).lost ?? []), ...gone];
+      }
+      return;
+
+    case 'copyEffects': {
+      // the source gets the abilities of the target cards; their arrival effects resolve now unless `arrive: false`.
+      // `replace`: what it had copied before is dropped first
+      const me = inst(g, ctx.source);
+      const targets = resolveTargets(g, e, ctx).filter((t) => t !== ctx.source);
+      if (!targets.length || !onBoard(g, ctx.source)) return;
+      if (e.replace) delete me.gained;
+      const got = targets.flatMap((t) => originOf(g, t));
+      giveAbilities(g, ctx.source, got, t0(targets), ctx.player, e.arrive !== false);
+      return;
+    }
+
+    case 'giveEffect':
+      // each target gets the source's ability number `ability`
+      for (const t of resolveTargets(g, e, ctx)) giveAbilities(g, t, originOf(g, ctx.source).filter((x) => x.cardId === inst(g, ctx.source).cardId && x.ability === e.ability), ctx.source, onBoard(g, t)?.player ?? ctx.player, false);
+      return;
+
+    case 'pickCards': {
+      // `who` ("me" by default, or "opponent") chooses `count` cards of a hand; `effects`, then the rest of the list, see them
+      // as `previous`. `from: "enemyHand"` is the other player's hand, shown to the one who chooses
+      const who = e.who === 'opponent' ? other(ctx.player) : ctx.player;
+      const last = ctx.last ?? [];
+      const options = g.s.players[e.from === 'enemyHand' ? other(who) : who].hand.filter((iid) => !(e.except === 'previous' && last.includes(iid)) && cardMatches(cardOf(g, iid), e.filter));
+      const count = Math.min(e.count === 'previous' ? last.length : (e.count ?? 1), options.length);
+      if (count <= 0) {
+        ctx.last = [];
+        return;
+      }
+      g.s.pending = {
+        kind: 'pick', player: who, options, count, min: minOf(e, count), source: ctx.source, label, from: e.from === 'enemyHand' ? 'enemyHand' : 'hand',
+        then: { source: ctx.source, ability: Math.max(0, cardOf(g, ctx.source).abilities.findIndex((a) => a.name === label)), player: ctx.player, trigger: 'choice', detached: true, effects: e.effects ?? [], ...(ctx.fromSpell ? { fromSpell: true } : {}) },
+      };
+      g.ev.push({ type: 'pickOffered', player: who, count });
+      return;
+    }
+
+    case 'give':
+      // the target cards go to the opponent's hand
+      for (const t of resolveTargets(g, e, ctx)) take(g, t, other(ctx.player));
+      return;
+
+    case 'discardCards':
+      for (const t of resolveTargets(g, e, ctx)) {
+        const was = onBoard(g, t) ? null : detach(g, t);
+        if (!was) continue;
+        g.s.players[was.player].graveyard.push(t);
+        g.ev.push({ type: 'cardDiscarded', player: was.player, iid: t });
+      }
+      return;
+
+    case 'handToBoard': {
+      // a random character of the hand of `who` ("opponent" by default) enters play on its table for free
+      const who = e.who === 'me' ? ctx.player : other(ctx.player);
+      const p = g.s.players[who];
+      const pool = p.hand.filter((iid) => cardOf(g, iid).category === 'character' && cardMatches(cardOf(g, iid), e.filter));
+      if (!pool.length || !p.characters.includes(null)) return;
+      const iid = pool[randomInt(g.s, pool.length)]!;
+      p.hand = p.hand.filter((x) => x !== iid);
+      enterPlay(g, who, iid, undefined, 0);
+      return;
+    }
+
+    case 'returnToDeck':
+      // the target goes back somewhere in its player's pile
+      for (const t of resolveTargets(g, e, ctx)) {
+        const home = homeOf(g, t);
+        if (!detach(g, t)) continue;
+        resetInstance(g, t);
+        inst(g, t).owner = home;
+        const pile = pileOf(g.s, home);
+        pile.splice(randomInt(g.s, pile.length + 1), 0, t);
+        g.ev.push({ type: 'returnedToDeck', iid: t, owner: home });
+      }
+      return;
+
     // attack-time ops used inside onAttacked / onAttack passives
     case 'cancelAttack':
       ctx.cancelAttack = true;
@@ -737,6 +873,28 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 }
 
 export const capOf = coinCap;
+
+const t0 = (list: string[]): string => list[0]!;
+type Origin = { cardId: string; ability: number };
+/** Positions of the abilities a card still has (movie lines aside). */
+export const activeAbilities = (g: G, iid: string): number[] => cardOf(g, iid).abilities.flatMap((ab, k) => (ab.kind === 'flavor' ? [] : [k]));
+/** Where each ability of a card was printed: on it, or on the card it got it from. Copies of a copy ability are left out. */
+function originOf(g: G, iid: string): Origin[] {
+  const i = inst(g, iid);
+  const own = g.catalog.get(i.cardId)!.abilities.length;
+  return activeAbilities(g, iid)
+    .filter((k) => !JSON.stringify(cardOf(g, iid).abilities[k]!).includes('"copyEffects"'))
+    .map((k) => (k < own ? { cardId: i.cardId, ability: k } : { cardId: i.gained![k - own]!.cardId, ability: i.gained![k - own]!.ability }));
+}
+function giveAbilities(g: G, to: string, list: Origin[], source: string, player: PlayerId, arrive: boolean): void {
+  if (!list.length) return;
+  const i = inst(g, to);
+  const first = g.catalog.get(i.cardId)!.abilities.length + (i.gained?.length ?? 0);
+  i.gained = [...(i.gained ?? []), ...list.map((x) => ({ ...x, source }))];
+  const card = cardOf(g, to);
+  g.ev.push({ type: 'abilitiesGained', target: to, names: list.map((_, k) => card.abilities[first + k]!.name) });
+  if (arrive) list.forEach((_, k) => rulesOf(card.abilities[first + k]!).forEach((r) => r.kind === 'onPlay' && queueOf(g).push({ source: to, ability: first + k, player, trigger: 'onPlay', ...(r.extra ? { effects: r.effects } : {}) })));
+}
 
 /** Where a card is right now, without moving it. */
 function zoneOf(g: G, iid: string): { zone: 'board' | 'hand' | 'graveyard' | 'deck'; player: PlayerId } | null {
@@ -769,6 +927,7 @@ function reviveOptions(g: G, e: Eff, me: PlayerId, toBoard: boolean): string[] {
 }
 
 
+const printedAtk = (card: { atk?: unknown }): number => (Array.isArray(card.atk) ? Math.max(...(card.atk as number[])) : typeof card.atk === 'number' ? card.atk : -1);
 const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? (card.hp as number[]).reduce((a, b) => a + b, 0) : typeof card.hp === 'number' ? card.hp : 0);
 
 /**

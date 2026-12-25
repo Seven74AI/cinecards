@@ -14,6 +14,10 @@ export function resetInstance(g: G, iid: string): void {
   delete i.lastTarget;
   delete i.replay;
   delete i.guardedOn;
+  delete i.lost;
+  delete i.gained;
+  delete i.control;
+  delete i.lastHitBy;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
 
@@ -22,14 +26,45 @@ export function removeFromBoard(g: G, iid: string): PlayerId | null {
   if (!where) return null;
   g.s.players[where.player][where.kind][where.slot] = null;
   // what it gave "tant qu'il reste sur le terrain" ends with it (story 15.7)
-  for (const i of Object.values(g.s.instances)) if (i.statuses.some((s) => s.bound && s.source === iid)) i.statuses = i.statuses.filter((s) => !s.bound || s.source !== iid);
+  for (const i of Object.values(g.s.instances)) {
+    if (i.statuses.some((s) => s.bound && s.source === iid)) i.statuses = i.statuses.filter((s) => !s.bound || s.source !== iid);
+    if (i.gained?.some((x) => x.bound && x.source === iid)) i.gained = i.gained.filter((x) => !x.bound || x.source !== iid);
+  }
   return where.player;
+}
+
+/** The player a card goes back to when it leaves the table: a borrowed card returns to the one it was taken from (story 15.9). */
+export const homeOf = (g: G, iid: string): PlayerId => inst(g, iid).control?.home ?? inst(g, iid).owner;
+
+/**
+ * A character changes sides and keeps its wounds, bonuses and statuses (story 15.9). `turns`: it goes back at the end of
+ * that many turns of `player`, and may attack at once, since it was already on the table. False when there is no room.
+ */
+export function changeSide(g: G, iid: string, player: PlayerId, opts: { turns?: number; lent?: boolean } = {}): boolean {
+  const where = onBoard(g, iid);
+  if (!where || where.kind !== 'characters' || where.player === player) return false;
+  const p = g.s.players[player];
+  const slot = p.characters.indexOf(null);
+  if (slot < 0) return false;
+  const i = inst(g, iid);
+  const home = homeOf(g, iid);
+  g.s.players[where.player].characters[where.slot] = null;
+  p.characters[slot] = iid;
+  i.owner = player;
+  i.attacksUsed = 0;
+  const back = home === player;
+  if (!back && (opts.turns || opts.lent)) i.control = { home, ...(opts.turns ? { until: p.turnNumber + opts.turns - (player === g.s.active ? 1 : 0) } : {}) };
+  else delete i.control;
+  i.playedOnTurn = Math.max(1, p.turnNumber - (opts.turns || back ? 1 : 0));
+  g.ev.push({ type: 'summoned', iid, player, from: 'enemyBoard' });
+  return true;
 }
 
 export function toGraveyard(g: G, iid: string): void {
   removeFromBoard(g, iid);
-  const owner = inst(g, iid).owner;
+  const owner = homeOf(g, iid);
   resetInstance(g, iid);
+  inst(g, iid).owner = owner;
   g.s.players[owner].graveyard.push(iid);
 }
 
@@ -72,7 +107,7 @@ export function summon(g: G, iid: string, player: PlayerId, from: string): boole
   return true;
 }
 
-export function toHand(g: G, iid: string, player = inst(g, iid).owner): void {
+export function toHand(g: G, iid: string, player = homeOf(g, iid)): void {
   detach(g, iid);
   resetInstance(g, iid);
   const i = inst(g, iid);
@@ -123,6 +158,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
         if ((who === 'allies' && !sameSide) || (who === 'enemies' && sameSide)) continue;
         if (!cardMatches(cardOf(g, target), e.filter, cardOf(g, src.iid))) continue;
         if (!isLive(g, e, src.iid)) continue;
+        if (e.from && !(opts.source && g.s.instances[opts.source] && cardMatches(cardOf(g, opts.source), e.from))) continue;
         amount *= e.multiplier ?? 1;
       }
     }
@@ -160,6 +196,7 @@ export function damage(g: G, target: string, raw: number, opts: DamageOpts): num
     t.damage += amount;
   }
   g.ev.push({ type: 'damageDealt', source: opts.source ?? 'rule', target, amount, absorbed });
+  if (amount > 0 && opts.source) t.lastHitBy = opts.source;
   if (amount > 0 && where) emit(g, { type: 'damaged', iid: target, player: where.player, amount, ...(opts.source ? { by: opts.source } : {}) });
   return amount;
 }
@@ -243,10 +280,12 @@ export function destroy(g: G, iid: string): void {
   if (!where) return;
   const owner = inst(g, iid).owner;
   const silenced = hasStatus(g, iid, 'silence');
-  const lastTarget = inst(g, iid).lastTarget;
+  const { lastTarget, lastHitBy } = inst(g, iid);
+  // read before the card forgets what it lost or got
+  const card = cardOf(g, iid);
   toGraveyard(g, iid);
   g.ev.push({ type: 'cardDestroyed', iid, owner });
-  emit(g, { type: 'died', iid, owner, silenced, ...(lastTarget ? { lastTarget } : {}) });
+  emit(g, { type: 'died', iid, owner, silenced, card, ...(lastTarget ? { lastTarget } : {}), ...(lastHitBy ? { killer: lastHitBy } : {}) });
 }
 
 /** Sends every character at 0 hp to the graveyard, unless something prevents it. Repeats until stable. */

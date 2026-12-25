@@ -13,8 +13,8 @@
     },
     "rr-angelo": {
       "abilities": [
-        null,
-        { "kind": "active", "effects": [{ "op": "damage", "target": "all", "filter": { "set": "roger-rabbit" }, "amount": 20 }] }
+        {"kind": "active", "effects": [{"op": "control", "target": "chosenEnemy"}]},
+        {"kind": "active", "effects": [{"op": "damage", "target": "all", "filter": {"set": "roger-rabbit"}, "amount": 20}]}
       ]
     },
     "rr-benny": {

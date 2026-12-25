@@ -128,8 +128,8 @@
     "wi-reine-bavmorda-normale": {
       "aliases": ["Bavmorda"],
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "scale", "target": "chosenAlly", "atkPct": 100, "turns": 2 }, { "op": "schedule", "target": "previous", "in": 2, "effects": [{ "op": "destroy", "target": "previous" }] }] }
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "chosenEnemy", "turns": 2}]},
+        {"kind": "onPlay", "effects": [{"op": "scale", "target": "chosenAlly", "atkPct": 100, "turns": 2}, {"op": "schedule", "target": "previous", "in": 2, "effects": [{"op": "destroy", "target": "previous"}]}]}
       ]
     },
     "wi-vohnkar": {

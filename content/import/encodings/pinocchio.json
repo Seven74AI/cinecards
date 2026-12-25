@@ -11,12 +11,16 @@
     },
     "pi-gepetto": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "modify", "target": "allAllies", "filter": { "ids": ["pi-pinocchio"] }, "atk": 40, "hp": 60 }] }
+        {"kind": "onPlay", "effects": [{"op": "schedule", "in": 3, "while": "onBoard", "effects": [{"op": "control", "target": "chosenEnemy", "filter": {"maxHp": 150}}]}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "allAllies", "filter": {"ids": ["pi-pinocchio"]}, "atk": 40, "hp": 60}]}
       ]
     },
     "pi-lorenzini-humain": {
-      "aliases": ["Lorenzini"]
+      "aliases": ["Lorenzini"],
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "chosenEnemy", "turns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "otherAllies", "filter": {"maxAtk": 59}, "atk": 20}]}
+      ]
     }
   }
 }

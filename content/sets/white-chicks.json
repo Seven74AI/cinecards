@@ -5,6 +5,7 @@
   "cards": [
     {
       "id": "wc-latrell",
+      "tags": ["masculin"],
       "name": "Latrell Spencer",
       "aliases": ["Latrell"],
       "rarity": "legendary",
@@ -57,6 +58,7 @@
     },
     {
       "id": "wc-marcus",
+      "tags": ["masculin", "flic"],
       "name": "Marcus Copeland",
       "aliases": ["Marcus"],
       "rarity": "epic",
@@ -113,6 +115,7 @@
     },
     {
       "id": "wc-kevin",
+      "tags": ["masculin", "flic"],
       "name": "Kevin Copeland",
       "aliases": ["Kevin"],
       "rarity": "epic",
@@ -147,6 +150,7 @@
     },
     {
       "id": "wc-heiresses",
+      "tags": ["feminin"],
       "name": "Brittany et Tiffany Wilson",
       "rarity": "rare",
       "category": "character",
@@ -177,6 +181,7 @@
     },
     {
       "id": "wc-vandergeld",
+      "tags": ["feminin"],
       "name": "Heather et Megan Vandergeld",
       "rarity": "rare",
       "category": "character",
@@ -208,6 +213,7 @@
     },
     {
       "id": "wc-warren",
+      "tags": ["masculin"],
       "name": "Warren Vandergeld",
       "rarity": "rare",
       "category": "character",
@@ -243,6 +249,7 @@
     },
     {
       "id": "wc-gomez",
+      "tags": ["masculin", "flic"],
       "name": "Agent Gomez",
       "aliases": ["Gomez"],
       "rarity": "common",
@@ -280,6 +287,7 @@
     },
     {
       "id": "wc-elliott",
+      "tags": ["masculin"],
       "name": "Le Chef Elliott Gordon",
       "aliases": ["Elliott"],
       "rarity": "common",

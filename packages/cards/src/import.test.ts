@@ -1,3 +1,4 @@
+import type { Card } from './schema.ts';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
@@ -127,6 +128,7 @@ describe("Root's 420 cards (content/import)", () => {
       c.sources.map((s) => json<RawFile>(`import/root/${s}.json`)),
       existsSync(dir(`import/encodings/${c.id}.json`)) ? json<SetEncoding>(`import/encodings/${c.id}.json`) : undefined,
       existsSync(dir(`import/corrections/${c.id}.json`)) ? json<SetCorrections>(`import/corrections/${c.id}.json`) : undefined,
+      json<Record<string, string[]>>('tags.json'),
     ),
   );
 
@@ -142,6 +144,12 @@ describe("Root's 420 cards (content/import)", () => {
     expect(results.reduce((n, r) => n + r.set.cards.length, 0)).toBe(420);
     expect(results.flatMap((r) => r.orphans)).toEqual([]);
     expect(results.flatMap((r) => r.unusedCorrections)).toEqual([]);
+  });
+
+  it('every card named in content/tags.json exists and carries its words, in the original sets too (story 15.9)', () => {
+    const tags = json<Record<string, string[]>>('tags.json');
+    const cards = new Map([...results.flatMap((r) => r.set.cards), ...['matrix', 'holy-grail', 'hot-shots', 'white-chicks'].flatMap((id) => json<{ cards: Card[] }>(`sets/${id}.json`).cards)].map((c) => [c.id, c]));
+    for (const [tag, ids] of Object.entries(tags)) for (const id of ids) expect(cards.get(id)?.tags, `${tag}: ${id}`).toContain(tag);
   });
 
   it('content/sets holds exactly what the import produces (run `pnpm import:cards` after changing content/import)', () => {

@@ -74,6 +74,8 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
     if (!iid || !g.s.instances[iid] || (e.op !== 'take' && !onBoard(g, iid)) || !cardMatches(cardOf(g, iid), e.filter, cardOf(g, ctx.source))) return [];
     return [iid];
   }
+  // the cards with these ids, wherever they lie face up or in a hand (story 15.9)
+  if (spec === 'named') return g.s.players.flatMap((p) => [...p.hand, ...p.graveyard, ...p.characters, ...p.terrains, ...p.spells]).filter((iid): iid is string => !!iid && (e.ids as string[]).includes(g.s.instances[iid]!.cardId));
   // the other card of the fight; an effect `filter` restricts it (story 15.4: "si la cible a 70 PV ou moins")
   if (spec === 'attacker' || spec === 'defender') {
     const iid = spec === 'attacker' ? ctx.attacker : ctx.defender;
@@ -156,6 +158,11 @@ export function targetRequests(g: G, effects: Eff[], ctx: Pick<EffectCtx, 'playe
     out.push({ spec, count, min: minOf(e, count), options: candidates(g, spec, ctx, e.filter).map((b) => b.iid), eff: e });
   const walk = (list: Eff[]) => {
     for (const e of list) {
+      if (e.op === 'swapSides') {
+        req('chosenAlly', e, e.count ?? 1);
+        req('chosenEnemy', e, e.count ?? 1);
+        continue;
+      }
       if (e.op === 'duel') {
         req('chosenAlly', e, 1);
         req('chosenEnemy', e, 1);
@@ -163,7 +170,7 @@ export function targetRequests(g: G, effects: Eff[], ctx: Pick<EffectCtx, 'playe
       }
       if (e.target && (CHOSEN_SPECS as readonly string[]).includes(e.target)) req(e.target, e, e.count ?? 1);
       // scheduled / watched effects ask when they resolve, not now (story 15.6)
-      if (e.op === 'schedule' || e.op === 'watch') continue;
+      if (e.op === 'schedule' || e.op === 'watch' || e.op === 'pickCards') continue;
       if (Array.isArray(e.effects)) walk(e.effects);
       if (Array.isArray(e.branches)) for (const br of e.branches) walk(br.effects ?? []);
       if (e.op === 'chooseOne' && Array.isArray(e.options) && ctx.option !== undefined) walk(e.options[Math.min(ctx.option, e.options.length - 1)] ?? []);

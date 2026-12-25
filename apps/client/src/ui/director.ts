@@ -1,4 +1,4 @@
-import type { GameEvent, GameState, PlayerId, Target } from '@cinecards/engine';
+import { liveCard, type GameEvent, type GameState, type PlayerId, type Target } from '@cinecards/engine';
 import type { Cue } from '../game/playback.ts';
 import { animate, animateSteps, cardEl, EASING, ENTRANCE_MS, ENTRANCE_TOUCH, entranceFrames, PHONE_ENTRANCE_MS, PHONE_TEMPO } from './anim.ts';
 import { createElement } from 'react';
@@ -934,7 +934,8 @@ function projectile(from: Pt, to: HTMLElement, ms: number) {
 
 /** Where a fired ability comes from: its card on the table, or the middle of the table for a spell. */
 function abilityFired(e: Extract<GameEvent, { type: 'abilityUsed' }>, events: GameEvent[], index: number, gap: number, r: number, after: GameState, retime?: Retime) {
-  const card = CATALOG.get(after.instances[e.iid]?.cardId ?? '');
+  const inst = after.instances[e.iid];
+  const card = inst && liveCard(CATALOG, inst);
   const ab = card?.abilities[e.ability];
   const special = e.trigger === 'attack' || e.trigger === 'reaction';
   const spell = card?.category === 'spell';

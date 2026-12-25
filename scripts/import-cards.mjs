@@ -7,6 +7,7 @@
  * Reads   content/import/sets.json            which transcription files make which set
  *         content/import/root/*.json          the scans, transcribed as printed
  *         content/import/encodings/<set>.json effects, fixed stats and aliases added by hand (optional)
+ *         content/tags.json                  words such as « flic » or « féminin » → card ids
  *         content/import/corrections/<set>.json spelling fixes, printed text → corrected text (optional)
  * Writes  content/sets/<set>.json             one valid set per entry of sets.json
  *         content/import/rapport-import.md    what is playable, what is left to encode, what to check on the scans
@@ -29,6 +30,7 @@ const only = onlyAt < 0 ? null : new Set(process.argv.slice(onlyAt + 1).filter((
 const json = (path) => JSON.parse(readFileSync(path, 'utf8'));
 
 const { sets: configs } = json(join(IMPORT, 'sets.json'));
+const tags = json(join(ROOT, 'content/tags.json')); // word used by the texts → cards it names (story 15.9)
 const encodings = new Map();
 const outputs = new Map();
 const results = [];
@@ -40,7 +42,7 @@ for (const config of configs) {
   const encoding = existsSync(encPath) ? json(encPath) : undefined;
   encodings.set(config.id, encoding ?? { cards: {} });
   const fixPath = join(IMPORT, 'corrections', `${config.id}.json`);
-  const result = importSet(config, raws, encoding, existsSync(fixPath) ? json(fixPath) : undefined);
+  const result = importSet(config, raws, encoding, existsSync(fixPath) ? json(fixPath) : undefined, tags);
   if (result.unusedCorrections.length) throw new Error(`corrections/${config.id}.json: text not found on the card\n  ${result.unusedCorrections.join('\n  ')}`);
   parseSet(result.set, `${config.id}.json`); // throws with the list of schema issues
   outputs.set(join(SETS, `${config.id}.json`), JSON.stringify(result.set, null, 2) + '\n');

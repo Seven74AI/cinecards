@@ -2,8 +2,8 @@ import { RULES } from '../rules.ts';
 import { shuffleInPlace } from '../rng.ts';
 import type { CardInstance, GameEvent, GameState, PlayerId } from '../types.ts';
 import { other, ownPiles } from '../state/helpers.ts';
-import { board, coinCap, cycleActive, inst, passives, stats, type G } from '../ctx.ts';
-import { checkWinner, damage, processDeaths } from '../effects/core.ts';
+import { board, characters, coinCap, cycleActive, inst, passives, stats, type G } from '../ctx.ts';
+import { changeSide, checkWinner, damage, processDeaths, toHand } from '../effects/core.ts';
 import { runEffects } from '../effects/run.ts';
 import { drain, emit } from '../effects/triggers.ts';
 
@@ -150,6 +150,11 @@ export function finishEndTurn(g: G): void {
   const { s: state, ev: events } = g;
   const player = state.active;
   for (const b of board(g).filter((x) => x.player === player)) tickTimers(state.instances[b.iid]!);
+  // borrowed cards go back at the end of the last turn of the loan, to their player's hand when their table is full (story 15.9)
+  for (const b of characters(g, player)) {
+    const c = inst(g, b.iid).control;
+    if (c?.until !== undefined && c.until <= state.players[player].turnNumber && !changeSide(g, b.iid, c.home)) toHand(g, b.iid);
+  }
   // the opponent's timed effects applied to my cards also count down on my turn end
   const p = state.players[player];
   p.coins = Math.min(Math.max(0, p.coins - p.bonusCoins), coinCap(g, player));

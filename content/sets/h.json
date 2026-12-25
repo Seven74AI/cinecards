@@ -13,6 +13,9 @@
         "Aimé Césair",
         "Aimé"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -27,12 +30,16 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "Vous hypnotisez la carte de votre choix pendant 1 tour. (usage unique)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "oncePerGame"
+            },
+            {
+              "op": "control",
+              "target": "chosenEnemy",
+              "turns": 1
             }
           ]
         },
@@ -42,12 +49,16 @@
             "icon": "fist",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Aimé est sur le point de larguer toutes les femmes du terrain adverse : -80 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "allEnemies",
+              "filter": {
+                "tag": "feminin"
+              },
+              "amount": 80
             }
           ]
         }
@@ -60,6 +71,9 @@
       "name": "Jamel.1",
       "aliases": [
         "Jamel"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "common",
       "category": "character",
@@ -159,6 +173,9 @@
       "id": "hh-le-parrain",
       "set": "h",
       "name": "Le parrain",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -238,6 +255,9 @@
       "id": "hh-professeur-strauss-1",
       "set": "h",
       "name": "Professeur Strauss.1",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "stratège",
@@ -252,12 +272,15 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes adverses de type « commune » passent sur votre table.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "allEnemies",
+              "filter": {
+                "role": "commune"
+              }
             }
           ]
         }
@@ -268,6 +291,9 @@
       "id": "hh-professeur-strauss-3",
       "set": "h",
       "name": "Professeur Strauss.3",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -299,6 +325,9 @@
       "id": "hh-sabri",
       "set": "h",
       "name": "Sabri",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -358,6 +387,9 @@
       "aliases": [
         "Tonio"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -383,6 +415,9 @@
       "id": "hh-professeur-strauss-2",
       "set": "h",
       "name": "Professeur Strauss.2",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -397,12 +432,16 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte de type masculin ayant 90 PV ou moins sur la table adverse, elle passe sur votre table.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy",
+              "filter": {
+                "tag": "masculin",
+                "maxHp": 90
+              }
             }
           ]
         }

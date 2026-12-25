@@ -9,6 +9,9 @@
       "id": "wi-airk",
       "set": "willow",
       "name": "Airk",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "guerrier",
@@ -109,6 +112,10 @@
       "aliases": [
         "Burgelkut"
       ],
+      "tags": [
+        "masculin",
+        "nellwin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -151,6 +158,9 @@
       "name": "Des Brownies",
       "aliases": [
         "Brownies"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -264,6 +274,9 @@
         "Fin Razel",
         "Razel"
       ],
+      "tags": [
+        "feminin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -334,6 +347,9 @@
         "Kael",
         "Général-Khaël"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -381,6 +397,10 @@
       "name": "Grand-Aldwin",
       "aliases": [
         "Aldwin"
+      ],
+      "tags": [
+        "masculin",
+        "nellwin"
       ],
       "rarity": "legendary",
       "category": "character",
@@ -555,6 +575,9 @@
       "id": "wi-madmartigan",
       "set": "willow",
       "name": "Madmartigan",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -702,6 +725,11 @@
         "Mims",
         "Ranon"
       ],
+      "tags": [
+        "feminin",
+        "masculin",
+        "nellwin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -815,6 +843,9 @@
       "aliases": [
         "Bavmorda"
       ],
+      "tags": [
+        "feminin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "boss",
@@ -829,12 +860,13 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous prenez le contrôle d'une carte adverse pendant 2 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy",
+              "turns": 2
             }
           ]
         },
@@ -873,6 +905,9 @@
       "id": "wi-reine-bavmorda-transformee",
       "set": "willow",
       "name": "Reine-Bavmorda (transformée)",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -943,6 +978,9 @@
       "id": "wi-sorsha",
       "set": "willow",
       "name": "Sorsha",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "guerrier",
@@ -1150,6 +1188,10 @@
       "id": "wi-vohnkar",
       "set": "willow",
       "name": "Vohnkar",
+      "tags": [
+        "masculin",
+        "nellwin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "guerrier",
@@ -1198,6 +1240,10 @@
       "aliases": [
         "Willow",
         "WIllow-Uffgood"
+      ],
+      "tags": [
+        "masculin",
+        "nellwin"
       ],
       "rarity": "legendary",
       "category": "character",

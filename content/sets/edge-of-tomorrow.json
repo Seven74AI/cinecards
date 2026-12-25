@@ -9,6 +9,9 @@
       "id": "et-bleu-bite",
       "set": "edge-of-tomorrow",
       "name": "Bleu bite",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -46,6 +49,9 @@
       "name": "Escouade-J",
       "aliases": [
         "Escouade J"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -98,6 +104,9 @@
       "id": "et-sergent-maitre-pharel",
       "set": "edge-of-tomorrow",
       "name": "Sergent Maître Pharel",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -146,6 +155,9 @@
       "id": "et-soldat-cage-humain-bleu-bite",
       "set": "edge-of-tomorrow",
       "name": "Soldat Cage - humain bleu bite",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros",

@@ -12,6 +12,9 @@
       "aliases": [
         "Cendar"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "commune",
@@ -108,6 +111,9 @@
       "id": "sm-cure-dent",
       "set": "spoof-movie",
       "name": "Cure-dent",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -142,6 +148,9 @@
       "id": "sm-le-daron-a-cendare",
       "set": "spoof-movie",
       "name": "Le daron à Cendare",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -166,6 +175,10 @@
       "id": "sm-le-keuf-de-spoof-movie",
       "set": "spoof-movie",
       "name": "Le keuf de Spoof-Movie",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -197,6 +210,9 @@
       "id": "sm-le-nettoyeur",
       "set": "spoof-movie",
       "name": "Le nettoyeur",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -211,12 +227,49 @@
             "icon": "eye",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Le nettoyeur connaît son travail, il ne laisse pas de traces, si « Guns&Liquor » est sur le terrain il vole les EFFETS et STATS de la carte avant de la détruire ; de plus si « Cendare » ou « Lock-Dog » sont sur le terrain ils perdent la MOITIÉ de leurs STATS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyEffects",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sm-guns-liquor"
+                ]
+              }
+            },
+            {
+              "op": "drain",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sm-guns-liquor"
+                ]
+              },
+              "atkPct": 100,
+              "hpPct": 100
+            },
+            {
+              "op": "destroy",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sm-guns-liquor"
+                ]
+              }
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "sm-cendare",
+                  "sm-lock-dog-le-cauchemar-de-l-amerique"
+                ]
+              },
+              "atkPct": -50,
+              "hpPct": -50
             }
           ]
         }
@@ -230,6 +283,9 @@
       "aliases": [
         "Lock-Dog",
         "Lock-Dog « le cauchemar de l'amérique »"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "epic",
       "category": "character",
@@ -287,6 +343,9 @@
       "id": "sm-moniteur-auto-ecole",
       "set": "spoof-movie",
       "name": "Moniteur auto-école",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -319,6 +378,9 @@
       "id": "sm-pate-folle",
       "set": "spoof-movie",
       "name": "Pate Folle",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien",
@@ -381,6 +443,9 @@
       "id": "sm-guns-liquor",
       "set": "spoof-movie",
       "name": "Guns&Liquor",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -435,6 +500,9 @@
       "id": "sm-le-pasteur",
       "set": "spoof-movie",
       "name": "Le pasteur",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",

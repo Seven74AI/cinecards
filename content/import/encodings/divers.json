@@ -1,6 +1,30 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-ytp-bite-parker": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "stealFromHand", "count": 2}, {"op": "pickCards", "count": 1, "exactly": true, "except": "previous"}, {"op": "give", "target": "previous"}]}
+      ]
+    },
+    "dv-c-14": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "handToBoard"}]}
+      ]
+    },
+    "dv-jarod": {
+      "hp": 10,
+      "atk": 0,
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "copyEffects", "target": "chosen", "arrive": false, "replace": true, "filter": {"notIds": ["dv-i-m-a-banana", "dv-jarod"]}}, {"op": "copyStats", "target": "previous", "from": "target"}], "also": [{"kind": "startOfTurn", "effects": [{"op": "copyEffects", "target": "chosen", "arrive": false, "replace": true, "filter": {"notIds": ["dv-i-m-a-banana", "dv-jarod"]}}, {"op": "copyStats", "target": "previous", "from": "target"}]}]}
+      ]
+    },
+    "dv-i-m-a-banana": {
+      "hp": 10,
+      "atk": 0,
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "copyEffects", "target": "chosen", "arrive": false, "replace": true, "filter": {"notIds": ["dv-i-m-a-banana", "dv-jarod"]}}, {"op": "copyStats", "target": "previous", "from": "target"}], "also": [{"kind": "startOfTurn", "effects": [{"op": "copyEffects", "target": "chosen", "arrive": false, "replace": true, "filter": {"notIds": ["dv-i-m-a-banana", "dv-jarod"]}}, {"op": "copyStats", "target": "previous", "from": "target"}]}]}
+      ]
+    },
     "dv-le-roi-et-l-oiseau": {
       "abilities": [
         {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 2}, {"op": "status", "target": "allEnemies", "status": "asleep", "turns": 1}]}
@@ -56,7 +80,12 @@
         { "kind": "onPlay", "effects": [{ "op": "modify", "target": "chosenEnemy", "atk": -20, "hp": 20 }] }
       ]
     },
-    "dv-borat": { "abilities": [null, { "kind": "flavor" }] },
+    "dv-borat": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "swapSides"}]},
+        {"kind": "flavor"}
+      ]
+    },
     "dv-cousin-skeeter": {
       "abilities": [{ "kind": "onPlay", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 40 }] }]
     },
@@ -70,7 +99,14 @@
     "dv-eclope-de-cul-de-jatte": {
       "abilities": [{ "kind": "active", "effects": [{ "op": "dice", "branches": [{ "min": 4, "max": 6, "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 49 } }] }] }] }, null]
     },
-    "dv-eddy-malou": { "aliases": ["Eddy", "Eddy-Malou"], "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "swapStats", "target": "chosen" }] }, { "kind": "onAttacked", "effects": [{ "op": "limit", "times": 1 }, { "op": "cancelAttack" }] }] },
+    "dv-eddy-malou": {
+      "aliases": ["Eddy", "Eddy-Malou"],
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "copyEffects", "target": "chosenAlly", "filter": {"notIds": ["dv-eddy-malou"]}}]},
+        {"kind": "onPlay", "effects": [{"op": "swapStats", "target": "chosen"}]},
+        {"kind": "onAttacked", "effects": [{"op": "limit", "times": 1}, {"op": "cancelAttack"}]}
+      ]
+    },
     "dv-francois-l-embrouille": {
       "aliases": ["François"],
       "atk": 30,
@@ -80,7 +116,10 @@
       "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "draw", "count": 1, "who": "opponentPile" }] }]
     },
     "dv-la-chute-du-faucon-noir": {
-      "abilities": [{ "kind": "active", "effects": [{ "op": "damage", "target": "allEnemies", "amount": 30 }] }, null]
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "damage", "target": "allEnemies", "amount": 30}]},
+        {"kind": "active", "effects": [{"op": "control", "target": "chosenEnemy", "turns": 1}]}
+      ]
     },
     "dv-le-charclo-en-g-a-v": {
       "abilities": [{ "kind": "onAttack", "effects": [{ "op": "status", "target": "defender", "status": "poison", "amount": 30 }] }]
@@ -105,7 +144,11 @@
     },
     "dv-mr-kouchnoukof": {
       "aliases": ["Mr.K"],
-      "abilities": [{ "kind": "onPlay", "effects": [{ "op": "lockDraw", "turns": 1 }] }, { "kind": "onAttack", "effects": [{ "op": "swapStats", "target": "defender" }] }, null]
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "lockDraw", "turns": 1}]},
+        {"kind": "onAttack", "effects": [{"op": "swapStats", "target": "defender"}]},
+        {"kind": "onPlay", "effects": [{"op": "giveEffect", "target": "chosenEnemy", "ability": 1}]}
+      ]
     },
     "dv-mr-romano-choukalesku": {
       "abilities": [

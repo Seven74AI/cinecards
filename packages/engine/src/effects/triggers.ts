@@ -1,9 +1,9 @@
-import type { Ability } from '@cinecards/cards';
+import type { Ability, Card } from '@cinecards/cards';
 import type { OngoingEffect, PlayerId, QueuedAbility, Target, TriggerKind } from '../types.ts';
 import { board, cardMatches, cardOf, cycleActive, holds, inst, isSilenced, onBoard, rulesOf, type Eff, type G } from '../ctx.ts';
 import { checkWinner, processDeaths } from './core.ts';
-import { runEffects } from './run.ts';
-import { targetRequests, type EffectCtx } from './targets.ts';
+import { activeAbilities, runEffects } from './run.ts';
+import { resolveTargets, targetRequests, type EffectCtx } from './targets.ts';
 import { finishEndTurn } from '../turn/turn.ts';
 import { offerReaction } from '../play/reactions.ts';
 
@@ -33,6 +33,7 @@ export const TRIGGERS: Record<TriggerKind, { label: string; fires: 'player' | 'e
   onEnemyAttack: { label: 'Quand une carte adverse attaque', fires: 'event' },
   onDraw: { label: 'Quand vous piochez', fires: 'event' },
   onBodyDeath: { label: 'Quand l’un d’eux meurt', fires: 'event' },
+  onRevived: { label: 'Quand une carte est ressuscitée', fires: 'event' },
   reaction: { label: 'Réaction', fires: 'player' },
 };
 
@@ -43,8 +44,9 @@ export const isKnownKind = (kind: string): boolean => kind in TRIGGERS || (OTHER
 /** Engine events that can wake abilities. */
 export type TriggerEvent =
   | { type: 'played'; iid: string; player: PlayerId; option?: number; targets?: Target[] }
-  | { type: 'died'; iid: string; owner: PlayerId; silenced?: boolean; lastTarget?: string }
+  | { type: 'died'; iid: string; owner: PlayerId; silenced?: boolean; lastTarget?: string; killer?: string; card?: Card }
   | { type: 'drew'; iid: string; player: PlayerId }
+  | { type: 'revived'; iid: string; by: string }
   | { type: 'bodyDied'; iid: string; player: PlayerId }
   | { type: 'damaged'; iid: string; player: PlayerId; amount: number; by?: string }
   | { type: 'attacked'; attacker: string; player: PlayerId; defender?: string }
@@ -144,8 +146,10 @@ export function emit(g: G, ev: TriggerEvent): void {
     }
     case 'died':
       if (!ev.silenced)
-        cardOf(g, ev.iid).abilities.forEach((ab, index) => {
-          for (const r of rulesOf(ab)) if (r.kind === 'onDeath') q.push({ source: ev.iid, ability: index, player: ev.owner, trigger: 'onDeath', ...(ev.lastTarget ? { defender: ev.lastTarget } : {}), ...(r.extra ? { effects: r.effects } : {}) });
+        (ev.card ?? cardOf(g, ev.iid)).abilities.forEach((ab, index) => {
+          // an ability it had got from another card is no longer on it: its effects travel with the queue (story 15.9)
+          const own = index < (g.catalog.get(inst(g, ev.iid).cardId)?.abilities.length ?? 0);
+          for (const r of rulesOf(ab)) if (r.kind === 'onDeath') q.push({ source: ev.iid, ability: own ? index : 0, player: ev.owner, trigger: 'onDeath', ...(ev.lastTarget ? { defender: ev.lastTarget } : {}), ...(ev.killer ? { event: ev.killer } : {}), ...(r.extra || !own ? { effects: r.effects } : {}) });
         });
       for (const b of board(g)) push(b.iid, b.player, b.player === ev.owner ? 'onAllyDeath' : 'onEnemyDeath', { event: ev.iid });
       wakeWatchers(g, (p) => (p === ev.owner ? 'onAllyDeath' : 'onEnemyDeath'), { event: ev.iid });
@@ -160,6 +164,9 @@ export function emit(g: G, ev: TriggerEvent): void {
     case 'drew':
       for (const b of board(g)) if (b.player === ev.player) push(b.iid, b.player, 'onDraw', { event: ev.iid });
       wakeWatchers(g, (p) => (p === ev.player ? 'onDraw' : null), { event: ev.iid });
+      return;
+    case 'revived':
+      for (const b of board(g)) if (b.iid !== ev.iid) for (const r of subscribed(g, b.iid, 'onRevived', ev.by)) q.push({ source: b.iid, ability: r.index, player: b.player, trigger: 'onRevived', event: ev.iid, ...(r.extra ? { effects: r.effects } : {}) });
       return;
     case 'bodyDied':
       push(ev.iid, ev.player, 'onBodyDeath');
@@ -257,6 +264,14 @@ export function fireNow(g: G, iid: string, kind: 'onAttack' | 'onAttacked', ctx:
   }
 }
 
+/** "l'un de ses effets, au choix" (story 15.9): the abilities still working on the one card a `loseEffects` with `choose` is about. */
+function effectChoice(g: G, item: QueuedAbility, effects: Eff[]): string[] {
+  const e = effects.find((x) => x.op === 'loseEffects' && x.choose);
+  if (!e) return [];
+  const [t] = resolveTargets(g, e, { ...ctxBase(item), targets: [], label: '' });
+  return t ? activeAbilities(g, t).map((k) => cardOf(g, t).abilities[k]!.name) : [];
+}
+
 const needsOption = (effects: Eff[]): number => {
   for (const e of effects) if (e.op === 'chooseOne' && Array.isArray(e.options)) return e.options.length;
   return 0;
@@ -291,7 +306,8 @@ function step(g: G): void {
   const q = queueOf(g);
   const item = q[0]!;
   const ab = cardOf(g, item.source).abilities[item.ability];
-  if (!ab || !stillValid(g, item)) {
+  // an ability lost or replaced since it was queued no longer resolves (story 15.9)
+  if (!ab || (!item.effects && ab.kind !== item.trigger) || !stillValid(g, item)) {
     q.shift();
     return;
   }
@@ -307,10 +323,13 @@ function step(g: G): void {
     return;
   }
   const declared = !!item.targets?.length;
-  const choices = needsOption(effects);
+  const names = effectChoice(g, item, effects);
+  const choices = names.length > 1 ? names.length : needsOption(effects);
+  // « votre adversaire choisit » (story 15.9)
+  const chooser = effects.some((e) => e.op === 'chooseOne' && e.who === 'opponent') ? ((1 - item.player) as PlayerId) : item.player;
   if (!declared && item.option === undefined && choices > 0) {
-    g.s.pending = { kind: 'option', player: item.player, source: item.source, ability: item.ability, label: ab.name, trigger: item.trigger, choices, ...labelsOf(effects) };
-    g.ev.push({ type: 'targetsOffered', player: item.player, iid: item.source, name: ab.name, trigger: item.trigger });
+    g.s.pending = { kind: 'option', player: chooser, source: item.source, ability: item.ability, label: ab.name, trigger: item.trigger, choices, ...(names.length > 1 ? { labels: names } : labelsOf(effects)) };
+    g.ev.push({ type: 'targetsOffered', player: chooser, iid: item.source, name: ab.name, trigger: item.trigger });
     return;
   }
   if (!declared && !item.picks) {

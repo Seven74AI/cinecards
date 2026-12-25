@@ -9,6 +9,9 @@
       "id": "pi-feline-renard",
       "set": "pinocchio",
       "name": "Féline & Renard",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -47,6 +50,9 @@
       "id": "pi-gepetto",
       "set": "pinocchio",
       "name": "Gepetto a.k.a le vieux sec",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -61,12 +67,22 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Si « Gepetto » n'est pas tué au bout de 3 tours, vous prenez le contrôle d'une carte adverse avec 150 PV ou moins.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "control",
+                  "target": "chosenEnemy",
+                  "filter": {
+                    "maxHp": 150
+                  }
+                }
+              ]
             }
           ]
         },
@@ -103,6 +119,9 @@
       "aliases": [
         "Lorenzini"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "stratège",
@@ -117,12 +136,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Prend le contrôle d'une carte adverse sur le terrain pendant 1 tour. (1 seule fois)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy",
+              "turns": 1
             }
           ]
         },
@@ -132,12 +152,16 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lorenzini soudoie vos alliés qui ont moins de charisme que lui : +20 ATQ à chacun.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "otherAllies",
+              "filter": {
+                "maxAtk": 59
+              },
+              "atk": 20
             }
           ]
         }
@@ -148,6 +172,9 @@
       "id": "pi-lorenzini-transforme",
       "set": "pinocchio",
       "name": "Lorenzini (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -208,6 +235,9 @@
       "id": "pi-pinocchio",
       "set": "pinocchio",
       "name": "Pinocchio",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "héros",

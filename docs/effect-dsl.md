@@ -900,6 +900,25 @@ and `force: true` (no protection holds); `cooldown.firstTurns` (usable until N t
 
 ---
 
+### Story 15.9
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `control` | `target`, `turns?` | The characters come to your side with their wounds and bonuses. With `turns`, they may attack at once and go home at the end of the last turn. |
+| `sendOver` / `goHome` | — | The source stands on the opponent's side / comes back. Condition `{ "lent": true }` = it is away from home. |
+| `swapSides` | `count?` | Up to N of your characters trade places with as many of the opponent's (both chosen). |
+| `loseEffects` | `target`, `count?`, `choose?` | All abilities, N at random, or the one you choose (`choose`, for one named card). |
+| `copyEffects` | `target`, `arrive?`, `replace?` | The source gets the targets' abilities; arrival effects resolve now unless `arrive: false`; `replace` drops the earlier copy. |
+| `giveEffect` | `target`, `ability` | The targets get the source's ability at that position. |
+| `pickCards` | `who?`, `from?`, `count`, `exactly?`, `filter?`, `except?` | You or the opponent choose cards of a hand (`from: "enemyHand"`: the other hand). The effects written after it wait, and see them as `previous`. |
+| `give` / `discardCards` / `returnToDeck` | `target` | To the opponent's hand / to the graveyard / into its player's pile. |
+| `handToBoard` | `who?`, `filter?` | A random character of a hand enters play for free on its own side. |
+
+Also: `chooseOne` with `who: "opponent"`; `stealFromHand` with `order: "strongest"`; `swapHands` with `keep: "previous"`;
+`copyStats` with `model: { "target", "rank" }`; `damageTaken.from` (filter on the source); `guard` with `once` and
+`reflectAbove`; target `named` with `ids`; target `event` in `onDeath` = the killer; trigger `onRevived` (its `filter`
+reads the card that revives). Filters `tag` / `notTag` read `content/tags.json` (word → card ids).
+
 ## 6. Ops — passive and reaction only
 
 Valid **only at the top level of a `kind: "passive"` ability** (the last three: `kind: "reaction"`).
@@ -1309,13 +1328,10 @@ acceptable reading only if Root agrees (it changes the rule).
 | Mechanic | Status | Close |
 |---|---|---|
 | Attack restrictions by target ("cannot attack X") | Missing | `cannotAttack` (any target) |
-| Redirecting damage back to the attacker, or to a chosen card | Missing | Passives `guard`, `onAttack.randomTargetOn` |
 | Face-down cards, hidden information, traps | Missing | — |
 | Counter-spells, cancelling a card or an effect, responding to a play | Missing: `reaction` only does `counterAttack`, `cancelDeath`, `returnOnDeath` | `immuneTo: ["spells"]`, `spellImmuneAfterPlay`, statuses `spellImmune` / `immune`; `onEnemyPlayed` reacts after the fact |
-| Taking control of an enemy card (chosen, random, temporary) | Missing | `summonFrom` with `zones: ["enemyBoard"]`, for a card named by id, permanent |
 | Fusion / merging cards, transforming a card into another, tokens, copies of cards | Missing (one instance per card id) | `summonFrom.double`, `absorb` |
 | Equipment attached to one character (moves, dies or returns with it) | Missing: equipment sits in a spell slot | One-shot `modify` on `chosenAlly`; global `aura` from the equipment |
-| The opponent's coins (steal, destroy, tax), cost changes ("coûte 1 de moins"), permanent income changes | Missing | Own side only: `coinBonus` (this turn), `coinCap`, `playFree` |
 | Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
 | Searching the deck for a card **type**; milling | Missing (a **named** card: `fetch`) | `lookAndPick`, `reorder`, `fetch`, `playTop` |
 | Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |
@@ -1327,7 +1343,6 @@ acceptable reading only if Root agrees (it changes the rule).
 | Setting or swapping stats (ATQ = 0, échange ATQ/PV, PV = 10) | Missing | `modify` with constants; `copyStats` (to the source's stats) |
 | Target by status, "la plus faible", random ally, lowest ATK | Missing (stat, cost, rarity, category, wounded: filters of §3.2) | `highestAtkEnemy`, `randomEnemy` |
 | Restricting a target to terrains or to equipment only | Missing (no `category` in effect filters) | `chosenCard` (any card on the table), `destroyWhere` by ids |
-| The opponent chooses (sacrifice, target, option) | Missing | — |
 | Triggers: a card is healed, discarded, returned to hand; start / end of the **opponent's** turn; a player loses HP | Missing | `onDraw`, `onDamaged`, `onAllyDeath`… |
 | "Every N turns" automatic effects other than ATK doubling, insensibility, lethal strikes | Missing | `cooldown` on a player-used ability; `startOfTurn` every turn |
 | Always-lethal attacks; ignoring shields; unpreventable or unreducible damage | Missing | `cycleLethal`; `destroy` (never prevented) |

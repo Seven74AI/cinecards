@@ -9,6 +9,9 @@
       "id": "cg-donald-gloria",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Donald & Gloria",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -92,6 +95,9 @@
       "id": "cg-kwark",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Kwark",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -220,6 +226,9 @@
       "id": "cg-les-banstein",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Les Banstein",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -240,12 +249,56 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez négocier un échange de 1 carte avec votre adversaire. S'il refuse, lancer de dés : 1/3 = lancer nul - 3/6 = vous choisissez 1 carte au hasard dans la main adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "who": "opponent",
+              "labels": [
+                "Accepter d’échanger une carte",
+                "Refuser (un dé décide)"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "pickCards",
+                    "count": 1,
+                    "exactly": true
+                  },
+                  {
+                    "op": "give",
+                    "target": "previous"
+                  },
+                  {
+                    "op": "pickCards",
+                    "who": "opponent",
+                    "count": 1,
+                    "exactly": true,
+                    "except": "previous"
+                  },
+                  {
+                    "op": "take",
+                    "target": "previous"
+                  }
+                ],
+                [
+                  {
+                    "op": "dice",
+                    "branches": [
+                      {
+                        "min": 4,
+                        "max": 6,
+                        "effects": [
+                          {
+                            "op": "stealFromHand"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              ]
             }
           ]
         }
@@ -260,6 +313,9 @@
       "id": "cg-nicky-extreme-abeille",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Nicky extrême abeille",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -335,6 +391,9 @@
       "id": "cg-ross-thomson",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Ross Thomson",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -368,6 +427,9 @@
       "id": "cg-rossel",
       "set": "cheri-j-ai-retreci-les-gosses",
       "name": "Rossel",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -428,6 +490,9 @@
       "name": "Zalinski",
       "aliases": [
         "Mr.Zalinski"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",

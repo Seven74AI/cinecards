@@ -12,6 +12,9 @@
       "aliases": [
         "Aknot"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier/squad",
@@ -177,6 +180,9 @@
         "Korben",
         "Corben"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -292,6 +298,9 @@
       "id": "ce-le-taxi-a-corben",
       "set": "5eme-element",
       "name": "Le taxi à Corben",
+      "tags": [
+        "vehicule"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "soutien",
@@ -324,6 +333,9 @@
       "name": "Lilou a.k.a le 5ème élément",
       "aliases": [
         "Lilou"
+      ],
+      "tags": [
+        "feminin"
       ],
       "rarity": "epic",
       "category": "character",
@@ -503,6 +515,9 @@
       "id": "ce-ruby-rhod",
       "set": "5eme-element",
       "name": "Ruby-Rhod",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -597,6 +612,9 @@
       "id": "ce-vito-cornelius",
       "set": "5eme-element",
       "name": "Vito Cornelius",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -766,6 +784,9 @@
       "id": "ce-zorg",
       "set": "5eme-element",
       "name": "Zorg",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "boss",

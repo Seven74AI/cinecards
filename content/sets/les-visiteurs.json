@@ -9,6 +9,9 @@
       "id": "vi-dame-ginette",
       "set": "les-visiteurs",
       "name": "Dame Ginette",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -23,12 +26,13 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous chantez tellement faux que TOUTES les cartes adverses perdent 1 effet.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "allEnemies",
+              "count": 1
             }
           ]
         },
@@ -59,6 +63,9 @@
       "name": "Euzebius l'enchanteur",
       "aliases": [
         "Euzebius"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -115,6 +122,9 @@
       "id": "vi-jacqouille-la-fripouille",
       "set": "les-visiteurs",
       "name": "Jacquouille la fripouille",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -217,6 +227,9 @@
       "id": "vi-jacquart",
       "set": "les-visiteurs",
       "name": "Jacquart",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -270,6 +283,9 @@
       "id": "vi-les-visiteurs",
       "set": "les-visiteurs",
       "name": "Les visiteurs",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -315,6 +331,9 @@
       "id": "vi-l-inquisiteur",
       "set": "les-visiteurs",
       "name": "L'inquisiteur",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -329,12 +348,12 @@
             "icon": "star",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "TOUTES les cartes du terrain adverse perdent : leurs EFFETS ainsi que les effets liés aux FAMILLES.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "allEnemyBoard"
             }
           ]
         },

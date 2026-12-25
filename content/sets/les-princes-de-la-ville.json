@@ -100,6 +100,9 @@
       "id": "pv-directeur-adjoint",
       "set": "les-princes-de-la-ville",
       "name": "Directeur adjoint",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -150,6 +153,9 @@
       "id": "pv-jeronimo",
       "set": "les-princes-de-la-ville",
       "name": "Jeronimo",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -232,6 +238,9 @@
       "id": "pv-le-vendeur-de-clope",
       "set": "les-princes-de-la-ville",
       "name": "Le vendeur de clopes",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -265,6 +274,9 @@
       "id": "pv-rony",
       "set": "les-princes-de-la-ville",
       "name": "Rony",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien",

@@ -202,8 +202,11 @@ function abilityOf(raw: RawAbility, icon: PowerIcon, category: Category): Abilit
 
 const isUntranslated = (a: Ability) => a.kind !== 'flavor' && (!a.effects?.length || a.effects.some((e) => e.op === 'unsupported'));
 
+/** The words of `tags` (word → card ids) that apply to a card. */
+export const tagsOf = (tags: Record<string, string[]>, id: string): string[] => Object.keys(tags).filter((t) => tags[t]!.includes(id));
+
 /** Builds one set from its transcription files. `raws` are the files named by `config.sources`, in that order. */
-export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncoding = { cards: {} }, corrections: SetCorrections = {}): ImportResult {
+export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncoding = { cards: {} }, corrections: SetCorrections = {}, tags: Record<string, string[]> = {}): ImportResult {
   const result: ImportResult = {
     set: { id: config.id, title: config.title, year: config.year, family: config.family, source: 'Import des cartes papier de Root (content/import)', cards: [] },
     untranslated: [],
@@ -275,6 +278,7 @@ export function importSet(config: SetConfig, raws: RawFile[], encoding: SetEncod
       set: config.id,
       name: enc.name ?? tidy(raw.name),
       ...(enc.aliases?.length ? { aliases: enc.aliases } : {}),
+      ...(tagsOf(tags, id).length ? { tags: tagsOf(tags, id) } : {}),
       rarity: enc.rarity ?? rarityOf(raw),
       category,
       role: enc.role ?? (raw.family ? tidy(raw.family).toLowerCase() : category === 'character' ? 'guerrier' : 'sort'),

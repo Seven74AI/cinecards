@@ -9,6 +9,9 @@
       "id": "im-barbe-noire",
       "set": "l-ile-magique",
       "name": "Barbe Noire",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "traqueur",
@@ -108,6 +111,9 @@
       "id": "im-dumas",
       "set": "l-ile-magique",
       "name": "Dumas",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -271,6 +277,9 @@
       "id": "im-lacritia",
       "set": "l-ile-magique",
       "name": "Lacritia",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -413,6 +422,9 @@
       "id": "im-madjack",
       "set": "l-ile-magique",
       "name": "MadJack",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "héros",
@@ -463,6 +475,9 @@
       "id": "im-prince-morgan",
       "set": "l-ile-magique",
       "name": "Prince Morgan",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -564,6 +579,9 @@
       "id": "im-sapperstein",
       "set": "l-ile-magique",
       "name": "Sapperstein",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -615,6 +633,9 @@
       "id": "im-johly-bob-courtepaille",
       "set": "l-ile-magique",
       "name": "Johly-Bob & Courtepaille",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",

@@ -3,6 +3,11 @@
     "charge"
   ],
   "cards": {
+    "mb-il-a-une-b-bo-bombe": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "loseEffects", "target": "allEnemies", "filter": {"ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"]}, "choose": true}, {"op": "status", "target": "allEnemies", "status": "poison", "amount": 50, "turns": 3}]}
+      ]
+    },
     "mb-dino-dog": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "healPlayer", "amount": 200}]}
@@ -92,10 +97,13 @@
       ]
     },
     "mb-princesse-daisy": {
-      "aliases": [
-        "Daisy"
-      ],
-      "checked": true
+      "aliases": ["Daisy"],
+      "checked": true,
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "if", "cond": {"anywhere": "mb-le-collier-de-daisy"}, "effects": [{"op": "discardCards", "target": "named", "ids": ["mb-le-collier-de-daisy"]}, {"op": "schedule", "target": "self", "times": 99, "in": 1, "effects": [{"op": "modify", "target": "previous", "hp": 250}, {"op": "coinBonus", "amount": 5, "keep": true}]}]}]},
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "who": "opponent", "count": 1, "exactly": true}, {"op": "discardCards", "target": "previous"}]},
+        {"kind": "onPlay", "effects": [{"op": "fetch", "ids": ["mb-mario-luigi"], "zones": ["deck", "anyGraveyard"]}]}
+      ]
     },
     "mb-roi-koopa": {
       "aliases": [
@@ -145,7 +153,10 @@
       ]
     },
     "mb-les-deux-gars-du-fond": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "swapSides", "count": 2}], "also": [{"kind": "onDeath", "effects": [{"op": "damage", "target": "chosen", "amount": 90}]}]}
+      ]
     },
     "mb-roi-koopa-transforme": {
       "checked": true,

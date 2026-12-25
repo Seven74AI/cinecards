@@ -46,6 +46,10 @@
       "aliases": [
         "Asmine"
       ],
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -132,6 +136,10 @@
       "id": "ya-le-chef-du-gign",
       "set": "yamakasi",
       "name": "Le chef du GIGN",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -179,6 +187,10 @@
       "id": "ya-le-comissaire",
       "set": "yamakasi",
       "name": "Le commissaire",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -210,12 +222,24 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Enlève les EFFETS et inverse les PV/ATQ des cartes de l'équipe « YAMAKASI ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "loseEffects",
+              "target": "all",
+              "filter": {
+                "set": "yamakasi",
+                "notTag": "flic"
+              }
+            },
+            {
+              "op": "swapStats",
+              "target": "all",
+              "filter": {
+                "set": "yamakasi",
+                "notTag": "flic"
+              }
             }
           ]
         },
@@ -225,12 +249,17 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "BOOSTE toutes les cartes « FLIC » : +50 PV/ATQ.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "tag": "flic"
+              },
+              "atk": 50,
+              "hp": 50
             }
           ]
         }
@@ -244,6 +273,9 @@
       "id": "ya-medecin-yamakasi",
       "set": "yamakasi",
       "name": "Médecin Yamakasi a.k.a fdp",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",

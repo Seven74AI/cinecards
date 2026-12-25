@@ -1,6 +1,12 @@
 {
   "notACard": ["8"],
   "cards": {
+    "pm-le-traitre": {
+      "abilities": [
+        {"kind": "onDeath", "effects": [{"op": "control", "target": "event"}]},
+        null
+      ]
+    },
     "pm-aby": {
       "abilities": [
         { "kind": "onPlay", "effects": [{ "op": "destroy", "target": "chosenEnemyCard", "filter": { "category": "terrain" } }] },

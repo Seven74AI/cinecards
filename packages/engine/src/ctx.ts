@@ -23,8 +23,18 @@ export const inst = (g: G, iid: string): CardInstance => {
   if (!i) throw new Error(`unknown instance ${iid}`);
   return i;
 };
+/**
+ * A card as it is now: abilities it lost are kept in place without effect, abilities it got from other cards come
+ * after its own (story 15.9). The same object as the catalog's when nothing changed.
+ */
+export function liveCard(catalog: Catalog, i: CardInstance): Card | undefined {
+  const c = catalog.get(i.cardId);
+  if (!c || (!i.lost?.length && !i.gained?.length)) return c;
+  const all = [...c.abilities, ...(i.gained ?? []).flatMap((x) => catalog.get(x.cardId)?.abilities[x.ability] ?? [])];
+  return { ...c, abilities: all.map((ab, k) => (i.lost?.includes(k) ? { ...ab, kind: 'flavor', effects: undefined, also: undefined } : ab)) };
+}
 export const cardOf = (g: G, iid: string): Card => {
-  const c = g.catalog.get(inst(g, iid).cardId);
+  const c = liveCard(g.catalog, inst(g, iid));
   if (!c) throw new Error(`unknown card for ${iid}`);
   return c;
 };
@@ -155,6 +165,8 @@ export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: str
   if (cond.inHand && !inHand(cond.inHand)) return false;
   // "sur le terrain, dans une main ou déjà mort"
   if (cond.anywhere && !here(cond.anywhere) && !inHand(cond.anywhere) && !holds(g, { op: 'if', inGraveyard: cond.anywhere }, player, source)) return false;
+  // it was sent to, or taken by, the other side (story 15.9)
+  if (cond.lent !== undefined && !!g.s.instances[source]?.control !== cond.lent) return false;
   if (cond.playerHpBelow !== undefined && g.s.players[player].hp >= cond.playerHpBelow) return false;
   if (cond.minCoins !== undefined && g.s.players[player].coins < cond.minCoins) return false;
   if (cond.not && holds(g, cond.not, player, source)) return false;
@@ -178,6 +190,9 @@ export function cardMatches(card: Card, f: Eff['filter'], source?: Card): boolea
   if (f.ids && !(f.ids as string[]).includes(card.id)) return false;
   if (f.notIds && (f.notIds as string[]).includes(card.id)) return false;
   if (f.role && !listOf(f.role).some((r) => card.role.includes(r))) return false;
+  // words Root's texts use without printing them on the cards: « flic », « féminin »… (story 15.9)
+  if (f.tag && !listOf(f.tag).some((t) => card.tags?.includes(t))) return false;
+  if (f.notTag && listOf(f.notTag).some((t) => card.tags?.includes(t))) return false;
   if (f.rarity && !listOf(f.rarity).includes(card.rarity)) return false;
   if (f.notRarity && listOf(f.notRarity).includes(card.rarity)) return false;
   if (f.category && !listOf(f.category).includes(card.category)) return false;

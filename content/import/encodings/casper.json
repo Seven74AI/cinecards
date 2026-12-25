@@ -1,6 +1,16 @@
 {
   "notACard": ["rare"],
   "cards": {
+    "cp-le-proviseur": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "pickCards", "who": "opponent", "count": 2, "exactly": true}, {"op": "swapHands", "keep": "previous"}]}
+      ]
+    },
+    "cp-dibs": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "stealFromHand", "order": "strongest"}]}
+      ]
+    },
     "cp-bill-case": {
       "aliases": ["Bill"],
       "abilities": [

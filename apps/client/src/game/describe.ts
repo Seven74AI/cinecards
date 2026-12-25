@@ -60,6 +60,8 @@ export function triggerPhrase(trigger: TriggerKind | undefined, name: string): s
       return `${name}, quand une carte adverse attaque`;
     case 'onDraw':
       return `${name}, quand son camp pioche`;
+    case 'onRevived':
+      return `Une carte est ressuscitée`;
     case 'onBodyDeath':
       return `${name} perd un des siens`;
     case 'attack':
@@ -134,6 +136,12 @@ export function describeEvent(e: GameEvent, catalog: Catalog, state: GameState, 
       return `${card(e.iid)} retourne dans la main de ${who(e.owner)}.`;
     case 'summoned':
       return `${card(e.iid)} débarque sur la table de ${who(e.player)}.`;
+    case 'abilitiesLost':
+      return `${card(e.target)} perd : ${e.names.map((n) => `« ${n} »`).join(', ')}.`;
+    case 'abilitiesGained':
+      return `${card(e.target)} obtient : ${e.names.map((n) => `« ${n} »`).join(', ')}.`;
+    case 'returnedToDeck':
+      return `${card(e.iid)} retourne dans la pioche de ${who(e.owner)}.`;
     case 'diceRolled':
       return `Dé (${e.label}) : ${e.value}.`;
     case 'coinsLost':

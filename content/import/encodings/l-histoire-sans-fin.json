@@ -75,8 +75,8 @@
     },
     "hf-bastiens-patrol": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "status", "target": "all", "filter": { "ids": ["hf-bastien"] }, "status": "silence" }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "all", "filter": {"ids": ["hf-bastien"]}, "status": "silence"}]},
+        {"kind": "onRevived", "filter": {"ids": ["hf-bastien"]}, "effects": [{"op": "chooseOne", "labels": ["Sur ta table", "Dans ta main"], "options": [[{"op": "control", "target": "event"}], [{"op": "take", "target": "event"}]]}]}
       ]
     },
     "hf-les-sphynx": {

@@ -1,6 +1,12 @@
 {
   "notACard": ["casse-couilles"],
   "cards": {
+    "hk-c-est-votre-buisson": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "allEnemies", "filter": {"element": "same"}}]},
+        {"kind": "active", "effects": [{"op": "returnToDeck", "target": "chosenEnemy", "filter": {"element": "same"}}, {"op": "damage", "target": "self", "amount": 50}]}
+      ]
+    },
     "hk-chef-de-la-police-chipster": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "healRule", "mode": "none", "who": "enemies", "turns": 3}]}

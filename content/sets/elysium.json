@@ -9,6 +9,9 @@
       "id": "el-agent-kruger-transforme",
       "set": "elysium",
       "name": "Agent Krüger (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -59,6 +62,9 @@
       "name": "Agent Krüger",
       "aliases": [
         "Krüger"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "epic",
       "category": "character",
@@ -126,6 +132,9 @@
       "id": "el-agent-de-probation",
       "set": "elysium",
       "name": "Agent de probation",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -161,6 +170,9 @@
       "id": "el-contremaitre",
       "set": "elysium",
       "name": "Contremaître",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch/casse-couilles",
@@ -175,12 +187,15 @@
             "icon": "eye",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Max se fait exploiter, toutes les cartes sur le terrain adverse coûtant 3 PO ou moins passent sur votre terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "allEnemies",
+              "filter": {
+                "maxCost": 3
+              }
             }
           ]
         },
@@ -212,6 +227,9 @@
       "id": "el-jhon-carlyle",
       "set": "elysium",
       "name": "Jhon Carlyle a.k.a PDG d'Armadin",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -259,6 +277,9 @@
       "id": "el-kruger-squad",
       "set": "elysium",
       "name": "Krüger Squad",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad/guerrier",
@@ -314,6 +335,9 @@
       "id": "el-madame-delacourt",
       "set": "elysium",
       "name": "Madame Delacourt",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "stratège",
@@ -375,6 +399,9 @@
       "id": "el-max-dacosta-transforme",
       "set": "elysium",
       "name": "Max DaCosta (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "héros",
@@ -463,6 +490,9 @@
       "name": "Max DaCosta",
       "aliases": [
         "Max"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -731,6 +761,9 @@
       "id": "el-sandro",
       "set": "elysium",
       "name": "Sandro",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -776,6 +809,9 @@
       "id": "el-spider",
       "set": "elysium",
       "name": "Spider",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "soutien",
@@ -898,8 +934,19 @@
           "text": "Vous volez 50 ATQ à chaque adversaire sur le terrain pour les redistribuer à 1 carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "atk": {
+                "n": 50,
+                "per": {
+                  "who": "enemies"
+                }
+              }
+            },
+            {
+              "op": "modify",
+              "target": "allEnemies",
+              "atk": -50
             }
           ]
         },
@@ -913,8 +960,32 @@
           "text": "Fuck MACRON. Corruption 2.0, pendant les 2 prochains tours vous pouvez échanger pièces/cartes avec votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "in": 1,
+              "times": 2,
+              "effects": [
+                {
+                  "op": "chooseOne",
+                  "labels": [
+                    "Payer 1 pièce : une carte au hasard de la main adverse",
+                    "Ne rien échanger"
+                  ],
+                  "options": [
+                    [
+                      {
+                        "op": "pay",
+                        "amount": 1,
+                        "effects": [
+                          {
+                            "op": "stealFromHand"
+                          }
+                        ]
+                      }
+                    ],
+                    []
+                  ]
+                }
+              ]
             }
           ]
         }

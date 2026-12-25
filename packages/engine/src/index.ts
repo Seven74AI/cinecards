@@ -6,6 +6,7 @@ export { roundDamage, type ComputedStats, type StatSource } from './state/comput
 export { locate, other } from './state/helpers.ts';
 export { rollD6, nextRandom } from './rng.ts';
 export * from './query.ts';
+export { liveCard } from './ctx.ts';
 export { unsupportedReason, playableCardIds, KNOWN_OPS } from './support.ts';
 export { botRandom, botStep, candidateActions } from './bot.ts';
 export { timeoutAction } from './timeout.ts';

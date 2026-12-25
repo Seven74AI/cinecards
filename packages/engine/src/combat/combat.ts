@@ -80,18 +80,18 @@ function dodges(g: G, attacker: string, defender: string): boolean {
 }
 
 /** The ally that takes the hit in place of the attacked card, once per turn (`guard`, story 15.8), or that card. */
-function guardOf(g: G, iid: string): string {
+function guardOf(g: G, iid: string): { iid: string; reflectAbove?: number } {
   const player = onBoard(g, iid)?.player;
-  if (player === undefined || passives(g, iid, 'guard').some((e) => isLive(g, e, iid))) return iid;
+  if (player === undefined || passives(g, iid, 'guard').some((e) => isLive(g, e, iid))) return { iid };
   const key = `${g.s.active}:${g.s.players[g.s.active].turnNumber}`;
   for (const b of characters(g, player)) {
-    const e = b.iid === iid || inst(g, b.iid).guardedOn === key ? undefined : passives(g, b.iid, 'guard').find((x) => isLive(g, x, b.iid));
+    const e = b.iid === iid || inst(g, b.iid).guardedOn === key ? undefined : passives(g, b.iid, 'guard').find((x) => isLive(g, x, b.iid) && !(x.once && inst(g, b.iid).guardedOn));
     if (!e) continue;
     inst(g, b.iid).guardedOn = key;
     g.ev.push({ type: 'abilityUsed', iid: b.iid, ability: e._index, name: e._ability.name, player });
-    return b.iid;
+    return { iid: b.iid, ...(e.reflectAbove !== undefined ? { reflectAbove: e.reflectAbove } : {}) };
   }
-  return iid;
+  return { iid };
 }
 
 /** Resolves one strike (used by normal attacks and counter-attacks). */
@@ -126,7 +126,12 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     g.ev.push({ type: 'attackCancelled', attacker, label: miss._ability.name });
     return;
   }
-  if (finalTarget.kind === 'card') finalTarget = { kind: 'card', iid: guardOf(g, finalTarget.iid) };
+  let reflectAbove: number | undefined;
+  if (finalTarget.kind === 'card') {
+    const guard = guardOf(g, finalTarget.iid);
+    finalTarget = { kind: 'card', iid: guard.iid };
+    reflectAbove = guard.reflectAbove;
+  }
   if (finalTarget.kind === 'card') a.lastTarget = finalTarget.iid;
 
   // onAttack abilities (story 11.4) resolve inside the strike
@@ -180,7 +185,10 @@ export function strike(g: G, player: PlayerId, attacker: string, target: Target)
     passives(g, attacker, 'noRetaliation').some((e) => (e.alternate ? (a.attackCount ?? 1) % 2 === 1 : true) && isLive(g, e, attacker));
   const retaliation = ranged ? 0 : stats(g, defender).atk;
 
-  if (hasStatus(g, attacker, 'hitsAtk')) {
+  if (reflectAbove !== undefined && atk > reflectAbove) {
+    // the guard sends a big hit back to its author (story 15.9)
+    damage(g, attacker, atk, { source: defender, fromAttack: false, sourcePlayer: dloc.player });
+  } else if (hasStatus(g, attacker, 'hitsAtk')) {
     // "attaquer les points d'ATQ et non les PV" (story 15.8)
     const lost = Math.min(roundDamage(atk), stats(g, defender).atk);
     const label = 'Attaque sur l’ATQ';

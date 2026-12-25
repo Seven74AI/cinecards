@@ -12,6 +12,7 @@ import {
   type GameState,
   type PlayerId,
   type Target,
+  liveCard,
 } from '@cinecards/engine';
 import type { Session } from '../game/session.ts';
 import { loadSpeed, Playback, saveSpeed, SPEED_FR, SPEEDS, type AnimSpeed, type Cue } from '../game/playback.ts';
@@ -794,7 +795,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       viewer={me}
       actions={sheetActions}
       onUseAbility={(index, option) => {
-        const card = catalog.get(state.instances[inspect]!.cardId)!;
+        const card = liveCard(catalog, state.instances[inspect]!)!;
         if (hasChooseOne(card, index) && option === undefined) return;
         useAbility(inspect, index, option);
       }}
@@ -994,7 +995,8 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
         <OptionModal
           title={`${triggerPhrase(pending.trigger, nameOf(pending.source))} : « ${pending.label} »`}
           labels={(() => {
-            const ab = catalog.get(state.instances[pending.source]?.cardId ?? '')?.abilities[pending.ability];
+            const from = state.instances[pending.source];
+            const ab = from && liveCard(catalog, from)?.abilities[pending.ability];
             if (pending.labels && pending.labels.length >= pending.choices) return pending.labels.slice(0, pending.choices);
             return choiceLabels(ab?.text ?? '', ab?.effects).slice(0, pending.choices);
           })()}
@@ -1003,7 +1005,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
       ) : null}
       {pending && pending.player === me && pending.kind === 'reaction' && handoffFor === null ? (
         <ReactionModal
-          options={pending.options.map((o) => ({ ...o, name: nameOf(o.iid), ability: o.ability, abilityName: catalog.get(state.instances[o.iid]!.cardId)!.abilities[o.ability]!.name }))}
+          options={pending.options.map((o) => ({ ...o, name: nameOf(o.iid), ability: o.ability, abilityName: liveCard(catalog, state.instances[o.iid]!)!.abilities[o.ability]!.name }))}
           targets={attackTargets(catalog, state, pending.options[0]!.iid)}
           nameOf={(t) => (t.kind === 'player' ? names[t.player] : nameOf(t.iid))}
           secondsLeft={snap.reactionEndsAt ? Math.max(0, Math.ceil((snap.reactionEndsAt - now) / 1000)) : null}
@@ -1138,8 +1140,8 @@ function JournalList({
   );
 }
 
-const pickVerb = (from?: string, to?: string) => (to === 'board' ? 'Ramène' : from === 'enemyHand' ? 'Prends' : 'Garde');
-const pickPlace = (from?: string, to?: string) => (to === 'board' ? ' sur ta table' : from === 'enemyHand' ? ' dans la main adverse' : '');
+const pickVerb = (from?: string, to?: string) => (to === 'board' ? 'Ramène' : from === 'enemyHand' ? 'Prends' : from === 'hand' ? 'Choisis' : 'Garde');
+const pickPlace = (from?: string, to?: string) => (to === 'board' ? ' sur ta table' : from === 'enemyHand' ? ' dans la main adverse' : from === 'hand' ? ' de ta main' : '');
 
 function PickModal({
   options,
@@ -1156,7 +1158,7 @@ function PickModal({
   min: number;
   label: string;
   /** Story 15.2: where the cards come from and go, for the sentence above them. */
-  from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck';
+  from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck' | 'hand';
   to?: 'board' | 'top';
   render: (iid: string) => Card | undefined;
   onDone: (picks: string[]) => void;

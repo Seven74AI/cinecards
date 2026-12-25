@@ -1,6 +1,12 @@
 {
   "notACard": ["Robots d'Armadin", "Robots D'Armadin", "BLAME"],
   "cards": {
+    "el-p-tite-mousse": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "modify", "target": "chosenAlly", "atk": {"n": 50, "per": {"who": "enemies"}}}, {"op": "modify", "target": "allEnemies", "atk": -50}]},
+        {"kind": "active", "effects": [{"op": "schedule", "in": 1, "times": 2, "effects": [{"op": "chooseOne", "labels": ["Payer 1 pièce : une carte au hasard de la main adverse", "Ne rien échanger"], "options": [[{"op": "pay", "amount": 1, "effects": [{"op": "stealFromHand"}]}], []]}]}]}
+      ]
+    },
     "el-agent-de-probation": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "lockPlay", "turns": 1}, {"op": "lockActions", "turns": 1}]}
@@ -24,8 +30,8 @@
     "el-sandro": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "giveTop" }] }] },
     "el-contremaitre": {
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["el-max-dacosta", "el-max-dacosta-transforme"] }] }
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "allEnemies", "filter": {"maxCost": 3}}]},
+        {"kind": "onPlay", "effects": [{"op": "destroyWhere", "ids": ["el-max-dacosta", "el-max-dacosta-transforme"]}]}
       ]
     },
     "el-jhon-carlyle": {

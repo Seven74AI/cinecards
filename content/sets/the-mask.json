@@ -9,6 +9,9 @@
       "id": "tm-charlie",
       "set": "the-mask",
       "name": "Charlie",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -47,6 +50,9 @@
       "name": "Dorian (humain)",
       "aliases": [
         "Dorian"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -116,6 +122,9 @@
       "id": "tm-dorian-transforme",
       "set": "the-mask",
       "name": "Dorian (transformé)",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "boss",
@@ -195,6 +204,9 @@
       "id": "tm-larbin-de-dorian",
       "set": "the-mask",
       "name": "Larbin de Dorian",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -358,6 +370,9 @@
         "Stanley",
         "Ipkiss"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -400,6 +415,9 @@
       "name": "The Mask (transformé)",
       "aliases": [
         "The Mask"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "common",
       "category": "character",

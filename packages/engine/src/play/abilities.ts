@@ -1,7 +1,7 @@
 import type { ApplyResult, PlayerId, RuleError, Target } from '../types.ts';
 import { actionsLocked, cardOf, inst, isSilenced, onBoard, type Eff, type G } from '../ctx.ts';
 import { counterAttack, canAttack } from '../combat/combat.ts';
-import { enqueueUse, queueOf, settle } from '../effects/triggers.ts';
+import { emit, enqueueUse, queueOf, settle } from '../effects/triggers.ts';
 import { detach, summon } from '../effects/core.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
@@ -117,9 +117,17 @@ export function choose(g: G, player: PlayerId, picks: string[]): ApplyResult {
     settle(g, true);
     return { ok: true, state: g.s, events: g.ev };
   }
+  if (pending.then) {
+    // `pickCards` (story 15.9): what comes next sees the chosen cards as `previous`
+    queueOf(g).unshift({ ...pending.then, last: unique });
+    g.s.pending = null;
+    g.ev.push({ type: 'picked', player, count: unique.length });
+    settle(g, true);
+    return { ok: true, state: g.s, events: g.ev };
+  }
   for (const iid of unique) {
     if (pending.to === 'board') {
-      summon(g, iid, player, 'graveyard');
+      if (summon(g, iid, player, 'graveyard')) emit(g, { type: 'revived', iid, by: pending.source });
       continue;
     }
     const was = detach(g, iid);

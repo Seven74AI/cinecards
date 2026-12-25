@@ -9,6 +9,9 @@
       "id": "xx-agent-du-kgb",
       "set": "xxx",
       "name": "Agent du KGB",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -23,12 +26,28 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Les 2 joueurs posent leurs mains face VISIBLE sur la table, ils doivent échanger 2 cartes MINIMUM ou plus s'ils le souhaitent.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "pickCards",
+              "count": 2,
+              "exactly": true
+            },
+            {
+              "op": "give",
+              "target": "previous"
+            },
+            {
+              "op": "pickCards",
+              "who": "opponent",
+              "count": 2,
+              "exactly": true,
+              "except": "previous"
+            },
+            {
+              "op": "take",
+              "target": "previous"
             }
           ]
         }
@@ -39,6 +58,9 @@
       "id": "xx-agent-sheperd",
       "set": "xxx",
       "name": "Agent Sheperd",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "soutien/casse-couilles",
@@ -107,6 +129,9 @@
       "id": "xx-augustus-gibons",
       "set": "xxx",
       "name": "Augustus Gibons a.k.a beauté fatale",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "stratège",
@@ -201,6 +226,9 @@
       "id": "xx-fumeur-a-yorgi",
       "set": "xxx",
       "name": "Fumeur à Yorgi",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -284,6 +312,9 @@
       "id": "xx-illiana",
       "set": "xxx",
       "name": "Illiana",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -344,6 +375,9 @@
       "id": "xx-kolia",
       "set": "xxx",
       "name": "Kolia",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "guerrier",
@@ -420,6 +454,9 @@
       "id": "xx-lieutenant-de-yorgi",
       "set": "xxx",
       "name": "Lieutenant de Yorgi",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -495,6 +532,9 @@
       "id": "xx-yorgi",
       "set": "xxx",
       "name": "Yorgi",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "stratège",

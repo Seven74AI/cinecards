@@ -9,6 +9,9 @@
       "id": "ps-pascal-selem-pizza",
       "set": "pascal-selem",
       "name": "Pascal Selem-pizza",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -62,6 +65,9 @@
       "id": "ps-pascal-sellem",
       "set": "pascal-selem",
       "name": "Pascal Sellem",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",

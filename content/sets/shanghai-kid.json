@@ -130,6 +130,9 @@
       "id": "sk-lao-fang",
       "set": "shanghai-kid",
       "name": "Lao Fang",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "boss",
@@ -242,6 +245,10 @@
       "aliases": [
         "Van Cleef"
       ],
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "traqueur",
@@ -309,6 +316,9 @@
       "id": "sk-princesse-peypey",
       "set": "shanghai-kid",
       "name": "Princesse PeyPey",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -375,6 +385,9 @@
         "Roy",
         "Roy O'bannon"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "snitch",
@@ -438,6 +451,9 @@
       "aliases": [
         "Shangai Kid",
         "Shangaï Kid"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "legendary",
       "category": "character",

@@ -9,6 +9,9 @@
       "id": "pm-aby",
       "set": "postman",
       "name": "Aby",
+      "tags": [
+        "feminin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -73,6 +76,9 @@
       "id": "pm-bill",
       "set": "postman",
       "name": "Bill a.k.a le mulet",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -153,6 +159,10 @@
         "Colonel-Guetti",
         "C.Guetti"
       ],
+      "tags": [
+        "masculin",
+        "huit"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -199,6 +209,9 @@
       "id": "pm-courrier-18",
       "set": "postman",
       "name": "Courrier 18",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -252,6 +265,10 @@
       "id": "pm-cuisto-du-8",
       "set": "postman",
       "name": "Cuisto du 8",
+      "tags": [
+        "masculin",
+        "huit"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -285,6 +302,9 @@
       "name": "Ford-Lincoln-Mercury",
       "aliases": [
         "Ford"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -368,6 +388,10 @@
         "Général-Béthleem",
         "Béthléem"
       ],
+      "tags": [
+        "masculin",
+        "huit"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "stratège",
@@ -417,6 +441,9 @@
       "id": "pm-le-gars-sur",
       "set": "postman",
       "name": "Le gars sûr",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "soutien",
@@ -458,6 +485,9 @@
       "id": "pm-le-traitre",
       "set": "postman",
       "name": "Le traître",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -472,12 +502,12 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Lorsqu'il meurt « Le traître » donne l'alerte et vous permet de vous emparer de la carte ayant éliminé celle-ci.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "event"
             }
           ]
         },
@@ -501,6 +531,9 @@
       "id": "pm-le-vieux-postier",
       "set": "postman",
       "name": "Le vieux postier",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -548,6 +581,10 @@
       "id": "pm-lieutnant-du-8",
       "set": "postman",
       "name": "Lieutenant du 8",
+      "tags": [
+        "masculin",
+        "huit"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "snitch",
@@ -710,6 +747,9 @@
         "Postman",
         "The Postman"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "héros",
@@ -790,6 +830,10 @@
       "name": "Sheriff Brisco",
       "aliases": [
         "Sherif Briscot"
+      ],
+      "tags": [
+        "masculin",
+        "flic"
       ],
       "rarity": "rare",
       "category": "character",

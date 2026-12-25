@@ -12,6 +12,7 @@ export const PowerIconSchema = z.enum(['bolt', 'star', 'fist', 'eye', 'leaf', 'f
  * - onPlay / onDeath / onAllyPlayed / onEnemyPlayed / startOfTurn / endOfTurn / onAttack / onAttacked / onKill: triggered effects
  * - onAllyDeath / onEnemyDeath / onDamaged / afterAttack / onAllyAttack / onEnemyAttack: triggered effects (story 15.6)
  * - onDraw (its player draws) / onBodyDeath (one body of a multi-body card dies): triggered effects (story 15.7)
+ * - onRevived (a card of the graveyard comes back to a table; `filter` reads the card that brought it back): story 15.9
  * - active: legacy activated ability (spells: the spell's effect; characters: once per placement, or `cooldown` / `oncePerGame`)
  */
 export const AbilityKindSchema = z.enum([
@@ -35,6 +36,7 @@ export const AbilityKindSchema = z.enum([
   'onEnemyAttack',
   'onDraw',
   'onBodyDeath',
+  'onRevived',
   'reaction',
   'choice',
   'flavor',
@@ -72,6 +74,8 @@ export const CardSchema = z
     name: z.string().min(1),
     /** Short names other card texts use for this card ("Arthur", "Topper"), linked to it in those texts (story 13.1). */
     aliases: z.array(z.string().min(1)).optional(),
+    /** Words card texts use for groups that no card prints: « flic », « fantôme », « féminin »… (story 15.9, content/tags.json). */
+    tags: z.array(z.string().min(1)).optional(),
     rarity: RaritySchema,
     category: CategorySchema,
     role: z.string().min(1),

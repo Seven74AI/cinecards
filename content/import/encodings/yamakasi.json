@@ -24,9 +24,9 @@
     },
     "ya-le-comissaire": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "destroyWhere", "ids": ["ya-inspecteur-asmine"] }] },
-        null,
-        null
+        {"kind": "onPlay", "effects": [{"op": "destroyWhere", "ids": ["ya-inspecteur-asmine"]}]},
+        {"kind": "onPlay", "effects": [{"op": "loseEffects", "target": "all", "filter": {"set": "yamakasi", "notTag": "flic"}}, {"op": "swapStats", "target": "all", "filter": {"set": "yamakasi", "notTag": "flic"}}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "allAllies", "filter": {"tag": "flic"}, "atk": 50, "hp": 50}]}
       ]
     },
     "ya-michelin": {

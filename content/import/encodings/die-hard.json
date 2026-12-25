@@ -75,31 +75,18 @@
       ]
     },
     "dh-le-samaritain": {
-      "aliases": [
-        "Zeus"
-      ],
+      "aliases": ["Zeus"],
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2, "every": 2 }] }
+        {"kind": "onPlay", "effects": [{"op": "loseEffects", "target": "all", "filter": {"ids": ["dh-simon-peter-gruber"]}, "choose": true}, {"op": "scale", "target": "all", "filter": {"ids": ["dh-simon-peter-gruber"]}, "atkPct": -50, "hpPct": -50}]},
+        {"kind": "passive", "effects": [{"op": "multiAttack", "count": 2, "every": 2}]}
       ]
     },
     "dh-inspecteur-walter-cobb": {
-      "aliases": [
-        "Walter"
-      ],
+      "aliases": ["Walter"],
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "drain", "target": "all", "filter": { "ids": ["dh-lieutenant-mc-clane"] }, "hpPct": 50 }] },
-        null,
-        {
-          "kind": "onPlay",
-          "effects": [
-            {
-              "op": "status",
-              "target": "chosen",
-              "status": "silence"
-            }
-          ]
-        }
+        {"kind": "onPlay", "effects": [{"op": "drain", "target": "all", "filter": {"ids": ["dh-lieutenant-mc-clane"]}, "hpPct": 50}]},
+        {"kind": "onPlay", "effects": [{"op": "copyEffects", "target": "all", "filter": {"ids": ["dh-charlie"]}}, {"op": "loseEffects", "target": "previous"}]},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "chosen", "status": "silence"}]}
       ]
     },
     "dh-harry-ellis": {

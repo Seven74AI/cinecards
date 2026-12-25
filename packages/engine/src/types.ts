@@ -44,6 +44,13 @@ export interface CardInstance {
   guardedOn?: string;
   /** Story 15.7: how it comes back from the hand: a share of its cost, a change of its printed stats (percent). */
   replay?: { costPct?: number; statsPct?: number };
+  /** Story 15.9: abilities it has lost (their place in the list), and those it got from other cards (`source`: who gave them). */
+  lost?: number[];
+  gained?: { cardId: string; ability: number; source: string; bound?: true }[];
+  /** Story 15.9: it is on the table of a player who is not its own: `home` is; `until`: it goes back after that turn of its controller. */
+  control?: { home: PlayerId; until?: number };
+  /** Story 15.9: the last card that damaged it. */
+  lastHitBy?: string;
   modifiers: Modifier[];
   statuses: Status[];
   usedAbilities: number[]; // indexes of active abilities used since played
@@ -111,6 +118,7 @@ export type TriggerKind =
   | 'onEnemyAttack'
   | 'onDraw'
   | 'onBodyDeath'
+  | 'onRevived'
   | 'attack'
   | 'active'
   | 'choice'
@@ -178,7 +186,7 @@ export interface OngoingEffect {
 
 export type Pending =
   | { kind: 'reaction'; player: PlayerId; options: { iid: string; ability: number }[]; key: string }
-  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck'; to?: 'board' | 'top'; rest?: 'graveyard'; costPct?: number }
+  | { kind: 'pick'; player: PlayerId; options: string[]; count: number; min?: number; source: string; label: string; from?: 'graveyard' | 'anyGraveyard' | 'enemyHand' | 'enemyDeck' | 'deck' | 'hand'; to?: 'board' | 'top'; rest?: 'graveyard'; costPct?: number; then?: QueuedAbility }
   | { kind: 'targets'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; requests: TargetRequest[] }
   | { kind: 'option'; player: PlayerId; source: string; ability: number; label: string; trigger: TriggerKind; choices: number; labels?: string[] };
 
@@ -245,6 +253,9 @@ export type GameEvent =
   | { type: 'cleansed'; target: string }
   | { type: 'returnedToHand'; iid: string; owner: PlayerId }
   | { type: 'summoned'; iid: string; player: PlayerId; from: string }
+  | { type: 'abilitiesLost'; target: string; names: string[] }
+  | { type: 'abilitiesGained'; target: string; names: string[] }
+  | { type: 'returnedToDeck'; iid: string; owner: PlayerId }
   | { type: 'diceRolled'; player: PlayerId; value: number; label: string }
   | { type: 'coinBonus'; player: PlayerId; amount: number }
   | { type: 'cardDiscarded'; player: PlayerId; iid: string }

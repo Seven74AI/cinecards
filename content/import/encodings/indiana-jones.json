@@ -46,8 +46,8 @@
     },
     "ij-village-pauvre": {
       "abilities": [
-        null,
-        { "kind": "active", "effects": [{ "op": "damage", "target": "all", "amount": 40 }] }
+        {"kind": "active", "effects": [{"op": "control", "target": "chosenEnemy"}]},
+        {"kind": "active", "effects": [{"op": "damage", "target": "all", "amount": 40}]}
       ]
     },
     "ij-chef-du-village-pauvre": {

@@ -12,6 +12,9 @@
       "aliases": [
         "Biglestein"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -201,6 +204,9 @@
       "id": "ho-proviseur-adjoint-powell",
       "set": "how-high",
       "name": "Proviseur adjoint Powell",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles/snitch",

@@ -12,6 +12,8 @@ export const KNOWN_OPS = new Set([
   'reorder', 'fight', 'mark', 'pay', 'discardHand', 'regrow', 'dodge', 'miss', 'splash', 'ignoreEffects', 'pierce',
   // story 15.8
   'taunt', 'untouchable', 'cannotAttack', 'guard', 'convertDamage', 'lifesteal', 'damagePlayer', 'healPlayer', 'hitOwnPlayer', 'healRule', 'lockPlay', 'lockActions', 'limitBoard', 'extraTurn',
+  // story 15.9
+  'control', 'sendOver', 'goHome', 'swapSides', 'loseEffects', 'copyEffects', 'giveEffect', 'pickCards', 'give', 'discardCards', 'handToBoard', 'returnToDeck',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',

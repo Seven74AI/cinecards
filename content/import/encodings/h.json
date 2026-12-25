@@ -4,15 +4,26 @@
     "commune"
   ],
   "cards": {
+    "hh-professeur-strauss-2": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "chosenEnemy", "filter": {"tag": "masculin", "maxHp": 90}}]}
+      ]
+    },
+    "hh-professeur-strauss-1": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "control", "target": "allEnemies", "filter": {"role": "commune"}}]}
+      ]
+    },
     "hh-le-repondeur-de-jf": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "chooseOne", "labels": ["−70 PV à une carte", "−70 PV au joueur adverse"], "options": [[{"op": "damage", "target": "chosen", "amount": 70}], [{"op": "damagePlayer", "amount": 70}]]}]}
       ]
     },
     "hh-aime-cesair-v1": {
-      "aliases": [
-        "Aimé Césair",
-        "Aimé"
+      "aliases": ["Aimé Césair", "Aimé"],
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "oncePerGame"}, {"op": "control", "target": "chosenEnemy", "turns": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "allEnemies", "filter": {"tag": "feminin"}, "amount": 80}]}
       ]
     },
     "hh-jamel-1": {

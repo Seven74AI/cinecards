@@ -5,6 +5,7 @@
   "cards": [
     {
       "id": "hg-arthur",
+      "tags": ["masculin"],
       "name": "Arthur, roi des Bretons",
       "aliases": ["Arthur"],
       "rarity": "legendary",
@@ -70,6 +71,7 @@
     },
     {
       "id": "hg-black-knight",
+      "tags": ["masculin"],
       "name": "Le Chevalier noir",
       "rarity": "epic",
       "category": "character",
@@ -149,6 +151,7 @@
     },
     {
       "id": "hg-ni",
+      "tags": ["masculin"],
       "name": "Les Chevaliers qui disent « Ni ! »",
       "rarity": "rare",
       "category": "character",
@@ -190,6 +193,7 @@
     },
     {
       "id": "hg-tim",
+      "tags": ["masculin"],
       "name": "Tim l'Enchanteur",
       "rarity": "rare",
       "category": "character",
@@ -221,6 +225,7 @@
     },
     {
       "id": "hg-lancelot",
+      "tags": ["masculin"],
       "name": "Sire Lancelot le Brave",
       "aliases": ["Lancelot"],
       "rarity": "rare",
@@ -252,6 +257,7 @@
     },
     {
       "id": "hg-bridgekeeper",
+      "tags": ["masculin"],
       "name": "Le Gardien du pont",
       "rarity": "rare",
       "category": "character",
@@ -295,6 +301,7 @@
     },
     {
       "id": "hg-robin",
+      "tags": ["masculin"],
       "name": "Sire Robin, pas si brave",
       "aliases": ["Robin"],
       "rarity": "common",
@@ -339,6 +346,7 @@
     },
     {
       "id": "hg-galahad",
+      "tags": ["masculin"],
       "name": "Sire Galahad le Pur",
       "aliases": ["Galahad"],
       "rarity": "common",
@@ -372,6 +380,7 @@
     },
     {
       "id": "hg-patsy",
+      "tags": ["masculin"],
       "name": "Patsy",
       "rarity": "common",
       "category": "character",

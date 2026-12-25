@@ -41,6 +41,9 @@
       "id": "ax-le-cuisto",
       "set": "asterix",
       "name": "Le cuisto",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",

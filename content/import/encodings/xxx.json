@@ -1,6 +1,11 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-agent-du-kgb": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "pickCards", "count": 2, "exactly": true}, {"op": "give", "target": "previous"}, {"op": "pickCards", "who": "opponent", "count": 2, "exactly": true, "except": "previous"}, {"op": "take", "target": "previous"}]}
+      ]
+    },
     "xx-a-h-a-b": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "status", "target": "allEnemies", "status": "asleep", "turns": 3}, {"op": "status", "target": "allEnemies", "status": "poison", "amount": 50}]}

@@ -9,6 +9,9 @@
       "id": "dv-anakin",
       "set": "divers",
       "name": "Anakin",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "héros",
@@ -123,6 +126,9 @@
       "id": "dv-barris",
       "set": "divers",
       "name": "Barris",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -164,6 +170,9 @@
       "name": "Bilal Sparky",
       "aliases": [
         "Bilal"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "common",
       "category": "character",
@@ -212,6 +221,9 @@
       "id": "dv-borat",
       "set": "divers",
       "name": "Borat",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -226,12 +238,11 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Je Borat, je Kazakhstan. Vous échangez une carte de votre terrain avec votre adversaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "swapSides"
             }
           ]
         },
@@ -251,6 +262,9 @@
       "id": "dv-c-14",
       "set": "divers",
       "name": "C-14",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -265,12 +279,11 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "C-14 provoque 4 cartes aléatoires dans la main de votre adversaire. SANS les regarder vous choisissez LAQUELLE entre sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "handToBoard"
             }
           ]
         }
@@ -341,6 +354,9 @@
       "id": "dv-cousin-skeeter",
       "set": "divers",
       "name": "Cousin Skeeter",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -421,6 +437,9 @@
       "id": "dv-didier",
       "set": "divers",
       "name": "Didier",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -570,6 +589,9 @@
         "Eddy-Malou",
         "Eddy-Malou ( aka.le savoir )"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "casse-couilles",
@@ -584,12 +606,17 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "active",
           "text": "Eddy peut copier les effets d'1 carte alliée. (1 fois)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyEffects",
+              "target": "chosenAlly",
+              "filter": {
+                "notIds": [
+                  "dv-eddy-malou"
+                ]
+              }
             }
           ]
         },
@@ -668,6 +695,9 @@
       "id": "dv-fire-in-the-booth",
       "set": "divers",
       "name": "Fire in the booth",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -711,6 +741,9 @@
       "aliases": [
         "François"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -752,6 +785,9 @@
       "id": "dv-gohou",
       "set": "divers",
       "name": "Gohou",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -798,11 +834,14 @@
       "id": "dv-i-m-a-banana",
       "set": "divers",
       "name": "I'M A BANANA",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "commune",
       "cost": 1,
-      "hp": 0,
+      "hp": 10,
       "atk": 0,
       "element": "eye",
       "abilities": [
@@ -812,12 +851,49 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyEffects",
+              "target": "chosen",
+              "arrive": false,
+              "replace": true,
+              "filter": {
+                "notIds": [
+                  "dv-i-m-a-banana",
+                  "dv-jarod"
+                ]
+              }
+            },
+            {
+              "op": "copyStats",
+              "target": "previous",
+              "from": "target"
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "copyEffects",
+                  "target": "chosen",
+                  "arrive": false,
+                  "replace": true,
+                  "filter": {
+                    "notIds": [
+                      "dv-i-m-a-banana",
+                      "dv-jarod"
+                    ]
+                  }
+                },
+                {
+                  "op": "copyStats",
+                  "target": "previous",
+                  "from": "target"
+                }
+              ]
             }
           ]
         }
@@ -828,11 +904,14 @@
       "id": "dv-jarod",
       "set": "divers",
       "name": "Jarod a.k.a Le caméléon",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "commune",
       "cost": 1,
-      "hp": 0,
+      "hp": 10,
       "atk": 0,
       "element": "bolt",
       "abilities": [
@@ -842,12 +921,49 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Choisissez 1 carte sur le terrain, vous copiez ses propriétés pendant le tour. (vous conservez les stats de la carte copiée jusqu'au début du prochain tour, l'effet se réinitialise à chaque fois que vous jouez avec « Jarod »).",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "copyEffects",
+              "target": "chosen",
+              "arrive": false,
+              "replace": true,
+              "filter": {
+                "notIds": [
+                  "dv-i-m-a-banana",
+                  "dv-jarod"
+                ]
+              }
+            },
+            {
+              "op": "copyStats",
+              "target": "previous",
+              "from": "target"
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "copyEffects",
+                  "target": "chosen",
+                  "arrive": false,
+                  "replace": true,
+                  "filter": {
+                    "notIds": [
+                      "dv-i-m-a-banana",
+                      "dv-jarod"
+                    ]
+                  }
+                },
+                {
+                  "op": "copyStats",
+                  "target": "previous",
+                  "from": "target"
+                }
+              ]
             }
           ]
         }
@@ -982,8 +1098,9 @@
           "text": "Vous obligez 1 carte adverse à nettoyer vos chiottes de Guantanamo.Bay, vous prenez possession d'elle pendant 1 tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "control",
+              "target": "chosenEnemy",
+              "turns": 1
             }
           ]
         }
@@ -994,6 +1111,9 @@
       "id": "dv-lascars",
       "set": "divers",
       "name": "Lascars",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -1131,6 +1251,9 @@
       "id": "dv-le-charclo-en-g-a-v",
       "set": "divers",
       "name": "Le charclo en G.A.V",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -1163,6 +1286,10 @@
       "id": "dv-le-keuf-de-the-mask",
       "set": "divers",
       "name": "Le keuf de The Mask",
+      "tags": [
+        "masculin",
+        "flic"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -1194,6 +1321,9 @@
       "id": "dv-le-mechant-de-ong-bak",
       "set": "divers",
       "name": "Le méchant de Ong Bak",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "snitch",
@@ -1228,6 +1358,9 @@
       "id": "dv-le-mechant",
       "set": "divers",
       "name": "Le méchant",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -1258,6 +1391,9 @@
       "id": "dv-le-roi-et-l-oiseau",
       "set": "divers",
       "name": "Le Roi et l'Oiseau",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -1295,6 +1431,9 @@
       "id": "dv-les-barjos-punk",
       "set": "divers",
       "name": "Les barjos Punk",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "squad",
@@ -1326,6 +1465,9 @@
       "id": "dv-milliardaire-russe",
       "set": "divers",
       "name": "Milliardaire russe",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -1482,6 +1624,9 @@
       "aliases": [
         "Mimi"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "guerrier",
@@ -1565,6 +1710,9 @@
       "id": "dv-mr-bean",
       "set": "divers",
       "name": "Mr.Bean",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "casse-couilles",
@@ -1628,6 +1776,9 @@
       "aliases": [
         "Mr.K"
       ],
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "commune",
@@ -1672,12 +1823,13 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous faites boire une carte adverse qui obtient votre 2ème effet.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "giveEffect",
+              "target": "chosenEnemy",
+              "ability": 1
             }
           ]
         }
@@ -1689,6 +1841,9 @@
       "id": "dv-mr-romano-choukalesku",
       "set": "divers",
       "name": "Mr Romano Choukalesku",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "casse-couilles",
@@ -1778,6 +1933,9 @@
       "id": "dv-ong-bak-yin",
       "set": "divers",
       "name": "Ong Bak - Yïn",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -1855,6 +2013,9 @@
       "id": "dv-paysan",
       "set": "divers",
       "name": "Paysan",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -1888,6 +2049,9 @@
       "id": "dv-pirates-somaliens",
       "set": "divers",
       "name": "Pirates Somaliens",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "squad",
@@ -1962,6 +2126,9 @@
       "name": "Quinn-Mallory",
       "aliases": [
         "Quinn"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -2051,6 +2218,9 @@
       "id": "dv-roi-heenok",
       "set": "divers",
       "name": "Roi Heenok",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "casse-couilles",
@@ -2150,6 +2320,9 @@
       "id": "dv-schneider",
       "set": "divers",
       "name": "Schneider",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "boss",
@@ -2201,6 +2374,9 @@
       "id": "dv-sheitan",
       "set": "divers",
       "name": "Sheitan",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "epic",
       "category": "character",
       "role": "boss",
@@ -2303,6 +2479,9 @@
       "id": "dv-stew",
       "set": "divers",
       "name": "Stew",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "commune",
@@ -2356,6 +2535,9 @@
       "id": "dv-super-c-13",
       "set": "divers",
       "name": "Super C-13",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "guerrier",
@@ -2390,6 +2572,9 @@
       "name": "Sylvain Durriffe",
       "aliases": [
         "Sylvain"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "epic",
       "category": "character",
@@ -2478,6 +2663,9 @@
       "id": "dv-taken",
       "set": "divers",
       "name": "Taken",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "traqueur",
@@ -2535,6 +2723,9 @@
       "id": "dv-tilk",
       "set": "divers",
       "name": "Tilk",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "rare",
       "category": "character",
       "role": "guerrier",
@@ -2666,6 +2857,9 @@
       "id": "dv-vladimir",
       "set": "divers",
       "name": "Vladimir",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "common",
       "category": "character",
       "role": "commune",
@@ -2728,6 +2922,9 @@
       "name": "WarBoys Squad",
       "aliases": [
         "WarBoys"
+      ],
+      "tags": [
+        "masculin"
       ],
       "rarity": "rare",
       "category": "character",
@@ -2847,6 +3044,9 @@
       "id": "dv-yojimbo",
       "set": "divers",
       "name": "Yojimbo",
+      "tags": [
+        "masculin"
+      ],
       "rarity": "legendary",
       "category": "character",
       "role": "guerrier",
@@ -3029,8 +3229,18 @@
           "text": "Votre adversaire pose sa main SANS la dévoiler et vous choisissez 1 carte au hasard que vous échangez avec 1 de votre main ; de plus vous pouvez choisir 1 carte cadeau supplémentaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "stealFromHand",
+              "count": 2
+            },
+            {
+              "op": "pickCards",
+              "count": 1,
+              "exactly": true,
+              "except": "previous"
+            },
+            {
+              "op": "give",
+              "target": "previous"
             }
           ]
         }

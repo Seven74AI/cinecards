@@ -17,7 +17,8 @@ const seeded = () => {
 
 async function clearPopups(page: Page) {
   for (let i = 0; i < 5; i++) {
-    if (await page.getByRole('button', { name: 'Je suis prêt·e' }).isVisible()) await page.getByRole('button', { name: 'Je suis prêt·e' }).click();
+    // dispatched, not clicked: a real click on it would also wake the handler below, which closes it first
+    if (await page.getByRole('button', { name: 'Je suis prêt·e' }).isVisible()) await page.getByRole('button', { name: 'Je suis prêt·e' }).dispatchEvent('click', undefined, { timeout: 2000 }).catch(() => undefined);
     else if (await page.getByRole('button', { name: 'Laisser passer' }).isVisible()) await page.getByRole('button', { name: 'Laisser passer' }).click();
     else if (await page.locator('.overlay .pick-grid').isVisible()) await page.locator('.overlay').getByRole('button', { name: 'Valider' }).click();
     else if (await page.getByText('Choisis un effet.').isVisible()) await page.locator('.overlay .target-list .btn').first().click();
@@ -29,6 +30,10 @@ test('hot seat: an arrival effect asks for up to N targets, and "Aucune cible" s
   // it plays turns until a card asks for targets: under parallel load that can outlast the default 60 s
   test.setTimeout(120_000);
   await page.addInitScript(seeded);
+  // the "pass the phone" screen may open just after clearPopups looked for it: answer it whenever it covers a click
+  await page.addLocatorHandler(page.locator('.overlay.handoff'), async () => {
+    await page.getByRole('button', { name: 'Je suis prêt·e' }).click();
+  });
   await page.goto('/');
   await page.getByRole('button', { name: 'Duel à deux sur ce téléphone' }).click();
   const banner = page.locator('.banner');

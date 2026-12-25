@@ -3,6 +3,11 @@
     "Maman, j'ai raté l'avion"
   ],
   "cards": {
+    "ma-kevin-fait-les-courses": {
+      "abilities": [
+        {"kind": "active", "effects": [{"op": "pickCards", "from": "enemyHand", "count": 3}, {"op": "take", "target": "previous"}, {"op": "pickCards", "count": "previous", "exactly": true, "except": "previous"}, {"op": "give", "target": "previous"}]}
+      ]
+    },
     "ma-buzz-mccallister": {
       "aliases": [
         "Buzz",
@@ -48,8 +53,8 @@
     "ma-harry": {
       "checked": true,
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "if", "cond": { "allOnBoard": ["ma-harry", "ma-marvin"] }, "effects": [{ "op": "scale", "target": "all", "filter": { "ids": ["ma-harry", "ma-marvin"] }, "atkPct": 100, "hpPct": 100 }] }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "if", "cond": {"allOnBoard": ["ma-harry", "ma-marvin"]}, "effects": [{"op": "scale", "target": "all", "filter": {"ids": ["ma-harry", "ma-marvin"]}, "atkPct": 100, "hpPct": 100}]}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Rester de ton côté", "Aller sur le terrain adverse"], "options": [[], [{"op": "sendOver"}]]}], "also": [{"kind": "passive", "effects": [{"op": "aura", "who": "otherAllies", "hp": -40, "if": {"lent": true}}, {"op": "cannotAttack", "if": {"lent": true}}]}, {"kind": "onDamaged", "effects": [{"op": "when", "cond": {"lent": true}}, {"op": "goHome"}]}]}
       ]
     },
     "ma-hotel-ding-ding-dong": {
@@ -151,7 +156,11 @@
       ]
     },
     "ma-marvin": {
-      "checked": true
+      "checked": true,
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "guard", "once": true, "reflectAbove": 80}]},
+        {"kind": "onPlay", "effects": [{"op": "loseEffects", "target": "all", "filter": {"ids": ["ma-kevin-mccallister"]}}], "also": [{"kind": "passive", "effects": [{"op": "damageTaken", "who": "self", "multiplier": 2, "from": {"ids": ["ma-kevin-mccallister"]}}]}]}
+      ]
     },
     "ma-snakes": {
       "abilities": [

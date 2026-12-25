@@ -1,5 +1,5 @@
 import type { Card } from '@cinecards/cards';
-import { canUseAbility, computeStats, cycleCountdown, type Catalog, type GameState, type PlayerId } from '@cinecards/engine';
+import { canUseAbility, computeStats, cycleCountdown, liveCard, type Catalog, type GameState, type PlayerId } from '@cinecards/engine';
 import { cardArt, SET_TITLES } from '../game/catalog.ts';
 import { modifierLines, signed, type ModifierLine } from '../game/modifiers.ts';
 import { atkDoublingEvery, CardView, CATEGORY_FR, CategoryTag, cycleTitle, RARITY_FR } from './CardView.tsx';
@@ -55,7 +55,7 @@ export function CardSheet({
 }) {
   const inst = state.instances[iid];
   if (!inst) return null;
-  const card = catalog.get(inst.cardId)!;
+  const card = liveCard(catalog, inst)!;
   const P = state.players[inst.owner];
   const onBoard = P.characters.includes(iid) || P.terrains.includes(iid) || P.spells.includes(iid);
   const stats = card.category === 'character' && onBoard ? computeStats(catalog, state, iid) : null;

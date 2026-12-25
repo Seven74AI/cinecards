@@ -49,6 +49,9 @@ export interface CardInstance {
   gained?: { cardId: string; ability: number; source: string; bound?: true }[];
   /** Story 15.9: it is on the table of a player who is not its own: `home` is; `until`: it goes back after that turn of its controller. */
   control?: { home: PlayerId; until?: number };
+  /** Story 15.10: the character that wears this equipment; cards that die with this one. */
+  wornBy?: string;
+  linked?: string[];
   /** Story 15.9: the last card that damaged it. */
   lastHitBy?: string;
   modifiers: Modifier[];
@@ -96,6 +99,8 @@ export interface PlayerState {
   boardLimit?: { max: number; until: number };
   noActionUntil?: number;
   extraTurns?: number;
+  /** Story 15.10: its next transformed card may be played without its first form. */
+  freeForm?: true;
   usedOncePerGame: string[]; // "iid:ability" keys
 }
 
@@ -297,6 +302,7 @@ export type ErrorCode =
   | 'ACTIONS_LOCKED'
   | 'PLAY_LOCKED'
   | 'BOARD_LIMIT'
+  | 'NEEDS_FORM'
   | 'PENDING_DECISION'
   | 'NOTHING_PENDING'
   | 'INVALID_CHOICE'

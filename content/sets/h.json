@@ -142,12 +142,22 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Déjà, si le porteur est de famille « casse-couilles » il voit ses stats TRIPLÉS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "equip",
+              "target": "chosenAlly",
+              "exactly": true
+            },
+            {
+              "op": "scale",
+              "target": "bearer",
+              "filter": {
+                "role": "casse-couilles"
+              },
+              "atkPct": 200,
+              "hpPct": 200
             }
           ]
         },
@@ -157,12 +167,31 @@
             "icon": "flame",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez inverser les PV/ATQ du porteur OU lui donner : +50 ATQ / +90 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "chooseOne",
+              "labels": [
+                "Inverser ses PV et son ATQ",
+                "+50 ATQ / +90 PV"
+              ],
+              "options": [
+                [
+                  {
+                    "op": "swapStats",
+                    "target": "bearer"
+                  }
+                ],
+                [
+                  {
+                    "op": "modify",
+                    "target": "bearer",
+                    "atk": 50,
+                    "hp": 90
+                  }
+                ]
+              ]
             }
           ]
         }

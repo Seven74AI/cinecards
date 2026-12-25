@@ -10,7 +10,8 @@
       "set": "elysium",
       "name": "Agent Krüger (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -27,11 +28,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Agent Krüger » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "el-agent-kruger"
+              ]
             }
           ]
         },
@@ -41,12 +44,57 @@
             "icon": "star",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Bouclier : vous encaissez 120 de dégâts. Vol de vie : 50 PV à chaque attaque. Provocation : les ennemis vous ciblent. Insensible : poison, silence, ... Râle d'agonie : inflige la moitié de vos dégâts à TOUTE la table.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "self",
+              "status": "shield",
+              "amount": 120
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAttack",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "self",
+                  "amount": 50
+                }
+              ]
+            },
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "taunt"
+                },
+                {
+                  "op": "immuneTo",
+                  "kinds": [
+                    "silence",
+                    "poison",
+                    "stunned",
+                    "asleep"
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "onDeath",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "all",
+                  "amount": {
+                    "pct": 50,
+                    "stat": "atk",
+                    "of": "self"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -98,8 +146,8 @@
           "text": "Les cartes adverses sont effrayées par le père Krüger, elles ne peuvent dépasser les 90 d'ATQ TANT que Krüger est sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "atkCap",
+              "max": 90
             }
           ]
         },
@@ -400,7 +448,8 @@
       "set": "elysium",
       "name": "Max DaCosta (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -417,11 +466,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Max DaCosta » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "el-max-dacosta"
+              ]
             }
           ]
         },
@@ -826,14 +877,18 @@
             "icon": "bolt",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "startOfTurn",
           "text": "Vous vous connectez au monde de « BLAME » et gagnez x2 LATENCES à chaque tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "token",
+              "ids": [
+                "bl-silicates",
+                "bl-sauvegardes"
+              ]
             }
-          ]
+          ],
+          "also": []
         },
         {
           "name": "Ok Spider on a 3 codes transpondeurs *balance moi ça à l'écran ! Démarrez les navettes ! Attention au départ !*",
@@ -841,12 +896,20 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Spider ignore la table adverse pendant 3 tours.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "self",
+              "status": "untouchable",
+              "turns": 3
+            },
+            {
+              "op": "status",
+              "target": "self",
+              "status": "stunned",
+              "turns": 3
             }
           ]
         },

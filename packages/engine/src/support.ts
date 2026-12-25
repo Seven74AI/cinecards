@@ -1,6 +1,6 @@
 import type { Card } from '@cinecards/cards';
 import type { Catalog } from './types.ts';
-import { rulesOf } from './ctx.ts';
+import { isToken, rulesOf } from './ctx.ts';
 import { isKnownKind } from './effects/triggers.ts';
 
 /** Ops the engine knows how to execute or query. Anything else marks a card as unsupported (AR6). */
@@ -14,6 +14,8 @@ export const KNOWN_OPS = new Set([
   'taunt', 'untouchable', 'cannotAttack', 'guard', 'convertDamage', 'lifesteal', 'damagePlayer', 'healPlayer', 'hitOwnPlayer', 'healRule', 'lockPlay', 'lockActions', 'limitBoard', 'extraTurn',
   // story 15.9
   'control', 'sendOver', 'goHome', 'swapSides', 'loseEffects', 'copyEffects', 'giveEffect', 'pickCards', 'give', 'discardCards', 'handToBoard', 'returnToDeck',
+  // story 15.10
+  'transformOf', 'tokenOnly', 'transform', 'token', 'equip', 'link', 'fuse', 'release', 'freeForm', 'attackTax', 'atkCap', 'lockOn',
   // passive / reaction ops
   'aura', 'damageTaken', 'noRetaliation', 'multiAttack', 'haste', 'onKill', 'onAttacked', 'onAttack', 'startOfTurn', 'surviveDeath',
   'immuneTo', 'attackBonusVs', 'coinCap', 'costMod', 'spellImmuneAfterPlay', 'cycleAtkDouble', 'cycleInsensible', 'cycleLethal',
@@ -42,5 +44,5 @@ export function unsupportedReason(card: Card): string | null {
 }
 
 export function playableCardIds(catalog: Catalog): string[] {
-  return [...catalog.values()].filter((c) => unsupportedReason(c) === null).map((c) => c.id);
+  return [...catalog.values()].filter((c) => unsupportedReason(c) === null && !isToken(c)).map((c) => c.id);
 }

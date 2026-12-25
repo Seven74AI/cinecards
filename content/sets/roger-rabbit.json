@@ -141,12 +141,23 @@
             "icon": "bolt",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous pouvez placer 1 de vos cartes dans Benny le taxi, tant que votre carte est avec Benny elle peut attaquer et gagne +50 ATQ, de plus elle profite des 200 PV de Benny. Lorsque Benny meurt, votre carte passager meurt avec lui. Accident X_X ...",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "modify",
+              "target": "chosenAlly",
+              "atk": 50,
+              "hp": 200,
+              "filter": {
+                "notIds": [
+                  "rr-benny"
+                ]
+              }
+            },
+            {
+              "op": "link",
+              "target": "previous"
             }
           ]
         }
@@ -371,12 +382,57 @@
             "icon": "drop",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "_ Détruit les cartes de type « toon » des mains et terrains. _ La machine du Juge peut abriter 1 carte sur son poste en hauteur, cette carte gagne : +50 ATQ / +100 PV. _ Toutes vos cartes infligent le double de vos dégâts sur les cartes de type « transformées ». _ Lorsque la machine est détruite elle inflige -170 PV à toute la table adverse.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "destroy",
+              "target": "all",
+              "filter": {
+                "role": "toon"
+              }
+            },
+            {
+              "op": "discardHand",
+              "who": "both",
+              "filter": {
+                "role": "toon"
+              }
+            },
+            {
+              "op": "modify",
+              "target": "chosenAlly",
+              "atk": 50,
+              "hp": 100,
+              "filter": {
+                "notIds": [
+                  "rr-la-machine-infernale-du-juge"
+                ]
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "attackBonusVs",
+                  "who": "allies",
+                  "filter": {
+                    "tag": "transforme"
+                  },
+                  "multiplier": 2
+                }
+              ]
+            },
+            {
+              "kind": "onDeath",
+              "effects": [
+                {
+                  "op": "damageEnemies",
+                  "amount": 170
+                }
+              ]
             }
           ]
         }
@@ -491,7 +547,8 @@
       "set": "roger-rabbit",
       "name": "Le Juge de mort (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -508,11 +565,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Le Juge de mort (humain) » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "rr-le-juge-de-mort-humain"
+              ]
             }
           ]
         },

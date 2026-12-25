@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { apply, botRandom, botStep, createGame, playableCardIds, type GameState, type PlayerId } from './index.ts';
+import { apply, botRandom, botStep, createGame, playableCardIds, formsOf, type GameState, type PlayerId } from './index.ts';
 import { ALL, MVP, MVP_SETS } from './scenario.ts';
 
 /**
@@ -34,6 +34,12 @@ function table(cardId: string, seed: number): { state: GameState; iid: string } 
   }
   const iid = take(cardId, 0);
   state.players[0].hand.push(iid);
+  // a transformed card needs its first form on the table (story 15.10)
+  const form = formsOf(ALL.get(cardId)!)?.[0];
+  if (form) {
+    state.players[0].characters[0] = take(form, 0);
+    state.instances[state.players[0].characters[0]!]!.playedOnTurn = 1;
+  }
   return { state, iid };
 }
 

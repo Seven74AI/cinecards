@@ -123,7 +123,8 @@
       "set": "the-mask",
       "name": "Dorian (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -140,11 +141,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Dorian (humain) » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "tm-dorian-humain"
+              ]
             }
           ]
         },
@@ -154,12 +157,33 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous infligez -120 PV à votre arrivée, de plus après 2 tours vous gagnez +40 ATQ/cartes adverses blessées.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "damage",
+              "target": "chosenEnemy",
+              "amount": 120
+            },
+            {
+              "op": "schedule",
+              "in": 2,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "self",
+                  "atk": {
+                    "n": 40,
+                    "per": {
+                      "who": "enemies",
+                      "filter": {
+                        "wounded": true
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         },
@@ -263,14 +287,8 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
-          "effects": [
-            {
-              "op": "unsupported",
-              "note": "À traduire"
-            }
-          ]
+          "kind": "flavor",
+          "text": "Carte sans coût : elle se joue gratuitement depuis la main."
         },
         {
           "name": "Il s'agit en fait du masque de Loki ... Ou alors le Masque du Masque",
@@ -278,12 +296,18 @@
             "icon": "eye",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onPlay",
           "text": "Permet à la carte « Stanley Ipkiss » de se transformer en la carte « The Mask ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transform",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "tm-stanley-ipkiss"
+                ]
+              },
+              "into": "tm-the-mask-transforme"
             }
           ]
         }
@@ -417,7 +441,8 @@
         "The Mask"
       ],
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -437,8 +462,7 @@
           "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "tokenOnly"
             }
           ]
         },
@@ -463,12 +487,29 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onDeath",
           "text": "Lorsque la carte « The Mask » meurt, elle redevient « Stanley Ipkiss », mais un p'tit peu plus fort : +30 ATQ / +30 PV.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "summonFrom",
+              "ids": [
+                "tm-stanley-ipkiss"
+              ],
+              "zones": [
+                "hand",
+                "anyGraveyard"
+              ]
+            },
+            {
+              "op": "modify",
+              "target": "allAllies",
+              "filter": {
+                "ids": [
+                  "tm-stanley-ipkiss"
+                ]
+              },
+              "atk": 30,
+              "hp": 30
             }
           ]
         }

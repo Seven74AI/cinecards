@@ -75,12 +75,72 @@
             "icon": "star",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Lors de votre arrivée vous rechargez « Le flingue de XXX » s'il est équipé sur 1 carte ; s'il se trouve dans un deck il passe dans votre main.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "if",
+              "cond": {
+                "allyOnBoard": "xx-le-flingue-de-xxx"
+              },
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "chosenEnemy",
+                  "status": "asleep",
+                  "turns": 2
+                },
+                {
+                  "op": "schedule",
+                  "in": 1,
+                  "effects": [
+                    {
+                      "op": "status",
+                      "target": "chosenEnemy",
+                      "status": "poison",
+                      "amount": 40,
+                      "turns": 4
+                    }
+                  ]
+                },
+                {
+                  "op": "schedule",
+                  "in": 2,
+                  "effects": [
+                    {
+                      "op": "modify",
+                      "target": "bearer",
+                      "ids": [
+                        "xx-le-flingue-de-xxx"
+                      ],
+                      "atk": 80,
+                      "turns": 1
+                    }
+                  ]
+                },
+                {
+                  "op": "schedule",
+                  "in": 3,
+                  "effects": [
+                    {
+                      "op": "damage",
+                      "target": "allEnemies",
+                      "amount": 50
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "op": "fetch",
+                  "ids": [
+                    "xx-le-flingue-de-xxx"
+                  ],
+                  "zones": [
+                    "deck"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -438,12 +498,66 @@
             "icon": "bolt",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Fléchette 1 : endort 1 carte pendant 2 tours. Fléchette 2 : empoisonne 1 carte pendant 4 tours -40 PV/t. Fléchette 3 : +80 ATQ à votre prochaine attaque. Fléchette 4 : TOUTE la table adverse subit : -50 PV. 1 fléchette est utilisable par tour dans l'ordre indiqué, de plus les effets sont doublés si « Xender Cage » est le porteur.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "equip",
+              "target": "chosenAlly",
+              "exactly": true
+            },
+            {
+              "op": "if",
+              "cond": {
+                "worn": true
+              },
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "chosenEnemy",
+                  "status": "asleep",
+                  "turns": 2
+                }
+              ]
+            },
+            {
+              "op": "schedule",
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "chosenEnemy",
+                  "status": "poison",
+                  "amount": 40,
+                  "turns": 4
+                }
+              ]
+            },
+            {
+              "op": "schedule",
+              "in": 2,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "bearer",
+                  "atk": 80,
+                  "turns": 1
+                }
+              ]
+            },
+            {
+              "op": "schedule",
+              "in": 3,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "damage",
+                  "target": "allEnemies",
+                  "amount": 50
+                }
+              ]
             }
           ]
         }

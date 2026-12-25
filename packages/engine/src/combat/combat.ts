@@ -31,6 +31,9 @@ function hasHaste(g: G, iid: string): { selfDamage: number } | null {
   return null;
 }
 
+/** Coins `player` pays for each attack (`attackTax` of the opponent's cards, story 15.10). */
+const attackTax = (g: G, player: PlayerId): number => board(g).filter((b) => b.player !== player).flatMap((b) => passives(g, b.iid, 'attackTax')).reduce((n, e) => n + (e.amount ?? 1), 0);
+
 export function canAttack(g: G, iid: string): RuleError | null {
   const loc = onBoard(g, iid);
   if (!loc || loc.kind !== 'characters') return { code: 'NOT_ON_BOARD' };
@@ -41,6 +44,8 @@ export function canAttack(g: G, iid: string): RuleError | null {
   if (passives(g, iid, 'cannotAttack').some((e) => isLive(g, e, iid))) return { code: 'CANNOT_ATTACK' };
   if (i.playedOnTurn >= g.s.players[loc.player].turnNumber && !hasHaste(g, iid)) return { code: 'SUMMONING_SICK' };
   if (i.attacksUsed >= attacksAllowed(g, iid)) return { code: 'NO_ATTACK_LEFT' };
+  const tax = attackTax(g, loc.player);
+  if (tax > g.s.players[loc.player].coins) return { code: 'NOT_ENOUGH_COINS', params: { cost: tax, coins: g.s.players[loc.player].coins } };
   return null;
 }
 
@@ -49,6 +54,9 @@ export function validateTarget(g: G, attacker: string, player: PlayerId, target:
   const foe = other(player);
   const { all, taunting } = attackable(g, foe);
   const precision = hasStatus(g, attacker, 'precision');
+  // "vous ne pouvez viser une autre cible jusqu'à ce qu'elle meure" (story 15.10)
+  const held = passives(g, attacker, 'lockOn').length ? all.find((b) => b.iid === inst(g, attacker).lastTarget) : undefined;
+  if (held && !(target.kind === 'card' && target.iid === held.iid)) return { code: 'TAUNTED', params: { name: cardOf(g, held.iid).name } };
   const taunted: RuleError | null = taunting.length && !precision ? { code: 'TAUNTED', params: { name: cardOf(g, taunting[0]!.iid).name } } : null;
   if (target.kind === 'player') {
     if (target.player !== foe) return { code: 'INVALID_TARGET' };
@@ -235,6 +243,11 @@ export function attack(g: G, player: PlayerId, attacker: string, target: Target)
   const bad = validateTarget(g, attacker, player, target);
   if (bad) return { ok: false, error: bad };
 
+  const tax = attackTax(g, player);
+  if (tax) {
+    g.s.players[player].coins -= tax;
+    g.ev.push({ type: 'coinsLost', player, amount: tax });
+  }
   inst(g, attacker).attacksUsed += 1;
   strike(g, player, attacker, target);
   inst(g, attacker).statuses = inst(g, attacker).statuses.filter((s) => s.kind !== 'precision');

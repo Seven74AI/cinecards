@@ -1,6 +1,16 @@
 {
   "notACard": ["communes", "commune", "COMMUNE", "rare", "flics", "féminin", "transformée", "Canin", "Max-Payne"],
   "cards": {
+    "dv-la-chair-des-anges-dechus": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "freeForm"}]}
+      ]
+    },
+    "dv-carte-fusion-niv-1": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "fuse", "target": "chosenAlly", "count": 2, "exactly": true}]}
+      ]
+    },
     "dv-ytp-bite-parker": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "stealFromHand", "count": 2}, {"op": "pickCards", "count": 1, "exactly": true, "except": "previous"}, {"op": "give", "target": "previous"}]}

@@ -340,7 +340,8 @@
       "set": "mario-bros",
       "name": "Le musicien (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -357,11 +358,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Le musicien (humain) » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "mb-le-musicien-humain"
+              ]
             }
           ]
         },
@@ -375,8 +378,11 @@
           "text": "Vous êtes resté gentil après la transformation. Vos attaques visent 1/2 vos ALLIÉS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "onAttack",
+              "allyTargetOn": [
+                1,
+                3
+              ]
             }
           ]
         },
@@ -386,12 +392,17 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous soignez +150 PV aux cartes alliées du MÊME type que celle-ci. (ne s'applique QUE sur les cartes blessées)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "heal",
+              "target": "allAllies",
+              "filter": {
+                "element": "same",
+                "wounded": true
+              },
+              "amount": 150
             }
           ]
         }
@@ -1098,7 +1109,8 @@
       "set": "mario-bros",
       "name": "Roi Koopa (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -1115,11 +1127,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Roi-Koopa » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "mb-roi-koopa"
+              ]
             }
           ]
         },
@@ -1203,12 +1217,30 @@
             "icon": "leaf",
             "count": 2
           },
-          "kind": "active",
+          "kind": "onPlay",
           "text": "Transforme une carte de votre choix en un singe ridicule : +10 PV/+10 ATQ ; de plus MOITIÉ de stats pour « Roi-Koopa ».",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "setStats",
+              "target": "chosen",
+              "atk": 10,
+              "hp": 10
+            },
+            {
+              "op": "loseEffects",
+              "target": "previous"
+            },
+            {
+              "op": "scale",
+              "target": "all",
+              "filter": {
+                "ids": [
+                  "mb-roi-koopa",
+                  "mb-roi-koopa-transforme"
+                ]
+              },
+              "atkPct": -50,
+              "hpPct": -50
             }
           ]
         }

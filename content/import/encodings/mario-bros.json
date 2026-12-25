@@ -3,6 +3,11 @@
     "charge"
   ],
   "cards": {
+    "mb-un-p-tit-singe": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "setStats", "target": "chosen", "atk": 10, "hp": 10}, {"op": "loseEffects", "target": "previous"}, {"op": "scale", "target": "all", "filter": {"ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"]}, "atkPct": -50, "hpPct": -50}]}
+      ]
+    },
     "mb-il-a-une-b-bo-bombe": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "loseEffects", "target": "allEnemies", "filter": {"ids": ["mb-roi-koopa", "mb-roi-koopa-transforme"]}, "choose": true}, {"op": "status", "target": "allEnemies", "status": "poison", "amount": 50, "turns": 3}]}
@@ -76,7 +81,12 @@
       ]
     },
     "mb-le-musicien-transforme": {
-      "checked": true
+      "checked": true,
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["mb-le-musicien-humain"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Le musicien (humain) » déjà sur ta table, et prend sa place."},
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "onAttack", "allyTargetOn": [1, 3]}]},
+        {"kind": "onPlay", "effects": [{"op": "heal", "target": "allAllies", "filter": {"element": "same", "wounded": true}, "amount": 150}]}
+      ]
     },
     "mb-mario-luigi": {
       "aliases": ["Frères Mario", "Mario&Luigi", "Luigi & Mario"],
@@ -160,20 +170,11 @@
     },
     "mb-roi-koopa-transforme": {
       "checked": true,
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["mb-roi-koopa"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Roi-Koopa » déjà sur ta table, et prend sa place."},
       "abilities": [
-        {
-          "kind": "onAttack",
-          "effects": [
-            {
-              "op": "status",
-              "target": "defender",
-              "status": "poison",
-              "amount": 50
-            }
-          ]
-        },
-        { "kind": "startOfTurn", "effects": [{ "op": "every", "turns": 3 }, { "op": "heal", "target": "self", "amount": 70 }] },
-        { "kind": "onPlay", "effects": [{ "op": "fetch", "ids": ["mb-princesse-daisy", "mb-le-collier-de-daisy"], "zones": ["anyGraveyard", "enemyBoard"] }] }
+        {"kind": "onAttack", "effects": [{"op": "status", "target": "defender", "status": "poison", "amount": 50}]},
+        {"kind": "startOfTurn", "effects": [{"op": "every", "turns": 3}, {"op": "heal", "target": "self", "amount": 70}]},
+        {"kind": "onPlay", "effects": [{"op": "fetch", "ids": ["mb-princesse-daisy", "mb-le-collier-de-daisy"], "zones": ["anyGraveyard", "enemyBoard"]}]}
       ]
     },
     "mb-la-grosse-berta": {

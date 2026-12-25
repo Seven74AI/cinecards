@@ -1,1 +1,19 @@
-{ "cards": {} }
+{ "cards": {
+    "bl-blon": {
+      "note": {"kind": "onPlay", "effects": [{"op": "token", "ids": ["bl-silicates"]}]},
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "token", "ids": ["bl-silicates"]}]}
+      ]
+    },
+    "bl-sauvegardes": {
+      "arrival": {"kind": "passive", "effects": [{"op": "tokenOnly"}]},
+      "abilities": [
+        null
+      ]
+    },
+    "bl-silicates": {
+      "arrival": {"kind": "passive", "effects": [{"op": "tokenOnly"}]},
+      "abilities": [
+        null
+      ]
+    }} }

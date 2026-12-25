@@ -179,12 +179,52 @@
             "icon": "bolt",
             "count": 3
           },
-          "kind": "active",
+          "kind": "onPlay",
           "text": "Équipez cette carte sur une de votre choix, à chaque attaque vous infligez -20 PV/ATQ supplémentaires au 1er tour, 2ème tour = x2, etc.. jusqu'à un MAXIMUM de -320 PV/ATQ. (5 tours) (Vous ne pouvez viser une autre cible jusqu'à ce qu'elle meure ; le Lazer est détruit si son porteur meurt)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "equip",
+              "target": "chosenAlly",
+              "exactly": true,
+              "abilities": [
+                0
+              ]
+            }
+          ],
+          "also": [
+            {
+              "kind": "afterAttack",
+              "effects": [
+                {
+                  "op": "modify",
+                  "target": "defender",
+                  "filter": {
+                    "category": "character"
+                  },
+                  "atk": {
+                    "double": {
+                      "card": "cg-le-lazer-equipement",
+                      "first": -20,
+                      "turns": 5
+                    }
+                  },
+                  "hp": {
+                    "double": {
+                      "card": "cg-le-lazer-equipement",
+                      "first": -20,
+                      "turns": 5
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "lockOn"
+                }
+              ]
             }
           ]
         }

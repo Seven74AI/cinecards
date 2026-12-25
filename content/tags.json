@@ -5,5 +5,6 @@
   "fantome": ["cp-carrigan-transformee", "cp-casper-1995-r-i-p", "cp-crapule", "cp-les-cleons-de-casper"],
   "nellwin": ["wi-burglekutt", "wi-grand-aldwin", "wi-mims-ranon", "wi-vohnkar", "wi-willow-uffgood"],
   "huit": ["pm-colonel-guetti", "pm-cuisto-du-8", "pm-general-bethleem", "pm-lieutnant-du-8"],
-  "vehicule": ["ce-le-taxi-a-corben", "rr-benny"]
+  "vehicule": ["ce-le-taxi-a-corben", "rr-benny"],
+  "transforme": ["cp-carrigan-transformee", "rr-le-juge-de-mort-transforme", "ju-peter-transforme", "pi-lorenzini-transforme", "tm-dorian-transforme", "tm-the-mask-transforme", "el-agent-kruger-transforme", "el-max-dacosta-transforme", "mb-le-musicien-transforme", "mb-roi-koopa-transforme", "wi-reine-bavmorda-transformee"]
 }

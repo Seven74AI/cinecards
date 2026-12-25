@@ -1,6 +1,12 @@
 {
   "notACard": ["canin"],
   "cards": {
+    "tm-masque-de-loki": {
+      "arrival": {"kind": "flavor", "text": "Carte sans coût : elle se joue gratuitement depuis la main."},
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "transform", "target": "allAllies", "filter": {"ids": ["tm-stanley-ipkiss"]}, "into": "tm-the-mask-transforme"}]}
+      ]
+    },
     "tm-dorian-humain": {
       "aliases": ["Dorian"],
       "abilities": [
@@ -10,10 +16,11 @@
       ]
     },
     "tm-dorian-transforme": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["tm-dorian-humain"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Dorian (humain) » déjà sur ta table, et prend sa place."},
       "abilities": [
-        null,
-        { "kind": "passive", "effects": [{ "op": "attackBonusVs", "filter": { "maxHp": 79 }, "atk": 1000 }] },
-        { "kind": "passive", "effects": [{ "op": "onKill", "reattack": true }] }
+        {"kind": "onPlay", "effects": [{"op": "damage", "target": "chosenEnemy", "amount": 120}, {"op": "schedule", "in": 2, "while": "onBoard", "effects": [{"op": "modify", "target": "self", "atk": {"n": 40, "per": {"who": "enemies", "filter": {"wounded": true}}}}]}]},
+        {"kind": "passive", "effects": [{"op": "attackBonusVs", "filter": {"maxHp": 79}, "atk": 1000}]},
+        {"kind": "passive", "effects": [{"op": "onKill", "reattack": true}]}
       ]
     },
     "tm-stanley-ipkiss": {
@@ -25,9 +32,10 @@
     },
     "tm-the-mask-transforme": {
       "aliases": ["The Mask"],
+      "arrival": {"kind": "passive", "effects": [{"op": "tokenOnly"}]},
       "abilities": [
-        { "kind": "passive", "effects": [{ "op": "multiAttack", "count": 2 }] },
-        null
+        {"kind": "passive", "effects": [{"op": "multiAttack", "count": 2}]},
+        {"kind": "onDeath", "effects": [{"op": "summonFrom", "ids": ["tm-stanley-ipkiss"], "zones": ["hand", "anyGraveyard"]}, {"op": "modify", "target": "allAllies", "filter": {"ids": ["tm-stanley-ipkiss"]}, "atk": 30, "hp": 30}]}
       ]
     },
     "tm-charlie": {

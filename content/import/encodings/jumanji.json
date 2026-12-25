@@ -1,6 +1,12 @@
 {
   "notACard": ["Jumanji", "JUMANJI"],
   "cards": {
+    "ju-coffret-jumanji": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "chosenEnemy", "status": "stunned", "count": 4, "while": "onBoard"}, {"op": "status", "target": "previous", "status": "poison", "amount": 50, "while": "onBoard"}], "also": [{"kind": "startOfTurn", "effects": [{"op": "status", "target": "chosenEnemy", "status": "stunned", "count": 4, "while": "onBoard"}, {"op": "status", "target": "previous", "status": "poison", "amount": 50, "while": "onBoard"}]}]},
+        {"kind": "onPlay", "effects": [{"op": "schedule", "who": "opponent", "times": 99, "in": 1, "while": "onBoard", "effects": [{"op": "dice", "branches": [{"min": 5, "max": 6, "effects": [{"op": "release"}]}]}]}]}
+      ]
+    },
     "ju-alan-parrish": {
       "aliases": ["Allan-Parrish", "Alan", "Allan"],
       "abilities": [

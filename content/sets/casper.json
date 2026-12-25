@@ -395,12 +395,49 @@
             "icon": "star",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Tant que la demeure Applegate est sur le terrain le passif de TOUS les fantômes devient permanent ; de plus si « Chris Carson » est sur le terrain il peut se réfugier dans la demeure à chaque tour.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allAllies",
+              "status": "untouchable",
+              "filter": {
+                "ids": [
+                  "cp-chris-carson"
+                ]
+              },
+              "while": "onBoard"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAllyPlayed",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "untouchable",
+                  "filter": {
+                    "ids": [
+                      "cp-chris-carson"
+                    ]
+                  },
+                  "while": "onBoard"
+                }
+              ]
+            },
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "cleanse",
+                  "target": "allAllies",
+                  "filter": {
+                    "tag": "fantome"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -710,7 +747,8 @@
       "name": "Carrigan (transformée)",
       "tags": [
         "feminin",
-        "fantome"
+        "fantome",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -727,11 +765,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Carrigan » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "cp-carrigan"
+              ]
             }
           ]
         },
@@ -745,8 +785,10 @@
           "text": "Fantôme : vous hantez le terrain et restez 5 tours de plus après votre mort avec la moitié de vos STATS.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "surviveDeath",
+              "times": 1,
+              "statsPct": -50,
+              "turns": 5
             }
           ]
         },
@@ -760,8 +802,8 @@
           "text": "Oblige votre adversaire à payer 1 pièce par attaque.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "attackTax",
+              "amount": 1
             }
           ]
         },
@@ -771,12 +813,52 @@
             "icon": "eye",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Tant que le fantôme de Carrigan est sur le terrain, TOUTES les cartes COMMUNES et RARES fuient dans les mains de leur propriétaire.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "returnToHand",
+              "target": "all",
+              "filter": {
+                "rarity": [
+                  "commune",
+                  "rare"
+                ]
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "onEnemyPlayed",
+              "effects": [
+                {
+                  "op": "returnToHand",
+                  "target": "event",
+                  "filter": {
+                    "category": "character",
+                    "rarity": [
+                      "commune",
+                      "rare"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "onAllyPlayed",
+              "effects": [
+                {
+                  "op": "returnToHand",
+                  "target": "event",
+                  "filter": {
+                    "category": "character",
+                    "rarity": [
+                      "commune",
+                      "rare"
+                    ]
+                  }
+                }
+              ]
             }
           ]
         },

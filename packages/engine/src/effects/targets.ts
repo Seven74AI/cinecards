@@ -74,6 +74,12 @@ function resolveFresh(g: G, e: Eff, ctx: EffectCtx, key: Eff): string[] {
     if (!iid || !g.s.instances[iid] || (e.op !== 'take' && !onBoard(g, iid)) || !cardMatches(cardOf(g, iid), e.filter, cardOf(g, ctx.source))) return [];
     return [iid];
   }
+  // the character that wears the source, or the equipment with these ids; the card set aside by `mark` (story 15.10)
+  if (spec === 'bearer' || spec === 'marked') {
+    const iid = spec === 'marked' ? ctx.marked : e.ids ? board(g).map((b) => inst(g, b.iid)).find((i) => (e.ids as string[]).includes(i.cardId) && i.wornBy)?.wornBy : inst(g, ctx.source).wornBy;
+    const loc = iid ? onBoard(g, iid) : undefined;
+    return loc && matches(g, ctx.player, ctx.source, loc, 'all', e.filter) ? [loc.iid] : [];
+  }
   // the cards with these ids, wherever they lie face up or in a hand (story 15.9)
   if (spec === 'named') return g.s.players.flatMap((p) => [...p.hand, ...p.graveyard, ...p.characters, ...p.terrains, ...p.spells]).filter((iid): iid is string => !!iid && (e.ids as string[]).includes(g.s.instances[iid]!.cardId));
   // the other card of the fight; an effect `filter` restricts it (story 15.4: "si la cible a 70 PV ou moins")

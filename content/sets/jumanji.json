@@ -93,12 +93,43 @@
             "icon": "leaf",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Vous enfermez jusqu'à 4 cartes adverses par tour DANS le Jumanji, ces cartes perdent -50 PV/tour jusqu'à ce que le Jeu soit détruit OU qu'elles meurent.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenEnemy",
+              "status": "stunned",
+              "count": 4,
+              "while": "onBoard"
+            },
+            {
+              "op": "status",
+              "target": "previous",
+              "status": "poison",
+              "amount": 50,
+              "while": "onBoard"
+            }
+          ],
+          "also": [
+            {
+              "kind": "startOfTurn",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "chosenEnemy",
+                  "status": "stunned",
+                  "count": 4,
+                  "while": "onBoard"
+                },
+                {
+                  "op": "status",
+                  "target": "previous",
+                  "status": "poison",
+                  "amount": 50,
+                  "while": "onBoard"
+                }
+              ]
             }
           ]
         },
@@ -108,12 +139,31 @@
             "icon": "leaf",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "À chaque tour, votre adversaire peut lancer les dés pour tenter de faire sortir l'une de ses cartes du Jumanji s'il obtient un 5 ou un 6.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "schedule",
+              "who": "opponent",
+              "times": 99,
+              "in": 1,
+              "while": "onBoard",
+              "effects": [
+                {
+                  "op": "dice",
+                  "branches": [
+                    {
+                      "min": 5,
+                      "max": 6,
+                      "effects": [
+                        {
+                          "op": "release"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -293,7 +343,8 @@
       "set": "jumanji",
       "name": "Peter (transformé)",
       "tags": [
-        "masculin"
+        "masculin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",

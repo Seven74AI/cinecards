@@ -1,12 +1,12 @@
 import { RULES } from '../rules.ts';
 import { randomInt, rollD6 } from '../rng.ts';
 import { roundDamage } from '../state/compute-stats.ts';
-import { ownPiles } from '../state/helpers.ts';
+import { newInstance, ownPiles } from '../state/helpers.ts';
 import type { OngoingEffect, PlayerId, Status } from '../types.ts';
 import { board, holds, cardMatches, cardOf, characters, coinCap, immuneTo, inst, matches, onBoard, rulesOf, stats, type Eff, type G } from '../ctx.ts';
 import { drawAndTell, pileOf } from '../turn/turn.ts';
 import { emit, queueOf } from './triggers.ts';
-import { changeSide, checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, homeOf, processDeaths, resetInstance, summon, toHand } from './core.ts';
+import { changeSide, checkWinner, damage, damagePlayer, destroy, detach, heal, healPlayer, homeOf, processDeaths, resetInstance, summon, toGraveyard, toHand } from './core.ts';
 import { enterPlay } from '../play/play.ts';
 import { findSummon, minOf, resolveTargets, type EffectCtx } from './targets.ts';
 
@@ -308,6 +308,8 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
 
     case 'status':
       for (const t of resolveTargets(g, e, ctx)) {
+        // a card immune to this harm does not get it (story 15.10)
+        if (NEGATIVE.includes(e.status) && e.status !== 'silence' && immuneTo(g, t, e.status)) continue;
         const st: Status = { kind: e.status, source: ctx.source, ...(e.amount !== undefined ? { amount: e.amount } : {}), ...(e.turns !== undefined ? { turnsLeft: e.turns } : {}), ...(e.times ? { times: e.times } : {}), ...(e.oneIn ? { oneIn: e.oneIn } : {}), ...(e.attackOnly ? { attackOnly: true as const } : {}), ...(e.while === 'onBoard' ? { bound: true as const } : {}) };
         inst(g, t).statuses.push(st);
         g.ev.push({ type: 'statusApplied', target: t, status: st.kind, ...(e.turns !== undefined ? { turns: e.turns } : {}) });
@@ -855,6 +857,75 @@ function runOne(g: G, e: Eff, ctx: EffectCtx): void {
       }
       return;
 
+    // --- story 15.10: transformations, fusion, worn equipment
+    case 'transform':
+      // each target becomes the card `into`, wherever that card is (made for the occasion if it is nowhere)
+      for (const t of resolveTargets(g, e, ctx)) {
+        const where = onBoard(g, t);
+        if (!where || where.kind !== 'characters') continue;
+        const form = Object.values(g.s.instances).find((i) => i.cardId === e.into && !onBoard(g, i.iid) && zoneOf(g, i.iid)) ?? newInstance(g.s, e.into, where.player, g.catalog.get(e.into)!);
+        toGraveyard(g, t);
+        detach(g, form.iid);
+        resetInstance(g, form.iid);
+        enterPlay(g, where.player, form.iid, where.slot, 0);
+      }
+      return;
+
+    case 'token':
+      // cards that no pile holds enter play on my table, one of each id, `count` times, while there is room
+      for (let k = 0; k < (e.count ?? 1); k++) for (const id of e.ids as string[]) if (g.s.players[ctx.player].characters.includes(null)) enterPlay(g, ctx.player, newInstance(g.s, id, ctx.player, g.catalog.get(id)!).iid, undefined, 0);
+      return;
+
+    case 'equip': {
+      // the target wears the source: `atk` / `hp`, and the source's abilities number `abilities`, until one of them leaves
+      const [t] = resolveTargets(g, e, ctx);
+      const me = onBoard(g, ctx.source);
+      if (!me) return;
+      if (!t) {
+        toGraveyard(g, ctx.source);
+        return;
+      }
+      inst(g, ctx.source).wornBy = t;
+      if (e.atk || e.hp) {
+        inst(g, t).modifiers.push({ source: ctx.source, label, atk: e.atk ?? 0, hp: e.hp ?? 0 });
+        g.ev.push({ type: 'modified', target: t, atk: e.atk ?? 0, hp: e.hp ?? 0, label });
+      }
+      giveAbilities(g, t, ((e.abilities ?? []) as number[]).map((ability) => ({ cardId: inst(g, ctx.source).cardId, ability })), ctx.source, me.player, false, true);
+      return;
+    }
+
+    case 'link':
+      // the targets die with the source
+      inst(g, ctx.source).linked = [...(inst(g, ctx.source).linked ?? []), ...resolveTargets(g, e, ctx)];
+      return;
+
+    case 'fuse': {
+      // the first target takes the stats and the abilities of the second, which goes to the graveyard without dying
+      const [a, b] = resolveTargets(g, e, ctx);
+      if (!a || !b) return;
+      const add = stats(g, b);
+      const got = originOf(g, b);
+      inst(g, a).modifiers.push({ source: ctx.source, label, atk: add.atk, hp: add.hp });
+      g.ev.push({ type: 'modified', target: a, atk: add.atk, hp: add.hp, label });
+      toGraveyard(g, b);
+      giveAbilities(g, a, got, b, ctx.player, false);
+      return;
+    }
+
+    case 'release': {
+      // one card at random is freed from what the source holds it with
+      const held = characters(g).filter((b) => inst(g, b.iid).statuses.some((x) => x.bound && x.source === ctx.source));
+      if (!held.length) return;
+      const i = inst(g, held[randomInt(g.s, held.length)]!.iid);
+      i.statuses = i.statuses.filter((x) => !(x.bound && x.source === ctx.source));
+      g.ev.push({ type: 'cleansed', target: i.iid });
+      return;
+    }
+
+    case 'freeForm':
+      g.s.players[ctx.player].freeForm = true;
+      return;
+
     // attack-time ops used inside onAttacked / onAttack passives
     case 'cancelAttack':
       ctx.cancelAttack = true;
@@ -886,11 +957,11 @@ function originOf(g: G, iid: string): Origin[] {
     .filter((k) => !JSON.stringify(cardOf(g, iid).abilities[k]!).includes('"copyEffects"'))
     .map((k) => (k < own ? { cardId: i.cardId, ability: k } : { cardId: i.gained![k - own]!.cardId, ability: i.gained![k - own]!.ability }));
 }
-function giveAbilities(g: G, to: string, list: Origin[], source: string, player: PlayerId, arrive: boolean): void {
+function giveAbilities(g: G, to: string, list: Origin[], source: string, player: PlayerId, arrive: boolean, bound = false): void {
   if (!list.length) return;
   const i = inst(g, to);
   const first = g.catalog.get(i.cardId)!.abilities.length + (i.gained?.length ?? 0);
-  i.gained = [...(i.gained ?? []), ...list.map((x) => ({ ...x, source }))];
+  i.gained = [...(i.gained ?? []), ...list.map((x) => ({ ...x, source, ...(bound ? { bound: true as const } : {}) }))];
   const card = cardOf(g, to);
   g.ev.push({ type: 'abilitiesGained', target: to, names: list.map((_, k) => card.abilities[first + k]!.name) });
   if (arrive) list.forEach((_, k) => rulesOf(card.abilities[first + k]!).forEach((r) => r.kind === 'onPlay' && queueOf(g).push({ source: to, ability: first + k, player, trigger: 'onPlay', ...(r.extra ? { effects: r.effects } : {}) })));
@@ -936,13 +1007,19 @@ const printedHp = (card: { hp?: unknown }): number => (Array.isArray(card.hp) ? 
  * `{ n, per: { zone } }` n for each card of a zone (hand, enemyHand, graveyard, enemyGraveyard, anyGraveyard);
  * `{ roll: n }` n times the die rolled earlier in the ability;
  * `{ eventPct }` a percentage of the damage that woke the ability; `{ previous: n }` n for each card of the previous effect;
+ * `{ double: { card, first, turns } }` first, doubled each turn since the equipment `card` was put on, for `turns` turns (15.10);
  * `{ eventCost: n }` n times the printed cost of the card of the event (story 15.7); `{ coins: n }` n times my coins (15.8);
  * `{ pct, stat, of }` a percentage of the current `atk` or `hp` of `self` or of the `target` being affected.
  */
 export function num(g: G, v: unknown, ctx: EffectCtx, target?: string): number {
   if (typeof v === 'number') return v;
   if (!v || typeof v !== 'object') return 0;
-  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number; coins?: number };
+  const x = v as { n?: number; per?: { who?: string; filter?: Eff['filter']; zone?: string }; roll?: number; eventPct?: number; previous?: number; pct?: number; stat?: 'atk' | 'hp'; of?: 'self' | 'target' | 'event' | 'marked'; eventCost?: number; coins?: number; double?: { card: string; first: number; turns: number } };
+  if (x.double) {
+    const worn = Object.values(g.s.instances).find((i) => i.cardId === x.double!.card && i.wornBy === ctx.source);
+    const n = worn ? g.s.players[worn.owner].turnNumber - worn.playedOnTurn : Infinity;
+    return n < x.double.turns ? x.double.first * 2 ** n : 0;
+  }
   if (x.coins !== undefined) return x.coins * g.s.players[ctx.player].coins;
   if (x.roll !== undefined) return x.roll * (ctx.roll ?? 0);
   if (x.eventPct !== undefined) return roundDamage(((ctx.amount ?? 0) * x.eventPct) / 100);

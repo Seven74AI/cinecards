@@ -1,7 +1,7 @@
 import { RULES } from '../rules.ts';
 import { roundDamage } from '../state/compute-stats.ts';
 import type { PlayerId } from '../types.ts';
-import { board, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, rulesOf, stats, type G } from '../ctx.ts';
+import { board, isToken, cardMatches, cardOf, characters, cycleActive, hasStatus, inst, isLive, onBoard, passives, rulesOf, stats, type G } from '../ctx.ts';
 import { emit } from './triggers.ts';
 
 /** Clears a card's in-play state when it leaves the table. */
@@ -18,6 +18,8 @@ export function resetInstance(g: G, iid: string): void {
   delete i.gained;
   delete i.control;
   delete i.lastHitBy;
+  delete i.wornBy;
+  delete i.linked;
   if (i.bodyDamage) i.bodyDamage = i.bodyDamage.map(() => 0);
 }
 
@@ -29,6 +31,14 @@ export function removeFromBoard(g: G, iid: string): PlayerId | null {
   for (const i of Object.values(g.s.instances)) {
     if (i.statuses.some((s) => s.bound && s.source === iid)) i.statuses = i.statuses.filter((s) => !s.bound || s.source !== iid);
     if (i.gained?.some((x) => x.bound && x.source === iid)) i.gained = i.gained.filter((x) => !x.bound || x.source !== iid);
+  }
+  // an equipment takes its bonuses with it, and leaves with the card that wears it (story 15.10)
+  const bearer = inst(g, iid).wornBy;
+  if (bearer && g.s.instances[bearer]) inst(g, bearer).modifiers = inst(g, bearer).modifiers.filter((m) => m.source !== iid);
+  for (const b of board(g)) {
+    if (inst(g, b.iid).wornBy !== iid) continue;
+    toGraveyard(g, b.iid);
+    g.ev.push({ type: 'cardDestroyed', iid: b.iid, owner: inst(g, b.iid).owner });
   }
   return where.player;
 }
@@ -65,7 +75,7 @@ export function toGraveyard(g: G, iid: string): void {
   const owner = homeOf(g, iid);
   resetInstance(g, iid);
   inst(g, iid).owner = owner;
-  g.s.players[owner].graveyard.push(iid);
+  if (!isToken(cardOf(g, iid))) g.s.players[owner].graveyard.push(iid);
 }
 
 /** Takes a card out of wherever it is (table, hands, graveyards, piles) and says where it was. */
@@ -242,6 +252,14 @@ function preventDeath(g: G, iid: string): boolean {
       }
       i.survivals = (i.survivals ?? 0) + 1;
       setRemainingHp(g, iid, e.hp ?? 10);
+      if (e.statsPct) {
+        // "vous hantez le terrain" (story 15.10): it stays with a share of its printed stats, for a number of turns
+        const st = stats(g, iid);
+        const share = (v: number) => Math.sign(e.statsPct) * roundDamage((v * Math.abs(e.statsPct)) / 100);
+        i.modifiers = [{ source: iid, label: e._ability.name, atk: share(st.baseAtk), hp: share(st.baseHp) }];
+        i.damage = 0;
+        (g.s.ongoing ??= []).push({ source: iid, ability: e._index, player: i.owner, label: e._ability.name, effects: [{ op: 'destroy', target: 'self' }], clock: i.owner, since: i.playedOnTurn, wait: e.turns ?? 1, times: 1 });
+      }
       if (e.atkLoss) i.modifiers.push({ source: iid, label: e._ability.name, atk: -e.atkLoss, hp: 0 });
       g.ev.push({ type: 'deathPrevented', iid, label: e._ability.name });
       return true;
@@ -280,12 +298,13 @@ export function destroy(g: G, iid: string): void {
   if (!where) return;
   const owner = inst(g, iid).owner;
   const silenced = hasStatus(g, iid, 'silence');
-  const { lastTarget, lastHitBy } = inst(g, iid);
+  const { lastTarget, lastHitBy, linked } = inst(g, iid);
   // read before the card forgets what it lost or got
   const card = cardOf(g, iid);
   toGraveyard(g, iid);
   g.ev.push({ type: 'cardDestroyed', iid, owner });
   emit(g, { type: 'died', iid, owner, silenced, card, ...(lastTarget ? { lastTarget } : {}), ...(lastHitBy ? { killer: lastHitBy } : {}) });
+  for (const t of linked ?? []) destroy(g, t);
 }
 
 /** Sends every character at 0 hp to the graveyard, unless something prevents it. Repeats until stable. */

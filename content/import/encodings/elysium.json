@@ -1,6 +1,12 @@
 {
   "notACard": ["Robots d'Armadin", "Robots D'Armadin", "BLAME"],
   "cards": {
+    "el-agent-kruger-transforme": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["el-agent-kruger"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Agent Krüger » déjà sur ta table, et prend sa place."},
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "self", "status": "shield", "amount": 120}], "also": [{"kind": "onAttack", "effects": [{"op": "heal", "target": "self", "amount": 50}]}, {"kind": "passive", "effects": [{"op": "taunt"}, {"op": "immuneTo", "kinds": ["silence", "poison", "stunned", "asleep"]}]}, {"kind": "onDeath", "effects": [{"op": "damage", "target": "all", "amount": {"pct": 50, "stat": "atk", "of": "self"}}]}]}
+      ]
+    },
     "el-p-tite-mousse": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "modify", "target": "chosenAlly", "atk": {"n": 50, "per": {"who": "enemies"}}}, {"op": "modify", "target": "allEnemies", "atk": -50}]},
@@ -14,17 +20,17 @@
     },
     "el-agent-kruger": {
       "aliases": ["Krüger"],
-      "note": { "kind": "passive", "effects": [{ "op": "haste" }] },
+      "note": {"kind": "passive", "effects": [{"op": "haste"}]},
       "abilities": [
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "revive", "count": 2, "from": "anyGraveyard", "to": "hand", "order": "chosen", "filter": { "minCost": 8 } }] }
+        {"kind": "passive", "effects": [{"op": "atkCap", "max": 90}]},
+        {"kind": "onPlay", "effects": [{"op": "revive", "count": 2, "from": "anyGraveyard", "to": "hand", "order": "chosen", "filter": {"minCost": 8}}]}
       ]
     },
     "el-spider": {
       "abilities": [
-        null,
-        null,
-        { "kind": "onPlay", "effects": [{ "op": "setStats", "target": "chosen", "filter": { "minAtk": 100 }, "atk": 100 }, { "op": "destroy", "target": "chosen", "filter": { "maxHp": 120 } }] }
+        {"kind": "startOfTurn", "effects": [{"op": "token", "ids": ["bl-silicates", "bl-sauvegardes"]}], "also": []},
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "self", "status": "untouchable", "turns": 3}, {"op": "status", "target": "self", "status": "stunned", "turns": 3}]},
+        {"kind": "onPlay", "effects": [{"op": "setStats", "target": "chosen", "filter": {"minAtk": 100}, "atk": 100}, {"op": "destroy", "target": "chosen", "filter": {"maxHp": 120}}]}
       ]
     },
     "el-sandro": { "abilities": [null, { "kind": "onPlay", "effects": [{ "op": "giveTop" }] }] },
@@ -57,10 +63,11 @@
       ]
     },
     "el-max-dacosta-transforme": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["el-max-dacosta"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Max DaCosta » déjà sur ta table, et prend sa place."},
       "abilities": [
-        { "kind": "onAttack", "effects": [{ "op": "damageEnemies", "amount": 80 }] },
-        { "kind": "startOfTurn", "effects": [{ "op": "damage", "target": "self", "amount": 40 }, { "op": "modify", "target": "self", "atk": 30 }] },
-        { "kind": "onDeath", "effects": [{ "op": "status", "target": "allEnemies", "status": "poison", "amount": 60 }] }
+        {"kind": "onAttack", "effects": [{"op": "damageEnemies", "amount": 80}]},
+        {"kind": "startOfTurn", "effects": [{"op": "damage", "target": "self", "amount": 40}, {"op": "modify", "target": "self", "atk": 30}]},
+        {"kind": "onDeath", "effects": [{"op": "status", "target": "allEnemies", "status": "poison", "amount": 60}]}
       ]
     },
     "el-max-dacosta": {

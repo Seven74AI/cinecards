@@ -1,6 +1,11 @@
 {
   "notACard": ["L'Impératrice"],
   "cards": {
+    "hf-l-oooorine": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true, "atk": 80, "hp": 120, "filter": {"ids": ["hf-bastien", "hf-atreyu"]}}, {"op": "if", "cond": {"worn": true}, "effects": [{"op": "heal", "target": "chosenAlly", "amount": 150, "filter": {"wounded": true}}, {"op": "revive", "from": "enemyGraveyard", "count": 1}, {"op": "mark", "target": "chosenAlly"}, {"op": "modify", "target": "chosenAlly", "atk": {"pct": 50, "stat": "atk", "of": "marked"}}, {"op": "destroy", "target": "marked"}]}]}
+      ]
+    },
     "hf-le-neant": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "discardHand", "who": "both", "filter": {"notIds": ["hf-mork"]}}, {"op": "destroy", "target": "allBoard", "filter": {"notIds": ["hf-mork"]}}]}

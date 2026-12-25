@@ -4,6 +4,12 @@
     "commune"
   ],
   "cards": {
+    "hh-l-agent-strauss": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true}, {"op": "scale", "target": "bearer", "filter": {"role": "casse-couilles"}, "atkPct": 200, "hpPct": 200}]},
+        {"kind": "onPlay", "effects": [{"op": "chooseOne", "labels": ["Inverser ses PV et son ATQ", "+50 ATQ / +90 PV"], "options": [[{"op": "swapStats", "target": "bearer"}], [{"op": "modify", "target": "bearer", "atk": 50, "hp": 90}]]}]}
+      ]
+    },
     "hh-professeur-strauss-2": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "control", "target": "chosenEnemy", "filter": {"tag": "masculin", "maxHp": 90}}]}

@@ -919,6 +919,24 @@ Also: `chooseOne` with `who: "opponent"`; `stealFromHand` with `order: "stronges
 `reflectAbove`; target `named` with `ids`; target `event` in `onDeath` = the killer; trigger `onRevived` (its `filter`
 reads the card that revives). Filters `tag` / `notTag` read `content/tags.json` (word → card ids).
 
+### Story 15.10
+
+| Op | Parameters | Effect |
+|---|---|---|
+| `transformOf` (passive) | `ids` | The card is played for free from the hand onto one of these characters, which goes to the graveyard without dying. |
+| `tokenOnly` (passive) | — | In no pile; gone when it leaves the table. |
+| `transform` | `target`, `into` | Each target becomes that card, found anywhere or made for the occasion. |
+| `token` | `ids`, `count?` | New copies of these cards enter play. |
+| `freeForm` | — | The next transformed card needs no first form. |
+| `fuse` | `target`, `count: 2` | The first target takes the stats and abilities of the second. |
+| `equip` | `target`, `atk?`, `hp?`, `abilities?` | The source is worn: bonus and abilities (positions on the source) until it or its bearer leaves. Lost without a bearer. |
+| `link` | `target` | The targets die with the source. |
+| `release` | — | Frees one random card held by the source's `while: "onBoard"` statuses. |
+| `attackTax` / `lockOn` / `atkCap` (passives) | `amount` / — / `max` | Each enemy attack costs coins / keeps attacking its last target / ceiling on enemy ATK. |
+
+Also: targets `bearer` (with `ids`: the wearer of that equipment) and `marked`; condition `worn`; `surviveDeath` with
+`statsPct` and `turns` (haunts the table); amount `{ double: { card, first, turns } }`.
+
 ## 6. Ops — passive and reaction only
 
 Valid **only at the top level of a `kind: "passive"` ability** (the last three: `kind: "reaction"`).
@@ -1330,8 +1348,6 @@ acceptable reading only if Root agrees (it changes the rule).
 | Attack restrictions by target ("cannot attack X") | Missing | `cannotAttack` (any target) |
 | Face-down cards, hidden information, traps | Missing | — |
 | Counter-spells, cancelling a card or an effect, responding to a play | Missing: `reaction` only does `counterAttack`, `cancelDeath`, `returnOnDeath` | `immuneTo: ["spells"]`, `spellImmuneAfterPlay`, statuses `spellImmune` / `immune`; `onEnemyPlayed` reacts after the fact |
-| Fusion / merging cards, transforming a card into another, tokens, copies of cards | Missing (one instance per card id) | `summonFrom.double`, `absorb` |
-| Equipment attached to one character (moves, dies or returns with it) | Missing: equipment sits in a spell slot | One-shot `modify` on `chosenAlly`; global `aura` from the equipment |
 | Discarding **chosen** cards (yours or the opponent's), discard as a cost, discarding a whole hand | Missing | `discardRandom` (one random card of the opponent, repeatable) |
 | Searching the deck for a card **type**; milling | Missing (a **named** card: `fetch`) | `lookAndPick`, `reorder`, `fetch`, `playTop` |
 | Making the opponent draw; the opponent choosing or showing cards over several turns | Missing (see the hand: `lookAtHand`; give the top card: `giveTop`) | — |

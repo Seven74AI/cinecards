@@ -93,12 +93,51 @@
             "icon": "flame",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Cette carte ne fonctionne qu'avec les cartes : « Willow », « Fin Razel » et « Bavmorda ». Vol de vie : 80 PV à chaque attaque. Dégâts doublés contre œil et étoile.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "equip",
+              "target": "chosenAlly",
+              "exactly": true,
+              "abilities": [
+                0
+              ],
+              "filter": {
+                "ids": [
+                  "wi-willow-uffgood",
+                  "wi-fin-razel",
+                  "wi-reine-bavmorda-normale",
+                  "wi-reine-bavmorda-transformee"
+                ]
+              }
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAttack",
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "self",
+                  "amount": 80
+                }
+              ]
+            },
+            {
+              "kind": "passive",
+              "effects": [
+                {
+                  "op": "attackBonusVs",
+                  "filter": {
+                    "element": [
+                      "eye",
+                      "star"
+                    ]
+                  },
+                  "multiplier": 2
+                }
+              ]
             }
           ]
         }
@@ -906,7 +945,8 @@
       "set": "willow",
       "name": "Reine-Bavmorda (transformée)",
       "tags": [
-        "feminin"
+        "feminin",
+        "transforme"
       ],
       "rarity": "common",
       "category": "character",
@@ -923,11 +963,13 @@
             "count": 1
           },
           "kind": "passive",
-          "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
+          "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Reine-Bavmorda (normale) » déjà sur ta table, et prend sa place.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "transformOf",
+              "ids": [
+                "wi-reine-bavmorda-normale"
+              ]
             }
           ]
         },

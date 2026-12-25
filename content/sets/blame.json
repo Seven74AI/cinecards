@@ -22,12 +22,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Passif LATENCE : les cartes du monde de BLAME sont accompagnées des cartes de leur famille lors de leur arrivée sur le terrain.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "token",
+              "ids": [
+                "bl-silicates"
+              ]
             }
           ]
         },
@@ -37,12 +39,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "LATENCE x2.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "token",
+              "ids": [
+                "bl-silicates"
+              ]
             }
           ]
         }
@@ -71,8 +75,7 @@
           "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "tokenOnly"
             }
           ]
         },
@@ -109,8 +112,7 @@
           "text": "Carte sans coût : elle ne se joue pas depuis la main, une autre carte la fait arriver.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "tokenOnly"
             }
           ]
         },

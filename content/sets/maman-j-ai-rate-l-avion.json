@@ -95,12 +95,36 @@
             "icon": "fist",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Il est impossible de sortir du coffre. Mr.Duncan vous offre 2 colombes, vous placez 1 de vos cartes DANS le coffre : elle devient invulnérable aux dégâts jusqu'à ce que le coffre tombe à 0 PV / elle ne peut attaquer mais conserve ses effets. De plus vous liez cette carte à 1 autre qui peut se réfugier dans le coffre UNIQUEMENT pendant 2 tours. (1 fois)",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "insensible",
+              "filter": {
+                "notIds": [
+                  "ma-coffre-a-jouets-de-duncan"
+                ]
+              },
+              "while": "onBoard"
+            },
+            {
+              "op": "status",
+              "target": "previous",
+              "status": "stunned",
+              "while": "onBoard"
+            },
+            {
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "insensible",
+              "turns": 2,
+              "filter": {
+                "notIds": [
+                  "ma-coffre-a-jouets-de-duncan"
+                ]
+              }
             }
           ]
         }

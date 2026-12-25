@@ -315,12 +315,50 @@
             "icon": "bolt",
             "count": 4
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Corben est intouchable pendant le tour adverse tant qu'il est dans son Taxi, de plus il peut prendre jusqu'à 2 passagers dans son Taxi jusqu'à ce qu'il soit détruit.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "status",
+              "target": "allAllies",
+              "status": "untouchable",
+              "filter": {
+                "ids": [
+                  "ce-korben-dallas"
+                ]
+              },
+              "while": "onBoard"
+            },
+            {
+              "op": "status",
+              "target": "chosenAlly",
+              "status": "untouchable",
+              "count": 2,
+              "filter": {
+                "notIds": [
+                  "ce-korben-dallas",
+                  "ce-le-taxi-a-corben"
+                ]
+              },
+              "while": "onBoard"
+            }
+          ],
+          "also": [
+            {
+              "kind": "onAllyPlayed",
+              "effects": [
+                {
+                  "op": "status",
+                  "target": "event",
+                  "status": "untouchable",
+                  "filter": {
+                    "ids": [
+                      "ce-korben-dallas"
+                    ]
+                  },
+                  "while": "onBoard"
+                }
+              ]
             }
           ]
         }

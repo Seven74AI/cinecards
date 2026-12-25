@@ -307,12 +307,14 @@
             "icon": "star",
             "count": 1
           },
-          "kind": "active",
+          "kind": "onPlay",
           "text": "VOUS POUVEZ FUSIONNER 2 CARTES DE VOTRE TERRAIN.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "fuse",
+              "target": "chosenAlly",
+              "count": 2,
+              "exactly": true
             }
           ]
         }
@@ -1048,12 +1050,11 @@
             "icon": "eye",
             "count": 4
           },
-          "kind": "active",
+          "kind": "onPlay",
           "text": "Vous pouvez jouer une carte de type « transformée » sans avoir besoin de ses prérequis (ex : Le masque ou posséder la version humaine de la carte). De plus, enferme « Max-Payne » dans son CAUCHEMAR et le tue.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "freeForm"
             }
           ]
         }

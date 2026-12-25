@@ -29,6 +29,7 @@ export const fr = {
     ACTIONS_LOCKED: () => 'Tes cartes ne peuvent ni attaquer ni utiliser de capacité ce tour-ci.',
     PLAY_LOCKED: () => 'Un effet adverse t’empêche de jouer cette carte pour l’instant.',
     BOARD_LIMIT: (p) => `Un effet adverse te limite à ${p.max} personnages en jeu.`,
+    NEEDS_FORM: (p) => `Cette carte se pose sur « ${p.name} », qui doit déjà être sur ta table.`,
     PENDING_DECISION: () => 'Une décision est en attente.',
     NOTHING_PENDING: () => 'Aucune décision en attente.',
     INVALID_CHOICE: () => 'Choix impossible.',

@@ -1,6 +1,11 @@
 {
   "notACard": ["Roger-Rabbit", "Roger Rabbit", "toon", "TOON", "transformées", "véhicule"],
   "cards": {
+    "rr-la-machine-infernale-du-juge": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "destroy", "target": "all", "filter": {"role": "toon"}}, {"op": "discardHand", "who": "both", "filter": {"role": "toon"}}, {"op": "modify", "target": "chosenAlly", "atk": 50, "hp": 100, "filter": {"notIds": ["rr-la-machine-infernale-du-juge"]}}], "also": [{"kind": "passive", "effects": [{"op": "attackBonusVs", "who": "allies", "filter": {"tag": "transforme"}, "multiplier": 2}]}, {"kind": "onDeath", "effects": [{"op": "damageEnemies", "amount": 170}]}]}
+      ]
+    },
     "rr-bois-se-verre": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "hitOwnPlayer", "target": "highestAtkEnemy"}]}
@@ -19,8 +24,8 @@
     },
     "rr-benny": {
       "abilities": [
-        { "kind": "onPlay", "effects": [{ "op": "stealCoins", "amount": 1 }] },
-        null
+        {"kind": "onPlay", "effects": [{"op": "stealCoins", "amount": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "modify", "target": "chosenAlly", "atk": 50, "hp": 200, "filter": {"notIds": ["rr-benny"]}}, {"op": "link", "target": "previous"}]}
       ]
     },
     "rr-sort-baby-erman": { "aliases": ["Baby-Erman"], "abilities": [null, { "kind": "active", "effects": [{ "op": "destroy", "target": "chosen", "filter": { "maxHp": 70 } }] }] },
@@ -56,7 +61,12 @@
         {"kind": "onAttacked", "effects": [{"op": "status", "target": "attacker", "status": "poison", "amount": 20}]}
       ]
     },
-    "rr-le-juge-de-mort-transforme": { "abilities": [{ "kind": "passive", "effects": [{ "op": "cycleLethal", "every": 1 }] }] },
+    "rr-le-juge-de-mort-transforme": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["rr-le-juge-de-mort-humain"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Le Juge de mort (humain) » déjà sur ta table, et prend sa place."},
+      "abilities": [
+        {"kind": "passive", "effects": [{"op": "cycleLethal", "every": 1}]}
+      ]
+    },
     "rr-ercka-maroon": { "abilities": [{ "kind": "afterAttack", "effects": [{ "op": "modify", "target": "self", "atk": -10, "hp": -10 }] }] },
     "rr-les-fouines": {
       "hp": [40, 40, 40, 40, 40],

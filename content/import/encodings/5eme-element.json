@@ -1,6 +1,11 @@
 {
   "notACard": ["sort"],
   "cards": {
+    "ce-le-taxi-a-corben": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "untouchable", "filter": {"ids": ["ce-korben-dallas"]}, "while": "onBoard"}, {"op": "status", "target": "chosenAlly", "status": "untouchable", "count": 2, "filter": {"notIds": ["ce-korben-dallas", "ce-le-taxi-a-corben"]}, "while": "onBoard"}], "also": [{"kind": "onAllyPlayed", "effects": [{"op": "status", "target": "event", "status": "untouchable", "filter": {"ids": ["ce-korben-dallas"]}, "while": "onBoard"}]}]}
+      ]
+    },
     "ce-major-frigo": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "limitBoard", "max": 3, "turns": 3}]}

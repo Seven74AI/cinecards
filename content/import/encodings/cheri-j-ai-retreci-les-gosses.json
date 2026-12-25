@@ -29,7 +29,12 @@
         { "kind": "active", "effects": [{ "op": "destroy", "target": "allBoard" }] }
       ]
     },
-    "cg-le-lazer-equipement": { "aliases": ["Le Lazer"] },
+    "cg-le-lazer-equipement": {
+      "aliases": ["Le Lazer"],
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true, "abilities": [0]}], "also": [{"kind": "afterAttack", "effects": [{"op": "modify", "target": "defender", "filter": {"category": "character"}, "atk": {"double": {"card": "cg-le-lazer-equipement", "first": -20, "turns": 5}}, "hp": {"double": {"card": "cg-le-lazer-equipement", "first": -20, "turns": 5}}}]}, {"kind": "passive", "effects": [{"op": "lockOn"}]}]}
+      ]
+    },
     "cg-le-cookie": {
       "abilities": [
         { "kind": "active", "effects": [{ "op": "modify", "target": "allAllies", "hp": 80 }] }

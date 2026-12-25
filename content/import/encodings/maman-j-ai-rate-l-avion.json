@@ -20,9 +20,9 @@
     },
     "ma-coffre-a-jouets-de-duncan": {
       "checked": true,
-      "aliases": [
-        "Coffre à jouet de Duncan",
-        "Le coffre à jouet de Duncan"
+      "aliases": ["Coffre à jouet de Duncan", "Le coffre à jouet de Duncan"],
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "chosenAlly", "status": "insensible", "filter": {"notIds": ["ma-coffre-a-jouets-de-duncan"]}, "while": "onBoard"}, {"op": "status", "target": "previous", "status": "stunned", "while": "onBoard"}, {"op": "status", "target": "chosenAlly", "status": "insensible", "turns": 2, "filter": {"notIds": ["ma-coffre-a-jouets-de-duncan"]}}]}
       ]
     },
     "ma-fuller": {

@@ -1,6 +1,7 @@
 import type { ApplyResult, PlayerId, RuleError, SlotKind, Target } from '../types.ts';
-import { board, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
+import { board, formsOf, cardOf, characters, inst, passives, playCost, stats, type G } from '../ctx.ts';
 import { roundDamage } from '../state/compute-stats.ts';
+import { toGraveyard } from '../effects/core.ts';
 import { emit, entryEffects, settle } from '../effects/triggers.ts';
 
 const err = (code: RuleError['code'], params?: RuleError['params']): ApplyResult => ({ ok: false, error: params ? { code, params } : { code } });
@@ -20,6 +21,9 @@ function slotKindFor(category: string): SlotKind | 'resolved' {
 
 export { entryEffects };
 
+/** The character of `player` a transformed card is laid on (story 15.10). */
+const formHere = (g: G, player: PlayerId, forms: string[]) => characters(g, player).find((b) => forms.includes(inst(g, b.iid).cardId));
+
 /** A lock or a limit set by the opponent, or by a card on their table (story 15.8). */
 export function playBlocked(g: G, player: PlayerId, iid: string): RuleError | null {
   const p = g.s.players[player];
@@ -27,7 +31,9 @@ export function playBlocked(g: G, player: PlayerId, iid: string): RuleError | nu
   const hits = (list?: string[]) => !list || list.includes(category);
   if (p.playLocks?.some((l) => l.until >= p.turnNumber && hits(l.categories))) return { code: 'PLAY_LOCKED' };
   if (board(g).some((b) => b.player !== player && passives(g, b.iid, 'lockPlay').some((e) => hits(e.categories)))) return { code: 'PLAY_LOCKED' };
-  if (category === 'character' && p.boardLimit && p.boardLimit.until >= p.turnNumber && characters(g, player).length >= p.boardLimit.max) return { code: 'BOARD_LIMIT', params: { max: p.boardLimit.max } };
+  const forms = formsOf(cardOf(g, iid));
+  if (forms && !p.freeForm && !formHere(g, player, forms)) return { code: 'NEEDS_FORM', params: { name: g.catalog.get(forms[0]!)?.name ?? '' } };
+  if (category === 'character' && !forms && p.boardLimit && p.boardLimit.until >= p.turnNumber && characters(g, player).length >= p.boardLimit.max) return { code: 'BOARD_LIMIT', params: { max: p.boardLimit.max } };
   return null;
 }
 
@@ -44,8 +50,9 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   if (card.category === 'terrain' && p.noTerrainUntil >= p.turnNumber) return err('TERRAIN_LOCKED');
 
   const zone = slotKindFor(card.category);
-  let chosen: number | undefined;
-  if (zone !== 'resolved') {
+  const form = formHere(g, player, formsOf(card) ?? []);
+  let chosen: number | undefined = form?.slot;
+  if (zone !== 'resolved' && !form) {
     const slots = p[zone];
     if (slot === undefined) {
       chosen = slots.indexOf(null);
@@ -58,6 +65,9 @@ export function playCard(g: G, player: PlayerId, iid: string, slot: number | und
   }
 
   p.hand.splice(handIdx, 1);
+  // its first form goes to the graveyard without dying: the transformed card takes its place
+  if (form) toGraveyard(g, form.iid);
+  else if (formsOf(card)) delete p.freeForm;
   p.coins -= cost;
   p.bonusCoins = Math.max(0, p.bonusCoins - cost);
   if (p.freePlay) p.freePlay = false;

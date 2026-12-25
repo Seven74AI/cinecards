@@ -449,12 +449,59 @@
             "icon": "bolt",
             "count": 3
           },
-          "kind": "passive",
+          "kind": "onPlay",
           "text": "Cette carte ne fonctionne qu'avec : « Bastien », « Atreyu » et « L'Impératrice ». Son porteur se voit octroyer : +120 PV / +80 ATQ. Vous pouvez soigner 150 PV 1 seule fois à 1 carte blessée. Vous ressuscitez la dernière carte du cimetière adverse directement sur votre terrain. Vous pouvez sacrifier 1 carte et donner la moitié de son ATQ à la carte de votre choix.",
           "effects": [
             {
-              "op": "unsupported",
-              "note": "À traduire"
+              "op": "equip",
+              "target": "chosenAlly",
+              "exactly": true,
+              "atk": 80,
+              "hp": 120,
+              "filter": {
+                "ids": [
+                  "hf-bastien",
+                  "hf-atreyu"
+                ]
+              }
+            },
+            {
+              "op": "if",
+              "cond": {
+                "worn": true
+              },
+              "effects": [
+                {
+                  "op": "heal",
+                  "target": "chosenAlly",
+                  "amount": 150,
+                  "filter": {
+                    "wounded": true
+                  }
+                },
+                {
+                  "op": "revive",
+                  "from": "enemyGraveyard",
+                  "count": 1
+                },
+                {
+                  "op": "mark",
+                  "target": "chosenAlly"
+                },
+                {
+                  "op": "modify",
+                  "target": "chosenAlly",
+                  "atk": {
+                    "pct": 50,
+                    "stat": "atk",
+                    "of": "marked"
+                  }
+                },
+                {
+                  "op": "destroy",
+                  "target": "marked"
+                }
+              ]
             }
           ]
         }

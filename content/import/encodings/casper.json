@@ -1,6 +1,11 @@
 {
   "notACard": ["rare"],
   "cards": {
+    "cp-la-demeure-applegate": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "status", "target": "allAllies", "status": "untouchable", "filter": {"ids": ["cp-chris-carson"]}, "while": "onBoard"}], "also": [{"kind": "onAllyPlayed", "effects": [{"op": "status", "target": "event", "status": "untouchable", "filter": {"ids": ["cp-chris-carson"]}, "while": "onBoard"}]}, {"kind": "startOfTurn", "effects": [{"op": "cleanse", "target": "allAllies", "filter": {"tag": "fantome"}}]}]}
+      ]
+    },
     "cp-le-proviseur": {
       "abilities": [
         {"kind": "active", "effects": [{"op": "pickCards", "who": "opponent", "count": 2, "exactly": true}, {"op": "swapHands", "keep": "previous"}]}
@@ -57,10 +62,12 @@
     "cp-sheila-fistergraff": { "aliases": ["Sheila"] },
     "cp-tim-carson": { "aliases": ["Tim"] },
     "cp-carrigan-transformee": {
+      "arrival": {"kind": "passive", "effects": [{"op": "transformOf", "ids": ["cp-carrigan"]}], "text": "Carte sans coût : elle se pose gratuitement depuis la main sur « Carrigan » déjà sur ta table, et prend sa place."},
+      "note": {"kind": "passive", "effects": [{"op": "surviveDeath", "times": 1, "statsPct": -50, "turns": 5}]},
       "abilities": [
-        null,
-        null,
-        { "kind": "reaction", "effects": [{ "op": "counterAttack" }] }
+        {"kind": "passive", "effects": [{"op": "attackTax", "amount": 1}]},
+        {"kind": "onPlay", "effects": [{"op": "returnToHand", "target": "all", "filter": {"rarity": ["commune", "rare"]}}], "also": [{"kind": "onEnemyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["commune", "rare"]}}]}, {"kind": "onAllyPlayed", "effects": [{"op": "returnToHand", "target": "event", "filter": {"category": "character", "rarity": ["commune", "rare"]}}]}]},
+        {"kind": "reaction", "effects": [{"op": "counterAttack"}]}
       ]
     },
     "cp-crapule": {

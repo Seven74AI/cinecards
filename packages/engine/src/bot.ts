@@ -1,4 +1,5 @@
 import { apply } from './apply.ts';
+import { liveCard } from './ctx.ts';
 import { attackTargets, canAttack, canUseAbility, costToPlay } from './query.ts';
 import type { Action, Catalog, GameState, PlayerId } from './types.ts';
 
@@ -51,7 +52,7 @@ export function candidateActions(catalog: Catalog, state: GameState, player: Pla
   }
   const board = [...p.characters, ...p.terrains, ...p.spells].filter((x): x is string => !!x);
   for (const iid of board) {
-    const card = catalog.get(state.instances[iid]!.cardId)!;
+    const card = liveCard(catalog, state.instances[iid]!)!;
     card.abilities.forEach((ab, index) => {
       if (ab.kind !== 'active' && ab.kind !== 'attack' && !(ab.kind === 'choice' && card.category === 'character')) return;
       if (canUseAbility(catalog, state, player, iid, index)) return;

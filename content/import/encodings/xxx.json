@@ -1,6 +1,16 @@
 {
   "notACard": ["Xender Cage", "Xender-Cage", "héros"],
   "cards": {
+    "xx-agent-sheperd": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "if", "cond": {"allyOnBoard": "xx-le-flingue-de-xxx"}, "effects": [{"op": "status", "target": "chosenEnemy", "status": "asleep", "turns": 2}, {"op": "schedule", "in": 1, "effects": [{"op": "status", "target": "chosenEnemy", "status": "poison", "amount": 40, "turns": 4}]}, {"op": "schedule", "in": 2, "effects": [{"op": "modify", "target": "bearer", "ids": ["xx-le-flingue-de-xxx"], "atk": 80, "turns": 1}]}, {"op": "schedule", "in": 3, "effects": [{"op": "damage", "target": "allEnemies", "amount": 50}]}], "else": [{"op": "fetch", "ids": ["xx-le-flingue-de-xxx"], "zones": ["deck"]}]}]}
+      ]
+    },
+    "xx-le-flingue-de-xxx": {
+      "abilities": [
+        {"kind": "onPlay", "effects": [{"op": "equip", "target": "chosenAlly", "exactly": true}, {"op": "if", "cond": {"worn": true}, "effects": [{"op": "status", "target": "chosenEnemy", "status": "asleep", "turns": 2}]}, {"op": "schedule", "in": 1, "while": "onBoard", "effects": [{"op": "status", "target": "chosenEnemy", "status": "poison", "amount": 40, "turns": 4}]}, {"op": "schedule", "in": 2, "while": "onBoard", "effects": [{"op": "modify", "target": "bearer", "atk": 80, "turns": 1}]}, {"op": "schedule", "in": 3, "while": "onBoard", "effects": [{"op": "damage", "target": "allEnemies", "amount": 50}]}]}
+      ]
+    },
     "xx-agent-du-kgb": {
       "abilities": [
         {"kind": "onPlay", "effects": [{"op": "pickCards", "count": 2, "exactly": true}, {"op": "give", "target": "previous"}, {"op": "pickCards", "who": "opponent", "count": 2, "exactly": true, "except": "previous"}, {"op": "take", "target": "previous"}]}

@@ -83,6 +83,14 @@ export function rulesOf(ab: Ability): { kind: string; filter?: Ability['filter']
   return ab.also?.length ? [own, ...ab.also.map((r) => ({ kind: r.kind, filter: r.filter, effects: r.effects as Eff[], extra: true }))] : [own];
 }
 
+/** The forms a transformed card is laid on (`transformOf`, story 15.10), or null for any other card. */
+export function formsOf(card: Card): string[] | null {
+  for (const ab of card.abilities) for (const e of (ab.effects ?? []) as Eff[]) if (e.op === 'transformOf') return e.ids as string[];
+  return null;
+}
+/** A card that only another card can bring (`token`): in no pile, and gone when it leaves the table (story 15.10). */
+export const isToken = (card: Card): boolean => card.abilities.some((ab) => ((ab.effects ?? []) as Eff[]).some((e) => e.op === 'tokenOnly'));
+
 /** Is a conditional passive on now? `every: N` = one of its controller's turns in N; `if` = a condition (see `holds`). */
 export function isLive(g: G, e: Eff, iid: string): boolean {
   if (e.every !== undefined && !cycleActive(g, iid, e.every)) return false;
@@ -167,6 +175,8 @@ export function holds(g: G, cond: Eff | undefined, player: PlayerId, source: str
   if (cond.anywhere && !here(cond.anywhere) && !inHand(cond.anywhere) && !holds(g, { op: 'if', inGraveyard: cond.anywhere }, player, source)) return false;
   // it was sent to, or taken by, the other side (story 15.9)
   if (cond.lent !== undefined && !!g.s.instances[source]?.control !== cond.lent) return false;
+  // an equipment that found its bearer (story 15.10)
+  if (cond.worn !== undefined && !!g.s.instances[source]?.wornBy !== cond.worn) return false;
   if (cond.playerHpBelow !== undefined && g.s.players[player].hp >= cond.playerHpBelow) return false;
   if (cond.minCoins !== undefined && g.s.players[player].coins < cond.minCoins) return false;
   if (cond.not && holds(g, cond.not, player, source)) return false;
@@ -233,6 +243,13 @@ export function auraModifiers(g: G, iid: string): Modifier[] {
       const share = (v: number, pct: number) => Math.sign(pct) * roundDamage((v * Math.abs(pct)) / 100);
       out.push({ source: src.iid, label: a._ability.name, atk: (a.atk ?? 0) + (base ? share(base.atk, a.atkPct ?? 0) : 0), hp: (a.hp ?? 0) + (base ? share(base.maxHp, a.hpPct ?? 0) : 0) });
     }
+  }
+  // "elles ne peuvent dépasser les 90 d'ATQ" (story 15.10): the lowest cap set by the other side, read last
+  const caps = board(g).filter((b) => b.player !== target.player).flatMap((b) => passives(g, b.iid, 'atkCap').map((e) => ({ e, src: b.iid })));
+  const cap = caps.sort((x, y) => x.e.max - y.e.max)[0];
+  if (cap) {
+    const { atk } = computeStats(g.catalog, g.s, iid, out);
+    if (atk > cap.e.max) out.push({ source: cap.src, label: cap.e._ability.name, atk: cap.e.max - atk, hp: 0 });
   }
   return out;
 }

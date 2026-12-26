@@ -157,7 +157,7 @@ development_status:
   15-11-cartes-face-cachee-pieges-et-contre-sorts: done
   15-12-regles-de-tour-cas-particuliers-et-textes-a-preciser: done
   15-13-orthographe-des-cartes: done # demandée par Root le 2026-12-25
-  15-14-apparence-et-revelation-des-cartes-face-cachee: review # maquette choisie par Root le 2026-12-26
+  15-14-apparence-et-revelation-des-cartes-face-cachee: done # maquette choisie par Root le 2026-12-26
   epic-15-retrospective: optional
 action_items:
   - id: "epic-8-retro-item-1-découper-styles-css-par-fonctionnalité-e"

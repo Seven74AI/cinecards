@@ -44,6 +44,12 @@ const SCENES: Record<string, [string[], string[], string[]?]> = {
   cachee: [['hs-topper', 'hg-lancelot'], ['hg-ni', 'hg-black-knight']],
   // story 15.14: Le Grimoire holds a trap spell face down; it turns over when I attack
   piege: [['hs-topper'], ['hg-ni']],
+  // who wears which equipment: Topper wears two, the foe's Black Knight one, on a full table
+  equipees: [
+    ['hg-patsy', 'mx-cypher', 'hs-topper', 'wc-gomez'],
+    ['hg-galahad', 'hg-bridgekeeper', 'hs-kent', 'hg-black-knight', 'hg-robin', 'hg-tim', 'mx-keymaker'],
+    ['mx-neo'],
+  ],
   pleine: [
     ['hg-patsy', 'mx-cypher', 'hs-topper', 'wc-gomez'],
     ['hg-galahad', 'hg-bridgekeeper', 'hs-kent', 'hg-black-knight', 'hg-robin', 'hg-tim', 'mx-keymaker'],
@@ -63,6 +69,25 @@ function fillHand(state: GameState, n: number) {
 }
 /** Extra setup after the characters are placed: terrains, graveyards, modifiers. */
 const EXTRA: Record<string, (state: GameState, take: Take, iidOf: (cardId: string) => string) => void> = {
+  equipees: (state, take, iidOf) => {
+    const wear = (cardId: string, player: PlayerId, slot: number, bearer: string, atk = 0, hp = 0) => {
+      const iid = `eq-${cardId}`;
+      const worn = state.instances[iidOf(bearer)]!;
+      state.instances[iid] = { ...worn, iid, cardId, owner: player, playedOnTurn: 1, modifiers: [], statuses: [], usedAbilities: [], wornBy: worn.iid };
+      state.players[player].spells[slot] = iid;
+      if (atk || hp) worn.modifiers = [...worn.modifiers, { source: iid, label: 'Équipement', atk, hp }];
+    };
+    wear('hh-l-agent-strauss', 0, 0, 'hs-topper', 50, 90);
+    wear('xx-le-flingue-de-xxx', 0, 1, 'hs-topper');
+    wear('cg-le-lazer-equipement', 1, 0, 'hg-black-knight');
+    const matrix = take('mx-matrix', 0);
+    if (matrix) state.players[0].terrains[0] = matrix;
+    const camelot = take('hg-camelot', 1);
+    if (camelot) state.players[1].terrains[0] = camelot;
+    const apu = take('mx-apu', 0);
+    if (apu) state.players[0].spells[2] = apu;
+    fillHand(state, 10);
+  },
   piege: (state, _take, iidOf) => {
     // an imported card: the scenes' pile holds the first sets only
     const like = state.instances[iidOf('hg-ni')]!;

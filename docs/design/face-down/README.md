@@ -18,4 +18,12 @@ Deuxième série (Root hésitait) :
 Dans toutes : mes cartes cachées restent lisibles, avec un œil barré et un contour en pointillés (aujourd'hui mon
 sort caché n'a aucun signe). La révélation dure environ 0,9 s ; aujourd'hui la carte change sans effet.
 
-`revelation.html` : les neuf révélations animées ; `tous-les-dos.png` : les neuf dos côte à côte. Recommandation : B, ou D. **En attente du choix de Root.**
+`revelation.html` : les neuf révélations animées ; `tous-les-dos.png` : les neuf dos côte à côte. Recommandation : B, ou D. 
+
+## Troisième série : le dos actuel (demande de Root, 2026-12-26)
+Root préfère garder le dos rouge rayé de la main adverse, sur toute la carte, avec une animation de révélation :
+- **1 · Simple** : la carte se retourne sur place.
+- **2 · Coup de théâtre** : elle se soulève, se retourne et retombe avec un éclat doré. Recommandée.
+- **3 · Brûlée** : le dos brûle et laisse voir la carte.
+
+`dos-actuel-table.png` (table), `dos-actuel-revelation.html` (animé). **En attente du choix de Root (1, 2 ou 3).**

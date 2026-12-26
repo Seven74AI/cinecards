@@ -24,6 +24,7 @@ const signedInPage = async (browser: Browser, a: Acc): Promise<Page> => {
 };
 
 test('build a deck with filters, save it, copy it and delete it', async ({ browser }) => {
+  test.setTimeout(120_000); // 49 additions in a grid of 468 cards: about 35 s on a free machine
   const a = await newAccount('Deck');
   const page = await signedInPage(browser, a);
 

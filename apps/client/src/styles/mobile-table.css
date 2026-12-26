@@ -204,6 +204,26 @@
   clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
   background: linear-gradient(160deg, #9aa6b8, #4a5568 60%, #1f2633);
 }
+/* story 15.14: a face-down spell: its back for the other player, a mark and a dashed outline for its owner */
+.compact .zplate.is-unknown {
+  background: repeating-linear-gradient(45deg, #5a1414 0 3px, #3a0c0c 3px 6px);
+  color: #ffeab0;
+  text-shadow: 0 1px 2px #000, 0 0 3px #000;
+}
+.compact .zplate .card-back {
+  flex: none;
+  margin: 0 2px 0 0;
+}
+.compact .zplate.is-facedown {
+  outline: 2px dashed #8a2222;
+  outline-offset: 1px;
+}
+.compact .zplate .fd-mark {
+  width: 14px;
+  height: 14px;
+  padding: 1.5px;
+  margin-left: -8px;
+}
 /* an empty slot: dashed (mockup F, `.pe`) */
 .compact .zempty {
   display: block;

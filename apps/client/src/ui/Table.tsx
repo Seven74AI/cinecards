@@ -14,6 +14,7 @@ import {
   type Target,
   hideFaceDown,
   hideFaceDownEvents,
+  isHiddenCard,
   liveCard,
 } from '@cinecards/engine';
 import type { Session } from '../game/session.ts';
@@ -25,7 +26,8 @@ import { Counter } from './Counter.tsx';
 import { describeEvent, triggerPhrase } from '../game/describe.ts';
 import { fr } from '../i18n/fr.ts';
 import { sfx, isMuted, setMuted } from '../audio/sfx.ts';
-import { CardBack, CardView } from './CardView.tsx';
+import { CardBack, CardView, FaceDownMark } from './CardView.tsx';
+import { revealsFirst } from '../game/fx.ts';
 import { FullCard } from './Abilities.tsx';
 import { getHandView, subscribeHandView } from '../game/handView.ts';
 import { SettingsButton } from './Settings.tsx';
@@ -218,6 +220,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
   // story 13.10: my cards get the removal alert (both players' in hot seat); names for the spotlight and the alert
   const alertFor = useMemo<PlayerId[]>(() => (session.kind === 'hotseat' ? [0, 1] : [viewer]), [session.kind, viewer]);
   pb.alertFor = alertFor;
+  pb.viewer = viewer;
   pb.names = names;
   pb.onFlush = clearLeads;
   // story 13.12: the ambient effects (runes, embers, candle) pause while actions play
@@ -266,7 +269,7 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
     const before = prevState.current;
     prevState.current = state;
     if (before === state || snap.seq <= 1) return;
-    toPush.current.push([before, state, hideFaceDownEvents(snap.events, viewer)]);
+    toPush.current.push([before, state, revealsFirst(hideFaceDownEvents(snap.events, viewer))]);
     if (pushFrame.current) return;
     const drain = () => {
       pushFrame.current = 0;
@@ -559,10 +562,19 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
             );
           const card = catalog.get(shown.instances[iid]?.cardId ?? '');
           if (!card) return null;
-          return (
+          const filled = (
             <button key={slot} type="button" data-iid={iid} className={(kind === 'terrains' ? 'seal' : 'rune') + ' filled' + (targetable(iid) ? ' is-target' : '') + cited(iid)} onClick={() => tapCard(iid)} title={card.name}>
               <MiniArt card={card} />
             </button>
+          );
+          // story 15.14: my face-down spell wears its mark beside the slot, which clips what it holds
+          return shown.instances[iid]?.faceDown && !isHiddenCard(card.id) ? (
+            <span key={slot} className="fd-wrap">
+              {filled}
+              <FaceDownMark />
+            </span>
+          ) : (
+            filled
           );
         })}
       </div>
@@ -604,19 +616,21 @@ export function Table({ session, onLeave }: { session: Session; onLeave: () => v
             }
             const card = catalog.get(shown.instances[iid]?.cardId ?? '');
             if (!card) return null;
+            const unknown = isHiddenCard(card.id);
+            const mineDown = !unknown && !!shown.instances[iid]?.faceDown;
             const icon = card.category === 'terrain' ? 'zi-terrain' : card.category === 'equipment' ? 'zi-equip' : 'zi-spell';
             return (
               <button
                 key={slot}
                 type="button"
                 data-iid={iid}
-                className={'zplate' + (targetable(iid) ? ' is-target' : '') + cited(iid)}
+                className={'zplate' + (unknown ? ' is-unknown' : mineDown ? ' is-facedown' : '') + (targetable(iid) ? ' is-target' : '') + cited(iid)}
                 onClick={() => tapCard(iid)}
                 aria-label={card.name}
                 title={card.name}
               >
-                <i className={'zi ' + icon} aria-hidden="true" />
-                <span className="zn">{card.name}</span>
+                {unknown ? <CardBack /> : mineDown ? <FaceDownMark /> : <i className={'zi ' + icon} aria-hidden="true" />}
+                <span className="zn">{unknown ? 'Face cachée' : card.name}</span>
               </button>
             );
           })}

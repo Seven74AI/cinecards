@@ -729,6 +729,43 @@ function zoneGhost(cardId: string, from: Pt, seal: HTMLElement, fly: number, r: 
   ).then(() => g.remove());
 }
 
+/** Story 15.14: a card turns over in its place: its back (`data-flip`, card-fx.css) goes, its face comes. */
+function turnOver(card: HTMLElement, ms: number): Promise<void> {
+  card.dataset.flip = '';
+  const at = (deg: number) => ({ transform: `perspective(600px) rotateY(${deg}deg)` });
+  return animate(card, [at(0), at(90)], ms / 2, { easing: EASING.easeIn }).then(() => {
+    delete card.dataset.flip;
+    return animate(card, [at(-90), at(0)], ms / 2, { easing: EASING.easeOut });
+  });
+}
+
+/** Story 15.14: a face-down card shows itself. A spell's slot is too small for it: it turns over above, then goes back. */
+function revealed(iid: string, cardId: string, ms: number, r: number) {
+  const card = cardEl(iid);
+  if (card) {
+    card.style.zIndex = '30';
+    void turnOver(card, ms).then(() => {
+      if (!staged.has(card)) card.style.zIndex = '';
+    });
+    return;
+  }
+  const seal = boardEl(iid);
+  const to = ptOf(seal);
+  if (!to) return;
+  const w = STAGE_W;
+  const x = Math.min(innerWidth - w / 2 - 4, Math.max(w / 2 + 4, to.x));
+  const y = Math.min(innerHeight - w * 0.7 - 4, Math.max(w * 0.7 + 4, to.y));
+  const g = ghostCard(cardId, { x, y, w }, w);
+  g.querySelector('.fx-burn')?.remove();
+  const base = 'translate(-50%,-50%)';
+  g.style.transform = base;
+  // the slot already holds the face: it stays out of sight until the card has gone back into it
+  void animate(seal, [{ opacity: 0 }, { opacity: 0, offset: 0.9 }, { opacity: 1 }], ms + 710 * r, { easing: 'linear' });
+  void turnOver(g.querySelector<HTMLElement>('.card')!, ms)
+    .then(() => animate(g, [{ transform: base, opacity: 1 }, { transform: base, opacity: 1, offset: 0.65, easing: EASING.easeIn }, { transform: `${base} translate(${to.x - x}px, ${to.y - y}px) scale(${Math.max(0.15, to.w / w)})`, opacity: 0.2 }], 710 * r, { easing: 'linear' }))
+    .then(() => g.remove());
+}
+
 /** Where the middle of the table is (the turn banner). */
 const tableMid = (): Pt => ptOf(document.querySelector('.table .banner')) ?? { x: innerWidth / 2, y: innerHeight / 2, w: 0 };
 
@@ -1338,6 +1375,12 @@ export function direct(cue: Cue) {
       const tgt = cardEl(e.target);
       stageHit(tgt, r, cue.ms + 700 * r);
       if (tgt) statusFx(tgt, e.status, r);
+      break;
+    }
+    case 'cardRevealed': {
+      const { iid, cardId } = e;
+      const ms = Math.max(0, cue.ms - 16);
+      if (cue.ms) requestAnimationFrame(() => revealed(iid, cardId, ms, r));
       break;
     }
     case 'abilityUsed':

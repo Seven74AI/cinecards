@@ -169,6 +169,15 @@ export function cycleTitle(card: Card, cycle: number): string {
   return cycle === 0 ? 'Cycle actif ce tour' : `Cycle dans ${cycle} tour(s)`;
 }
 
+/** Story 15.14: this card of mine is face down for my opponent. */
+export function FaceDownMark() {
+  return (
+    <span className="fd-mark" title="Face cachée pour ton adversaire">
+      <Icon name="eyeOff" color="#F2D27A" />
+    </span>
+  );
+}
+
 export function CardView({ card, stats, statuses = [], sick, faceDown, cycle, size = 'board', state, onClick, iid, count = 0, cost, dying, leaving, style, label, text }: CardViewProps) {
   const unknown = isHiddenCard(card.id);
   const art = unknown ? undefined : cardArt(card);
@@ -179,7 +188,7 @@ export function CardView({ card, stats, statuses = [], sick, faceDown, cycle, si
   // a stable tag (not a component made here), so React keeps the card's DOM between renders
   const Root = onClick ? 'button' : 'span';
   const rootProps = onClick ? { type: 'button' as const, onClick } : { role: 'img' };
-  const cls = ['card', `card-${size}`, text ? 'card-full' : '', CATEGORY_TOKEN[card.category]?.cls ?? '', RARITY_CLASS[card.rarity] ?? '', state ? `is-${state}` : '', unknown ? 'is-unknown' : '', dying ? 'is-dying' : '', leaving ? 'is-leaving' : '', statuses.some((s) => s.kind === 'silence') ? 'is-silenced' : ''].join(' ');
+  const cls = ['card', `card-${size}`, text ? 'card-full' : '', CATEGORY_TOKEN[card.category]?.cls ?? '', RARITY_CLASS[card.rarity] ?? '', state ? `is-${state}` : '', unknown ? 'is-unknown' : faceDown ? 'is-facedown' : '', dying ? 'is-dying' : '', leaving ? 'is-leaving' : '', statuses.some((s) => s.kind === 'silence') ? 'is-silenced' : ''].join(' ');
   return (
     // a card without an action is not a button: on the table it sits inside the slot's own button, and a button may not
     // contain another one (invalid HTML, taps could land on the wrong element)
@@ -220,15 +229,11 @@ export function CardView({ card, stats, statuses = [], sick, faceDown, cycle, si
           </span>
         </span>
       ) : null}
+      {faceDown && !unknown ? <FaceDownMark /> : null}
       <span className="card-status">
         {sick ? (
           <span className="st" title="Attend un tour">
             <Icon name="hourglass" size={10} color="#F2D27A" />
-          </span>
-        ) : null}
-        {faceDown && !unknown ? (
-          <span className="st" title="Face cachée pour ton adversaire">
-            <Icon name="eye" size={10} color="#F2D27A" />
           </span>
         ) : null}
         {statuses.map((s, i) => {

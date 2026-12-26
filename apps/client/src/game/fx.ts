@@ -40,6 +40,7 @@ export const TIMING = {
   legend: 1500,
   summon: 420,
   returned: 500,
+  reveal: 800, // a face-down card turns over in its place (story 15.14)
   dice: 1300,
   ability: 550, // pulse + label, then the beam or projectile (story 12.6)
   special: 650, // glow + label + beam of a special attack or a reaction
@@ -70,6 +71,22 @@ export interface BeatOptions {
   phone?: boolean;
   /** Story 13.10: players whose cards get the removal alert (me; both players in hot seat). */
   alertFor?: readonly PlayerId[];
+  /** Story 15.14: who looks at the table: their own face-down cards were readable, so they do not turn over. */
+  viewer?: PlayerId;
+}
+
+/**
+ * Story 15.14: the engine turns an attacked face-down card over once the attack is declared. On the table it turns over
+ * first, so that the charge and its impact stay one movement.
+ */
+export function revealsFirst(events: GameEvent[]): GameEvent[] {
+  const out = [...events];
+  for (let i = 1; i < out.length; i++) {
+    const a = out[i - 1]!;
+    const e = out[i]!;
+    if (e.type === 'cardRevealed' && a.type === 'attackDeclared' && a.target.kind === 'card' && a.target.iid === e.iid) [out[i - 1], out[i]] = [e, a];
+  }
+  return out;
 }
 
 /** Turns an event batch into a timeline of animation beats (stories 7.2, 12.1); `ui/director.ts` stages them. */
@@ -161,6 +178,11 @@ export function planBeats(events: GameEvent[], catalog: Catalog, opts: BeatOptio
       case 'returnedToHand':
         b.gap = travel(TIMING.returned);
         alert(b, index);
+        break;
+      case 'cardRevealed':
+        if (e.player === opts.viewer) break;
+        b.sound = 'draw';
+        b.gap = TIMING.reveal;
         break;
       case 'abilityUsed':
         b.gap = travel(e.trigger === 'attack' || e.trigger === 'reaction' ? TIMING.special : TIMING.ability);

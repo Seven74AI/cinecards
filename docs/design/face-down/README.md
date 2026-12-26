@@ -26,4 +26,4 @@ Root préfère garder le dos rouge rayé de la main adverse, sur toute la carte,
 - **2 · Coup de théâtre** : elle se soulève, se retourne et retombe avec un éclat doré. Recommandée.
 - **3 · Brûlée** : le dos brûle et laisse voir la carte.
 
-`dos-actuel-table.png` (table), `dos-actuel-revelation.html` (animé). **En attente du choix de Root (1, 2 ou 3).**
+`dos-actuel-table.png` (table), `dos-actuel-revelation.html` (animé). **Choix de Root (2026-12-26) : 1 · Simple.** Réalisé dans la story 15.14.

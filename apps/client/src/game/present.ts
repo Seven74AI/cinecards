@@ -1,4 +1,4 @@
-import { computeStats, type Catalog, type ComputedStats, type GameEvent, type GameState, type PlayerId, type SlotKind, type Status } from '@cinecards/engine';
+import { computeStats, isHiddenCard, type Catalog, type ComputedStats, type GameEvent, type GameState, type PlayerId, type SlotKind, type Status } from '@cinecards/engine';
 
 /**
  * Presentation layer (story 12.1): what the table shows while an event batch is replayed.
@@ -38,6 +38,7 @@ const onBoard = (s: GameState, iid: string): { player: PlayerId; zone: SlotKind;
   return null;
 };
 
+type Instance = GameState['instances'][string];
 type Delta = { atk: number; hp: number };
 const deltaOf = (e: GameEvent): { iid: string; d: Delta } | null => {
   if (e.type === 'damageDealt') return { iid: e.target, d: { atk: 0, hp: -e.amount } };
@@ -45,6 +46,9 @@ const deltaOf = (e: GameEvent): { iid: string; d: Delta } | null => {
   if (e.type === 'modified') return { iid: e.target, d: { atk: e.atk, hp: e.hp } };
   return null;
 };
+
+/** Story 15.14: a face-down card once it has turned over; whatever else is known of it stays as it was. */
+const faceUp = ({ faceDown: _, ...i }: Instance, cardId: string): Instance => ({ ...i, cardId });
 
 /**
  * The state shown after the first `played` events of the batch, with the cards of `held` (dying, or going
@@ -92,6 +96,17 @@ export function shownView(catalog: Catalog, before: GameState, after: GameState,
   const players = ([0, 1] as const).map((p) => ({ ...after.players[p], ...zones[p], hp: heroHp[p] })) as GameState['players'];
   const state: GameState = { ...after, players, instances };
 
+  // story 15.14: a face-down card keeps its back until its `cardRevealed` is played, then shows its face
+  const shownAs = new Map<string, Instance>();
+  for (const [list, played] of [[done, true], [todo, false]] as const)
+    for (const e of list) {
+      if (e.type !== 'cardRevealed') continue;
+      const was = before.instances[e.iid];
+      const laid = done.find((x) => x.type === 'cardPlayed' && x.iid === e.iid && x.faceDown);
+      if (was?.faceDown) shownAs.set(e.iid, played ? faceUp(was, e.cardId) : was);
+      else if (!played && laid?.type === 'cardPlayed' && after.instances[e.iid]) shownAs.set(e.iid, { ...after.instances[e.iid]!, cardId: laid.cardId, faceDown: true });
+    }
+
   const stats: Record<string, ComputedStats> = {};
   const statuses: Record<string, Status[]> = {};
   const sum = (list: GameEvent[], iid: string): Delta => {
@@ -120,9 +135,13 @@ export function shownView(catalog: Catalog, before: GameState, after: GameState,
     const staysThere = onBoard(after, iid)?.zone === 'characters';
     const saved = done.some((e) => e.type === 'deathPrevented' && e.iid === iid);
     // cards already on the table move forward from `before`; new arrivals (and saved cards) unwind from `after`
-    const fromAfter = staysThere && (!wasThere || saved);
-    if (!fromAfter && before.instances[iid]) instances[iid] = before.instances[iid]!;
-    const base = safeStats(fromAfter ? after : before, iid);
+    // (story 15.14: so does a card of the other player that turned over, nothing was known of it before)
+    const seen = shownAs.get(iid);
+    const unmasked = !!seen && !seen.faceDown && isHiddenCard(before.instances[iid]?.cardId ?? '');
+    const fromAfter = staysThere && (!wasThere || saved || unmasked);
+    if (seen && !(fromAfter && unmasked)) instances[iid] = seen;
+    else if (!fromAfter && before.instances[iid]) instances[iid] = before.instances[iid]!;
+    const base = safeStats(fromAfter ? after : seen ? { ...before, instances: { ...before.instances, [iid]: seen } } : before, iid);
     if (base) stats[iid] = fromAfter ? shift(base, neg(sum(todo, iid))) : shift(base, sum(done, iid));
     const pendingStatus = new Set(todo.flatMap((e) => (e.type === 'statusApplied' && e.target === iid ? [e.status] : [])));
     const own = instances[iid]?.statuses ?? [];
@@ -131,7 +150,11 @@ export function shownView(catalog: Catalog, before: GameState, after: GameState,
   }
   for (const p of players)
     for (const zone of ['terrains', 'spells'] as const)
-      for (const iid of p[zone]) if (iid && !onBoard(after, iid) && before.instances[iid]) instances[iid] = before.instances[iid]!;
+      for (const iid of p[zone]) {
+        if (!iid) continue;
+        if (shownAs.has(iid)) instances[iid] = shownAs.get(iid)!;
+        else if (!onBoard(after, iid) && before.instances[iid]) instances[iid] = before.instances[iid]!;
+      }
 
   return { state, stats, statuses, dying, returning, incoming: new Set(drawnBy(todo)) };
 }

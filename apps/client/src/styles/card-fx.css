@@ -37,9 +37,70 @@
   margin-left: -6px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
 }
-/* story 15.11: a card laid face down by the other player: the same back as in their hand */
-.card.is-unknown .card-art {
+/* story 15.14: a card laid face down by the other player shows the back of their hand's cards, whole; the same back
+   (`data-flip`) covers a card during the first half of its turn (director.ts, `turnOver`) */
+.card.is-unknown::before,
+.card[data-flip]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid var(--gold);
   background: repeating-linear-gradient(45deg, #5a1414 0 3px, #3a0c0c 3px 6px);
+}
+.card.is-unknown > :not(.card-status),
+.card[data-flip] > * {
+  visibility: hidden;
+}
+/* my own face-down card stays readable: a dashed outline and a crossed-out eye */
+.fd-mark {
+  flex: none;
+  display: block;
+  box-sizing: border-box;
+  width: 19px;
+  height: 19px;
+  padding: 2px;
+  border-radius: 50%;
+  background: #8a2222;
+  box-shadow: 0 0 0 1.5px var(--gold2), 0 1px 4px #000;
+  pointer-events: none;
+}
+.fd-mark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.card.is-facedown .card-frame {
+  outline: 2.5px dashed #8a2222;
+  outline-offset: 1px;
+}
+.slot .card.is-facedown {
+  z-index: 2;
+}
+.card.is-facedown > .fd-mark {
+  position: absolute;
+  z-index: 5;
+  right: -7px;
+  top: 38%;
+}
+.card.is-facedown > .card-status {
+  right: 13px;
+}
+.fd-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.fd-wrap > .fd-mark {
+  position: absolute;
+  z-index: 3;
+  right: -6px;
+  top: -4px;
+  width: 15px;
+  height: 15px;
+  padding: 1.5px;
+}
+.fd-wrap > .rune .fd-mark {
+  display: none;
 }
 .card-back:first-child {
   margin-left: 0;

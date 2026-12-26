@@ -42,6 +42,8 @@ const SCENES: Record<string, [string[], string[], string[]?]> = {
   pioche: [['hs-topper'], []],
   // story 15.11: a character and a spell face down on each side; mine show an eye, Le Grimoire's only their back
   cachee: [['hs-topper', 'hg-lancelot'], ['hg-ni', 'hg-black-knight']],
+  // story 15.14: Le Grimoire holds a trap spell face down; it turns over when I attack
+  piege: [['hs-topper'], ['hg-ni']],
   pleine: [
     ['hg-patsy', 'mx-cypher', 'hs-topper', 'wc-gomez'],
     ['hg-galahad', 'hg-bridgekeeper', 'hs-kent', 'hg-black-knight', 'hg-robin', 'hg-tim', 'mx-keymaker'],
@@ -61,6 +63,12 @@ function fillHand(state: GameState, n: number) {
 }
 /** Extra setup after the characters are placed: terrains, graveyards, modifiers. */
 const EXTRA: Record<string, (state: GameState, take: Take, iidOf: (cardId: string) => string) => void> = {
+  piege: (state, _take, iidOf) => {
+    // an imported card: the scenes' pile holds the first sets only
+    const like = state.instances[iidOf('hg-ni')]!;
+    state.instances['trap'] = { ...like, iid: 'trap', cardId: 'hf-bastien-s-revenge', modifiers: [], statuses: [], usedAbilities: [], faceDown: true };
+    state.players[1].spells[0] = 'trap';
+  },
   cachee: (state, take, iidOf) => {
     for (const [cardId, player] of [['mx-recharge', 0], ['hg-run-away', 1]] as const) {
       const iid = take(cardId, player);

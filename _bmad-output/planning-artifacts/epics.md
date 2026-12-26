@@ -1293,3 +1293,7 @@ As a Root, I want la liste des capacités restantes avec une question précise p
 ### Story 15.13: Orthographe des cartes
 As a joueur, I want des cartes sans fautes, So that les textes se lisent bien et que les règles soient claires.
 **Acceptance Criteria:** **Given** les 420 cartes importées **When** l'import tourne **Then** noms, répliques, règles et textes d'ambiance sont corrigés, la transcription reste telle qu'imprimée, aucune règle ne change de sens, et chaque cas douteux est posé en question sur la page de retours. (Demandée par Root le 2026-12-25, faite avant 15.7.)
+
+### Story 15.14: Apparence et révélation des cartes face cachée
+As a joueur, I want reconnaître une carte face cachée et la voir se retourner, So that je comprenne ce qui se dévoile.
+**Acceptance Criteria:** **Given** une carte adverse face cachée **When** elle se dévoile **Then** son dos (celui de la main adverse) se retourne sur place en 0,8 s, son identité ne se voyant pas avant ; mes propres cartes face cachée restent lisibles et marquées. (Choisie par Root sur maquette le 2026-12-26.)

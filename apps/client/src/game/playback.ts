@@ -96,6 +96,8 @@ export class Playback {
   phone = false;
   /** Story 13.10: players whose cards get the removal alert (set by the table). */
   alertFor: readonly PlayerId[] = [];
+  /** Story 15.14: the player looking at the table (set by the table). */
+  viewer: PlayerId | undefined;
   /** Story 13.10: the players' names, for the spotlight's "who plays" line and the alert. */
   names: readonly [string, string] = ['', ''];
   onCue: (c: Cue) => void = () => {};
@@ -132,7 +134,7 @@ export class Playback {
   }
 
   push(before: GameState, after: GameState, events: GameEvent[]) {
-    const beats = planBeats(events, this.catalog, { phone: this.phone, alertFor: this.alertFor });
+    const beats = planBeats(events, this.catalog, { phone: this.phone, alertFor: this.alertFor, ...(this.viewer === undefined ? {} : { viewer: this.viewer }) });
     if (!beats.length && !this.playing) {
       this.view = idleView(after);
       this.emit();

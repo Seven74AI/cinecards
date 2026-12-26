@@ -98,6 +98,9 @@ export interface FilmEntry {
   count: number;
 }
 
+/** "1 film", "3 films". */
+export const plural = (n: number, w: string): string => `${n} ${w}${n > 1 ? 's' : ''}`;
+
 /** Films of the filter sheet: those with cards, most cards first, then by title; `query` searches the title. */
 export function filmList(cards: readonly Card[], titles: Readonly<Record<string, string>>, query = ''): FilmEntry[] {
   const counts = new Map<string, number>();

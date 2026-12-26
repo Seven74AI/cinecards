@@ -303,3 +303,45 @@
 .collection-grid .card {
   width: 100%;
 }
+
+/* ---------- story 9.3: films of the game (mockup A) ---------- */
+.film-line {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.film-line .link {
+  display: inline;
+  margin: 0;
+  padding: 12px 0;
+  color: var(--ink);
+  font-weight: 700;
+}
+.film-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  color: var(--parch);
+  font-family: var(--text);
+}
+.film-layer .deck-shead .deck-meta {
+  white-space: nowrap;
+}
+.film-layer .film-search {
+  flex: none;
+  margin: 0 16px 12px;
+}
+.film-layer .film-foot .btn {
+  flex: 1;
+}
+.film-short {
+  margin: 0;
+  padding: 10px 16px 0;
+  text-align: center;
+  color: #ffb4a0;
+}
+.lobby-films {
+  max-height: 6.5em;
+  overflow-y: auto;
+}

@@ -29,6 +29,8 @@ export interface Snapshot {
   lastEmote?: { from: PlayerId; id: EmoteId; at: number } | null;
   /** Online waiting room: the room's draw mode (story 10.3). */
   mode?: DeckMode;
+  /** Online waiting room: the films of the deck (story 9.3); absent = all of them. */
+  films?: string[];
   /** Online waiting room, constructed rooms (story 10.3): I still have to choose my deck. */
   needDeck?: boolean;
   /** Which seats have a deck the server accepted. */

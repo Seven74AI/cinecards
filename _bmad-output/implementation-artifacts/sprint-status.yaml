@@ -94,10 +94,10 @@ development_status:
   8-5-emotes: done
   8-7-test-en-direct-apres-deploiement: done  # ajoutée le 2026-11-23 (rétrospective + demande de Root)
   epic-8-retrospective: done
-  epic-9: in-progress  # cartes de Root reçues le 2026-12-13 (420 images)
+  epic-9: done  # cartes de Root reçues le 2026-12-13 (420 images)
   9-1-import-des-cartes-de-root: done
   9-2-illustrations: done
-  9-3-options-de-familles: in-progress  # règles et serveur faits ; écran en attente du choix de Root sur maquette
+  9-3-options-de-familles: done  # maquette A choisie par Root le 2026-12-26
   epic-9-retrospective: optional
   # epic-10 : 50 cartes exactement, un exemplaire de chaque (Root, 2026-11-22) ; après 8, avant 9
   epic-10: done
@@ -236,4 +236,4 @@ action_items:
     owner: "agent dev"
     status: done
     ref: "_bmad-output/implementation-artifacts/epic-14-retro-2026-11-24.md"
-last_updated: 12-25-2026 22:00
+last_updated: 12-26-2026 09:00

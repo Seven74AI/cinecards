@@ -7,8 +7,7 @@ Private web card duel (pnpm monorepo, TypeScript): `packages/engine` (pure rules
 ## Source of truth
 - Rules: `_bmad-output/planning-artifacts/gdds/gdd-cinecards-2026-11-22/gdd.md` (Root's paper rules win).
 - Architecture: `_bmad-output/game-architecture.md`. Stories: `_bmad-output/planning-artifacts/epics.md`.
-- Progress: `_bmad-output/implementation-artifacts/sprint-status.yaml`. Epics 1-8 and 10-13 are done (2026-11-23);
-  epic 9 waits for Root's cards. Epic 12 = per-action visual feedback (spec `planning-artifacts/retours-visuels-actions.md`,
+- Progress: `_bmad-output/implementation-artifacts/sprint-status.yaml`. Epics 1-15 are done (2026-12-26). Epic 12 = per-action visual feedback (spec `planning-artifacts/retours-visuels-actions.md`,
   approved animated demo `docs/design/animations/demo.html`); epic 13 = playtest-2 fixes.
 
 ## Working autonomously (decided by Root, 2026-11-22)

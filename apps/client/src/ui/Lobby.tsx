@@ -4,7 +4,7 @@ import { useHub, type SentInvite } from '../account/hub.ts';
 import { modeLabel } from '../account/historyFormat.ts';
 import { useAccount } from '../account/session.ts';
 import { defaultDeck, lastDeckId, rememberDeck, usePlayableDecks } from '../decks/playable.ts';
-import { CATALOG, PLAYABLE } from '../game/catalog.ts';
+import { CATALOG, PLAYABLE, SET_TITLES } from '../game/catalog.ts';
 import { Icon } from './Icon.tsx';
 
 /** Where the invitation sent from "Amis" stands (story 8.3). */
@@ -150,6 +150,7 @@ export function Lobby({ session, onReady, onLeave }: { session: Session; onReady
             </button>
             {sent && (sent.roomCode === null || sent.roomCode === code) ? <InviteStatus sent={sent} /> : null}
             {snap.mode ? <p className="lobby-mode">Pioche : {modeLabel(snap.mode)}</p> : null}
+            {snap.films ? <p className="lobby-mode lobby-films">Films : {snap.films.map((f) => SET_TITLES[f] ?? f).join(', ')}</p> : null}
             <ul className="seats">
               {(snap.seats ?? [null, null]).map((n, i) => (
                 <li key={i} className={n ? 'on' : ''}>

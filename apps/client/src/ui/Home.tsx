@@ -9,13 +9,15 @@ import { DecksScreen } from '../decks/DecksScreen.tsx';
 import { defaultDeck, lastDeckId, rememberDeck, usePlayableDecks } from '../decks/playable.ts';
 import { prepareInvite, useHub } from '../account/hub.ts';
 import { signOut, useAccount } from '../account/session.ts';
+import { filmsLabel, lastFilms, rememberFilms } from '../game/films.ts';
 import { MOVED_URL } from '../net/config.ts';
 import { CardView } from './CardView.tsx';
+import { FilmSheet } from './FilmSheet.tsx';
 import { useRefs } from './Refs.tsx';
 
 export type Start =
-  | { kind: 'hotseat' | 'bot'; mode: DeckMode; /** constructed solo (story 10.3): my deck's cards */ deck?: string[] }
-  | { kind: 'create'; mode: DeckMode; nickname: string; session?: string; invite?: boolean; /** constructed (story 10.3) */ deckId?: number }
+  | { kind: 'hotseat' | 'bot'; mode: DeckMode; /** constructed solo (story 10.3): my deck's cards */ deck?: string[]; /** story 9.3: absent = every film */ films?: string[] }
+  | { kind: 'create'; mode: DeckMode; nickname: string; session?: string; invite?: boolean; /** constructed (story 10.3) */ deckId?: number; /** story 9.3 */ films?: string[] }
   | { kind: 'join'; code: string; nickname: string; session?: string }
   | { kind: 'reconnect'; token: string };
 
@@ -54,6 +56,10 @@ export function Home({ onStart, initialCode, onlineAvailable }: { onStart: (s: S
     rememberDeck(deck.id);
     return { deckId: deck.id };
   };
+  // story 9.3: the films of the game, remembered on this device; constructed decks ignore them
+  const [films, setFilms] = useState<string[] | null>(lastFilms);
+  const [filmsOpen, setFilmsOpen] = useState(false);
+  const filmStart = (): { films?: string[] } => (films && mode !== 'constructed' ? { films } : {});
   const requests = useHub().list?.incoming.length ?? 0;
   const nick = signedIn ? signedIn.nickname : nickname.trim() || 'Invité';
   const session = signedIn ? { session: signedIn.token } : {};
@@ -157,14 +163,22 @@ export function Home({ onStart, initialCode, onlineAvailable }: { onStart: (s: S
             ) : null}
           </fieldset>
         ) : null}
+        {(tab === 'local' || !code) && mode !== 'constructed' ? (
+          <p className="film-line">
+            <strong>Films :</strong> {filmsLabel(films)} ·{' '}
+            <button type="button" className="link" aria-label="Changer les films" onClick={() => setFilmsOpen(true)}>
+              Changer
+            </button>
+          </p>
+        ) : null}
         {tab === 'local' ? (
           <div className="home-actions">
             {/* story 10.3: no constructed decks in hot seat (GDD [ASSUMPTION]) */}
-            <button type="button" className="btn primary" disabled={mode === 'constructed'} onClick={() => onStart({ kind: 'hotseat', mode })}>
+            <button type="button" className="btn primary" disabled={mode === 'constructed'} onClick={() => onStart({ kind: 'hotseat', mode, ...filmStart() })}>
               Duel à deux sur ce téléphone
             </button>
             {mode === 'constructed' ? <p className="muted mode-hint">Les decks construits se jouent en ligne ou contre le Grimoire.</p> : null}
-            <button type="button" className="btn" onClick={() => onStart(mode === 'constructed' && deck ? (rememberDeck(deck.id), { kind: 'bot', mode, deck: deck.cards }) : { kind: 'bot', mode })}>
+            <button type="button" className="btn" onClick={() => onStart(mode === 'constructed' && deck ? (rememberDeck(deck.id), { kind: 'bot', mode, deck: deck.cards }) : { kind: 'bot', mode, ...filmStart() })}>
               S’entraîner contre le Grimoire
             </button>
           </div>
@@ -240,7 +254,7 @@ export function Home({ onStart, initialCode, onlineAvailable }: { onStart: (s: S
               disabled={!onlineAvailable}
               onClick={() => {
                 remember();
-                onStart({ kind: 'create', mode, nickname: nick, ...session, ...deckStart() });
+                onStart({ kind: 'create', mode, nickname: nick, ...session, ...deckStart(), ...filmStart() });
               }}
             >
               Créer un duel et inviter
@@ -262,6 +276,17 @@ export function Home({ onStart, initialCode, onlineAvailable }: { onStart: (s: S
           </div>
         )}
       </section>
+      {filmsOpen ? (
+        <FilmSheet
+          films={films}
+          onClose={() => setFilmsOpen(false)}
+          onChoose={(f) => {
+            setFilms(f);
+            rememberFilms(f);
+            setFilmsOpen(false);
+          }}
+        />
+      ) : null}
       {dialog ? <AccountDialog initial={dialog} onClose={() => setDialog(null)} /> : null}
       {panel && signedIn ? <AccountPanel me={signedIn} onClose={() => setPanel(false)} /> : null}
       {historyOpen && signedIn && historyOn ? <HistoryPanel me={signedIn} onClose={() => setHistoryOpen(false)} /> : null}
@@ -273,7 +298,7 @@ export function Home({ onStart, initialCode, onlineAvailable }: { onStart: (s: S
             // a new room with the draw mode chosen here; the invitation goes out once its code is known
             setFriendsOpen(false);
             prepareInvite(friend);
-            onStart({ kind: 'create', mode, nickname: signedIn.nickname, session: signedIn.token, invite: true, ...deckStart() });
+            onStart({ kind: 'create', mode, nickname: signedIn.nickname, session: signedIn.token, invite: true, ...deckStart(), ...filmStart() });
           }}
         />
       ) : null}

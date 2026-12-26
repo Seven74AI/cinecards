@@ -22,16 +22,14 @@ import {
   sortCards,
   toggle,
   type DeckFilters,
-  type SortKey,
-} from './filters.ts';
+  type SortKey, plural } from './filters.ts';
 import { CategoryToken, DeckIcon } from './icons.tsx';
 import { useLongPress } from './longPress.ts';
-import { ConfirmDialog, DeckStatus, useToast } from './parts.tsx';
+import { ConfirmDialog, DeckStatus, useToast, Sheet } from './parts.tsx';
 
 /** Server limit of cards in a saved deck (more than DECK_SIZE so an over-full deck can still be saved). */
 const MAX_CARDS = 60;
 const CATEGORY_PLURAL: Record<string, string> = { character: 'Personnages', spell: 'Sorts', equipment: 'Équipements', terrain: 'Terrains' };
-const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`;
 
 const POOL: Card[] = PLAYABLE.map((id) => CATALOG.get(id)).filter((c): c is Card => !!c);
 const FILM_ORDER = filmList(POOL, SET_FAMILIES).map((f) => f.set);
@@ -226,30 +224,6 @@ export function DeckBuilder({ me, initial, onBack, onReplace }: { me: SignedIn; 
       ) : null}
       {toast}
     </div>
-  );
-}
-
-function Sheet({ title, className = '', height, onClose, children, head }: { title: string; className?: string; height: string; onClose: () => void; children: React.ReactNode; head?: React.ReactNode }) {
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
-  return (
-    <>
-      <button type="button" className="deck-scrim" aria-label="Fermer" tabIndex={-1} onClick={onClose} />
-      <section className={'deck-sheet ' + className} style={{ height }} role="dialog" aria-label={title}>
-        <div className="deck-grab" aria-hidden="true" />
-        <div className="deck-shead">
-          <h2>{title}</h2>
-          {head}
-          <button type="button" className="deck-ib" aria-label="Fermer" onClick={onClose}>
-            <DeckIcon name="close" size={18} width={3} />
-          </button>
-        </div>
-        {children}
-      </section>
-    </>
   );
 }
 

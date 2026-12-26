@@ -76,3 +76,28 @@ export function useToast() {
   ) : null;
   return { toast, show };
 }
+
+/** Bottom sheet; its parent gives the area it covers. */
+export function Sheet({ title, className = '', height, onClose, children, head }: { title: string; className?: string; height: string; onClose: () => void; children: ReactNode; head?: ReactNode }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  return (
+    <>
+      <button type="button" className="deck-scrim" aria-label="Fermer" tabIndex={-1} onClick={onClose} />
+      <section className={'deck-sheet ' + className} style={{ height }} role="dialog" aria-label={title}>
+        <div className="deck-grab" aria-hidden="true" />
+        <div className="deck-shead">
+          <h2>{title}</h2>
+          {head}
+          <button type="button" className="deck-ib" aria-label="Fermer" onClick={onClose}>
+            <DeckIcon name="close" size={18} width={3} />
+          </button>
+        </div>
+        {children}
+      </section>
+    </>
+  );
+}

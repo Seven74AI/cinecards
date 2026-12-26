@@ -7,7 +7,7 @@ import { forgetSeat, saveSeat, seatToken, SERVER_URL } from './config.ts';
 
 /** `session`: account session token (story 8.1); the server then names the seat after the account. */
 export type OnlineStart =
-  | { create: true; mode: DeckMode; nickname: string; session?: string; deckId?: number }
+  | { create: true; mode: DeckMode; nickname: string; session?: string; deckId?: number; /** story 9.3: absent = every film */ films?: string[] }
   | { create: false; code: string; nickname: string; session?: string }
   | { reconnect: string };
 
@@ -86,6 +86,8 @@ export function onlineSession(catalog: Catalog, start: OnlineStart, onFatal: (me
         seats: m.seats,
         viewer: m.you,
         mode: m.mode,
+        // story 9.3: absent = every film (and from older servers)
+        films: m.films,
         // story 10.3: absent outside constructed rooms (and from older servers)
         needDeck: m.needDeck,
         deckChosen: m.deckChosen,
@@ -156,6 +158,7 @@ export function onlineSession(catalog: Catalog, start: OnlineStart, onFatal: (me
             faceDown: true,
             ...(start.session ? { session: start.session } : {}),
             ...(start.mode === 'constructed' && start.deckId !== undefined ? { deckId: start.deckId } : {}),
+            ...(start.mode !== 'constructed' && start.films ? { films: start.films } : {}),
           })
         : join(start.code.toUpperCase(), start.nickname, start.session);
   p.then((r) => {

@@ -55,6 +55,7 @@ for (const size of SIZES) {
       const btn = page.locator('.table .hand-btn');
       const rects = () =>
         page.evaluate(() => [...document.querySelectorAll('.table .side, .table .board, .table .hero, .table .banner')].map((e) => JSON.stringify(e.getBoundingClientRect())));
+      await expect(btn).toBeVisible(); // the table is there before it is measured
       const before = await rects();
       await btn.click();
       const panel = page.getByRole('region', { name: 'Ta main' });
